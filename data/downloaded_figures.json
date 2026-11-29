@@ -1,0 +1,533 @@
+[
+  {
+    "arxiv_id": "2611.31984",
+    "file": "assets/figures/p1_wavesr_arch.png",
+    "w": 2001,
+    "h": 871,
+    "kb": 716,
+    "desc": "WaveSR 波动演化注意力与频域自适应前馈网络架构",
+    "source_url": "https://arxiv.org/html/2611.31984v1/HiFI-wave.png"
+  },
+  {
+    "arxiv_id": "2611.11139",
+    "file": "assets/figures/p1_graphene_arch.png",
+    "w": 998,
+    "h": 445,
+    "kb": 112,
+    "desc": "Graphene Ising 平均场细化与历史注意力架构",
+    "source_url": "https://arxiv.org/html/2611.11139v1/graphene_iclr27.png"
+  },
+  {
+    "arxiv_id": "2611.11139",
+    "file": "assets/figures/p1_graphene_analysis.png",
+    "w": 1262,
+    "h": 568,
+    "kb": 299,
+    "desc": "Graphene 符号耦合矩阵与跨层历史权重分析",
+    "source_url": "https://arxiv.org/html/2611.11139v1/irb_history_analysis.png"
+  },
+  {
+    "arxiv_id": "2606.28745",
+    "file": "assets/figures/p1_freqortho_arch.png",
+    "w": 5433,
+    "h": 1311,
+    "kb": 1644,
+    "desc": "FreqOrtho-SR 频域正交混合专家 (FreqMoE) 与语义 LoRA 架构",
+    "source_url": "https://arxiv.org/html/2606.28745v1/files/freqortho_arch_redraw.png"
+  },
+  {
+    "arxiv_id": "2603.11680",
+    "file": "assets/figures/p1_ucan_arch.png",
+    "w": 6276,
+    "h": 2923,
+    "kb": 1766,
+    "desc": "UCAN 共享/接收混合注意力与大核蒸馏模块",
+    "source_url": "https://arxiv.org/html/2603.11680v1/sec/IMG/Detail_Arch.png"
+  },
+  {
+    "arxiv_id": "2602.01273",
+    "file": "assets/figures/p1_qdit4sr_arch.png",
+    "w": 1565,
+    "h": 645,
+    "kb": 190,
+    "desc": "Q-DiT4SR 层次化 SVD 权重重构与方差敏感混合精度量化框架",
+    "source_url": "https://arxiv.org/html/2602.01273v1/overview_v5.png"
+  },
+  {
+    "arxiv_id": "2602.01273",
+    "file": "assets/figures/p1_qdit4sr_freq.png",
+    "w": 1178,
+    "h": 568,
+    "kb": 668,
+    "desc": "Q-DiT4SR W4A6 量化下高频能量坍塌对比",
+    "source_url": "https://arxiv.org/html/2602.01273v1/intro2.png"
+  },
+  {
+    "arxiv_id": "2604.07000",
+    "file": "assets/figures/p1_iqlut_arch.png",
+    "w": 1530,
+    "h": 735,
+    "kb": 250,
+    "desc": "IQ-LUT 非均匀量化离散化与双路径特征插值架构",
+    "source_url": "https://arxiv.org/html/2604.07000v1/overview.png"
+  },
+  {
+    "arxiv_id": "2610.39617",
+    "file": "assets/figures/p1_unitele_pipe.png",
+    "w": 4436,
+    "h": 2384,
+    "kb": 4852,
+    "desc": "UniTele 面向多机型长焦的设备条件退化学习流程",
+    "source_url": "https://arxiv.org/html/2610.39617v1/pipe.png"
+  },
+  {
+    "arxiv_id": "2503.06617",
+    "file": "assets/figures/p2_pixel2gauss_arch.png",
+    "w": 3281,
+    "h": 1142,
+    "kb": 1353,
+    "desc": "Pixel to Gaussian (ContinuousSR) 2D 高斯连续超分框架",
+    "source_url": "https://arxiv.org/html/2503.06617v1/fig3.png"
+  },
+  {
+    "arxiv_id": "2611.17957",
+    "file": "assets/figures/p2_macrogs_arch.png",
+    "w": 1527,
+    "h": 314,
+    "kb": 167,
+    "desc": "MacroGS 宏像素共享高斯原语架构",
+    "source_url": "https://arxiv.org/html/2611.17957v1/framework.png"
+  },
+  {
+    "arxiv_id": "2606.21910",
+    "file": "assets/figures/p2_fplia_arch.png",
+    "w": 1654,
+    "h": 874,
+    "kb": 329,
+    "desc": "FPLIA 保真-感知双向交叉注意力隐式表征架构",
+    "source_url": "https://arxiv.org/html/2606.21910v1/framework.png"
+  },
+  {
+    "arxiv_id": "2512.09115",
+    "file": "assets/figures/p2_superf_arch.png",
+    "w": 1171,
+    "h": 580,
+    "kb": 295,
+    "desc": "SuperF 多帧亚像素共享神经隐式场方法",
+    "source_url": "https://arxiv.org/html/2512.09115v1/SuperF_method_v2.png"
+  },
+  {
+    "arxiv_id": "2605.26032",
+    "file": "assets/figures/p2_skild_concept.png",
+    "w": 2033,
+    "h": 679,
+    "kb": 1365,
+    "desc": "SKILD 尺度不变连续扩散与空间关联噪声概念图",
+    "source_url": "https://arxiv.org/html/2605.26032v1/concept.png"
+  },
+  {
+    "arxiv_id": "2605.14891",
+    "file": "assets/figures/p3_hitsr_rqvae.png",
+    "w": 1929,
+    "h": 1131,
+    "kb": 1243,
+    "desc": "HIT-SR 层次化多尺度残差矢量量化 (RQ-VAE) 机制",
+    "source_url": "https://arxiv.org/html/2605.14891v1/abs4.png"
+  },
+  {
+    "arxiv_id": "2603.00589",
+    "file": "assets/figures/p3_alignvar_arch.png",
+    "w": 832,
+    "h": 329,
+    "kb": 104,
+    "desc": "AlignVAR 空间一致性自回归与跨尺度重建对齐框架",
+    "source_url": "https://arxiv.org/html/2603.00589v1/framework.png"
+  },
+  {
+    "arxiv_id": "2608.01823",
+    "file": "assets/figures/p3_k2n_arch.png",
+    "w": 2047,
+    "h": 943,
+    "kb": 396,
+    "desc": "K2N 基于可信粗尺度的自回归细节延续架构",
+    "source_url": "https://arxiv.org/html/2608.01823v1/Method.png"
+  },
+  {
+    "arxiv_id": "2608.01823",
+    "file": "assets/figures/p3_k2n_curve.png",
+    "w": 2032,
+    "h": 1612,
+    "kb": 1152,
+    "desc": "K2N 不同退化下跨尺度残差特征 L1 漂移曲线",
+    "source_url": "https://arxiv.org/html/2608.01823v1/curve_v3.png"
+  },
+  {
+    "arxiv_id": "2604.21450",
+    "file": "assets/figures/p3_varestorer_arch.png",
+    "w": 1661,
+    "h": 779,
+    "kb": 395,
+    "desc": "VARestorer 单步 VAR 蒸馏框架",
+    "source_url": "https://arxiv.org/html/2604.21450v1/pipeline-multi-scale-v3.png"
+  },
+  {
+    "arxiv_id": "2509.23774",
+    "file": "assets/figures/p3_tvq_arch.png",
+    "w": 1025,
+    "h": 352,
+    "kb": 135,
+    "desc": "TVQ 纹理矢量量化与重建感知预测架构",
+    "source_url": "https://arxiv.org/html/2509.23774v1/fig3-2.png"
+  },
+  {
+    "arxiv_id": "2611.34418",
+    "file": "assets/figures/p4_spgsr_arch.png",
+    "w": 852,
+    "h": 416,
+    "kb": 129,
+    "desc": "SPGSR 小型像素空间单步生成器与 DINO 分层路由架构",
+    "source_url": "https://arxiv.org/html/2611.34418v1/sgsr_framework.png"
+  },
+  {
+    "arxiv_id": "2610.35515",
+    "file": "assets/figures/p4_hifipix_issues.png",
+    "w": 2043,
+    "h": 395,
+    "kb": 972,
+    "desc": "HiFiPix 像素空间微调的块边界伪影与 LoRA 权衡诊断",
+    "source_url": "https://arxiv.org/html/2610.35515v1/issues.png"
+  },
+  {
+    "arxiv_id": "2610.35515",
+    "file": "assets/figures/p4_hifipix_arch.png",
+    "w": 1456,
+    "h": 596,
+    "kb": 488,
+    "desc": "HiFiPix 混合跨尺度解码 (MixCSD/CSWD) 与 LoRA-SP 架构",
+    "source_url": "https://arxiv.org/html/2610.35515v1/pipline.png"
+  },
+  {
+    "arxiv_id": "2610.27759",
+    "file": "assets/figures/p4_pixelsr_arch.png",
+    "w": 864,
+    "h": 297,
+    "kb": 117,
+    "desc": "PixelSR 像素空间条件扩散与正交分解流 (OFD) 框架",
+    "source_url": "https://arxiv.org/html/2610.27759v1/overview.png"
+  },
+  {
+    "arxiv_id": "2610.27759",
+    "file": "assets/figures/p4_pixelsr_spectra.png",
+    "w": 1536,
+    "h": 757,
+    "kb": 1912,
+    "desc": "PixelSR 不同正交尺度系数 α 下的频谱能量演化",
+    "source_url": "https://arxiv.org/html/2610.27759v1/high_scale_frequency_spectra.png"
+  },
+  {
+    "arxiv_id": "2608.09133",
+    "file": "assets/figures/p4_pgsr_arch.png",
+    "w": 1185,
+    "h": 493,
+    "kb": 187,
+    "desc": "PGSR 绕过 VAE 瓶颈的像素级证据接地 DiT 架构",
+    "source_url": "https://arxiv.org/html/2608.09133v1/figures/pipeline.png"
+  },
+  {
+    "arxiv_id": "2608.09133",
+    "file": "assets/figures/p4_pgsr_vae_stress.png",
+    "w": 720,
+    "h": 268,
+    "kb": 203,
+    "desc": "PGSR 对 SD VAE 与 FLUX VAE 潜空间重构失真压力测试",
+    "source_url": "https://arxiv.org/html/2608.09133v1/vae_0837_1x3_zoom.png"
+  },
+  {
+    "arxiv_id": "2605.23264",
+    "file": "assets/figures/p4_asasr_sobolev.png",
+    "w": 716,
+    "h": 468,
+    "kb": 123,
+    "desc": "ASASR 欧氏 L2 损失与 Sobolev 对抗对齐的功率谱密度对比",
+    "source_url": "https://arxiv.org/html/2605.23264v1/Sobolev.png"
+  },
+  {
+    "arxiv_id": "2412.09465",
+    "file": "assets/figures/p4_oftsr_tradeoff.png",
+    "w": 1486,
+    "h": 315,
+    "kb": 558,
+    "desc": "OFTSR 单步流匹配的可调保真-真实感连续权衡曲线",
+    "source_url": "https://arxiv.org/html/2412.09465v1/tradeoff.png"
+  },
+  {
+    "arxiv_id": "2607.12753",
+    "file": "assets/figures/p4_rfmsr_arch.png",
+    "w": 1964,
+    "h": 491,
+    "kb": 1073,
+    "desc": "RFMSR 以 LQ 潜变量为先验起点的残差流匹配架构",
+    "source_url": "https://arxiv.org/html/2607.12753v1/figs/residual_flow_overview.png"
+  },
+  {
+    "arxiv_id": "2603.20690",
+    "file": "assets/figures/p4_mfsr_arch.png",
+    "w": 2430,
+    "h": 823,
+    "kb": 359,
+    "desc": "MFSR 双时间步 MeanFlow 单步蒸馏管线",
+    "source_url": "https://arxiv.org/html/2603.20690v1/figs/pipeline_v30.png"
+  },
+  {
+    "arxiv_id": "2603.02692",
+    "file": "assets/figures/p4_fidesr_arch.png",
+    "w": 1300,
+    "h": 865,
+    "kb": 494,
+    "desc": "FiDeSR 潜空间残差扩散与像素空间局部精修架构",
+    "source_url": "https://arxiv.org/html/2603.02692v1/Framework.png"
+  },
+  {
+    "arxiv_id": "2512.01390",
+    "file": "assets/figures/p4_framer_arch.png",
+    "w": 1237,
+    "h": 803,
+    "kb": 490,
+    "desc": "FRAMER 频域对齐自蒸馏与自适应调制框架",
+    "source_url": "https://arxiv.org/html/2512.01390v1/main.png"
+  },
+  {
+    "arxiv_id": "2605.15682",
+    "file": "assets/figures/p4_dreamsr_arch.png",
+    "w": 1890,
+    "h": 850,
+    "kb": 257,
+    "desc": "DreamSR 面向超高清 (UHR) 图像的感受野增强 DiT 双阶段框架",
+    "source_url": "https://arxiv.org/html/2605.15682v1/method_fix.png"
+  },
+  {
+    "arxiv_id": "2604.03225",
+    "file": "assets/figures/p4_vosr_arch.jpg",
+    "w": 8050,
+    "h": 5485,
+    "kb": 2775,
+    "desc": "VOSR 纯视觉生成式超分架构（脱离 T2I 文本先验瓶颈）",
+    "source_url": "https://arxiv.org/html/2604.03225v1/imgs/overview.jpg"
+  },
+  {
+    "arxiv_id": "2604.03225",
+    "file": "assets/figures/p4_vosr_guidance.png",
+    "w": 3498,
+    "h": 1669,
+    "kb": 232,
+    "desc": "VOSR 引导尺度对 LPIPS 与 MUSIQ 的双轴权衡影响",
+    "source_url": "https://arxiv.org/html/2604.03225v1/imgs/guidance_scale_dual_axis.png"
+  },
+  {
+    "arxiv_id": "2603.12811",
+    "file": "assets/figures/p4_oars_arch.png",
+    "w": 2023,
+    "h": 842,
+    "kb": 609,
+    "desc": "OARS 过程感知在线强化学习对齐 (COMPASS 奖励框架)",
+    "source_url": "https://arxiv.org/html/2603.12811v1/framework_srreward.png"
+  },
+  {
+    "arxiv_id": "2606.10275",
+    "file": "assets/figures/p4_foasr_arch.png",
+    "w": 1672,
+    "h": 941,
+    "kb": 1540,
+    "desc": "FoA-SR 面向 FLUX.2-dev 的配置感知偏好优化 (Faithful vs Aesthetic)",
+    "source_url": "https://arxiv.org/html/2606.10275v1/framework.png"
+  },
+  {
+    "arxiv_id": "2610.28423",
+    "file": "assets/figures/p5_worldsr_arch.png",
+    "w": 2167,
+    "h": 1349,
+    "kb": 1670,
+    "desc": "WorldSR 实体对齐世界知识检索与接地超分管线",
+    "source_url": "https://arxiv.org/html/2610.28423v1/WorldSR_pipeline_img.png"
+  },
+  {
+    "arxiv_id": "2611.15449",
+    "file": "assets/figures/p5_reasontext_mllm.png",
+    "w": 1181,
+    "h": 596,
+    "kb": 377,
+    "desc": "Reading the Unreadable: MLLM 跨语境推理恢复局部不可读文本",
+    "source_url": "https://arxiv.org/html/2611.15449v1/main_mllm_mask.png"
+  },
+  {
+    "arxiv_id": "2611.10485",
+    "file": "assets/figures/p5_delangsr_arch.png",
+    "w": 1187,
+    "h": 531,
+    "kb": 255,
+    "desc": "DeLang-SR 退化语言引导方向与局部证据调制流匹配幅度架构",
+    "source_url": "https://arxiv.org/html/2611.10485v1/pipeline.png"
+  },
+  {
+    "arxiv_id": "2610.14281",
+    "file": "assets/figures/p5_tgsr_arch.png",
+    "w": 1600,
+    "h": 945,
+    "kb": 220,
+    "desc": "TGSR 幻觉文本检测器与测试时恢复引导框架",
+    "source_url": "https://arxiv.org/html/2610.14281v1/TGSR_pipeline_AAAI27.png"
+  },
+  {
+    "arxiv_id": "2608.25334",
+    "file": "assets/figures/p5_graftsr_arch.png",
+    "w": 2029,
+    "h": 772,
+    "kb": 328,
+    "desc": "GraftSR 双掩码相同实例参考纹理嫁接 MMDiT 架构",
+    "source_url": "https://arxiv.org/html/2608.25334v1/model_pipeline_3.png"
+  },
+  {
+    "arxiv_id": "2602.01864",
+    "file": "assets/figures/p5_trustverify_arch.png",
+    "w": 1620,
+    "h": 470,
+    "kb": 230,
+    "desc": "Trust but Verify 隐式参考相关性自适应门控架构",
+    "source_url": "https://arxiv.org/html/2602.01864v1/figure2.png"
+  },
+  {
+    "arxiv_id": "2610.25770",
+    "file": "assets/figures/p6_vha_arch.png",
+    "w": 1338,
+    "h": 636,
+    "kb": 286,
+    "desc": "VHA 基于双向 VQA 的生成式超分幻觉量化评测架构",
+    "source_url": "https://arxiv.org/html/2610.25770v1/overview_vha_diagram.png"
+  },
+  {
+    "arxiv_id": "2610.09077",
+    "file": "assets/figures/p6_disrqad_scheme.png",
+    "w": 2042,
+    "h": 769,
+    "kb": 438,
+    "desc": "DISRQAD 扩散超分主观质量评测数据集构建流程",
+    "source_url": "https://arxiv.org/html/2610.09077v1/DiffSR_scheme.png"
+  },
+  {
+    "arxiv_id": "2604.03198",
+    "file": "assets/figures/p6_ntire_spanv2.png",
+    "w": 2816,
+    "h": 1536,
+    "kb": 2975,
+    "desc": "NTIRE 2026 高效超分冠军 XiaomiMM SPANV2 架构",
+    "source_url": "https://arxiv.org/html/2604.03198v1/teams/team22_XiaomiMM/spanv2_arch.png"
+  },
+  {
+    "arxiv_id": "2611.00963",
+    "file": "assets/figures/p6_mai_antysp.png",
+    "w": 3304,
+    "h": 2525,
+    "kb": 307,
+    "desc": "Mobile AI 2026 移动端 NPU 4K 实时超分架构 LiteRF",
+    "source_url": "https://arxiv.org/html/2611.00963v1/figs/team-antysp.png"
+  },
+  {
+    "arxiv_id": "2611.34418",
+    "file": "assets/figures/p4_spgsr_vis.png",
+    "w": 852,
+    "h": 436,
+    "kb": 639,
+    "desc": "SPGSR 在 DIV2K 与 RealSR 上的单步像素空间恢复视觉对比",
+    "source_url": "https://arxiv.org/html/2611.34418v1/sgsr_visual_comparison.png"
+  },
+  {
+    "arxiv_id": "2610.35515",
+    "file": "assets/figures/p4_hifipix_vis.png",
+    "w": 2032,
+    "h": 1386,
+    "kb": 4321,
+    "desc": "HiFiPix 与潜空间 Real-ISR 方法在真实退化集上的视觉对比",
+    "source_url": "https://arxiv.org/html/2610.35515v1/visual.png"
+  },
+  {
+    "arxiv_id": "2608.09133",
+    "file": "assets/figures/p4_pgsr_vis.png",
+    "w": 631,
+    "h": 281,
+    "kb": 375,
+    "desc": "PGSR 与传统像素引导扩散方法在结构一致性和幻觉抑制上的视觉对比",
+    "source_url": "https://arxiv.org/html/2608.09133v1/teaser.png"
+  },
+  {
+    "arxiv_id": "2610.28423",
+    "file": "assets/figures/p5_worldsr_vis.png",
+    "w": 2220,
+    "h": 1382,
+    "kb": 6711,
+    "desc": "WorldSR 在 RealLQ250 / Face / Bird / WRSR / CUFED5 上的世界知识接地效果",
+    "source_url": "https://arxiv.org/html/2610.28423v1/visual_img.png"
+  },
+  {
+    "arxiv_id": "2605.15682",
+    "file": "assets/figures/p4_dreamsr_tile_issue.png",
+    "w": 1285,
+    "h": 435,
+    "kb": 847,
+    "desc": "DreamSR 揭示的高分辨率分块推理（Patch-wise）语义过生成与不一致问题",
+    "source_url": "https://arxiv.org/html/2605.15682v1/showcase.png"
+  },
+  {
+    "arxiv_id": "2610.04781",
+    "file": "assets/figures/p4_raesr_manifold.png",
+    "w": 1741,
+    "h": 711,
+    "kb": 419,
+    "desc": "RAESR（Alibaba）基于冻结 DINOv3-L 表征基底与传统 VAE 潜空间的流形对比",
+    "source_url": "https://arxiv.org/html/2610.04781v1/manifold_schematic_v3.png"
+  },
+  {
+    "arxiv_id": "2610.04819",
+    "file": "assets/figures/p4_driftsr_arch.png",
+    "w": 1047,
+    "h": 473,
+    "kb": 263,
+    "desc": "DriftSR（Huawei & NJU）基于空间特征漂移（Spatial Feature Drifting）的单步训练管线",
+    "source_url": "https://arxiv.org/html/2610.04819v1/method.png"
+  },
+  {
+    "arxiv_id": "2608.09373",
+    "file": "assets/figures/p4_fspdiff_arch.png",
+    "w": 1364,
+    "h": 853,
+    "kb": 355,
+    "desc": "FSP-Diff（Xiaomi）面向抑制内容漂移的双通路细粒度引导架构",
+    "source_url": "https://arxiv.org/html/2608.09373v1/real-sr-framework.png"
+  },
+  {
+    "arxiv_id": "2609.15120",
+    "file": "assets/figures/p4_dnfsr_arch.png",
+    "w": 1547,
+    "h": 824,
+    "kb": 715,
+    "desc": "DNF-SR（Nankai VCIP）双输入与负感知特征微调 (NF2T) 架构",
+    "source_url": "https://arxiv.org/html/2609.15120v1/framework.png"
+  },
+  {
+    "arxiv_id": "2610.09077",
+    "file": "assets/figures/p6_disrqad_fig1.png",
+    "w": 1430,
+    "h": 682,
+    "kb": 1243,
+    "desc": "DISRQAD 扩散超分视觉感知 MOS 与幻觉失真对比示例",
+    "source_url": "https://arxiv.org/html/2610.09077v1/figure1.png"
+  },
+  {
+    "arxiv_id": "2611.33455",
+    "file": "assets/figures/p5_preciseref_arch.png",
+    "w": 1324,
+    "h": 726,
+    "kb": 475,
+    "desc": "PreciseRef（SJTU & Shanghai AI Lab）非对称孪生注意力与双尺度门控架构",
+    "source_url": "https://arxiv.org/html/2611.33455v1/pipeline.png"
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "id": "2511.05868",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2511.05868v1/figures/h.png",
+        "2511.05868v1/figures/W32A8.png",
+        "2511.05868v1/figures/W8A32.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/h.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/W32A8.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/W8A32.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/block_3_32bit_sample00.png",
+        "2511.05868v1/figures/block_3_4bit_sample00.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/block_3_32bit_sample00.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/block_3_4bit_sample00.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/case1.png",
+        "2511.05868v1/case2.png",
+        "2511.05868v1/case3.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/case1.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/case2.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/case3.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2511.05868v1/framework.png"
+      ],
+      "caption": "Figure 4: Comparison of quantization optimization strategies. (a) Existing methods (2DQuant, DOBI) independently optimize weight and activation quantization boundaries through separate calibration processes, leading to suboptimal parameter selection. (b) Our HarmoQ framework employs a unified three-step optimization: calibration for initial range estimation, harmonized scaling using optimal factor s∗s^{*} to balance quantization difficulty, and iterative moving bounds refinement to jointly minimize compound quantization errors. The arrows indicate the iterative optimization flow between scaling and boundary adjustment steps."
+    },
+    {
+      "imgs": [
+        "2511.05868v1/figures/image_32/GT.png",
+        "2511.05868v1/figures/image_32/patch_GT.png",
+        "2511.05868v1/figures/image_32/patch_0.png",
+        "2511.05868v1/figures/image_32/patch_1.png",
+        "2511.05868v1/figures/image_32/patch_2.png",
+        "2511.05868v1/figures/image_32/patch_3.png",
+        "2511.05868v1/figures/image_32/patch_LR.png",
+        "2511.05868v1/figures/image_32/patch_4.png",
+        "2511.05868v1/figures/image_32/patch_5.png",
+        "2511.05868v1/figures/image_32/patch_6.png",
+        "2511.05868v1/figures/image_32/patch_7.png",
+        "2511.05868v1/figures/image_36/GT.png",
+        "2511.05868v1/figures/image_36/patch_GT.png",
+        "2511.05868v1/figures/image_36/patch_0.png",
+        "2511.05868v1/figures/image_36/patch_1.png",
+        "2511.05868v1/figures/image_36/patch_2.png",
+        "2511.05868v1/figures/image_36/patch_3.png",
+        "2511.05868v1/figures/image_36/patch_LR.png",
+        "2511.05868v1/figures/image_36/patch_4.png",
+        "2511.05868v1/figures/image_36/patch_5.png",
+        "2511.05868v1/figures/image_36/patch_6.png",
+        "2511.05868v1/figures/image_36/patch_7.png"
+      ],
+      "caption": "Figure 5: Visual comparison of different quantization methods on benchmark dataset."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Single-image super-resolution (SISR) has witnessed remarkable progress driven by deep neural networks, especially Transformer-based architectures such as SwinIR (Liang et al. 2021) and Restormer (Zamir et al. 2022). These models achieve impressive reconstruction accuracy but come at a steep cost: their high parameter counts and computational demands pose major barriers to deployment in real-world scenarios, particularly in edge or mobile environments. Post-training quantization (PTQ) offers an appealing solution to compress pretrained models without retraining. However, applying PTQ to super-resolution remains an open challenge. Prior works diverge on how to balance quantization: some target both weights and activations (Liu et al. 2024), while others focus exclusively on activations (Wang et al. 2025). Yet, the relative impact of these two components on visual fidelity remains poorly understood. To systematically investigate this trade-off, we conduct a controlled comparison between two complementary 4-bit quantization regimes—W4A32 (quantized weights, full-precision activations) and W32A4 (full-precision weights, quantized activations)—on SwinIR across standard benchmarks. As shown in Figure 1, a clear pattern emerges: weight quantization (W4A32) has a stronger effect on SSIM (drops to 0.85 on Manga109), indicating corruption of fine-grained textures and edge structures, while activation quantization (W32A4) disproportionately affects PSNR (drops to 32.5 dB on Urban100), reflecting degradation of pixel-level accuracy and global attributes such as brightness and contrast."
+    },
+    {
+      "heading": "Related Work",
+      "text": "Image super-resolution aims to reconstruct high-resolution images from low-resolution inputs, with applications in medical imaging (Greenspan 2008; Isaac and Kulkarni 2015) and surveillance (Zhang et al. 2010). Early CNN approaches like SRCNN (Dong et al. 2014) pioneered deep learning for super-resolution. EDSR (Lim et al. 2017) achieved state-of-the-art results using enhanced residual networks, while SRGAN (Ledig et al. 2017) introduced adversarial training for photo-realistic results. RCAN (Zhang et al. 2018a) and RDN (Zhang et al. 2018b) further improved performance through attention mechanisms and dense connections. Recent transformer-based methods have shown promising results. SwinIR (Liang et al. 2021) adapted Swin Transformer (Liu et al. 2021) for image restoration, while Restormer (Zamir et al. 2022) proposed efficient transformer architectures for high-resolution restoration. CAT (Chen et al. 2022) and DAT (Chen et al. 2023b) explore cross-aggregation and dual-aggregation mechanisms for enhanced feature learning. Model quantization reduces computational complexity by representing weights and activations with lower precision, enabling efficient deployment on resource-constrained devices. Early quantization-aware training methods include BinaryNets (Courbariaux et al. 2016), which constrained weights to binary values, and DoReFa-Net (Zhou et al. 2016), which extended low-bitwidth quantization. PACT (Choi et al. 2018) introduced parameterized clipping for quantized networks. Post-training quantization offers practical advantages by quantizing pre-trained models without retraining. BRECQ (Li and et al. 2021) achieved significant improvements through block-wise reconstruction, while recent work (Ding et al. 2022) addresses PTQ challenges for vision transformers. For super-resolution specifically, PAMS (Li et al. 2020) proposed parameterized max scale quantization, DAQ (Hong et al. 2022b) developed channel-wise distribution-aware methods, and CADYQ (Hong et al. 2022a) introduced content-aware dynamic quantization. Recent advances (Tu et al. 2023) have made progress toward accurate post-training quantization for super-resolution models."
+    },
+    {
+      "heading": "Problem Formulation",
+      "text": "Consider a linear transformation in a super-resolution network: y=W​x+b,y=Wx+b, where W∈ℝm×nW\\in\\mathbb{R}^{m\\times n} and x∈ℝnx\\in\\mathbb{R}^{n} denote the weights and input activation, respectively. Let W~\\tilde{W} and x~\\tilde{x} be their quantized counterparts, with corresponding quantization errors δW=W~−W\\delta_{W}=\\tilde{W}-W and δx=x~−x\\delta_{x}=\\tilde{x}-x. The quantized forward pass expands to: Our analysis in Figure 1 reveals that weight and activation quantization exhibit complementary degradation patterns: weight quantization primarily impacts structural similarity (degrading SSIM), while activation quantization corrupts pixel-level accuracy (degrading PSNR). This metric differentiation makes independent optimization suboptimal, as existing methods (Jacob et al. 2018; Tu et al. 2023) fail to minimize the critical compound error term W​δx+δW​xW\\delta_{x}+\\delta_{W}x. We propose a harmonized quantization framework that jointly optimizes quantization parameters to preserve critical structural and pixel-level information. Our approach formulates the problem as:"
+    },
+    {
+      "heading": "Methodology",
+      "text": "As illustrated in Figure 4, traditional approaches like 2DQuant and DOBI (Figure 4a) calibrate weight and activation quantization parameters separately, resulting in suboptimal boundary choices that neglect their interplay. In contrast, our HarmoQ framework (Figure 4b) introduces a unified three-stage optimization strategy: (1) calibration to set initial parameter ranges, (2) harmonized scaling to balance quantization difficulty via an optimal scale factor s∗s^{*}, and (3) adaptive boundary refinement to jointly adjust clipping ranges, minimizing the compound error. This coordinated process preserves critical image fidelity components and achieves more robust super-resolution performance. In quantized super-resolution networks, the compound error term W​δx+δW​xW\\delta_{x}+\\delta_{W}x exhibits metric-specific degradation patterns. The core challenge stems from weight quantization errors δW\\delta_{W}, which systematically corrupt the learned structural priors (e.g., for edges and textures) in WW. This degradation is particularly severe in SR tasks where preserving edge sharpness and texture details is critical. Unlike weight quantization that introduces systematic biases affecting global image properties uniformly, activation quantization errors vary both spatially and temporally, making them particularly detrimental to the preservation of fine-grained visual details that are critical for super-resolution quality. We propose a Structural Residual Calibration (SRC) mechanism that adjusts weight parameters to compensate for structural degradation introduced by weight quantization δW\\delta_{W} itself. This approach leverages the insight that weight parameters, with their distributed representation capacity, can be strategically modified to encode compensatory information that mitigates activation-induced loss of fine-grained detail before they manifest in the output."
+    },
+    {
+      "heading": "Step 1: Structural Residual Calibration",
+      "text": "In quantized super-resolution networks, the compound error term W​δx+δW​xW\\delta_{x}+\\delta_{W}x exhibits metric-specific degradation patterns. The core challenge stems from weight quantization errors δW\\delta_{W}, which systematically corrupt the learned structural priors (e.g., for edges and textures) in WW. This degradation is particularly severe in SR tasks where preserving edge sharpness and texture details is critical. Unlike weight quantization that introduces systematic biases affecting global image properties uniformly, activation quantization errors vary both spatially and temporally, making them particularly detrimental to the preservation of fine-grained visual details that are critical for super-resolution quality. We propose a Structural Residual Calibration (SRC) mechanism that adjusts weight parameters to compensate for structural degradation introduced by weight quantization δW\\delta_{W} itself. This approach leverages the insight that weight parameters, with their distributed representation capacity, can be strategically modified to encode compensatory information that mitigates activation-induced loss of fine-grained detail before they manifest in the output. Let H∈ℝk×dH\\in\\mathbb{R}^{k\\times d} be a linear projection matrix that extracts structural features like edges and textures from dd-dimensional output features. This matrix can be constructed using fixed filters such as DCT high-pass masks or Laplacian edge filters bases derived from calibration data."
+    },
+    {
+      "heading": "Step 2: Harmonized Scale Optimization",
+      "text": "Following the structural calibration, we address the fundamental challenge of non-uniform quantization difficulty across weights and activations due to their distinct statistical properties. We seek a harmonizing scale factor ss that balances quantization difficulty between components. Given clipping boundaries θ={αx,βx,αw,βw}\\theta=\\{\\alpha_{x},\\beta_{x},\\alpha_{w},\\beta_{w}\\}, we seek a scale factor ss that ensures equal quantization difficulty: MSEx​(s)=MSEw​(s).\\mathrm{MSE}_{x}(s)=\\mathrm{MSE}_{w}(s). In SR networks, the activation range is further modulated by an input scaling factor ss, which affects MSE differently for activations and weights: Setting MSEx​(s)=MSEw​(s)\\mathrm{MSE}_{x}(s)=\\mathrm{MSE}_{w}(s) and solving for ss gives the closed-form optimal scale:"
+    },
+    {
+      "heading": "Step 3: Adaptive Boundary Refinement",
+      "text": "With the harmonized scale s∗s^{*} established, we optimize the quantization boundaries θ\\theta to minimize the total reconstruction error while maintaining the balanced quantization difficulty achieved in Step 2. We minimize the total quantization error by updating the quantization boundaries θ\\theta: The gradient with respect to any boundary parameter θi∈θ\\theta_{i}\\in\\theta is:"
+    },
+    {
+      "heading": "Iterative Refinement Process",
+      "text": "The unified framework alternates between three coordinated operations: Step 1 - Structural Residual Calibration: Applies closed-form structural calibration δ​Wℓ∗=−Wℓ​Σδ​x​HT​(H​Σx​x​HT+λ​I)−1\\delta W_{\\ell}^{*}=-W_{\\ell}\\Sigma_{\\delta x}H^{T}(H\\Sigma_{xx}H^{T}+\\lambda I)^{-1} to minimize structural distortion. Step 2 - Harmonized Scale Optimization: Computes optimal scale factor s∗=(βx−αx)​(2bw−1)(βw−αw)​(2bx−1)s^{*}=\\sqrt{\\frac{(\\beta_{x}-\\alpha_{x})(2^{b_{w}}-1)}{(\\beta_{w}-\\alpha_{w})(2^{b_{x}}-1)}} to maintain equal quantization difficulty."
+    },
+    {
+      "heading": "Experiments",
+      "text": "We compare HarmoQ against several categories of quantization methods. Traditional approaches include MinMax (Jacob et al. 2018) and Percentile (Li et al. 2019) quantization, which use activation extrema and percentiles respectively to determine quantization boundaries. General post-training quantization methods include BRECQ (Li and et al. 2021), which pushes quantization limits through block-wise reconstruction, and DOBI, a data-free method that independently optimizes weight and activation quantization. For super-resolution specific methods, we evaluate against PAMS (Li et al. 2020) (parameterized max scale quantization), DBDC+Pac (Tu et al. 2023) (accurate post-training quantization for image super-resolution), 2DQuant (Liu et al. 2024) (low-bit post-training quantization), and Dynamic Granularity (Wang et al. 2025) (activation-only quantization strategy). We evaluate HarmoQ on standard super-resolution benchmarks using SwinIR-light (Liang et al. 2021) and HAT-S (Chen et al. 2023a) as backbone networks. Following common practice, we train on DF2K dataset (combination of DIV2K (Timofte et al. 2017) and Flickr2K (Lim et al. 2017)) and test on five widely-used benchmarks: Set5 (Bevilacqua et al. 2012), Set14 (Zeyde et al. 2010), B100 (Martin et al. 2001), Urban100 (Huang et al. 2015), and Manga109 (Matsui et al. 2017). We conduct experiments with ×2 and ×4 upscaling factors under 2-bit and 3-bit quantization settings. Performance is measured using PSNR and SSIM computed on the Y channel of YCbCr color space. We use Adam optimizer with learning rate 1×10-2, batch size 32, and 3000 total iterations. The structural projection matrix HH is constructed using Laplacian filters (see Table 3 for ablation), which empirically outperform DCT high-pass and learned bases by 0.26 dB on Set5. The regularization parameter is set to λ=0.01\\lambda=0.01. Convergence is achieved when |ℒtotal(t+1)−ℒtotal(t)|<10−4|\\mathcal{L}_{\\mathrm{total}}^{(t+1)}-\\mathcal{L}_{\\mathrm{total}}^{(t)}|<10^{-4}, typically within 15-20 iterations."
+    },
+    {
+      "heading": "Conclusion",
+      "text": "This work addresses the deployment challenge of high-performance image SR models under aggressive compression. We proposed HarmoQ, a harmonized post-training quantization framework that unifies three strategies: structural residual calibration, harmonized scale optimization, and adaptive boundary refinement. HarmoQ enables practical deployment of high-quality SR models on resource-constrained devices, representing a significant advance in model compression for image restoration tasks."
+    },
+    {
+      "heading": "Acknowledgments",
+      "text": "This work was partially supported by JST-Mirai Program JPMJMI23G1, JSPS KAKENHI Grant Numbers 24KK0209, 24K22318, and 22H00529, the SPRING GX project of the University of Tokyo (grant number JPMJSP2108), the Research Institute of Trustworthy Autonomous Systems at Southern University of Science and Technology, the Jilin Provincial International Cooperation Key Laboratory for Super Smart City, and the Jilin Provincial Key Laboratory of Intelligent Policing."
+    },
+    {
+      "heading": "Derivation of Structural Residual Calibration",
+      "text": "Let x∈ℝdx\\!\\in\\!\\mathbb{R}^{d} be the input activation, W∈ℝm×dW\\!\\in\\!\\mathbb{R}^{m\\times d} the original weight matrix, and δx,δW\\delta_{x},\\delta_{W} the quantization errors for activations and weights, respectively. A linear layer after quantization produces the perturbed response Objective. We wish to choose δW\\delta_{W} so that the structural residual H⁡(W​δx+δW​x)H\\!\\bigl(W\\delta_{x}+\\delta_{W}x\\bigr) is minimized in mean–square sense, while keeping the weight perturbation small. Formally, we solve where H∈ℝk×dH\\!\\in\\!\\mathbb{R}^{k\\times d} projects onto a chosen subspace representing structural features and λ>0\\lambda\\!>\\!0 balances distortion and regularization."
+    },
+    {
+      "heading": "Derivation of Optimal Scale Factor",
+      "text": "For uniform quantization with bit-widths bxb_{x} and bwb_{w}, and clipping ranges [αx,βx][\\alpha_{x},\\beta_{x}] and [αw,βw][\\alpha_{w},\\beta_{w}], the optimal scale factor that equalizes quantization difficulty is: For uniform quantization with bb bits over range [α,β][\\alpha,\\beta], the quantization step size is: The mean squared quantization error for uniformly distributed inputs is:"
+    },
+    {
+      "heading": "Gradient Computation for Boundary Optimization",
+      "text": "For the total quantization error the gradient with respect to the clipping boundary θi\\theta_{i} is The total quantization error can be written as"
+    },
+    {
+      "heading": "Convergence Analysis",
+      "text": "Under mild regularity conditions, Algorithm 1 converges to a local minimum of the harmonized quantization objective. The proof follows from three key observations: 1. Monotonic Decrease: Each step of the algorithm decreases the objective function: - Step 1 (SRC) minimizes the structural residual energy - Step 2 (Scale Optimization) provides the closed-form optimal scale - Step 3 (Boundary Refinement) uses gradient descent with projection"
+    },
+    {
+      "heading": "Complexity Analysis",
+      "text": "The per-iteration complexity of Algorithm 1 is 𝒪⁡(k​d2+n​d+L)\\mathcal{O}(kd^{2}+nd+L), where kk is the dimension of the structural feature subspace, dd is the feature dimension, nn is the number of parameters, and LL is the number of layers. The complexity analysis for each step: Step 1 (SRC): - Computing 𝔼⁡[x​xT]\\mathbb{E}[xx^{T}]: 𝒪⁡(d2)\\mathcal{O}(d^{2}) - Computing 𝔼⁡[δx​xT]\\mathbb{E}[\\delta_{x}x^{T}]: 𝒪⁡(d2)\\mathcal{O}(d^{2}) - Matrix inversion (H​Σx​x​HT+λ​I)−1(H\\Sigma_{xx}H^{T}+\\lambda I)^{-1}: 𝒪⁡(k3)\\mathcal{O}(k^{3}) - Matrix multiplications: 𝒪⁡(k​d2)\\mathcal{O}(kd^{2})"
+    },
+    {
+      "heading": "Algorithm Details",
+      "text": "The HarmoQ framework implements a unified three-stage iterative optimization strategy to address the coupling problem between weight and activation quantization in image super-resolution networks. As detailed in Algorithm 1, the algorithm begins by initializing quantization boundaries θ\\theta using MinMax calibration, then iteratively optimizes until convergence is achieved. The algorithm operates through three coordinated steps. In Step 1 (lines 5-9), structural residual calibration computes the optimal weight calibration δ​Wℓ∗=−Wℓ​Σδ​x​HT​(H​Σx​x​HT+λ​I)−1\\delta W_{\\ell}^{*}=-W_{\\ell}\\Sigma_{\\delta x}H^{T}(H\\Sigma_{xx}H^{T}+\\lambda I)^{-1} for each layer, where HH represents the structural feature projection matrix and λ\\lambda is the regularization parameter. This step preemptively compensates for the loss of structural information caused by activation quantization. Step 2 (line 11) performs harmonized scale optimization by computing the optimal scale factor s∗=(βx−αx)​(2bw−1)(βw−αw)​(2bx−1)s^{*}=\\sqrt{\\frac{(\\beta_{x}-\\alpha_{x})(2^{b_{w}}-1)}{(\\beta_{w}-\\alpha_{w})(2^{b_{x}}-1)}} that ensures equal quantization difficulty between weights and activations, satisfying MSEx​(s∗)=MSEw​(s∗)\\mathrm{MSE}_{x}(s^{*})=\\mathrm{MSE}_{w}(s^{*})."
+    }
+  ],
+  "tables_count": 4,
+  "html_url": "https://arxiv.org/html/2511.05868v1",
+  "tables_text": [
+    "Table 1: Quantitative comparison of HarmoQ against SOTA quantization methods on standard SR benchmarks. Set5 (×2\\times 2) Set14 (×2\\times 2) BSD100 (×2\\times 2) Urban100 (×2\\times 2) Set5 (×4\\times 4) Set14 (×4\\times 4) BSD100 (×4\\times 4) Urban100 (×4\\times 4) Method Bit PSNR/SSIM PSNR/SSIM PSNR/SSIM PSNR/SSIM PSNR/SSIM PSNR/SSIM PSNR/SSIM PSNR/SSIM SwinIR-light 32 38.15/0.9611 33.86/0.9206 32.31/0.9012 32.76/0.9340 32.45/0.8976 28.77/0.7858 27.69/0.7406 26.48/0.7980 Bicubic 32 32.25/0.9118 29.25/0.8406 28.68/0.8104 25.96/0.8088 27.56/0.7896 25.51/0.6820 25.54/0.6466 22.68/0.6352 MinMax 2 33.88/0.9185 30.81/0.8748 29.99/0.8535 27.48/0.8501 23.96/0.4950 22.92/0.4407 22.70/0.3943 21.16/0.4053 Percentile 2 30.82/0.8016 28.80/0.7616 27.95/0.7232 26.30/0.7378 23.03/0.4772 22.12/0.4059 21.83/0.3816 20.45/0.3951 DBDC+Pac 2 34.55/0.9386 31.12/0.8912 30.27/0.8706 27.63/0.8649 25.01/0.5554 23.82/0.4995 23.64/0.4544 21.84/0.4631 DOBI 2 35.25/0.9361 31.72/0.8917 30.62/0.8699 28.52/0.8727 28.82/0.7699 26.46/0.6804 25.97/0.6319 23.67/0.6407 Granular-DQ 2 35.85/0.9485 31.85/0.8995 30.80/0.8795 28.45/0.8800 29.35/0.8355 26.75/0.7305 26.35/0.6910 23.70/0.6895 2DQuant 2 36.00/0.9497 31.98/0.9012 30.91/0.8810 28.62/0.8819 29.53/0.8372 26.86/0.7322 26.46/0.6927 23.84/0.6912 HarmoQ 2 36.46/0.9515 32.24/0.9037 31.12/0.8836 29.18/0.8893 30.23/0.8543 27.29/0.7446 26.70/0.7031 24.27/0.7123 MinMax 3 28.19/0.6961 26.40/0.6478 25.83/0.6225 25.19/0.6773 19.41/0.3385 18.35/0.2549 18.79/0.2434 17.88/0.2825 Percentile 3 34.37/0.9170 31.04/0.8646 29.82/0.8339 28.25/0.8417 27.55/0.7270 25.15/0.6043 24.45/0.5333 22.80/0.5833 DBDC+Pac 3 35.07/0.9350 31.52/0.8873 30.47/0.8665 28.44/0.8709 27.91/0.7250 25.86/0.6451 25.65/0.6239 23.45/0.6249 DOBI 3 36.37/0.9496 32.33/0.9041 31.12/0.8836 29.65/0.8967 29.59/0.8237 26.87/0.7156 26.24/0.6735 24.17/0.6880 Granular-DQ 3 37.20/0.9555 32.75/0.9095 31.50/0.8900 30.30/0.9070 30.75/0.8690 27.65/0.7560 26.90/0.7115 24.70/0.7340 2DQuant 3 37.32/0.9567 32.85/0.9106 3",
+    "Table 2: Component-wise ablation analysis. Components Set5 (×2\\times 2) Urban100 (×4\\times 4) SRC HSO ABR Config PSNR SSIM PSNR SSIM ✗ ✗ ✗ SwinIR-Light 35.12 0.9387 23.12 0.6234 ✓ ✗ ✗ SRC 36.24 0.9468 23.89 0.6567 ✗ ✓ ✗ HSO 36.45 0.9482 24.15 0.6634 ✗ ✗ ✓ ABR 35.89 0.9434 23.56 0.6423 ✓ ✓ ✗ SRC+HSO 37.12 0.9531 24.67 0.7012 ✓ ✗ ✓ SRC+ABR 36.78 0.9503 24.23 0.6789 ✗ ✓ ✓ HSO+ABR 37.01 0.9521 24.45 0.6934 ✓ ✓ ✓ Full HarmoQ 37.98 0.9602 25.31 0.7548",
+    "Table 3: Structural feature projection matrix analysis. Set5 (×2\\times 2) Urban100 (×4\\times 4) Projection Matrix HH PSNR SSIM PSNR SSIM w/o SRC 37.01 0.9521 24.45 0.6934 Laplacian Filter 37.98 0.9602 25.31 0.7548 Sobel Edge Filter 37.85 0.9589 25.18 0.7521 DCT High-pass 37.72 0.9575 25.02 0.7495 Learned Basis 37.91 0.9594 25.24 0.7535 Random Projection 37.34 0.9548 24.78 0.7312",
+    "Table 1: Detailed implementation specifications and hyperparameters. Quantization Configuration Weight quantization Per-channel symmetric, INT2/INT3/INT8 Activation quantization Per-tensor symmetric, INT2/INT3/INT8 Clipping scheme Learnable boundaries [α,β][\\alpha,\\beta] initialized by MinMax Rounding mode Round-to-nearest-even (banker’s rounding) Gradient estimator Straight-Through Estimator (STE) Zero-point Fixed at 0 (symmetric quantization) Quantization formula Q⁡(x)=clip​(round​(xs),−2b−1,2b−1−1)⋅sQ(x)=\\text{clip}\\left(\\text{round}\\left(\\frac{x}{s}\\right),-2^{b-1},2^{b-1}-1\\right)\\cdot s Calibration Setup Calibration set 1000 images from DIV2K training set Image resolution 128×\\times128 RGB patches (HR) Selection strategy Random sampling without replacement Batch size 32 (limited by GPU memory) Total iterations 3000 (typically converges at ∼\\sim2000) Early stopping Enabled if |Δ​ℒ|<10−5|\\Delta\\mathcal{L}|<10^{-5} for 50 consecutive iterations Forward passes per batch 5 (for statistical estimation) SRC Parameters Projection matrix HH Laplacian filter (default), 3×\\times3 kernel: [0101−41010]\\begin{bmatrix}0&1&0\\\\ 1&-4&1\\\\ 0&1&0\\end{bmatrix} Alternative filters Sobel, DCT high-pass (8×\\times8), learned basis Subspace dimension kk 64 (shallow layers), 128 (deep layers), adaptive per block Regularization λ\\lambda 1×10−21\\times 10^{-2} (weight calibration), 5×10−35\\times 10^{-3} (activation) Covariance estimation Running average with momentum 0.9, 200 warmup samples Matrix inversion Cholesky decomposition with ϵ=10−6\\epsilon=10^{-6} numerical stabilizer Scale Optimization Initial scale s(0)s^{(0)} 1.0 (identity scaling) Scale bounds [0.1,10.0][0.1,10.0] to prevent numerical instability Recomputation frequency Every 5 boundary update iterations Balance tolerance ϵ\\epsilon 0.01×MSEinitial0.01\\times\\text{MSE}_{\\text{initial}} (1% of initial error) Closed-form solution s∗=(βx−αx)​(2bw−1)(βw−αw)​(2bx−1)s^{*}=\\sqrt{\\frac{(\\beta_{x}-\\alpha_{x})(2^{b_{w}}-1)}{(\\beta_{w}-\\al"
+  ]
+}

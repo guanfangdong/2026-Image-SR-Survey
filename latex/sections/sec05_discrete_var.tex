@@ -1,0 +1,104 @@
+\section{Discrete Visual Vocabularies and Autoregressive Super-Resolution}
+\label{sec:sec3_discrete}
+
+Visual autoregressive (VAR) models formulate image generation as next-scale prediction across a coarse-to-fine chain of discrete residual maps $(r_1, r_2, \dots, r_K)$. At first glance, that hierarchy fits super-resolution naturally: sampling finishes in roughly 10 fixed steps rather than dozens of diffusion passes, and detail scales progressively. Yet the first wave of VAR-based SR, typified by 2025's VARSR~\cite{qu2025varsr}, encountered four structural failures that 2026 research set out to fix.
+
+\subsection{Why First-Generation VAR Super-Resolution Struggled}
+First, standard residual quantizers (RQVAEs) only guarantee fidelity at the final highest-resolution output. As Samsung AI Cambridge showed in HIT-SR~\cite{arxiv_2605_14891}, decoding intermediate scales ($128^2$ or $256^2$) from VARSR produces severely degraded outputs (18.97\,dB / 20.07\,dB PSNR and 0.618 / 0.450 LPIPS), making single-pass multiscale deployment impossible. Second, AlignVAR~\cite{arxiv_2603_00589} demonstrated via attention maps that VARSR attends almost exclusively to tight local neighborhoods while supervising only per-level residuals $r_k$; small prediction errors in coarse levels therefore compound along $p(r_k \mid r_{1:k-1})$, creating color casts and structural drift. Third, K2N~\cite{arxiv_2608_01823} pointed out a conceptual redundancy: even though the degraded low-resolution input already preserves accurate coarse structure, VARSR restarts generation from an empty $1\times 1$ scale, giving the long autoregressive chain unnecessary opportunities to hallucinate. Fourth, VARestorer~\cite{arxiv_2604_21450}, TVQ\&RAP~\cite{arxiv_2509_23774}, and HiTokSR~\cite{arxiv_2606_01157} showed that strict causal scale masks block early layers from reading fine low-quality cues, while forcing a single discrete codebook to encode both structure and texture lowers utilization and mispenalizes visually similar codes.
+
+\subsection{Repairing Multiscale Autoregression and Truncating Early Drift}
+Four 2026 studies fix those bottlenecks through complementary mechanisms (Figs.~\ref{fig:p3_own_var} and~\ref{fig:p3_hitsr}). HIT-SR (ICML 2026)~\cite{arxiv_2605_14891} introduces hierarchical tokenization (H-RQVAE) so that summing the first $l$ residual scales explicitly reconstructs the corresponding downsampled clean image, aided by cross-scale token overlap (raising ImageNet-512 validation PSNR at $128^2$ from Switti's 17.86\,dB to 20.10\,dB). Paired with a DPO regularizer formed strictly from existing LR/HR pairs, a 300M-parameter HIT-SR model requires less than a third of VARSR's 1B parameters and zero web-scale pretraining, cutting RealSR LPIPS across $128/256/512$ scales to $0.199 / 0.236 / 0.256$ versus VARSR's $0.618 / 0.450 / 0.350$.
+
+AlignVAR~\cite{arxiv_2603_00589} adds spatial consistency autoregression to reweight long-range dependencies alongside full-image reconstruction supervision at every scale, reducing DIV2K-Val FID to 25.71 (versus VARSR's 28.64) in 0.43\,s per image (over $35\times$ faster than StableSR~\cite{wang2024stablesr} at 15.32\,s) with roughly half the parameters of diffusion baselines. K2N (ACM MM 2026)~\cite{arxiv_2608_01823} truncates the generative chain altogether into $k$-to-$N$ detail continuation: reliable coarse states up to scale $k$ are initialized directly from continuous LR features (CLIPIQA 0.7203 vs. 0.6713 for discrete prefixes), running autoregression only for fine detail suffixes and reaching the highest hallucination-resistance score (3.31) on MLLM benchmarks, above FaithDiff (3.19) and SeeSR (2.93). Taking acceleration all the way to one step, VARestorer (ICLR 2026)~\cite{arxiv_2604_21450} replaces causal masks with pyramid bidirectional attention and distills a pretrained T2I VAR backbone via distribution matching using only 27.3M trainable adapter parameters (1.2\% of the model). It delivers 72.32 MUSIQ and 0.7669 CLIPIQA on DIV2K-Val in 0.23\,s, though aggressive sharpening lowers PSNR to 21.08\,dB versus VARSR's 22.41\,dB.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+  % Left: 1-to-N vs k-to-N conceptual diagram
+  \node[anchor=west, font=\footnotesize\bfseries] at (0, 2.82) {(a) Truncating Autoregressive Drift (VARSR vs. K2N / HIT-SR)};
+
+  % Row 1: VARSR 1->N
+  \node[anchor=west, font=\scriptsize\bfseries, color=ieeecrit] at (0, 2.10) {VARSR ($1\to N$):};
+  \foreach \i/\lbl in {1/1x1, 2/2x2, 3/4x4, 4/{$\dots$}, 5/128, 6/256, 7/512} {
+    \node[draw=ieeecrit, fill=red!6, rounded corners=2pt, minimum width=0.60cm, minimum height=0.40cm, inner sep=1pt] (a\i) at ({2.55 + (\i-1)*0.86}, 2.10) {\tiny \lbl};
+  }
+  \foreach \i [evaluate=\i as \j using int(\i+1)] in {1,2,3,4,5,6} {
+    \draw[->, color=ieeecrit, line width=0.6pt] (a\i) -- (a\j);
+  }
+  \node[anchor=west, font=\tiny, color=ieeecrit] at (2.25, 1.58) {Discards reliable LR structure; intermediate $128/256$ collapse (LPIPS $0.618/0.450$)};
+
+  % Row 2: K2N / HIT-SR
+  \node[anchor=west, font=\scriptsize\bfseries, color=ieeeteal] at (0, 0.80) {2026 Fix ($k\to N$):};
+  \node[draw=ieeeblue, fill=ieeeblue!10, rounded corners=2pt, text width=2.45cm, align=center, minimum height=0.46cm, inner sep=2pt] (lr) at (3.55, 0.80) {\tiny Continuous LR Prefix ($1\dots k$)};
+  \node[draw=ieeeteal, fill=teal!8, rounded corners=2pt, minimum width=0.66cm, minimum height=0.46cm, inner sep=1pt] (b5) at (5.68, 0.80) {\tiny 128};
+  \node[draw=ieeeteal, fill=teal!8, rounded corners=2pt, minimum width=0.66cm, minimum height=0.46cm, inner sep=1pt] (b6) at (6.65, 0.80) {\tiny 256};
+  \node[draw=ieeeteal, fill=teal!8, rounded corners=2pt, minimum width=0.66cm, minimum height=0.46cm, inner sep=1pt] (b7) at (7.62, 0.80) {\tiny 512};
+  \draw[->, color=ieeeteal, line width=0.8pt] (lr) -- (b5);
+  \draw[->, color=ieeeteal, line width=0.8pt] (b5) -- (b6);
+  \draw[->, color=ieeeteal, line width=0.8pt] (b6) -- (b7);
+  \node[anchor=west, font=\tiny, color=ieeeteal] at (2.25, 0.28) {Anchors coarse scales directly to LR (\textit{K2N}); preserves intermediate clarity (\textit{HIT-SR})};
+
+  % Right: RealSR LPIPS Bar Chart (VARSR vs HIT-SR)
+  \node[anchor=west, font=\footnotesize\bfseries] at (9.3, 2.82) {(b) RealSR Intermediate-Scale LPIPS ($\downarrow$)};
+  \draw[->, black!70] (9.7, 0.28) -- (9.7, 2.30);
+  \draw[black!70] (9.7, 0.28) -- (16.8, 0.28);
+  \foreach \y/\lbl in {0.28/0.0, 0.87/0.2, 1.46/0.4, 2.05/0.6} {
+    \draw[black!20, dashed] (9.7, \y) -- (16.8, \y);
+    \node[anchor=east, font=\tiny] at (9.65, \y) {\lbl};
+  }
+  % Scale factor: 0.6 -> 1.77cm => y_h = val * 2.95
+  \fill[ieeecrit!85] (10.35, 0.28) rectangle (10.95, {0.28 + 0.618*2.95});
+  \node[font=\tiny\bfseries, color=ieeecrit, anchor=south] at (10.65, {0.28 + 0.618*2.95}) {0.618};
+  \fill[ieeeteal] (11.05, 0.28) rectangle (11.65, {0.28 + 0.199*2.95});
+  \node[font=\tiny\bfseries, color=ieeeteal, anchor=south] at (11.35, {0.28 + 0.199*2.95}) {0.199};
+  \node[font=\tiny] at (11.0, 0.08) {128$^2$};
+
+  \fill[ieeecrit!85] (12.65, 0.28) rectangle (13.25, {0.28 + 0.450*2.95});
+  \node[font=\tiny\bfseries, color=ieeecrit, anchor=south] at (12.95, {0.28 + 0.450*2.95}) {0.450};
+  \fill[ieeeteal] (13.35, 0.28) rectangle (13.95, {0.28 + 0.236*2.95});
+  \node[font=\tiny\bfseries, color=ieeeteal, anchor=south] at (13.65, {0.28 + 0.236*2.95}) {0.236};
+  \node[font=\tiny] at (13.3, 0.08) {256$^2$};
+
+  \fill[ieeecrit!85] (14.95, 0.28) rectangle (15.55, {0.28 + 0.350*2.95});
+  \node[font=\tiny\bfseries, color=ieeecrit, anchor=south] at (15.25, {0.28 + 0.350*2.95}) {0.350};
+  \fill[ieeeteal] (15.65, 0.28) rectangle (16.25, {0.28 + 0.256*2.95});
+  \node[font=\tiny\bfseries, color=ieeeteal, anchor=south] at (15.95, {0.28 + 0.256*2.95}) {0.256};
+  \node[font=\tiny] at (15.6, 0.08) {512$^2$};
+
+  \fill[ieeecrit!85] (13.6, 2.22) rectangle (13.95, 2.38);
+  \node[anchor=west, font=\tiny] at (14.0, 2.30) {VARSR (1B)};
+  \fill[ieeeteal] (15.2, 2.22) rectangle (15.55, 2.38);
+  \node[anchor=west, font=\tiny] at (15.6, 2.30) {HIT-SR (300M)};
+\end{tikzpicture}
+\caption{Fixing autoregressive drift and intermediate-scale failure: (a) K2N~\cite{arxiv_2608_01823} skips early prediction from $1\times 1$ by anchoring scales $1\dots k$ directly to continuous LR features; (b) HIT-SR~\cite{arxiv_2605_14891} cuts RealSR intermediate-scale LPIPS dramatically with less than one-third the parameters of VARSR.}
+\label{fig:p3_own_var}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{p3_hitsr_rqvae.png}
+\caption{Representative discrete-vocabulary architecture (HIT-SR~\cite{arxiv_2605_14891}, Fig.~2): cross-scale codebook overlap and intermediate reconstruction enable one 300M model to emit sharp images at all scales.}
+\label{fig:p3_hitsr}
+\end{figure}
+
+\subsection{Decoupled Codebooks and Noncausal Discrete Diffusion}
+Outside strict next-scale autoregression, TVQ\&RAP (ICLR 2026)~\cite{arxiv_2509_23774}, HiTokSR~\cite{arxiv_2606_01157}, and DiMOO-SR~\cite{arxiv_2607_17612} agree that discrete codebooks work best once low-frequency structure is separated out and image-domain distortion replaces blind code classification. Since LR images already supply coarse structure, TVQ\&RAP dedicates its VQ codebook strictly to missing high-frequency texture and trains via a straight-through estimator with pixel reconstruction loss, distinguishing harmless near-texture swaps from structure-breaking indices (38\,ms on an RTX~3090 with 57M parameters, cutting ImageNet LPIPS to 0.210 vs. SinSR's 0.218). HiTokSR partitions latent channels into frequency-specific sub-codebooks paired with decoder perturbation tuning (26.16\,dB PSNR / 0.2477 LPIPS on RealSR in 47\,ms on RTX~4090). Finally, DiMOO-SR avoids sequential decoding bottlenecks through parallel multimodal discrete diffusion, adding inverse-frequency sampling so rare high-frequency texture tokens are not drowned out and spatial consistency ranking at test time to eliminate isolated noise. Table~\ref{tab:p3_summary} compares all major discrete methods side by side.
+
+\begin{table*}[t]
+\centering
+\caption{Comparison of Discrete Vocabulary and Autoregressive Super-Resolution Models in 2026}
+\label{tab:p3_summary}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.5cm} L{3.3cm} L{4.2cm} L{2.4cm} Y}
+\toprule
+\textbf{Method} & \textbf{Discrete Mechanism} & \textbf{Core Failure Addressed} & \textbf{Params / Steps / Time} & \textbf{Reported Benchmark Results} \\
+\midrule
+HIT-SR~\cite{arxiv_2605_14891} (ICML 26) & Overlapping H-RQVAE + DPO & Eliminates intermediate-scale collapse; outputs multiple scales at once & 300M / 1 multiscale pass & RealSR 128/256/512 LPIPS: 0.199 / 0.236 / 0.256 \\
+AlignVAR~\cite{arxiv_2603_00589} (CVPR 26) & Spatial consistency attn + full-image loss & Reduces locality bias and coarse-to-fine error accumulation & 1,056.5M / 10 steps / 0.43\,s & DIV2K-Val FID 25.71, MUSIQ 67.32 \\
+K2N~\cite{arxiv_2608_01823} (ACM MM 26) & $k$-to-$N$ continuation + continuous prefix & Trusts coarse LR structure; truncates chain to stop hallucinations & $(K-k)$ steps & MLLM hallucination score 3.31 (vs. VARSR 3.05, SeeSR 2.93) \\
+VARestorer~\cite{arxiv_2604_21450} (ICLR 26) & One-step VAR distribution matching & Breaks causal-mask blocking; removes multi-step sampling & 27.3M tuned / 1 step / 0.23\,s & DIV2K-Val MUSIQ 72.32, CLIPIQA 0.7669 (PSNR 21.08) \\
+TVQ\&RAP~\cite{arxiv_2509_23774} (ICLR 26) & Texture-only VQ + image-loss STE & Frees codebook from structure; penalizes pixel distortion, not indices & 57M / 1 step / 38\,ms (3090) & ImageNet LPIPS 0.210, CLIPIQA 0.730 \\
+HiTokSR~\cite{arxiv_2606_01157} & Channel-grouped sub-codebooks & Decouples frequency bands to stop codebook collapse & 339M / 1 step / 47\,ms (4090) & RealSR PSNR 26.16, LPIPS 0.2477, FID 106.43 \\
+\bottomrule
+\end{tabularx}
+\end{table*}

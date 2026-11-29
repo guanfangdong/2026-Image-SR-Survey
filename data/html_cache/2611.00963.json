@@ -1,0 +1,183 @@
+{
+  "id": "2611.00963",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2611.00963v1/figs/image_a.png",
+        "2611.00963v1/figs/image_b.png"
+      ],
+      "caption": "Figure 1: Sample crops from a 3X bicubically upscaled image and the target DIV2K [3] photo."
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/ai_benchmark_custom.png"
+      ],
+      "caption": "Figure 2: Loading and running custom TensorFlow Lite models with AI Benchmark application. The currently supported acceleration options include Qualcomm QNN, Hexagon NN, MediaTek Neuron, TFLite GPU, Android NNAPI and ARM NN delegates as well as CPU inference (LiteRT / XNNPACK backends). The latest app version can be downloaded at https://ai-benchmark.com/download"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/team-antysp.png"
+      ],
+      "caption": "Figure 3: LiteRF architecture proposed by team AntYSP"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/team-antysp-track2.png"
+      ],
+      "caption": "Figure 4: WYRFBNet architecture proposed by team AntYSP"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/team-zte_cv.png"
+      ],
+      "caption": "Figure 5: SPAN hybrid architecture proposed by team ZTE_cv"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/team-z6.png"
+      ],
+      "caption": "Figure 6: CNN architecture proposed by Z6 team"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/team-koreatechv2.png"
+      ],
+      "caption": "Figure 7: CCSRN architecture proposed by team koreatechV2"
+    },
+    {
+      "imgs": [
+        "2611.00963v1/figs/team-aiomai.png"
+      ],
+      "caption": "Figure 8: Architecture proposed by team AIO_MAI"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Single-image super-resolution is a core computer vision task that aims to generate a high-resolution image from its downsampled version by restoring fine details and high-frequency information. Unlike the standard image interpolation techniques [61, 23, 82, 89, 90, 101, 102, 103, 28, 92], deep learning-based approaches are able to achieve significantly superior results in terms of both reconstruction fidelity and perceptual quality. In recent years, this task has gained significant attention due to its direct applications in telephoto image processing and AI-based digital zoom in smartphone cameras, enhancement of low-resolution media, frame interpolation in video games, or upscaling of images and videos to match the resolution of display panels. A wide range of deep learning-based methods have been proposed in the past to achieve high-fidelity image reconstruction [20, 19, 66, 73, 88, 91, 10, 77, 108, 56, 72, 14, 109, 13, 12, 84]. However, a primary limitation of these approaches is that they are typically focused on optimizing the restoration quality, while neglecting the computational efficiency required for mobile platforms, where resource constraints are a critical consideration. In this challenge, we directly address this problem and propose the participants to design efficient super-resolution models that can run on recent smartphone neural processing units (NPUs) from Qualcomm and MediaTek mobile chipsets. Designing deep learning models that run efficiently on mobile devices — especially across different AI accelerators like NPUs — is a complex challenge. It demands careful analysis of hardware constraints such as limited operator support, restricted memory capacity and bandwidth, reduced accuracy for quantized models and specific driver behavior of NPUs. Even when certain layers or operations are technically supported, they may be executed inefficiently due to constraints related to NPU hardware architecture or its driver implementation, and thus create performance bottlenecks during inference. A striking example here would be the Google Tensor NPU present in all recent Google Pixel smartphones that, despite having quite high theoretical peak performance, is unable to efficiently accelerate the vast majority of even simplistic CNN-based models [45]. As a result, achieving low latency and energy efficiency often requires partial or complete redesigns of model architectures. For a more detailed discussion of these challenges and the performance of m"
+    },
+    {
+      "heading": "2 Challenge",
+      "text": "To design an efficient and practical solution for mobile-related tasks, the following key components are essential: A high-quality and large-scale dataset that can be used to train and evaluate the solution; An efficient way to check the runtime and debug the model locally without any constraints;"
+    },
+    {
+      "heading": "2.1 Dataset",
+      "text": "In this challenge, the participants were proposed to work with the popular DIV2K [3] dataset. It consists of 1000 diverse 2K resolution RGB images: 800 are used for training, 100 for validation and 100 for testing purposes. The images are of high quality both aesthetically and in terms of small amounts of noise and other corruptions (like blur and color shifts). All images were manually collected and have 2K pixels on at least one of the axes (vertical or horizontal). DIV2K covers a large diversity of contents, from people, handmade objects and environments (cities), to flora and fauna and natural sceneries, including underwater. An example set of images is demonstrated in Fig. 1."
+    },
+    {
+      "heading": "2.2 Local Runtime Evaluation",
+      "text": "When developing AI solutions for mobile devices, it is vital to be able to test the designed models and debug all emerging issues locally on available devices. For this, the participants were provided with the AI Benchmark application [50, 53] that allows to load any custom TensorFlow Lite model and run it on any Android device with all supported acceleration options. This tool contains the latest versions of the Qualcomm QNN, MediaTek Neuron, Hexagon NN, TFLite GPU, Android NNAPI, Samsung ENN, Amlogic AML and Arm NN delegates, therefore supporting all current mobile platforms and providing the users with the ability to execute neural networks on smartphone NPUs, APUs, DSPs, GPUs and CPUs. To load and run a custom TensorFlow Lite (LiteRT) model, one needs to follow the next steps: Download AI Benchmark from the official website11 1 https://ai-benchmark.com/download or from Google Play22 2 https://play.google.com/store/apps/details?id=org.benchmark.demo and run its standard tests."
+    },
+    {
+      "heading": "2.3 Runtime Evaluation on the Target Platform",
+      "text": "In this challenge, we use the two flagship mobile SoCs as our target evaluation platforms: Qualcomm Snapdragon 8 Elite Gen 5 and MediaTek Dimensity 9500 chipsets, both featuring dedicated neural processing units. The considered NPUs demonstrates the highest AI Benchmark scores at the beginning of year 2026 [4], and can be found in numerous flagship smartphones. The models were parsed and accelerated using the Qualcomm QNN and MediaTek Neuron TFLite delegates on the Snapdragon 8 Elite Gen 5 and the Dimensity 9500 SoC, respectively. All final solutions were tested using the aforementioned AI Benchmark application."
+    },
+    {
+      "heading": "2.4 Challenge Phases",
+      "text": "The challenge consisted of the following phases: Development: the participants get access to the data and AI Benchmark app, and are able to train the models and evaluate their runtime locally; Validation: the participants can upload their models to the remote server to check the fidelity scores on the validation dataset, and to compare their results on the validation leaderboard;"
+    },
+    {
+      "heading": "2.5 Scoring System",
+      "text": "All solutions were evaluated using the following metrics: Peak Signal-to-Noise Ratio (PSNR) measuring fidelity score, Structural Similarity Index Measure (SSIM), a proxy for perceptual score,"
+    },
+    {
+      "heading": "3 Challenge Results",
+      "text": "From above 100 registered participants, 15 teams entered the final phase and submitted their results, TFLite models, codes, executables, and factsheets. Tables 1 and 2 summarize the final challenge results for both tracks and report PSNR, SSIM and runtime numbers for the valid solutions on the final test dataset and on the target evaluation platform. The proposed methods are described in section 4, and the team members and affiliations are listed in Appendix A. Most of the solutions proposed in this challenge demonstrated an extremely high efficiency, being able to reconstruct 4K image on the target Snapdragon and Dimensity NPUs under 110 ms, significantly surpassing the basic bicubic image upsampling baseline in terms of the resulting image quality. It should also be highlighted that almost all teams performed INT8 model quantization efficiently, and the accuracy drop caused by FP32 →\\to INT8 conversion is less than 0.2 dB in almost all measured cases. The winner of the quantized challenge track — team AntYSP, was able to achieve the best overall results and great network adaptation to the target hardware. This model was able to demonstrate over 230 FPS on the target Qualcomm NPU, which is sufficient even for 4K video super-resolution. Layer re-parametrization, skip connection and quantized-aware training (QAT) were the key factors that allowed to achieve this model high fidelity results while using a shallow architecture. Just slightly lower performance was demonstrated by model from team Z6, which was able to process over 180 frames per second on the Snapdragon NPU. The authors also employed layer re-parametrization, skip connections and quantized-aware training (QAT) as well as weight clipping during training to achieve good visual reconstruction image quality."
+    },
+    {
+      "heading": "3.1 Results and Discussion",
+      "text": "Most of the solutions proposed in this challenge demonstrated an extremely high efficiency, being able to reconstruct 4K image on the target Snapdragon and Dimensity NPUs under 110 ms, significantly surpassing the basic bicubic image upsampling baseline in terms of the resulting image quality. It should also be highlighted that almost all teams performed INT8 model quantization efficiently, and the accuracy drop caused by FP32 →\\to INT8 conversion is less than 0.2 dB in almost all measured cases. The winner of the quantized challenge track — team AntYSP, was able to achieve the best overall results and great network adaptation to the target hardware. This model was able to demonstrate over 230 FPS on the target Qualcomm NPU, which is sufficient even for 4K video super-resolution. Layer re-parametrization, skip connection and quantized-aware training (QAT) were the key factors that allowed to achieve this model high fidelity results while using a shallow architecture. Just slightly lower performance was demonstrated by model from team Z6, which was able to process over 180 frames per second on the Snapdragon NPU. The authors also employed layer re-parametrization, skip connections and quantized-aware training (QAT) as well as weight clipping during training to achieve good visual reconstruction image quality. In the floating-point challenge track, the winner is team ZTE_cv, which solution reached a PSNR score of 30.9 dB while requiring only 110 ms on MediaTek’s NPU per image upsampling. Model developed by team AntYSP demonstrated a slightly lower PSNR score of 30.7 db while showing the same runtime. Other solutions submitted in this track contained some layers not compatible with the Dimensity NPU, causing them to fall back to GPU-based acceleration, which dramatically affected the resulting runtime values. This also shows the importance of careful model design, ensuring that all model blocks are well optimized and can be successfully executed on the target NPU."
+    },
+    {
+      "heading": "4 Challenge Methods",
+      "text": "This section describes solutions submitted by all teams participating in the final stage of the MAI 2026 Image Super-Resolution challenge. Team AntYSP developed two distinct network architectures tailored to the specific requirements of each challenge track. Track 1: For the first track, the team proposed the LiteRF architecture, illustrated in Fig. 3. The network starts with a 3×33\\times 3 convolution that expands the input low-resolution image channels to 32. The main feature refinement backbone comprises 4 LiteRFBlock modules, which employ a dual-phase convolution scheme. During training, these blocks utilize a multi-branch topology for enhanced representational capacity, which is then mathematically collapsed into a single efficient 3×33\\times 3 convolution during deployment. Residual bridging connections are included within the pathways to preserve high-frequency information and counteract quantization-induced feature degradation. Following the LiteRFBlock modules, a final 3×33\\times 3 convolution compresses the representations to 27 channels. A dynamic M​i​n​(x,255)Min(x,255) clipping operation is applied to prevent activation overflow before a final custom Depth-to-Space operation, specifically aligned with TensorFlow’s spatial packing semantics rather than PyTorch’s native PixelShuffle, performs the upsampling."
+    },
+    {
+      "heading": "4.1 AntYSP (Tracks 1 and 2)",
+      "text": "Team AntYSP developed two distinct network architectures tailored to the specific requirements of each challenge track. Track 1: For the first track, the team proposed the LiteRF architecture, illustrated in Fig. 3. The network starts with a 3×33\\times 3 convolution that expands the input low-resolution image channels to 32. The main feature refinement backbone comprises 4 LiteRFBlock modules, which employ a dual-phase convolution scheme. During training, these blocks utilize a multi-branch topology for enhanced representational capacity, which is then mathematically collapsed into a single efficient 3×33\\times 3 convolution during deployment. Residual bridging connections are included within the pathways to preserve high-frequency information and counteract quantization-induced feature degradation. Following the LiteRFBlock modules, a final 3×33\\times 3 convolution compresses the representations to 27 channels. A dynamic M​i​n​(x,255)Min(x,255) clipping operation is applied to prevent activation overflow before a final custom Depth-to-Space operation, specifically aligned with TensorFlow’s spatial packing semantics rather than PyTorch’s native PixelShuffle, performs the upsampling. Training was conducted solely on the DIV2K dataset across three stages using the Mean Absolute Error (L1L_{1}) loss function and the Adam optimizer. Initially, the model was trained from scratch for 800 epochs with a learning rate of 0.0010.001, a batch size of 96, and low-resolution input patches of size 384×384384\\times 384. The second stage involved fine-tuning for 100 epochs with the learning rate decreased to 0.00010.0001, a batch size of 64, and larger 512×512512\\times 512 patches. In the final stage, Quantization-Aware Training (QAT) was performed by inserting FakeQuant nodes. During this phase, the learning rate was further decreased to 0.000010.00001, while the batch size was explicitly reduced to 16 and the patch size adjusted to 480×480480\\times 480 to minimize quantization-induced PSNR loss."
+    },
+    {
+      "heading": "4.2 ZTE_cv (Track 2)",
+      "text": "The SPAN hybrid architecture proposed by team ZTE_cv, illustrated in Fig. 5, is a hierarchical heterogeneous re-parameterization network. The model implements a three-level feature extraction pipeline. Shallow feature extraction is performed by Conv3XC modules. Intermediate feature refinement is handled by RepBlockV6 units, which utilize multi-branch residual re-parameterization. Deep high-frequency enhancement is achieved through EdgeRepBlock modules, which explicitly incorporate edge, gradient, and local geometric priors using specialized branches such as Sobel and Laplacian filters. During inference, all multi-branch structures across these blocks are folded into mathematically equivalent single-path convolutions to maintain deployment efficiency. Multi-layer outputs from these hierarchical stages are then concatenated and compressed via learnable projection layers. Finally, a self-implemented pt_depth2space operator performs lightweight upsampling by rearranging channel-dimension features into spatial dimensions. Training was conducted using a three-stage progressive optimization paradigm on curated datasets. In the first stage, foundational training was performed on the cleaned DIV2K dataset using L1L_{1} loss, a learning rate of 1×10−31\\times 10^{-3}, a batch size of 16, and input patches of size 384×384384\\times 384. The second stage introduced a curated in-house dataset for domain adaptation, maintaining L1L_{1} loss but reducing the learning rate to 5×10−45\\times 10^{-4} and increasing the patch size to 480×480480\\times 480. The final high-resolution fine-tuning stage utilized a mixed dataset (DIV2K and in-house) with the patch size further increased to 588×588588\\times 588, a batch size of 8, and a learning rate of 2×10−42\\times 10^{-4}. This final stage optimized a joint L1L_{1}, L2L_{2}, and self-distillation loss, leveraging an isomorphic 64-channel teacher network to guide the student model through output-level distillation."
+    },
+    {
+      "heading": "4.3 Z6 (Track 1)",
+      "text": "Team Z6 introduced the Recursive Concatenation and Enhancement Network (RCENet), depicted in Fig. 6. The architecture routes the input through a cascade of two primary modules: the Residual Enhanced Block (REB) and the Feature Interaction Block (FIB). The foundational components of the network are 32-channel Reparameterized Blocks [105, 24], which are structurally designed to collapse into single, highly efficient 3×33\\times 3 convolutions during the inference stage. Within the REB, the feature processing flow consists of a Space-to-Depth operation, followed by three 3×33\\times 3 convolutional layers. It concludes with a Depth-to-Space operation alongside a residual connection. These refined features are subsequently fed into the FIB, which integrates three additional 3×33\\times 3 convolutions and leverages a concatenated skip connection at its output. Following these main modules, the pipeline applies two consecutive 3×33\\times 3 convolutions before a final Depth-to-Space layer reconstructs the super-resolved output image. To address performance degradation caused by INT8 quantization, the team incorporated specific optimization strategies. They applied weight clipping during training to counteract the highly asymmetric weight distribution, which otherwise exacerbates symmetric quantization errors in TFLite. Furthermore, to prevent inference speed loss, the output values were explicitly clipped just before the final Depth-to-Space layer. The model was optimized exclusively on the DIV2K dataset via a three-phase training regimen. The initial phase involved training from scratch for 800 epochs with L1L_{1} loss, utilizing an Adam optimizer with a learning rate of 1​e-​31\\text{e-}3, a batch size of 16, and 128×128128\\times 128 input patches, moderated by a cosine warm-up scheduler set to a 0.1% ratio. In the second phase, the network was fine-tuned for 200 epochs starting from the stage one weights, transitioning to L2L_{2} loss to gain extra PSNR and using larger 196×196196\\times 196 patches. This stage used a starting learning rate of 2​e-​52\\text{e-}5, which was halved every 60 epochs via a step scheduler. Finally, Quantization-Aware Training (QAT) was executed for 300 epochs. Initialized from the fine-tuned weights, this phase relied on a DCT-domain L1L_{1} loss [24] to better preserve details under 8-bit precision, maintaining the patch size at 196×196196\\times 196 and using a learning rate of 1​e-​41\\text{e-}4."
+    },
+    {
+      "heading": "4.4 koreatechV2 (Track 1)",
+      "text": "The architecture proposed by team koreatechV2, illustrated in Fig. 7, is a streamlined variant of the SCSRN model [24]. It begins by passing the input low-resolution image through a 3×33\\times 3 convolution. The backbone consists of 6 layers with 32 channels, which includes an initial 3×33\\times 3 convolution followed by four RepConv blocks. During training, each RepConv block employs a sequence of 1×11\\times 1, 3×33\\times 3, and 1×11\\times 1 convolutions in the main path, summed with a parallel 1×11\\times 1 convolution skip path. This design supports increased representational complexity via reparameterization [7], and is subsequently merged into a single 3×33\\times 3 convolution for lightweight inference. A concatenated skip connection joins the output of the first 3×33\\times 3 convolution (after being processed by a 1×11\\times 1 convolution) with the output of the final RepConv block. A transition layer utilizing a 3×33\\times 3 convolution reduces the feature maps to 27 channels, before a depth-to-space layer performs the upsampling. ReLU activation is applied across all convolutional blocks. Notably, residual paths from the baseline SCSRN [24] were eliminated to reduce computational overhead. Training was conducted exclusively on the DIV2K dataset using the Adam optimizer. The optimization strategy utilized Quantization-Aware Training (QAT) fine-tuning to prepare the model for efficient on-device deployment. During training, random cropped patches were extracted from normalized low-resolution images. Data augmentation techniques, including random horizontal and vertical flips, 90-degree rotations, and RGB channel shuffling, were applied to improve model generalization."
+    },
+    {
+      "heading": "4.5 AIO_MAI (Track 1)",
+      "text": "The architecture proposed by team AIO_MAI, illustrated in Fig. 8, follows an extract-refine-upsample paradigm specifically designed for efficient end-to-end TensorFlow Lite INT8 deployment. The network initiates processing with a lightweight convolution that maps the RGB input into a feature space. The core backbone consists of stacked multi-branch blocks inspired by MobileOne [94]. During training, each of these blocks employs a highly expressive multi-branch topology consisting of four parallel 3×33\\times 3 convolutional branches, one 1×11\\times 1 branch, and an identity branch, which are all summed before passing through a ReLU activation. To eliminate runtime overhead, structural reparameterization is utilized at deployment, folding the complex multi-branch structure into a single equivalent 3×33\\times 3 convolution. A global skip connection at the feature level allows the backbone to focus on high-frequency refinement by directly passing low-frequency content. Processing is strictly maintained in the low-resolution space to minimize FLOPs, with upsampling deferred to the final step where features are projected to 27 channels and rearranged using a PixelShuffle operation. Furthermore, dynamic weight clipping is applied to suppress activation outliers and improve robustness prior to quantization. The model was trained over three curriculum stages utilizing the Adam optimizer. Stage one focused on base reconstruction, training the model for 600 epochs using L1L_{1} loss, a learning rate of 10−310^{-3} with a cosine warmup schedule, and low-resolution patches of 128×128128\\times 128. Stage two fine-tuned the model for 200 epochs using a larger 160×160160\\times 160 patch size and a learning rate of 3.0×10−53.0\\times 10^{-5}. This fidelity-oriented stage employed a Charbonnier loss, a DCT frequency-domain loss, and an output-level Knowledge Distillation (KD) loss guided by a pre-trained MambaIRv2Light [25] teacher model. Before proceeding to the final stage, the best checkpoint underwent Batch Normalization recalibration over 64 mini-batches to ensure accurate running statistics, followed by branch fusion. Stage three executed Quantization-Aware Training (QAT) for 150 epochs directly on the reparameterized deploy graph using PyTorch FX graph mode with a QNNPACK backend. During this phase, mixed precision was disabled to maintain fake-quantization stability, the learning rate was reduced to 2.0×10−62.0\\times 10^{-6}, the patch size was adjusted to 144×144144"
+    },
+    {
+      "heading": "4.6 IN2GM (Track 1)",
+      "text": "The ABPN Plus architecture proposed by team IN2GM, illustrated in Fig. 9, builds upon the Anchor-Based Plain Network framework [21]. The input low-resolution image is processed through two parallel paths. In the bottom path, the input RGB channels are simply replicated to provide a baseline estimate. The top main path begins with a Blueprint Separable Convolution (BSConvU) layer [71], which decomposes standard convolution into a 1×11\\times 1 convolution followed by a depthwise convolution to improve computational efficiency. This initial extraction is followed by a sequence of five stacked residual blocks. Each residual block contains two BSConvU layers separated by a ReLU activation, along with a skip connection. After the residual blocks, two consecutive convolutions are applied to refine the features. This predicted residual from the top path is then added to the replicated input baseline from the bottom path, and a Depth-to-Space operation performs the final upsampling to generate the high-resolution image. Training was conducted using the DIV2K dataset and the L1L_{1} loss function. The model was optimized for 600 epochs using the Adam optimizer with an initial learning rate of 1×10−31\\times 10^{-3}, which was halved every 120 epochs. Randomly extracted patches of size 64×6464\\times 64 and a batch size of 16 were employed throughout this phase. To optimize for mobile deployment, a subsequent Quantization-Aware Training (QAT) stage was conducted for 200 epochs. During QAT, the initial learning rate was set to 1×10−31\\times 10^{-3} and halved every 50 epochs to help the model adapt its weights to low-precision computations for inference."
+    },
+    {
+      "heading": "5 Additional Literature",
+      "text": "An overview of the past challenges on mobile-related tasks together with the proposed solutions can be found in the following papers: Image Super-Resolution: [56, 10, 91, 77] Learned End-to-End ISP: [52, 58, 97, 48, 35]"
+    },
+    {
+      "heading": "Acknowledgements",
+      "text": "We thank AI Witchlabs, ETH Zürich, and the University of Würzburg (Computer Vision Lab), the organizers and sponsors of this Mobile AI 2026 challenge."
+    },
+    {
+      "heading": "Mobile AI 2026 Team",
+      "text": "Title: Mobile AI 2026 4K Image Super-Resolution Challenge Members: Andrey Ignatov1,3 (andrey@vision.ee.ethz.ch), Georgy Perevozchikov2 (georgii.perevozchikov@uni-wuerzburg. de), Radu Timofte2,3 (radu.timofte@uni-wuerzburg.de) Affiliations: 1 Computer Vision Lab, ETH Zürich, Switzerland 2 Computer Vision Lab, University of Würzburg, Germany 3 AI Witchlabs, Switzerland"
+    },
+    {
+      "heading": "AntYSP",
+      "text": "Members: Fubin Ren1 (wangqiu.rfb@gmail.com), Shihao Wang1 Affiliations: 1 Ant Group, China"
+    },
+    {
+      "heading": "ZTE_cv",
+      "text": "Members: Liwen Zhang1 (zhang.liwen3@zte.com.cn), Zhe Xu1 (xu.zhe3@zte.com.cn), Zhipei Lei1 (lei.zhipei@zte.com.cn), Minjian Zhang1 (zhang.minjian2@zte.com.cn), Kailing Tang1 (tang.kailing@zte.com.cn), Dingyong Gou1 (gou.dingyong@zte.com.cn), Yanlin Wu1 (wu.yanlin@zte.com.cn), Cong Li1 (li.cong4@zte.com.cn), Xiaohui Cui1 (cui.xiaohuil@zte.com.cn) Affiliations: 1 ZTE Corporation, China"
+    },
+    {
+      "heading": "Z6",
+      "text": "Members: Kihwan Yoon1 (rlghksdbs@gmail.com), Ganzorig Gankhuyag2 Affiliations: 1 BLUEDOT, Korea 2 Korea Electronics Technology Institutes (KETI), Korea"
+    },
+    {
+      "heading": "koreatech V2",
+      "text": "Members: Heo MyeongCheol1 (soon3771@koreatech.ac.kr), Yonghyun Park1, Juho Jung1, Sungjei Kim1 Affiliations: 1 Korea University of Technology & Education (KOREATECH), South Korea"
+    },
+    {
+      "heading": "AIO MAI",
+      "text": "Members: Phuong-Nam Nguyen-Pham1 (phuongnamdn05@gmail.com), Nam-Tien Le1, Tinh-Anh Nguyen-Nhu1 Affiliations: 1 AIVN, Vietnam"
+    },
+    {
+      "heading": "IN2GM",
+      "text": "Members: Matin Fazel1 (matin.fazel@concordia.ca), Abdelhak Bentaleb1 (abdelhak.bentaleb@concordia.ca) Affiliations: 1 Concordia University, Canada"
+    },
+    {
+      "heading": "LoongSR",
+      "text": "Members: Xinrui Li1 (felix.leeovo7@gmail.com), Xusheng He1, Jianlong Wu1 Affiliations: 1 Harbin Institute of Technology (Shenzhen), China"
+    },
+    {
+      "heading": "Godzilla",
+      "text": "Members: Mohsin Ikram1 (mohsin271998@gmail.com), Dmitry Ignatov1 Affiliations: 1 Computer Vision Lab, CAIDAS & IFI, University of Würzburg, Germany"
+    },
+    {
+      "heading": "Sunrise2046",
+      "text": "Members: Hao Chen1 (2658835314@qq.com), Long Sun1, Jiangxin Dong1, Jinshan Pan1, Jinhui Tang1 Affiliations: 1 Nanjing University of Science and Technology, China"
+    },
+    {
+      "heading": "BVIISR",
+      "text": "Members: Siyue Teng1 (eq21135@bristol.ac.uk), Yuxuan Jiang1, Fan Zhang1, David Bull1 Affiliations: 1 Visual Information Laboratory, University of Bristol, UK"
+    },
+    {
+      "heading": "Sony-PolyU-LUT",
+      "text": "Members: Zhe Xiao1,2 (xiao-zhe.xiao@connect.polyu.hk), Jun Xiao2, Zhi-Song Liu3, Jiayi Pei1, Songtao Wu1, Hong Shang1, Kuanhong Xu1 Affiliations: 1 Sony R&D China, China 2 The Hong Kong Polytechnic University, Hong Kong 3 Lappeenranta-Lahti University of Technology, Finland"
+    }
+  ],
+  "tables_count": 2,
+  "html_url": "https://arxiv.org/html/2611.00963v1",
+  "tables_text": [
+    "Team Author Framework Model Size, PSNR↑\\uparrow SSIM↑\\uparrow Δ\\Delta PSNR Drop, Runtime, ms ↓\\downarrow Speed-Up Final Score KB INT8 Model FP32 →\\to INT8 CPU NPU AntYSP Re4Zen1 PyTorch / TensorFlow 54.9 29.96 0.8729 0.08 338 4.33 78.1 21.8 AntSR∗ zzyAnt PyTorch / TensorFlow 65.3 29.98 0.8731 0.1 404 4.52 89.4 21.5 z6 rlghksdbs TensorFlow 67.4 29.93 0.8699 n.a. 330 5.49 60.1 16.5 koreatechV2 HeoMyeongCheol TensorFlow 77.1 29.06 0.8499 n.a. 464 4.35 106.7 6.2 AIO_MAI namdeptrai2005 PyTorch 96.1 29.79 0.8634 0.19 610 41.1 14.8 1.8 IN2GM matin_fazel TensorFlow 64.3 29.85 0.8701 0.03 526 46.5 11.3 1.7 LoongSR felix_lee PyTorch 708 29.76 0.8586 0.67 5729 5729 1 0.01 Godzilla ikrammohsin PyTorch 16253 30.39 0.8831 n.a. 215160 215160 n.a. 0.0008 A+ regression [90] Baseline 29.32 0.8520 - - - - - Bicubic Upscaling Baseline 28.26 0.8277 - - - - - Table 1: Mobile AI 2026 Quantized 4K Image Super-Resolution challenge results and final rankings. During the runtime measurements, the models were performing image upscaling from 720×\\times1280 to 2160×\\times3840 pixels on the Snapdragon 8 Elite Gen 5 SoC. Δ\\Delta PSNR values correspond to accuracy loss measured in comparison to the original floating-point network. Team AntYSP is the challenge winner.",
+    "Team Author Framework Model Size, PSNR↑\\uparrow SSIM↑\\uparrow Runtime, ms ↓\\downarrow Speed-Up Final Score KB FP16 Model CPU NPU ZTE_cv try_one_try PyTorch / TensorFlow 1689 30.91 0.8921 5507 110 50.1 32.1 AntYSP re4zen PyTorch 2714 30.69 0.8886 7457 105 71 24.8 Sunrise2046 chanson PyTorch 1452 30.61 0.8863 5541 594∗ 9.3 3.9 OrbSR xeno73 PyTorch 3482 30.76 0.889 21537 1666∗ 12.9 1.7 BVIISR st_eng PyTorch 551 28.43 0.8292 2483 2106∗ 1.2 0.05 LoongSR felix_lee PyTorch 2282 30.13 0.875 31906 26750∗ 1.2 0.04 Sony-PolyU-LUT zacharyxiao PyTorch 1437 28.67 0.8448 18315 12263∗ 1.5 0.01 A+ regression [90] Baseline 29.32 0.8520 - - - - Bicubic Upscaling Baseline 28.26 0.8277 - - - - Table 2: Mobile AI 2026 Floating-Point 4K Image Super-Resolution challenge results and final rankings. During the runtime measurements, the models were performing image upscaling from 720×\\times1280 to 2160×\\times3840 pixels on the Dimensity 9500 SoC. Team ZTE_cv is the challenge winner. ∗ – At least one model layer falls back to GPU during the inference."
+  ]
+}

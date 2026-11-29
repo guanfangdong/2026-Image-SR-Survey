@@ -1,0 +1,193 @@
+{
+  "id": "2603.20690",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2603.20690v1/figs/cover_v3.png"
+      ],
+      "caption": "Figure 1: We present MFSR, a high-capacity one- or few-step super-resolution model that delivers photorealistic restoration of real-world low-resolution images. The number of diffusion inference steps is indicated by ‘s’."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/pipeline_v30.png"
+      ],
+      "caption": "Figure 2: Overview of the MeanFlow Distillation (MFD) pipeline. Left: Training pipeline where the student model is initialized from the teacher. Student model needs two time steps as input. Right: Derivation of the MFD loss. The dotted orange line denotes the teacher’s and student’s PF-ODE, the blue line shows the teacher’s predicted instantaneous velocity, the solid orange line shows the student’s predicted average velocity and the purple line indicates the student’s predicted average velocity over a shorter interval. Taking the limit Δ​t→0\\Delta t\\!\\to\\!0 yields the MFD loss ℒMFD\\mathcal{L}_{\\text{MFD}}."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/compare_1_v2.jpg"
+      ],
+      "caption": "Figure 3: Qualitative comparison with state-of-the-art methods. All methods perform 1-step inference. Our MFSR is capable of generating vivid details without artifacts or remaining degradations."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/user_study_v9.png"
+      ],
+      "caption": "Table 2: Quantitative comparison with the state-of-the-art one-step methods on real-world benchmarks lacking ground-truth image. The number of diffusion inference steps is indicated by ’s’."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/user_study_v9.png"
+      ],
+      "caption": "Figure 4: Results of user study, with numbers showing vote percentages for each method."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/steps/steps_2.jpg",
+        "2603.20690v1/figs/supl/steps/steps_4.jpg"
+      ],
+      "caption": "Figure 5: Qualitative comparison across different sampling steps and our teacher model, DiT4SR. The number of diffusion inference steps is indicated by ’s’."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/ab_cfg_2.jpg",
+        "2603.20690v1/figs/supl/ab_cfg_3.jpg"
+      ],
+      "caption": "Figure 6: Visual comparison from ablation study of our CFG strategy."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/steps_v4.png"
+      ],
+      "caption": "Figure 7: Effect of sampling steps."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/user_study_grid.jpg"
+      ],
+      "caption": "Figure 8: The LR images used in user study."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/steps/steps_5.jpg",
+        "2603.20690v1/figs/supl/steps/steps_1.jpg",
+        "2603.20690v1/figs/supl/steps/steps_3.jpg",
+        "2603.20690v1/figs/supl/steps/steps_6.jpg"
+      ],
+      "caption": "Figure 9: Qualitative comparison across different sampling steps and our teacher model, DiT4SR. The number of diffusion inference steps is indicated by ’s’."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/supl_1.jpg",
+        "2603.20690v1/figs/supl/supl_5.jpg"
+      ],
+      "caption": "Figure 10: Qualitative comparison with state-of-the-art methods. All methods perform 1-step inference. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/supl_3.jpg",
+        "2603.20690v1/figs/supl/supl_2.jpg"
+      ],
+      "caption": "Figure 11: Qualitative comparison with state-of-the-art methods. All methods perform 1-step inference. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/supl_4.jpg"
+      ],
+      "caption": "Figure 12: Qualitative comparison with state-of-the-art methods. All methods perform 1-step inference. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/aigc_1.jpg",
+        "2603.20690v1/figs/supl/aigc_2.jpg"
+      ],
+      "caption": "Figure 13: 4×\\times SR results on AI-Generated Content using 3-step sampling."
+    },
+    {
+      "imgs": [
+        "2603.20690v1/figs/supl/old_photo_v3.jpg"
+      ],
+      "caption": "Figure 14: Result of old photo restoration using 3-step sampling."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Image Super-Resolution (ISR) [8, 25, 27] aims to reconstruct High-Resolution (HR) image from Low-Resolution (LR) inputs. Traditional ISR methods typically downsample HR images to form training pairs. However, such approaches fall short when dealing with real-world images degraded by complex and unknown processes. Recent research has shifted toward Real-World ISR (Real-ISR) [68, 52], a more challenging yet practically valuable setting. Early progress in Real-ISR was largely driven by Generative Adversarial Networks (GANs) [15, 38], where adversarial training encouraged sharper textures and perceptual realism. Despite their success, GAN-based methods often suffer from unstable training and tend to introduce artifacts. This has motivated exploration of more powerful generative paradigms. Recently, diffusion- and flow-based generative models [48, 18, 43, 34, 33, 31, 3] have shown superior image generation and editing capabilities compared to earlier approaches such as GANs, Normalizing Flows (NFs) [7] and Variational Autoencoders (VAEs) [26]. Numerous researchers have applied diffusion and flow-based models to Real-ISR [44, 66]. A notable direction further adapts large-scale Text-to-Image (T2I) diffusion models [42, 11]. These methods [29, 65, 57, 10] have achieved superior performance. However, due to the iterative denoising mechanism of diffusion and flow-based models, the inference process is computationally expensive. Thus, reducing the number of inference steps while maintaining sample quality has become a key challenge."
+    },
+    {
+      "heading": "2 Related Works",
+      "text": "Despite their strong generative power, diffusion models suffer from high inference cost. This motivates research on reducing sampling steps. For acceleration, existing distillation methods can be broadly categorized into two paradigms: distribution-based [54, 63, 62, 59, 73, 72, 39] and trajectory-based [36, 46, 45, 24, 12, 35]. Distribution-based approaches (e.g., score distribution matching) [54, 63]) aim to align the output distributions of student and teacher models. However, they often suffer from high computational cost, as they rely on a fake score model and alternate optimization between the student and the fake score network. Trajectory-based methods train the student with regression objectives derived from the PF-ODE. A representative method, Consistency Model [46, 35], employs a loss function that constrains student predictions on two consecutive points along the same PF-ODE, ensuring coherent output across different timesteps. MeanFlow also belongs to the trajectory-based category, and we defer a detailed discussion to §3.2. Multi-step Diffusion-based Real-ISR. Diffusion models have achieved remarkable success in the field of image super-resolution. Recent advances leverage powerful pre-trained Text-to-Image (T2I) models such as Stable Diffusion (SD) [43] to address the challenges of Real-ISR [51, 57, 61, 65, 10]. These methods typically guide or control the diffusion process to generate images that preserve the semantic content of degraded inputs while removing degradations. Representative works include SUPIR [65], which demonstrates strong generative ability by incorporating negative prompts and scaling up pre-training with larger models and datasets. Nevertheless, all of these methods remain limited by the multi-step denoising process inherent to diffusion models, which typically requires 20-50 denoising steps at inference. Besides, the employment of CFG needs 2 Number of Function Evaluations (NFEs) at each step, doubling the inference time. One-step Diffusion-based Real-ISR. To reduce inference cost, several works have explored distillation techniques for Real-ISR. SinSR [53] reformulates the inference process of ResShift [66] as an ODE and performs consistency-preserving distillation. CTMSR [64] applies Consistency Training (CT) [46] and Distribution Trajectory Matching (DTM) to map perturbed LR inputs to HR in a single step. Yet these approaches remain constrained by the lack of large-scale training data. Another line of research focuses "
+    },
+    {
+      "heading": "2.1 Few-step Diffusion/Flow Models",
+      "text": "Despite their strong generative power, diffusion models suffer from high inference cost. This motivates research on reducing sampling steps. For acceleration, existing distillation methods can be broadly categorized into two paradigms: distribution-based [54, 63, 62, 59, 73, 72, 39] and trajectory-based [36, 46, 45, 24, 12, 35]. Distribution-based approaches (e.g., score distribution matching) [54, 63]) aim to align the output distributions of student and teacher models. However, they often suffer from high computational cost, as they rely on a fake score model and alternate optimization between the student and the fake score network. Trajectory-based methods train the student with regression objectives derived from the PF-ODE. A representative method, Consistency Model [46, 35], employs a loss function that constrains student predictions on two consecutive points along the same PF-ODE, ensuring coherent output across different timesteps. MeanFlow also belongs to the trajectory-based category, and we defer a detailed discussion to §3.2."
+    },
+    {
+      "heading": "2.2 Diffusion/flow-based Real-ISR",
+      "text": "Multi-step Diffusion-based Real-ISR. Diffusion models have achieved remarkable success in the field of image super-resolution. Recent advances leverage powerful pre-trained Text-to-Image (T2I) models such as Stable Diffusion (SD) [43] to address the challenges of Real-ISR [51, 57, 61, 65, 10]. These methods typically guide or control the diffusion process to generate images that preserve the semantic content of degraded inputs while removing degradations. Representative works include SUPIR [65], which demonstrates strong generative ability by incorporating negative prompts and scaling up pre-training with larger models and datasets. Nevertheless, all of these methods remain limited by the multi-step denoising process inherent to diffusion models, which typically requires 20-50 denoising steps at inference. Besides, the employment of CFG needs 2 Number of Function Evaluations (NFEs) at each step, doubling the inference time. One-step Diffusion-based Real-ISR. To reduce inference cost, several works have explored distillation techniques for Real-ISR. SinSR [53] reformulates the inference process of ResShift [66] as an ODE and performs consistency-preserving distillation. CTMSR [64] applies Consistency Training (CT) [46] and Distribution Trajectory Matching (DTM) to map perturbed LR inputs to HR in a single step. Yet these approaches remain constrained by the lack of large-scale training data. Another line of research focuses on score distillation. OSEDiff [56] introduces the Variational Score Distillation (VSD) [54] loss to Real-ISR tasks, achieving decent one-step performance by leveraging prior knowledge from pre-trained models. TSD-SR [9] further proposes Target Score Distillation (TSD), effectively addressing the issue of unreliable gradient direction caused by VSD. However, they both need to load an auxiliary score model and alternately train the student and score network, which increases the training overhead."
+    },
+    {
+      "heading": "3 Preliminary",
+      "text": "Rectified Flow [34, 33, 31, 3] is an ODE-based generative modeling framework. Given an initial distribution π0\\pi_{0} and a target data distribution π1\\pi_{1}, it learns a neural velocity field vv by minimizing: where xtx_{t} is the linear interpolation of x0x_{0} and x1x_{1}. After training, sample generation reduces to solving the following neural ODE: which can be numerically approximated using standard ODE solvers. For instance, applying the first-order Euler method yields:"
+    },
+    {
+      "heading": "3.1 Rectified Flow",
+      "text": "Rectified Flow [34, 33, 31, 3] is an ODE-based generative modeling framework. Given an initial distribution π0\\pi_{0} and a target data distribution π1\\pi_{1}, it learns a neural velocity field vv by minimizing: where xtx_{t} is the linear interpolation of x0x_{0} and x1x_{1}. After training, sample generation reduces to solving the following neural ODE: which can be numerically approximated using standard ODE solvers. For instance, applying the first-order Euler method yields:"
+    },
+    {
+      "heading": "3.2 MeanFlow",
+      "text": "Unlike standard Rectified Flow, which learns an instantaneous velocity field, MeanFlow [13] regresses the average velocity field over an interval. Specifically, given a time interval [t,s][t,s], the model will take a current state xtx_{t} as input and defines a vector pointing to the next state xsx_{s} (s>ts>t) via: where uu is the average velocity, defined by u⁡(xt,t,s)=1s−t​∫tsv⁡(xτ,τ)​𝑑τu(x_{t},t,s)=\\frac{1}{s-t}\\int_{t}^{s}v(x_{\\tau},\\tau)\\mathrm{d}\\tau. By differentiating both sides on Eq. 4 with respect to tt and re-arranging terms, one can obtain the MeanFlow Identity, which describes the relation between average velocity u⁡(xt,t,s)u(x_{t},t,s) and instantaneous velocity d​xtd​t\\frac{\\mathrm{d}x_{t}}{\\mathrm{d}t}: The derivative d​u​(xt,t,s)d​t\\frac{\\mathrm{d}u(x_{t},t,s)}{\\mathrm{d}t} can be expanded by its partial components, d​u​(xt,t,s)d​t=∂u⁡(xt,t,s)∂xt​d​xtd​t+∂u⁡(xt,t,s)∂t\\frac{\\mathrm{d}u(x_{t},t,s)}{\\mathrm{d}t}=\\frac{\\partial u(x_{t},t,s)}{\\partial x_{t}}\\frac{\\mathrm{d}x_{t}}{\\mathrm{d}t}+\\frac{\\partial u(x_{t},t,s)}{\\partial t}, which corresponds to a Jacobian-Vector Product (JVP). Then we minimize this objective:"
+    },
+    {
+      "heading": "3.3 DiT4SR",
+      "text": "DiT4SR [10] builds on Stable Diffusion3.5 (SD3.5) [11], a large-scale Rectified Flow model that employs Diffusion Transformers (DiTs) [40] as backbone. To adapt SD3.5 for Real-ISR, DiT4SR integrates a LR stream into the DiT blocks, enabling high perceptual realism in the restored images. During inference, DiT4SR starts from Gaussian noise and performs iterative denoising conditioned on the latent LR image and a text prompt extracted from it. Formally, the DiT4SR sampling process is described by the PF-ODE: where zt=t​zHR+(1−t)​ϵz_{t}=tz_{\\text{HR}}+(1-t)\\epsilon, zHRz_{\\text{HR}} is the latent HR image, ϵ\\epsilon is Gaussian noise, and cc denotes the text prompt. DiT4SR typically requires about 40 denoising steps to produce high-quality reconstructions, and reducing the number of steps leads to a significant drop in performance."
+    },
+    {
+      "heading": "4 Method",
+      "text": "Our goal is to distill a powerful but slow multi-step teacher into a one/few-step MeanFlow student for Real-ISR. We adopt DiT4SR [10] as the teacher model. An overview of the distillation pipeline is shown in Fig. 2. The framework comprises four components: a visual encoder EE, a prompt extractor, a teacher model vv, and a student model uu, with only uu being trainable. Given a high-low resolution image pair (xHR,xLR)(x_{\\text{HR}},x_{\\text{LR}}), we first sample time steps t,st,s and random noise ϵ\\epsilon. A text prompt cc is extracted from xHRx_{\\text{HR}}, and both xHRx_{\\text{HR}} and xLRx_{\\text{LR}} are encoded into latent representations zHRz_{\\text{HR}} and zLRz_{\\text{LR}}. We then interpolate zHRz_{\\text{HR}} with ϵ\\epsilon according to tt to obtain ztz_{t}, with boundary states z0=ϵz_{0}=\\epsilon and z1=zHRz_{1}=z_{\\text{HR}}. Conditioned on zLRz_{\\text{LR}} and prompt cc, the teacher receives (zt,t)(z_{t},t) while the student receives (zt,t,s)(z_{t},t,s) to compute the MeanFlow Distillation loss ℒMFD\\mathcal{L}_{\\text{MFD}}. The loss is calculated in latent space, therefore no decoding is needed during training. In the following sections, we describe the detailed designs of MFSR and its training loss. While MeanFlow can be trained from scratch, initializing from a pre-trained DiT4SR teacher is far more efficient and practical. Since the teacher produces high-quality restorations, it offers a reliable trajectory from which the student can learn effective shortcuts. The teacher predicts the instantaneous velocity d​ztd​t\\frac{\\mathrm{d}z_{t}}{\\mathrm{d}t} at a single time step, requiring only one time embedding. In contrast, our student is designed to predict the average velocity over an interval [t,s][t,s], which requires the start and end timestep of the interval to avoid ambiguity."
+    },
+    {
+      "heading": "4.1 Framework Overview",
+      "text": "Our goal is to distill a powerful but slow multi-step teacher into a one/few-step MeanFlow student for Real-ISR. We adopt DiT4SR [10] as the teacher model. An overview of the distillation pipeline is shown in Fig. 2. The framework comprises four components: a visual encoder EE, a prompt extractor, a teacher model vv, and a student model uu, with only uu being trainable. Given a high-low resolution image pair (xHR,xLR)(x_{\\text{HR}},x_{\\text{LR}}), we first sample time steps t,st,s and random noise ϵ\\epsilon. A text prompt cc is extracted from xHRx_{\\text{HR}}, and both xHRx_{\\text{HR}} and xLRx_{\\text{LR}} are encoded into latent representations zHRz_{\\text{HR}} and zLRz_{\\text{LR}}. We then interpolate zHRz_{\\text{HR}} with ϵ\\epsilon according to tt to obtain ztz_{t}, with boundary states z0=ϵz_{0}=\\epsilon and z1=zHRz_{1}=z_{\\text{HR}}. Conditioned on zLRz_{\\text{LR}} and prompt cc, the teacher receives (zt,t)(z_{t},t) while the student receives (zt,t,s)(z_{t},t,s) to compute the MeanFlow Distillation loss ℒMFD\\mathcal{L}_{\\text{MFD}}. The loss is calculated in latent space, therefore no decoding is needed during training. In the following sections, we describe the detailed designs of MFSR and its training loss."
+    },
+    {
+      "heading": "4.2 Model Initialization and Timestep Augmentation",
+      "text": "While MeanFlow can be trained from scratch, initializing from a pre-trained DiT4SR teacher is far more efficient and practical. Since the teacher produces high-quality restorations, it offers a reliable trajectory from which the student can learn effective shortcuts. The teacher predicts the instantaneous velocity d​ztd​t\\frac{\\mathrm{d}z_{t}}{\\mathrm{d}t} at a single time step, requiring only one time embedding. In contrast, our student is designed to predict the average velocity over an interval [t,s][t,s], which requires the start and end timestep of the interval to avoid ambiguity. To accommodate this, we augment the original DiT4SR architecture with an additional time-embedding branch so that the student can also take the end time ss as input. Specifically, we duplicate the network structure of the original tt-time embedder from DiT4SR and use this copy as a separate ss-time embedder. The resulting ss-embedding is added to the tt-embedding before being fed into the network. The teacher v⁡(zt,t)v(z_{t},t) is thus adapted into a student model u⁡(zt,t,s)u(z_{t},t,s). Then, extending the unconditional MeanFlow Identity (Eq. 5) to the LR- and text-conditioned case yields:"
+    },
+    {
+      "heading": "4.3 Improved Instantaneous Velocity with Teacher CFG",
+      "text": "A crucial component in MeanFlow distillation is the choice of the instantaneous velocity d​ztd​t\\frac{\\mathrm{d}z_{t}}{\\mathrm{d}t}. A naïve choice is to use the Ground-Truth (GT) velocity z1−z0z_{1}-z_{0}. Under this circumstance, the teacher model is just used as initialization for student model. However, we empirically observe that this leads to inferior restoration results. Notably, the teacher achieves strong visual realism by employing CFG, suggesting that CFG plays a crucial role in semantic alignment and perceptual quality. The original MeanFlow paper attempts to enhance the velocity field using the student model itself under CFG. In the Real-ISR setting, it can be formulated as: where ww and κ\\kappa are scalar weighting factors, and the effective guidance scale is w′=w1−κw^{\\prime}=\\frac{w}{1-\\kappa}. However, since the student is still being optimized, this self-referential target hampers convergence."
+    },
+    {
+      "heading": "4.4 Design Decisions",
+      "text": "Stabilizing Time Embedding. In the case of distilling DiT4SR, naively computing the Jacobian-Vector Product (JVP) term d​u​(zt,t,s)d​t\\frac{\\mathrm{d}u(z_{t},t,s)}{\\mathrm{d}t} often leads to training instabilities. As shown in sCM [35] and SANA-Sprint [6], the time-derivative can be decomposed as ∂tu=∂cnoise​(t)∂t⋅∂emb​(cnoise)∂cnoise⋅∂u∂emb​(cnoise)\\partial_{t}u=\\frac{\\partial c_{\\text{noise}}(t)}{\\partial t}\\cdot\\frac{\\partial\\text{emb}(c_{\\text{noise}})}{\\partial c_{\\text{noise}}}\\cdot\\frac{\\partial u}{\\partial\\text{emb}(c_{\\text{noise}})}, where emb​(⋅)\\text{emb}(\\cdot) denotes the time embeddings and cn​o​i​s​e​(⋅)c_{noise}(\\cdot) is time transformation. In prior Rectified Flow models such as SD3.5, the choice cnoise​(t)=1000​tc_{\\text{noise}}(t)=1000t amplifies the time derivative ∂tu\\partial_{t}u by a factor of 1000, resulting in large fluctuations during training. To mitigate this issue, we adopt the remedy proposed in [35, 6] and set cnoise​(t)=tc_{\\text{noise}}(t)=t in the student model. This modification avoids excessive amplification of gradient norms and yields more stable training dynamics. Note that the teacher model does not need this modification, as the time-derivative computation does not propagate through its architecture. Sampling Time Steps. We draw two time steps (t,s)(t,s) from the joint distribution p⁡(t,s)=p⁡(t)​p​(s∣t)p(t,s)=p(t)p(s\\mid t), where p⁡(t)=𝒰⁡[0,1]p(t)=\\mathcal{U}[0,1] and p⁡(s∣t)=𝒰⁡[t,1]p(s\\mid t)=\\mathcal{U}[t,1]. Following [13], we enforce a certain portion of t=st=s. Specifically, when t=st=s, the model learns the instantaneous velocity, while when t≠st\\neq s, it learns the shortcut between time steps (average velocity). Loss Metrics. Instead of the squared L2 loss or adaptive L2 loss used in [13], we use Pseudo-Huber loss as suggested in [47] to reduce loss variance during training."
+    },
+    {
+      "heading": "5 Experiments",
+      "text": "Training Datasets. We construct the training set using a combination of images from DIV2K [1], DIV8K [16], Flickr2K [49], LSDIR [28], NKUSR8K [10], and the first 10K face images from FFHQ [22]. To generate paired data, we apply the Real-ESRGAN [52] degradation pipeline. The resolution of resulting LR and HR images are set to 128×128128\\times 128 and 512×512512\\times 512, respectively. Test Datasets. We evaluate performance on both synthetic and real-world datasets. The synthetic set contains 100 randomly cropped 512×512512\\times 512 images from the DIV2K validation set and degrade using the Real-ESRGAN pipeline. For real-world evaluation, we employ RealSR [5], DRealSR [55], RealLR200 [57], and RealLQ250 [2] datasets. All experiments are conducted with the scaling factor of ×4\\times 4. Center-cropping is applied to RealSR and DRealSR, and the resolution of their LR images is set to 128×128128\\times 128. Both RealLR200 and RealLQ250 lack corresponding GT images, and no cropping is performed on these two datasets. Evaluation Metrics. To evaluate our method, we adopt both reference-based and no-reference metrics. Reconstruction fidelity is measured using PSNR, while perceptual similarity is assessed with LPIPS [70]. In addition, FID [17] is used to quantify the distributional discrepancy between restored and GT images. For no-reference Image Quality Assessment (IQA), we include NIQE [69], CLIPIQA [50], MUSIQ [23], and MANIQA [60]; for datasets lacking ground truth, we additionally employ LIQE [71]. It is worth noting that quantitative metrics only partially capture perceptual quality, as prior studies have shown that these metrics often diverge from human judgments [21, 65, 30]. Therefore, we report these metrics just for reference and mainly focus on user study."
+    },
+    {
+      "heading": "5.1 Experimental Settings",
+      "text": "Training Datasets. We construct the training set using a combination of images from DIV2K [1], DIV8K [16], Flickr2K [49], LSDIR [28], NKUSR8K [10], and the first 10K face images from FFHQ [22]. To generate paired data, we apply the Real-ESRGAN [52] degradation pipeline. The resolution of resulting LR and HR images are set to 128×128128\\times 128 and 512×512512\\times 512, respectively. Test Datasets. We evaluate performance on both synthetic and real-world datasets. The synthetic set contains 100 randomly cropped 512×512512\\times 512 images from the DIV2K validation set and degrade using the Real-ESRGAN pipeline. For real-world evaluation, we employ RealSR [5], DRealSR [55], RealLR200 [57], and RealLQ250 [2] datasets. All experiments are conducted with the scaling factor of ×4\\times 4. Center-cropping is applied to RealSR and DRealSR, and the resolution of their LR images is set to 128×128128\\times 128. Both RealLR200 and RealLQ250 lack corresponding GT images, and no cropping is performed on these two datasets. Evaluation Metrics. To evaluate our method, we adopt both reference-based and no-reference metrics. Reconstruction fidelity is measured using PSNR, while perceptual similarity is assessed with LPIPS [70]. In addition, FID [17] is used to quantify the distributional discrepancy between restored and GT images. For no-reference Image Quality Assessment (IQA), we include NIQE [69], CLIPIQA [50], MUSIQ [23], and MANIQA [60]; for datasets lacking ground truth, we additionally employ LIQE [71]. It is worth noting that quantitative metrics only partially capture perceptual quality, as prior studies have shown that these metrics often diverge from human judgments [21, 65, 30]. Therefore, we report these metrics just for reference and mainly focus on user study."
+    },
+    {
+      "heading": "5.2 Comparison with Existing Methods",
+      "text": "Qualitative Comparisons. Fig. 3 presents visual comparisons with other one-step baselines. In the first row, our method demonstrates a clear advantage in recovering fine structural details of the bicycle. In the second row, it successfully generates rich textures (e.g., frost and snow covering the flower), benefiting from the strong generative prior initialized from the teacher model. While OSEDiff produces artifact-free outputs, its results are noticeably over-smoothed. In the last row, our method effectively removes undesired degradation patterns, whereas competing approaches still suffer from blurring and color distortions. These results highlight the superiority of our MeanFlow distillation framework in achieving both structural fidelity and perceptual realism. Quantitative Comparisons. Tables 1 and 2 report the quantitative results. The relatively lower PSNR/SSIM scores can be attributed to the perception-distortion (realism-fidelity) trade-off [4, 74]. Notably, our method achieves leading MANIQA score with one-step sampling, and further improves with two-steps. It also shows competitive performance on FID, NIQE, MUSIQ, and CLIPIQA, though not always the best. Since quantitative metrics are often misaligned with human perception in generative restoration, we present them mainly for reference and place greater emphasis on the user study, which more faithfully reflects perceptual quality."
+    },
+    {
+      "heading": "5.3 User Study",
+      "text": "To further assess perceptual quality, we conduct a user study with 75 volunteers. We randomly sampled 25 LR images from RealLQ250, and compared 1-step MFSR against four representative methods: SinSR, CTMSR, OSEDiff, and TSDSR. For each image, participants were asked to select the restoration that best balances realism of textures and details and structural fidelity to the LR input. The percentage of votes (preference rate) obtained by each method is reported in Fig. 4. MFSR received the highest preference rate of 38.9%, significantly outperforming the second-best method. These results confirm that MFSR delivers the most perceptually preferred results."
+    },
+    {
+      "heading": "5.4 Effect of Increasing Inference Steps",
+      "text": "Our one-step results already surpass existing one-step baselines. Furthermore, unlike prior methods, our framework supports few-step inference. In Fig. 7, we evaluate the effect of different sampling steps on RealLQ250 and report MANIQA. S3Diff and TSDSR perform 1-step sampling. Increasing the step count from one to two brings a clear improvement, demonstrating the benefit of optional refinement. Extending the steps to three, four or five yields moderate improvements, while increasing to eight steps results in only marginal gains. These results show that most perceptual benefits are captured within the first few steps. To better illustrate the effectiveness of our method, we present qualitative comparisons between MFSR (with 1/2/4 steps) and the teacher model in Fig. 5. Performing only a single inference step with DiT4SR results in pronounced artifacts and distortions. The first three rows compare super-resolution results across different sampling steps of our student model (1/2/4 steps) against the teacher model. Our one-step restoration occasionally introduces reconstruction errors; for example, in the first row, the reflection in the water is incorrectly reconstructed as buildings. In contrast, our two-step and four-step variants effectively correct this issue, producing realistic water ripples and reflection. In the second row, our one-step restoration fails to remove background degradations around the cat’s ear, whereas two-step and four-step restoration successfully remove these artifacts and produce sharper, more realistic fur details compared to the teacher."
+    },
+    {
+      "heading": "5.5 Ablation Study",
+      "text": "Effectiveness of CFG strategy. We evaluate our proposed CFG strategy for MeanFlow distillation by comparing different instantaneous velocity formulations on RealLQ250, including the GT field (z1−z0z_{1}-z_{0}), the original MeanFlow CFG strategy, and our CFG variants with null and negative prompts. We also conduct an ablation study on the CFG scale ww. The original MeanFlow CFG has an effective guidance scale of w′=w1−κ=6w^{\\prime}=\\tfrac{w}{1-\\kappa}=6, with w=1w=1 and κ=0.83\\kappa=0.83 in Eq. 9. As shown in Tab. 3, our strategy achieves the best quality scores (MUSIQ, MANIQA, CLIPIQA), demonstrating its effectiveness over baselines. Among different CFG scales, w=6w=6 with negative prompt yields the best performance, and is therefore adopted as our default configuration. It is worth noting that our null-prompt variant achieves a much lower LPIPS score than the negative-prompt variant, but falls short in realism and fine details. This is because, in generative SR, LPIPS also reflects fidelity to the input; models that produce richer textures can deviate from the pixelwise structure of the LR input, which in turn leads to higher LPIPS despite yielding visually superior restoration quality. This observation is consistent with prior work [10]. At the same time, decreasing the CFG scale consistently reduces LPIPS and DISTS, indicating that users seeking higher fidelity can tune the guidance strength accordingly. In Fig. 6, we provide a visual comparison from the ablation study of our proposed CFG strategy. All variants perform 1-step sampling. Our method delivers the best restoration quality, free of artifacts and with the most detailed textures."
+    },
+    {
+      "heading": "6 Conclusion",
+      "text": "In this paper, we propose Mean Flows for Super-Resolution, an effective distillation method that enables high-realism restoration results in only one step while retaining the option of few-step sampling to trade compute for sample quality. We adapt MeanFlow to distill a multi-step Real-ISR teacher into student model. To improve SR performance, we make modifications to original MeanFlow CFG strategy to achieve stronger guidance and better performance. Extensive experimental results demonstrate the effectiveness of our method, highlighting its ability to restore fine details with remarkable realism."
+    }
+  ],
+  "tables_count": 3,
+  "html_url": "https://arxiv.org/html/2603.20690v1",
+  "tables_text": [
+    "Table 1: Quantitative comparison with the state-of-the-art one-step methods across both synthetic and real-world benchmarks. The number of diffusion inference steps is indicated by ‘s’. The best and second best results of each metric are highlighted in red and blue, respectively. S3Diff uses CFG during inference, which actually has 2 number of function evaluations (NFEs). Datasets Metric OSEDiff-1s AddSR-1s SinSR-1s CTMSR-1s S3Diff-1s TSDSR-1s MFSR-1s MFSR-2s DRealSR PSNR ↑\\uparrow 27.92 27.77 28.27 28.66 27.53 26.19 24.15 24.29 LPIPS ↓\\downarrow 0.2966 0.3196 0.3730 0.3232 0.3109 0.3116 0.3660 0.3689 FID ↓\\downarrow 135.39 150.18 182.28 162.29 118.49 130.70 143.12 139.56 NIQE ↓\\downarrow 6.4381 6.9321 7.0246 6.1426 6.2142 5.7643 6.0241 6.2711 MUSIQ ↑\\uparrow 64.67 60.85 55.55 59.84 63.94 66.11 64.47 64.45 MANIQA ↑\\uparrow 0.5898 0.5490 0.4907 0.4865 0.6124 0.5820 0.6148 0.6354 CLIPIQA ↑\\uparrow 0.6959 0.6188 0.6391 0.6505 0.7132 0.7303 0.7171 0.7023 RealSR PSNR ↑\\uparrow 25.15 24.79 26.23 25.98 25.18 23.40 21.51 21.75 LPIPS ↓\\downarrow 0.2920 0.3091 0.3191 0.2901 0.2721 0.2805 0.3158 0.2999 FID ↓\\downarrow 123.57 132.05 136.65 135.69 105.12 114.56 110.14 107.87 NIQE ↓\\downarrow 5.6345 5.5440 6.2773 5.5046 5.2708 5.0924 5.2421 5.5980 MUSIQ ↑\\uparrow 69.09 66.18 60.84 64.49 67.82 70.76 67.95 67.45 MANIQA ↑\\uparrow 0.6335 0.6098 0.5418 0.5276 0.6424 0.6312 0.6389 0.6560 CLIPIQA ↑\\uparrow 0.6685 0.5722 0.6224 0.6397 0.6734 0.7198 0.6968 0.6705 DIV2K-Val PSNR ↑\\uparrow 23.86 22.39 24.50 24.87 23.68 22.17 21.25 21.49 LPIPS ↓\\downarrow 0.2896 0.3728 0.3164 0.3011 0.2545 0.2679 0.3143 0.2965 FID ↓\\downarrow 100.53 133.78 131.96 126.49 84.92 103.49 111.45 106.09 NIQE ↓\\downarrow 4.9741 5.9929 6.1721 5.3036 5.0358 4.6621 4.5831 4.8895 MUSIQ ↑\\uparrow 68.53 63.39 64.26 66.59 68.40 71.19 69.30 68.34 MANIQA ↑\\uparrow 0.6111 0.5657 0.5442 0.5146 0.6252 0.6010 0.6256 0.6364 CLIPIQA ↑\\uparrow 0.6692 0.5734 0.6687 0.6602 0.7012 0.7221 0.7199 0.6906",
+    "Datasets Method NIQE ↓\\downarrow MUSIQ ↑\\uparrow MANIQA ↑\\uparrow CLIPIQA ↑\\uparrow LIQE ↑\\uparrow RealLQ250 OSEDiff-1s 3.9656 69.55 0.5782 0.6725 3.9039 SinSR-1s 5.8204 63.73 0.5161 0.6990 3.2578 CTMSR-1s 4.5835 68.00 0.5078 0.6706 3.3373 S3Diff-1s 4.0360 68.92 0.6172 0.7025 4.0643 TSDSR-1s 3.4868 72.09 0.5829 0.7221 4.0834 MFSR-1s 3.5309 70.65 0.6040 0.6992 4.2136 MFSR-2s 3.5560 70.58 0.6204 0.7047 4.1687 RealLR200 OSEDiff-1s 4.0199 69.60 0.6020 0.6752 4.0560 SinSR-1s 5.5887 63.59 0.5421 0.6955 3.4758 CTMSR-1s 4.2815 67.60 0.5354 0.6738 3.6061 S3Diff-1s 4.0360 68.92 0.6172 0.7025 4.0643 TSDSR-1s 3.6400 71.02 0.6093 0.7212 4.1035 MFSR-1s 3.6690 69.50 0.6190 0.6893 4.1813 MFSR-2s 3.7721 69.38 0.6344 0.6876 4.1564 Table 2: Quantitative comparison with the state-of-the-art one-step methods on real-world benchmarks lacking ground-truth image. The number of diffusion inference steps is indicated by ’s’. Figure 4: Results of user study, with numbers showing vote percentages for each method.",
+    "Table 3: Ablation studies for CFG strategy and its scale ww. Instantaneous Velocity ww PSNR ↑\\uparrow LPIPS ↓\\downarrow DISTS ↓\\downarrow FID ↓\\downarrow NIQE ↓\\downarrow MUSIQ ↑\\uparrow MANIQA ↑\\uparrow CLIPIQA ↑\\uparrow z1−z0z_{1}-z_{0} - 24.21 0.3210 0.2276 121.78 5.5784 65.32 0.6035 0.6474 Original MeanFlow CFG 6 21.20 0.3478 0.2453 120.81 5.8691 67.33 0.6091 0.6951 Ours null 6 25.38 0.2931 0.2151 109.75 5.7146 65.27 0.6184 0.6551 Ours neg 1 24.49 0.2983 0.2237 109.23 5.2234 66.84 0.6273 0.6747 Ours neg 4 22.94 0.3021 0.2255 110.83 5.2317 67.02 0.6317 0.6773 Ours neg 6 21.51 0.3158 0.2295 110.14 5.2421 67.95 0.6389 0.6968 Ours neg 8 20.92 0.3151 0.2300 110.01 5.2253 67.69 0.6364 0.6879"
+  ]
+}

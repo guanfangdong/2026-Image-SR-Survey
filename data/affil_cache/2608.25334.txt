@@ -1,0 +1,3 @@
+Qifan Yu Haoran Bai Zongyao He Weijie He Sibin Deng Honggang Qi Ying Chen \corresponding Abstract Diffusion-based real-world image super-resolution (SR) achieves impressive perceptual quality but inherently suffers from severe texture hallucination.
+To overcome this limitation, we propose GraftSR , a texture-reference-guided generative SR framework that leverages reference images of the identical instance to anchor the restoration of authentic textures.
+However, severe spatial misalignment between low-quality inputs and their references poses significant challenges, often leading to | emails: 

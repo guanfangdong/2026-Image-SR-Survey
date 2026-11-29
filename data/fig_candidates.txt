@@ -1,0 +1,279 @@
+=== 2611.31984 (https://arxiv.org/html/2611.31984v1) ===
+  [0] imgs=['2611.31984v1/Images/intro.png'] | cap=Fig. 1: Comparison of the proposed method with state-of-the-art approaches on the BSD100 dataset [11] in terms of PSNR, network parameters, and FLOPs. The circle size represents the FLOPs.
+  [1] imgs=['2611.31984v1/HiFI-wave.png'] | cap=Fig. 2: The overall architecture of WaveSR and the structure of Wave Evolution Attention and Frequency-Adaptive Feed-Forward Network.
+  [2] imgs=['2611.31984v1/Images/WE.png'] | cap=Fig. 3: The implementation process of wave evolution.
+  [3] imgs=['2611.31984v1/vis-wavesr.png'] | cap=Fig. 4: Qualitative comparisons between existing efficient SR methods and our WaveSR.
+  [4] imgs=['2611.31984v1/new_case.png'] | cap=Fig. 5: Finding regions where wave evolution excels in image super-resolution. The values in parentheses indicate the minimum PSNR improvement compared to the other two methods.
+=== 2611.11139 (https://arxiv.org/html/2611.11139v1) ===
+  [0] imgs=['2611.11139v1/graphene_iclr27.png'] | cap=Figure 2: Overall architecture of Graphene. Top: Given an LR input, Graphene applies shallow feature extraction with a convolutional stem, deep feature extraction through six Graphene stages, each con
+  [1] imgs=['2611.11139v1/feature_024.png'] | cap=Figure 3: Stage-wise channel-mean activation maps for Urban100 img_024 at ×2\times 2. The PSA row uses SRFormer; the other rows retain IRB or HistAttn while disabling the other module in Graphene at i
+  [2] imgs=['2611.11139v1/irb_history_analysis.png'] | cap=Figure 4: IRB and HistAttn analysis on Urban100 at ×2\times 2. Left: Representative flat, edge, and texture windows and their signed coupling matrices. Right: Mean history selection weights before res
+  [3] imgs=['2611.11139v1/u100_045_iclr27.png', '2611.11139v1/lam_045_iclr27.png'] | cap=Figure 5: Top: ×4\times 4 SR on Urban100 img_045. Graphene preserves the repeated line structure visible in the HR crop. Bottom: Local Attribution Maps for the outlined output region, with Diffusion I
+  [4] imgs=['2611.11139v1/realsr.png'] | cap=Figure 6: Qualitative ×4\times 4 real-world SR on representative RealSRSet+5images examples. Graphene reconstructs fine details and textures in the displayed regions.
+=== 2606.28745 (https://arxiv.org/html/2606.28745v1) ===
+  [0] imgs=['2606.28745v1/files/teaser_v2.png'] | cap=Figure 1: Visual and quantitative comparison on DRealSR. Values below each patch denote PSNR↑\uparrow/LPIPS↓\downarrow, with best in red. Our FreqOrtho-SR achieves the best fidelity and perceptual qua
+  [1] imgs=['2606.28745v1/files/freqortho_arch_redraw.png'] | cap=Figure 2: Overall architecture of our FreqOrtho-SR. The FreqMoE and Semantic LoRA modules are optimized for pixel-level and semantic-level enhancements, respectively. FreqMoE utilizes the power of Mix
+  [2] imgs=['2606.28745v1/files/freq_spectrum_remove_chart.png', '2606.28745v1/files/freqmoe.jpg'] | cap=(a)
+  [3] imgs=['2606.28745v1/files/freq_spectrum_remove_chart.png'] | cap=(a)
+  [4] imgs=['2606.28745v1/files/freqmoe.jpg'] | cap=(b)
+=== 2603.11680 (https://arxiv.org/html/2603.11680v1) ===
+  [0] imgs=['2603.11680v1/sec/IMG/Introduction.png'] | cap=Figure 1: Performance comparison of PSNR versus model parameters on the Manga109 (×\times4) dataset. Our method is evaluated alongside state-of-the-art super-resolution approaches. Green triangles rep
+  [1] imgs=['2603.11680v1/sec/IMG/rank_matrix_output.png'] | cap=Figure 2: Comparison of feature maps output by Linear Attention (Using ReLU, ELU feature maps) and Hedgehog Attention. All experiments are conducted based on an image with NN = 256 and dd = 48. The fu
+  [2] imgs=['2603.11680v1/sec/IMG/Detail_Arch.png'] | cap=Figure 3: Detailed architecture of (a) Shared and Received Hybrid Attention (SHA and RHA) and (b) Large Kernel Distillation (LKD). LKD contains a Triple Feature Extraction block with three branches, w
+  [3] imgs=['2603.11680v1/sec/IMG/window_position.png', '2603.11680v1/sec/IMG/SRFormer_Urban100_73_target_area.png'] | cap=Figure 4: Visual comparison between ground truth and different methods on Urban100.
+  [4] imgs=['2603.11680v1/sec/IMG/ERF.jpg'] | cap=Figure 5: Visualize in detail ERF of MambaIR [10], MambaIRv2[8] and UCAN
+=== 2604.07994 (https://arxiv.org/html/2604.07994v1) ===
+  [0] imgs=['2604.07994v1/files/motivation2.png'] | cap=Figure 1: The pixel-wise absolute error between HR and SR images from RCAN [49] and PFT [27]. These concentrated error areas at high-frequency regions motivate our SAT’s design: we preserve full-resol
+  [1] imgs=['2604.07994v1/sat.png'] | cap=Figure 2: The architecture of the proposed SAT. The Local Transformer Block (LTB) and the Selective Aggregation Transformer Block (SATB) are arranged alternately to construct global-local structure, b
+  [2] imgs=['2604.07994v1/files/keeping_ratio.png'] | cap=Figure 4: PSNR performance across different keeping ratios on Urban100, and Manga109 datasets.
+  [3] imgs=['2604.07994v1/files/vis.png', '2604.07994v1/files/center_selection.png'] | cap=Figure 5: Qualitative comparison of visual results between our SAT and other state-of-the-art SR methods. Best results are marked in bold.
+=== 2602.01273 (https://arxiv.org/html/2602.01273v1) ===
+  [0] imgs=['2602.01273v1/figs/vis_new/W4A4/RealLQ250/183__LR__boxed.png', '2602.01273v1/figs/vis_new/W4A4/RealLQ250/183__LR__crop.png'] | cap=Figure 1: Visual comparison (×\times4) under W4A4 setting. Compared with existing quantization methods, our quantized 4-bit Q-DiT4SR better preserves fine-grained textures, while remaining visually cl
+  [1] imgs=['2602.01273v1/intro2.png'] | cap=Figure 2: Left: Visual comparisons (×4\times 4) on RealLR200 under W4A6. Right: Frequency energy of the blocks.23.ff.net.2 layer outputs from three W4A6 models, compared with the FP model.
+  [2] imgs=['2602.01273v1/overview_v5.png'] | cap=Figure 3: Overview of our proposed Q-DiT4SR framework. (a) Forward with H-SVD: we reconstruct and quantize DiT weights using a hierarchical decomposition that integrates SVD-G with SVD-L. (b) VaSMP: a
+  [3] imgs=['2602.01273v1/pca.png'] | cap=Figure 4: PCA analysis on RealSR Canon_001. Left: Top-128 principal components (PCs) are progressively removed from the output of the blocks.23.ff.net.2 layer in the FP model. Removing dominant PCs le
+  [4] imgs=['2602.01273v1/weight_var.png'] | cap=Figure 5: Variance Distribution Analysis. The boxplot is generated by randomly selecting 32 different types of layers and calculating the variance of 128 randomly selected output channels for each lay
+=== 2511.05868 (https://arxiv.org/html/2511.05868v1) ===
+  [0] imgs=['2511.05868v1/figures/h.png', '2511.05868v1/figures/W32A8.png'] | cap=(a)
+  [1] imgs=['2511.05868v1/figures/h.png'] | cap=(b)
+  [2] imgs=['2511.05868v1/figures/W32A8.png'] | cap=(c)
+  [3] imgs=['2511.05868v1/figures/W8A32.png'] | cap=(d)
+  [4] imgs=['2511.05868v1/figures/block_3_32bit_sample00.png', '2511.05868v1/figures/block_3_4bit_sample00.png'] | cap=(a)
+=== 2604.07000 (https://arxiv.org/html/2604.07000v1) ===
+  [0] imgs=['2604.07000v1/com1.png'] | cap=Figure 1: Qualitative and quantitative comparison on Set5 for x4 SR. As can be seen from the left figure, our model IQ-L8C16 performs well on the boundary. As can be seen from the right figure, our th
+  [1] imgs=['2604.07000v1/com1.png'] | cap=
+  [2] imgs=['2604.07000v1/overview.png'] | cap=Figure 2: The overview of our model.(a) represents the overall structure of IQ-LUT, (b) is the internal structure of IQ-Block, which is the core of our model. It consists of two parts: NUQD and DPFI. 
+  [3] imgs=['2604.07000v1/comp.png'] | cap=Figure 3: Qualitative comparison of super-resolution results on Set14 and B100 using different LUT-based models and our IQ-LUT method.
+=== 2610.39617 (https://arxiv.org/html/2610.39617v1) ===
+  [0] imgs=['2610.39617v1/pipe.png'] | cap=Figure 1: Overview of UniTele. Two learned mappings synthesize low-resolution (LR) images for SR training, using their corresponding synthetic high-resolution (HR) observations as targets.
+  [1] imgs=['2610.39617v1/vis.png'] | cap=Figure 2: Paired HR (left) and LR (right) observations of the same content across Huawei, iPhone, and vivo phones.
+  [2] imgs=['2610.39617v1/main.png'] | cap=Figure 3: Qualitative SR comparison on the three-phone paired test set. GT denotes the aligned real-world HR image.
+  [3] imgs=['2610.39617v1/compare.png'] | cap=Figure 4: Effect of the real-to-synthetic sampling ratio on UniTele (Qwen) and UniTele (FLUX).
+  [4] imgs=['2610.39617v1/outside.png'] | cap=Figure 5: Qualitative SR comparison on in-the-wild images. Red boxes mark the regions shown in the adjacent close-ups.
+=== 2503.06617 (https://arxiv.org/html/2503.06617v1) ===
+  [0] imgs=['2503.06617v1/fig2.png'] | cap=Figure 2: (a) Directly learning the end-to-end model from LR to the Gaussian field is challenging due to the vastness and sensitivity of the Gaussian space. (b-c) Through statistical analysis of 40,00
+  [1] imgs=['2503.06617v1/fig3.png'] | cap=Figure 3: An overview of the proposed ContinuousSR framework, which consists of three key innovations: DGP-Driven Covariance Weighting (DDCW), Adaptive Position Drifting (APD), and Color Gaussian Mapp
+  [2] imgs=['2503.06617v1/vis1.png'] | cap=Figure 4: Qualitative comparison. The visual quality of our method outperforms existing methods. Please zoom in for a better view.
+  [3] imgs=['2503.06617v1/user_study_paper.png'] | cap=Figure 5: User study.
+  [4] imgs=['2503.06617v1/offset.jpg'] | cap=Figure 6: Visualization of the position distribution.
+=== 2611.17957 (https://arxiv.org/html/2611.17957v1) ===
+  [0] imgs=['2611.17957v1/teaser-generation-units-v15.png'] | cap=Figure 1: Gaussian representations of a 2×22\times 2 light field at one requested scale; colours mark the KK primitives. Only the primitives generated at the red pixel are drawn; every LR pixel genera
+  [1] imgs=['2611.17957v1/framework.png'] | cap=Figure 2: The framework of MacroGS for arbitrary-scale LFSSR. From the encoder features 𝐅\mathbf{F}, MacroGS infers one set 𝒢\mathcal{G} of KK Gaussian primitives per macro pixel, shared by all views,
+  [2] imgs=['2611.17957v1/distgssr.png', '2611.17957v1/epit.png'] | cap=(a) DistgSSR encoder
+  [3] imgs=['2611.17957v1/distgssr.png'] | cap=(a) DistgSSR encoder
+  [4] imgs=['2611.17957v1/epit.png'] | cap=(b) EPIT encoder
+=== 2606.21910 (https://arxiv.org/html/2606.21910v1) ===
+  [0] imgs=['2606.21910v1/intro.png'] | cap=Figure 1: Regression-based and diffusion-based approaches for arbitrary-scale image super-resolution (ASISR) exhibit complementary failure modes. Regression methods (e.g., LIT [4] with SwinIR [15]) re
+  [1] imgs=['2606.21910v1/framework.png'] | cap=Figure 2: Overview of the proposed FPLIA framework. (a) FPLIA jointly exploits fidelity-oriented and perceptual features for advancing ASISR. (b) FPAM employs self-attention and bi-directional cross-a
+  [2] imgs=['2606.21910v1/exp.png'] | cap=Figure 4: Comparison of the qualitative results of LIIF [5], LTE [14], LIT [4], CiaoSR [3], HIIF [12], IDM [7], Kim et al. [13], and our proposed FPLIA.
+  [3] imgs=['2606.21910v1/continue.png'] | cap=Figure 5: Comparison of the qualitative results of HIIF [12], Kim et al. [13], and our proposed FPLIA with non-integer upscaling factors.
+  [4] imgs=['2606.21910v1/select.png'] | cap=Figure 6: Visualization of the distribution of various selected features on a per-pixel basis, including fidelity feature f~f\tilde{f}_{f} ( ∙\bullet ), perceptual feature f~p\tilde{f}_{p} ( ∙\bullet 
+=== 2512.09115 (https://arxiv.org/html/2512.09115v1) ===
+  [0] imgs=['2512.09115v1/SuperF_method_v2.png'] | cap=Figure 1: Illustration of the proposed method. SuperF achieves multi-image super-resolution by sharing an implicit neural representation (INR) across multiple low-resolution (LR) frames with sub-pixel
+  [1] imgs=['2512.09115v1/qualitative_examples.png'] | cap=Figure 2: Qualitative comparison with upsampling factor ×\times4. From left to right, we show: one low-resolution (LR) frame, bilinear upsampling, steerable kernel regression (Lafenetre et al., 2023),
+  [2] imgs=['2512.09115v1/SuperF_Real_Ex-2.png'] | cap=Figure 3: Qualitative examples using real satellite images. We demonstrate that our method can align and super-resolve real satellite images from the Sentinel-2 mission by an upsampling factor of 5 us
+  [3] imgs=['2512.09115v1/four_samples_comparison.png', '2512.09115v1/four_samples_comparison_augmented.png'] | cap=(a) Without spectral augmentation
+  [4] imgs=['2512.09115v1/four_samples_comparison.png'] | cap=(a) Without spectral augmentation
+=== 2605.26032 (https://arxiv.org/html/2605.26032v1) ===
+  [0] imgs=['2605.26032v1/concept.png'] | cap=Figure 1: Conceptual illustration of our SKILD on a self-similar fractal image. During the forward process: (a) effective signal resolution decreases; (b) the pixel-space correlation length of the inj
+  [1] imgs=['2605.26032v1/figures/ImageNet256_variance.png'] | cap=(a) Natural-image variances
+  [2] imgs=['2605.26032v1/figures/ImageNet256_variance.png'] | cap=(a) Natural-image variances
+  [3] imgs=['2605.26032v1/figures/ImageNet256_variance.png'] | cap=(b) ImageNet-256 variances
+  [4] imgs=['2605.26032v1/figures/cifar_64.png'] | cap=Figure 3: Uncurated samples of generated images on CIFAR-10; more in Appendix G (Figure G.17).
+=== 2605.14891 (https://arxiv.org/html/2605.14891v1) ===
+  [0] imgs=['2605.14891v1/images/multiscale/varsr/128/Canon_010_LR4.png', '2605.14891v1/images/multiscale/ours/128/Canon_010_LR4.png'] | cap=Figure 1: We propose a VAR-based Multi-scale SR method.(Left) Existing methods (Qu et al., 2025) can only target a single scale (e.g. ×4\times 4). (Right) Instead we take full advantage of the next-sc
+  [1] imgs=['2605.14891v1/abs4.png'] | cap=Figure 2: Top: we represent the quantization of an input image (up to L=6L=6 scales for clarity of visualization). We observe that reconstructing the image using all 6 residuals leads to perfect recon
+  [2] imgs=['2605.14891v1/images/multiscale/varsr/128/sony_120_x1.png', '2605.14891v1/images/multiscale/baseline/128/sony_120_x1.png'] | cap=Figure 3: Multi-scale SR evaluation of (a) VARSR, (b) Baseline, and (c) Our proposed approach. The baseline is trained using our RQVAE, but by generating the ground-truth sequences without hierarchica
+  [3] imgs=['2605.14891v1/images/no_dpo/Nikon_043_LR4.png', '2605.14891v1/images/no_dpo/Nikon_047_LR4.png'] | cap=Figure 4: Qualitative results: (Top) without and (Bottom) with our proposed DPO-based regularization. We can see the role of the regularization term in sharpening results.
+  [4] imgs=['2605.14891v1/sota/lr/0806_pch_00003.png', '2605.14891v1/sota/hr/0806_pch_00003.png'] | cap=Figure 5: Qualitative results. (a) Input LR (upsampled to target resolution); (b) Ground truth; (c) StableSR; (d) Resshift; (e) VARSR; (f) H-VAR. Zoom in for better view. Additional results can be fou
+=== 2603.00589 (https://arxiv.org/html/2603.00589v1) ===
+  [0] imgs=['2603.00589v1/compare_last.png'] | cap=Figure 1: Comparison between the VARSR and AlignVAR. AlignVAR enhances VAR by introducing an adaptive consistency mask for intra-scale modeling and full reconstruction supervision for inter-scale alig
+  [1] imgs=['2603.00589v1/attention.png'] | cap=Figure 2: Comparison of attention distribution. Visualization of attention maps for VARSR and AlignVAR shows that VARSR exhibits highly localized attention concentrated in nearby regions, whereas Alig
+  [2] imgs=['2603.00589v1/local_bias_last.png'] | cap=Figure 3: Spatial inconsistency results in texture discontinuities, structural distortions.
+  [3] imgs=['2603.00589v1/sec/figs/accumulate-last.png'] | cap=Figure 4: Hierarchical inconsistency results in color shifts and structural misalignment.
+  [4] imgs=['2603.00589v1/framework.png'] | cap=Figure 5: Overall architecture of the proposed AlignVAR. AlignVAR comprises two complementary components: a Spatial Consistency Autoregression (SCA) that performs scale-wise prediction and reweights i
+=== 2608.01823 (https://arxiv.org/html/2608.01823v1) ===
+  [0] imgs=['2608.01823v1/haulication2.png'] | cap=Figure 1. Visual example of hallucination mitigation.Side-by-side super-resolution crops compare a hallucination-prone reconstruction with K2N; highlighted regions show that K2N better preserves struc
+  [1] imgs=['2608.01823v1/curve_v3.png'] | cap=Figure 2. L1 distance between degraded and HR residual features across scales under different degradations. Early scales exhibit smaller discrepancies and are less affected by degradation, supporting 
+  [2] imgs=['2608.01823v1/Method.png'] | cap=Figure 3. Overview of K2N during training and inference. K2N reformulates VAR-based super-resolution from full-path autoregressive generation into a coarse-to-fine continuation process: it first predi
+  [3] imgs=['2608.01823v1/quality.png'] | cap=Figure 4. Qualitative comparison of different super-resolution methods. K2N restores sharper and more natural details while better preserving input-supported structures.
+  [4] imgs=['2608.01823v1/UserStudy.png'] | cap=Figure 5. User study results and blind pairwise comparison examples on the hallucination-focused benchmark.
+=== 2604.21450 (https://arxiv.org/html/2604.21450v1) ===
+  [0] imgs=['2604.21450v1/teaser_new.png'] | cap=Figure 1: Our VARestorer showcases remarkable image restoration capabilities across complex degradations. With a highly effective VAR distillation framework, VARestorer adeptly harnesses the rich know
+  [1] imgs=['2604.21450v1/method-cmp-v2.png'] | cap=Figure 2: Comparison of VAR-based ISR approaches. (a) Zero-shot upsampling uses LQ tokens at scale ss, but severe degradations limit effectiveness. (b) Image-conditioned VAR improves clarity but suffe
+  [2] imgs=['2604.21450v1/pipeline-multi-scale-v3.png'] | cap=Figure 3: The overall framework of VARestorer. (a) VARestorer utilizes VAR distillation framework for real-ISR. During training, we employ the pre-trained text-to-image VAR model as the teacher to pre
+  [3] imgs=['2604.21450v1/comparison-1.png'] | cap=Figure 4: Qualitative comparisons on real-world datasets. Our VARestorer delivers exceptional details with just one-step inference. The numbers following each method indicate the corresponding inferen
+  [4] imgs=['2604.21450v1/ablation-v1.png'] | cap=Figure 5: Visual results of the ablations. Our distillation method, cross-scale attention, and distribution matching collectively enhance the visual quality of the generated images by reducing artifac
+=== 2509.23774 (https://arxiv.org/html/2509.23774v1) ===
+  [0] imgs=['2509.23774v1/fig1-4.png'] | cap=Figure 1: Vanilla VQ vs. Texture VQ. Vanilla VQ directly encode the entire visual feature space, a large codebook is required to capture complex combinations of structure and texture information. Our 
+  [1] imgs=['2509.23774v1/fig2-6.png'] | cap=Figure 2: (a) Code-level loss ignores the visual impacts caused by the predicting results and penalizes all non-ground-truth predictions equally. (b) Our reconstruction-aware training strategy guides 
+  [2] imgs=['2509.23774v1/fig3-2.png'] | cap=Figure 3: Overview of the proposed Texture Vector Quantization (TVQ) and Reconstruction Aware Prediction (RAP) strategies. (a) Texture Vector Quantization, we decompose the image into the structure an
+  [3] imgs=['2509.23774v1/vis1.png'] | cap=Figure 4: Qualitative comparison between different methods on ImageNet-Test dataset.
+  [4] imgs=['2509.23774v1/vis2.png'] | cap=Figure 5: Qualitative comparison between different methods on two real-world datasets.
+=== 2611.34418 (https://arxiv.org/html/2611.34418v1) ===
+  [0] imgs=['2611.34418v1/sgsr_framework.png'] | cap=Figure 2: Overview of SPGSR. (a) Two-stage training with frozen DINO features and trainable layer routing. (b) Generator architecture with DINO-conditioned Transformer blocks and PixelRRB refinement. 
+  [1] imgs=['2611.34418v1/sgsr_visual_comparison.png'] | cap=Figure 3: Selected visual comparisons, from top to bottom: transparent plastic folds (DIV2K), a pencil-drawing eye (RealSR), and statue drapery (DIV2K). Red boxes mark the shared 128×128128\times 128 
+=== 2610.35515 (https://arxiv.org/html/2610.35515v1) ===
+  [0] imgs=['2610.35515v1/teaser1.png'] | cap=Figure 1: We propose HiFiPix, a Real-ISR framework built on a pixel-space large generative model, achieving high-fidelity restoration of real-world LQ images and superior perceptual quality compared w
+  [1] imgs=['2610.35515v1/issues.png'] | cap=Figure 2: Fine-tuning pixel models faces two challenges compared with latent models: (a) without VAE decoders to preserve spatial continuity, pixel-space models are prone to patch boundary artifacts; 
+  [2] imgs=['2610.35515v1/insight.png'] | cap=Figure 3: (a) Heavier boundary artifacts when super-resolving extremely blurry input. (b) Removal of individual LoRA layers reveals trade-offs between reconstruction and generative capabilities.
+  [3] imgs=['2610.35515v1/pipline.png'] | cap=Figure 4: Architecture of HiFiPix. We introduce MixCSD and CSWD to alleviate patch boundary artifacts, and propose LoRA-SP to enhance the model’s generative capability.
+  [4] imgs=['2610.35515v1/visual.png'] | cap=Figure 5: Qualitative comparisons with existing Real-ISR methods on real-world test sets.
+=== 2610.27759 (https://arxiv.org/html/2610.27759v1) ===
+  [0] imgs=['2610.27759v1/overview.png'] | cap=Figure 2: Overview of the proposed PixelSR framework. PixelSR comprises Pixel-space Conditional Diffusion (PCD) and Orthogonal Flow Decoupling (OFD). Left: PCD performs end-to-end RGB-space restoratio
+  [1] imgs=['2610.27759v1/VIS.png'] | cap=Figure 3: Visualization of orthogonal target factorization. With the Procrustes-aligned projector, the projected component mainly retains global content and coarse structures, while its orthogonal com
+  [2] imgs=['2610.27759v1/Qualitative-comparison.png'] | cap=Figure 4: Qualitative comparison on challenging real-world examples. PixelSR better preserves the text layout and feather structure while recovering fine-grained details consistent with the HR referen
+  [3] imgs=['2610.27759v1/ablation.png'] | cap=Figure 5: Ablation of PixelSR components on RealSR. The bars and green curve report PSNR and MANIQA, respectively. Pixel-space 𝒙0\bm{x}_{0}-prediction provides a substantially stronger baseline than p
+  [4] imgs=['2610.27759v1/high_scale_frequency_spectra.png'] | cap=Figure 6: Frequency analysis of OFD branch specialization. Restoration results (top) and corresponding power spectra (bottom) under increasing orthogonal scale α\alpha. Larger α\alpha progressively st
+=== 2608.09133 (https://arxiv.org/html/2608.09133v1) ===
+  [0] imgs=['2608.09133v1/teaser.png'] | cap=Figure 1: Super-resolution results using PGSR compared to one of the other State-of-the-art pixel-guided methods. While it produces visually plausible textures, it hallucinates structures inconsistent
+  [1] imgs=['2608.09133v1/figures/pipeline.png'] | cap=Figure 2: Overview of the training pipeline of PGSR. The LR observation is first aligned to the HR grid and encoded into a latent condition. PGSR introduces pixel-grounded evidence at two complementar
+  [2] imgs=['2608.09133v1/vae_0837_1x3_zoom.png'] | cap=Figure 3: VAE reconstruction stress test on an example. Left: visual comparison under controlled latent reconstruction. Right: quantitative reconstruction metrics. Both Stable Diffusion VAE and FLUX V
+  [3] imgs=['2608.09133v1/0801_comparison.png', '2608.09133v1/Canon_002_comparison.png'] | cap=Figure 4: Qualitative comparison on representative ×4\times 4 SR examples from both virtual bicubic degradation and real degradation. PGSR aims to preserve LR-consistent structures while recovering pe
+  [4] imgs=['2608.09133v1/0891_ablation_zoom.png'] | cap=Table 2: Architecture ablation of pixel-grounded pathways in PGSR. The left table reports quantitative results on DIV2K-Val and RealSR, while the right panel shows a representative visual ablation. Re
+=== 2605.23264 (https://arxiv.org/html/2605.23264v1) ===
+  [0] imgs=['2605.23264v1/Teaser.png'] | cap=Figure 1: Visual comparison with state-of-the-art SR methods. The proposed ASASR achieves superior perceptual quality, generating more realistic textures and faithful structural details from the low-q
+  [1] imgs=['2605.23264v1/pipeline.png'] | cap=Figure 2: Conceptual illustration of spectral misalignment and our proposed ASASR. (a) Standard SR frameworks always assume an isotropic Euclidean space, a simplification that neglects the intrinsic s
+  [2] imgs=['2605.23264v1/Sobolev.png'] | cap=Figure 3: Power Spectral Density analysis relative to the Natural Dataset. The ℓ2\ell^{2} baseline exhibits noticeable decay in high frequencies, illustrating the spectral bias inherent to Euclidean c
+  [3] imgs=['2605.23264v1/Visualize_Adv.png'] | cap=Figure 4: Visualization of targeted negatives synthesized. These samples constitute realistic structural artifacts, such as text deformations and architectural distortions, serving as hard negatives.
+  [4] imgs=['2605.23264v1/Expr_SOTA.png'] | cap=Figure 5: Qualitative comparisons on both synthetic (the first two rows) and real-world (the last two rows) benchmarks.
+=== 2412.09465 (https://arxiv.org/html/2412.09465v1) ===
+  [0] imgs=['2412.09465v1/main_a.png'] | cap=Figure 1: (a) Our final model takes the concatenation of a low-resolution image with its noise-augmented version as input, and is able to generate high-resolution outputs with either high realism or h
+  [1] imgs=['2412.09465v1/main_a.png'] | cap=
+  [2] imgs=['2412.09465v1/distill_loss.png'] | cap=Figure 2: Illustration of the proposed distillation loss. Rather than directly distilling from the teacher, we leverage the teacher model to align the one-step pseudo outputs, 𝐱t\mathbf{x}_{t} and 𝐱s\
+  [3] imgs=['2412.09465v1/tradeoff.png'] | cap=Figure 4: OFTSR is capable to generate continuous transitions between image realism and fidelity.
+  [4] imgs=['2412.09465v1/comparison_train_free.png'] | cap=Figure 5: Qualitative comparison with training-free methods. The first row shows noiseless SR on the FFHQ dataset, the second row presents noisy SR (σn=0.05\sigma_{n}=0.05) on FFHQ, and the bottom row
+=== 2607.12753 (https://arxiv.org/html/2607.12753v1) ===
+  [0] imgs=['2607.12753v1/distance_comparison.png'] | cap=Figure 1: Sample 1 is drawn from 𝒩⁡(y0,I)\mathcal{N}(y_{0},I), while Sample 2 is drawn from 𝒩⁡(0,I)\mathcal{N}(0,I).
+  [1] imgs=['2607.12753v1/figs/residual_flow_overview.png'] | cap=Figure 2: Overview of RFMSR. We uniformly sample 15 points in [0,1][0,1] and display a subset of the intermediate states. Forward (top): the HQ latent x0x_{0} is progressively transformed toward a Gau
+  [2] imgs=['2607.12753v1/figs/sigma_ablation_1.png', '2607.12753v1/figs/sigma_ablation_2.png'] | cap=Figure 3: Visual effect of the noise level σ\sigma. At σ=0.0\sigma=0.0, the model collapses to a deterministic regression with over-smoothed outputs; increasing σ\sigma to 1.01.0 restores perceptually
+  [3] imgs=['2607.12753v1/figs/sr_comparison_1.png', '2607.12753v1/figs/sr_comparison_2.png'] | cap=Figure 4: Visual comparison of RFMSR with state-of-the-art methods on real-world images. The number following each method name denotes its inference steps. (Zoom in for best view.)
+  [4] imgs=['2607.12753v1/figs/sigma_ablation_3.png', '2607.12753v1/figs/sigma_ablation_4.png'] | cap=Figure 5: Additional visual examples of the noise level σ\sigma ablation. (Zoom in for best view.)
+=== 2603.20690 (https://arxiv.org/html/2603.20690v1) ===
+  [0] imgs=['2603.20690v1/figs/cover_v3.png'] | cap=Figure 1: We present MFSR, a high-capacity one- or few-step super-resolution model that delivers photorealistic restoration of real-world low-resolution images. The number of diffusion inference steps
+  [1] imgs=['2603.20690v1/figs/pipeline_v30.png'] | cap=Figure 2: Overview of the MeanFlow Distillation (MFD) pipeline. Left: Training pipeline where the student model is initialized from the teacher. Student model needs two time steps as input. Right: Der
+  [2] imgs=['2603.20690v1/figs/compare_1_v2.jpg'] | cap=Figure 3: Qualitative comparison with state-of-the-art methods. All methods perform 1-step inference. Our MFSR is capable of generating vivid details without artifacts or remaining degradations.
+  [3] imgs=['2603.20690v1/figs/user_study_v9.png'] | cap=Table 2: Quantitative comparison with the state-of-the-art one-step methods on real-world benchmarks lacking ground-truth image. The number of diffusion inference steps is indicated by ’s’.
+  [4] imgs=['2603.20690v1/figs/user_study_v9.png'] | cap=Figure 4: Results of user study, with numbers showing vote percentages for each method.
+=== 2603.02692 (https://arxiv.org/html/2603.02692v1) ===
+  [0] imgs=['2603.02692v1/detail.png'] | cap=Figure 2: Example failure cases of diffusion-based Real-ISR methods. (b) AddSR introduces structural distortion and low-frequency inconsistency. (c) OSEDiff loses high-frequency details, producing ove
+  [1] imgs=['2603.02692v1/Framework.png'] | cap=Figure 3: Overall framework of FiDeSR. (a) Training process: LQ image xLx_{L} is encoded into a latent zLz_{L}, and the Diffusion Network predicts a coarse residual rr, which is refined by LRRB to cre
+  [2] imgs=['2603.02692v1/lrrb.png'] | cap=Figure 4: Comparison of the pipeline among ESRGAN, PiSA-SR, and our FiDeSR. (a) ESRGAN employs RRDB-based restoration in pixel space. (b) PiSA-SR uses a one-step diffusion network to predict a global 
+  [3] imgs=['2603.02692v1/result.png'] | cap=Figure 5: Qualitative comparisons with state-of-the-art DM-based SR methods.
+  [4] imgs=['2603.02692v1/user_study.png'] | cap=Figure 6: Ground-truth images used in the user study along with the voting results for their corresponding restored outputs.
+=== 2512.01390 (https://arxiv.org/html/2512.01390v1) ===
+  [0] imgs=['2512.01390v1/main.png'] | cap=Figure 4: FRAMER: Frequency-Aligned Self-Distillation with Adaptive Modulation Leveraging Diffusion Priors (inspired by Sec. 3.1). (a) Framework Overview. During training, from an High-Resolution imag
+  [1] imgs=['2512.01390v1/in_batch_sims.png'] | cap=Figure 5: Visualization of feature maps similarity matrices across training samples in different frequencies (brighter/redder indicates higher similarity). (a) LF exhibits strong cross sample similari
+  [2] imgs=['2512.01390v1/supp_visual_convergence.png'] | cap=Figure 8: Visual analysis of training stability during the initial phase. We compare the reconstruction quality from 1k to 5k iterations. While the baseline and single-module variants show signs of in
+  [3] imgs=['2512.01390v1/supp_limitation.png'] | cap=Figure 9: Visual illustration of fidelity limitations. We compare the restoration of challenging rope textures. While FRAMERD produces results that are perceptually far superior and sharper than basel
+  [4] imgs=['2512.01390v1/supp_gt.png'] | cap=Figure 10: Qualitative comparisons on datasets with Ground Truth (RealSR, DrealSR). We compare FRAMER against state-of-the-art methods (SwinIR, ResShift, SeeSR, PiSA-SR, DreamClear, DiT4SR). We highli
+=== 2605.15682 (https://arxiv.org/html/2605.15682v1) ===
+  [0] imgs=['2605.15682v1/showcase.png'] | cap=Figure 1: Example of local over-generation in patch-wise inference for high-resolution images. When existing methods adopt patch-wise inference strategy, inconsistent semantic details may appear, due 
+  [1] imgs=['2605.15682v1/method_fix.png'] | cap=Figure 2: Overview of the proposed DreamSR architecture. Our framework consists of two stages: a degradation removal one-step process and a texture generation process. The Restoration Acceleration LoR
+  [2] imgs=['2605.15682v1/train_pipe.png'] | cap=Figure 3: Overall training pipeline for DreamSR.
+  [3] imgs=['2605.15682v1/results_new.png'] | cap=Figure 4: Qualitative comparisons with different methods on real-world datasets. Our DreamSR achieves the best performance, generating more realistic images with fine-scale structures and details. Mor
+  [4] imgs=['2605.15682v1/ab_prompt.png'] | cap=Figure 5: Visual comparison of different prompt configurations. (a) Single-branch ControlNet with global prompt, (b) single-branch ControlNet with patch-level prompt, and (c) our full dual-branch mode
+=== 2609.33582 (https://arxiv.org/html/2609.33582v1) ===
+  [0] imgs=['2609.33582v1/teaser_ultimate.png'] | cap=Figure 1: Visual highlights on RealLQ250 at 8×8\times (real-world SR). Fill2SR produces artifact-suppressed, visually coherent high-resolution results across diverse content: non-rigid textures (left,
+  [1] imgs=['2609.33582v1/real_world_comparison.png'] | cap=Figure 3: Qualitative comparisons on real-world scenarios at up to 8​𝐱8\mathbf{x} degradation. Fill2SR produces visually plausible restorations across diverse and challenging domains. Row 1 (Industria
+  [2] imgs=['2609.33582v1/ablation_grid.png'] | cap=Figure 4: Qualitative ablation on representative real-world inputs (RealLQ250). Columns show the LQ input, latent refinement (β=0.5\beta=0.5), w/o RCDT, w/o Redux, weakened evidence injection (α=0.5\a
+=== 2604.03225 (https://arxiv.org/html/2604.03225v1) ===
+  [0] imgs=['2604.03225v1/imgs/vosr_comparison_figure.png'] | cap=Figure 1: Comparison of VOSR with existing generative SR methods in terms of performance, efficiency, and training cost. Blue/orange colors denote T2I-based and vision-only methods, circles/triangles 
+  [1] imgs=['2604.03225v1/imgs/overview.jpg'] | cap=Figure 2: Overview of VOSR. (a) Framework overview. Given an LR image, VOSR builds two complementary conditions from the input: a spatially aligned structural condition in the VAE latent space and a h
+  [2] imgs=['2604.03225v1/imgs/vis_comp.jpg'] | cap=Figure 3: Multi-step (top) and one-step (bottom) SR visual comparison on RealDeg [6] Cf/0020.png and ScreenSR 010.png.
+  [3] imgs=['2604.03225v1/imgs/guidance_scale_dual_axis.png'] | cap=Figure 4: Effect of guidance scale on VOSR-1.4B-ms. As the scale increases, LPIPS rises while MUSIQ drops, indicating a shift from more generative to more faithful restoration to the LR input.
+  [4] imgs=['2604.03225v1/imgs/montage_13x10_256px.jpg'] | cap=Figure 5: Thumbnail montage of the ScreenSR benchmark. The selected 130 GT images cover diverse scenarios, including indoor and outdoor scenes, humans, animals, plants, artworks, and multilingual text
+=== 2603.12811 (https://arxiv.org/html/2603.12811v1) ===
+  [0] imgs=['2603.12811v1/compass.png'] | cap=Figure 1: Overview of the COMPASS-20K dataset construction and the COMPASS reward framework. (a) Data generation and score label annotation pipeline. (b) COMPASS uses an input-quality-adaptive mechani
+  [1] imgs=['2603.12811v1/framework_srreward.png'] | cap=Figure 2: Overview of the proposed OARS framework. (a) Policy optimization process of our OARS framework; (b) Cold-start stage with paired LR–HR supervision; (c) Full-reference RL stage; (d) Non-refer
+  [2] imgs=['2603.12811v1/Subjective-comparison.png'] | cap=Figure 4: Qualitative comparison of OARS against state-of-the-art Real-ISR methods under complex degradations.
+  [3] imgs=['2603.12811v1/real-lq.png'] | cap=Figure 5: Examples from the real-world low-quality subset of COMPASS-20K.
+  [4] imgs=['2603.12811v1/reward-ablation.png'] | cap=Figure 6: Effect of perceptual-gain-only optimization. Optimizing the policy using only Δ​Q=QSR−QLR\Delta Q=Q_{\mathrm{SR}}-Q_{\mathrm{LR}} as the RL reward leads to severe artifacts and poor consiste
+=== 2606.10275 (https://arxiv.org/html/2606.10275v1) ===
+  [0] imgs=['2606.10275v1/framework.png'] | cap=Figure 2: Overview of the proposed FoA-SR framework. Stage 1 adapts FLUX.2-dev into a shared supervised SR baseline, Flux2SR, using LR-HR paired supervision. Stage 2 uses the same Flux2SR model to gen
+  [1] imgs=['2606.10275v1/qualitative_eduroam.png'] | cap=Figure 3: Qualitative comparison on a text-containing RealSR example. FoA-SR-Faithful emphasizes reference-consistent restoration, while FoA-SR-Aesthetic emphasizes sharper and more visually enhanced 
+  [2] imgs=['2606.10275v1/qualitative_comparison_Canon_seeds.png'] | cap=Figure 4: Example stochastic candidate pool generated by the shared Flux2SR baseline for the same LR input. The candidates are produced by changing only the random seed. Faithful and Aesthetic rewards
+  [3] imgs=['2606.10275v1/Appen_qualitative_comparison.png'] | cap=Figure 5: Additional qualitative examples on RealSR comparing Flux2SR, FoA-SR-Faithful, FoA-SR-Aesthetic, and other Real-ISR methods. Zoom in for visual details.
+  [4] imgs=['2606.10275v1/Append_qualitative_comparison_DIV2K.png'] | cap=Figure 6: Additional qualitative examples on DIV2K-Val comparing Flux2SR, FoA-SR-Faithful, FoA-SR-Aesthetic, and other Real-ISR methods. Zoom in for visual details.
+=== 2603.05947 (https://arxiv.org/html/2603.05947v1) ===
+  [0] imgs=['2603.05947v1/advantage_ana.png'] | cap=Figure 2: Advantage separability analysis on the LucidFlux backbone using dataset RealLQ250 [2]. (a) DAGC versus rollout count MM; (b) mean pairwise advantage gap |Δ​A||\Delta A| versus MM using the t
+  [1] imgs=['2603.05947v1/lucidlr.png'] | cap=Figure 3: Representative examples from LucidLR.
+  [2] imgs=['2603.05947v1/training_curves_lucidflux.png'] | cap=Figure 4: Training dynamics of LucidNFT on LucidFlux. From left to right: training LucidConsistency score, evaluation LucidConsistency score, training UniPercept IQA score, and evaluation UniPercept I
+  [3] imgs=['2603.05947v1/visual.png'] | cap=Figure 5: Visual comparison on RealLQ250 [2]. LucidNFT further improves semantic consistency and perceptual quality over the baseline LucidFlux, producing more faithful structures and richer texture d
+=== 2611.24212 (https://arxiv.org/html/2611.24212v1) ===
+  [0] imgs=['2611.24212v1/framework.png'] | cap=Figure 2: Overview of the proposed DetailScale-SR framework.
+  [1] imgs=['2611.24212v1/Figure_general_SR_v5.png'] | cap=Figure 3: Qualitative comparison on ×4\times 4 real-world super-resolution.Our method performs favorably overall and is especially strong on text-rich content.
+  [2] imgs=['2611.24212v1/fig_qual_two_rows.png'] | cap=Figure 4: Controllable SR results on two heavily degraded images; Our method delivers clearer detail-controllable generation and preserves structure better under heavy degradation.
+  [3] imgs=['2611.24212v1/fig_text_single.png'] | cap=Figure 5: Text restoration with prompt assistance. Our method performs favorably on challenging cases containing many texts and recovers the content accurately; more examples are provided in the suppl
+=== 2610.28423 (https://arxiv.org/html/2610.28423v1) ===
+  [0] imgs=['2610.28423v1/teaser.png'] | cap=Figure 1: We propose WorldSR, a framework that integrates explicit, entity-aligned visual world knowledge into the super-resolution to mitigate hallucinations and enhance super-resolution quality.
+  [1] imgs=['2610.28423v1/WorldSR_pipeline_img.png'] | cap=Figure 2: Overview of the WorldSR pipeline.
+  [2] imgs=['2610.28423v1/WorldSR_Training_Inference.png'] | cap=Figure 3: The World-Grounded Image Super-Resolution Model and its training pipeline.
+  [3] imgs=['2610.28423v1/visual_img.png'] | cap=Figure 4: Qualitative comparison on RealLQ250, Face, Bird, WRSR and CUFED5 datasets.
+  [4] imgs=['2610.28423v1/visual_ablation.png'] | cap=Figure 5: Qualitative results of the ablation studies on the RealLQ250, Face, and Bird datasets.
+=== 2611.15449 (https://arxiv.org/html/2611.15449v1) ===
+  [0] imgs=['2611.15449v1/main_reasontext.png'] | cap=Figure 2: ReasonText addresses gaps in existing TAISR benchmarks. (a) SA-Text-test assigns difficulty at the image level via three degradation strengths, which does not indicate whether each instance 
+  [1] imgs=['2611.15449v1/main_mllm_mask.png'] | cap=Figure 3: Gemma 4 reads locally illegible text by reasoning over relevant cues. Top: given only the target region (the locally illegible "4"), Gemma 4 fails. Adding random unrelated patches does not h
+  [2] imgs=['2611.15449v1/fig_rtc_sample.png'] | cap=Figure 4: Qualitative results of RTC across reasoning types. For Level 2 instances of each reasoning type, the top and bottom rows show the outputs of six text-conditioned SR models without and with R
+  [3] imgs=['2611.15449v1/supp_metric.png'] | cap=Figure A: Computing GTTCA on a restored text instance. Each text instance is cropped around its GT polygon with padding, rotated and flipped with its GT orientation, and recognized by an OCR model. Th
+  [4] imgs=['2611.15449v1/supp_failure.png'] | cap=Figure B: SR models fail on reasoning-required text. Outputs of the twelve SR models on one Level 1 (locally recoverable) instance and three Level 2 (reasoning-required) instances, one for each cue. B
+=== 2611.10485 (https://arxiv.org/html/2611.10485v1) ===
+  [0] imgs=['2611.10485v1/pipeline.png'] | cap=Figure 1: Pipeline of DeLang-SR. Degradation language and visual tokens form 𝐇d\mathbf{H}_{d} to steer the SD3 velocity direction, while the continuous descriptor and local evidence predict 𝐌ϕ​(y,𝜹)\m
+  [1] imgs=['2611.10485v1/option_b_no_equation_top_attr_bottom_images-2.png'] | cap=Figure 2: Visualization of the update-strength map 𝐌ϕ​(y,𝜹)\mathbf{M}_{\phi}(y,\bm{\delta}). Both ℓd\ell_{d} and 𝜹\bm{\delta} are estimated from yy without GT. The map provides an interpretable spatia
+  [2] imgs=['2611.10485v1/00256-4.5_paper_grid_v6.png', '2611.10485v1/00459-3.0_paper_grid_v6.png'] | cap=Figure 5: Visual comparison of all competing methods on RELLISUR (Top two:×2, Bottom two:×4). More RELLISUR visual comparisons under ×2\times 2 and ×4\times 4 settings are provided in Appx. G.6.
+  [3] imgs=['2611.10485v1/23_darkface_x2_grid.png'] | cap=Figure 6: Visual comparison on DarkFace under the ×2\times 2 setting.
+  [4] imgs=['2611.10485v1/figures/ablation_roi_error_pick_00420_4_0_.png'] | cap=Figure 7: Qualitative ablation among different cases in Table 4. ROI crops and error maps show that visual tokens and attribute alignment improve local texture recovery.
+=== 2610.14281 (https://arxiv.org/html/2610.14281v1) ===
+  [0] imgs=['2610.14281v1/figure1_aaai.png'] | cap=Figure 1: Comparison of state-of-the-art approaches with TGSR (ours) on text-aware image super-resolution (SR). Existing SR models often produce distorted text when the corresponding regions in the lo
+  [1] imgs=['2610.14281v1/figure2_v3_angela.png'] | cap=Figure 2: Dataset curation pipeline. From each ground-truth (GT) image, we generate three degradation levels using the Real-ESRGAN degradation adopted in prior works (i.e., TeReDiff, StableSR, PASD). 
+  [2] imgs=['2610.14281v1/TGSR_pipeline_AAAI27.png'] | cap=Figure 3: Overall architecture of TGSR. The framework contains two key components: a hallucinated text detector and test-time restoration guidance. The detector reuses the multi-scale features from th
+  [3] imgs=['2610.14281v1/figures/panel1_Canon_013_HR_crop_2_v2.png', '2610.14281v1/figures/panel2_Canon_013_HR_crop_2_v2.png'] | cap=Figure 4: Qualitative results on the Real-Text dataset. Our method suppresses text hallucinations (top) and preserves background details (bottom) compared to other diffusion-based SR models.
+  [4] imgs=['2610.14281v1/TGSR_dataset_supp.png'] | cap=Figure 5: Example patches from SA-Text-HTD (ours) dataset. Most SR models recover text that is large and readable in the LR image despite the degradation (e.g., “TEAM”). Conversely, we observe a highe
+=== 2608.25334 (https://arxiv.org/html/2608.25334v1) ===
+  [0] imgs=['2608.25334v1/teaser_c1.png'] | cap=Figure 1: GraftSR achieves reference-faithful image SR of fine-grained details (e.g., material textures and delicate prints), whereas existing methods exhibit distinct limitations: (a) Diffusion-based
+  [1] imgs=['2608.25334v1/model_pipeline_3.png'] | cap=Figure 2: Overview architecture of GraftSR. Driven by a dual-mask reference guidance mechanism, it extracts mask-modulated reference tokens and region-aware semantic tokens to condition the MMDiT bloc
+  [2] imgs=['2608.25334v1/data_pipeline_2.png'] | cap=Figure 3: The proposed VLM-driven data curation pipeline. It retrieves identical-instance triplets from multi-view galleries and extracts the complementary masks and unified caption to support authent
+  [3] imgs=['2608.25334v1/data_distribution.png'] | cap=Figure 4: Dataset statistics. (a) Reference distribution over the top-15 leaf categories, with long-tail categories merged as "Others". (b) Number of HQ images per category (bars) and the average numb
+  [4] imgs=['2608.25334v1/visualization_new.png'] | cap=Figure 5: Qualitative comparison on TexRefSR-Eval, including one synthetic case with GT (top) and two real cases (bottom). Our method achieves reference-faithful restoration with superior fidelity and
+=== 2602.01864 (https://arxiv.org/html/2602.01864v1) ===
+  [0] imgs=['2602.01864v1/figure1.png'] | cap=Figure 1: Visual comparisons: S3Diff is a single-image generation network, and ReFIR is the current SOTA for reference based restoration. Our method not only outperforms ReFIR in leveraging reference 
+  [1] imgs=['2602.01864v1/figure_r1.png'] | cap=Figure 2: Comparison of gating strategies. Prior methods either use non-interactive global gating (PFStorer) or depend on explicit token correlations that are easily disturbed by noise (ReFIR). In con
+  [2] imgs=['2602.01864v1/figure2.png'] | cap=Figure 3: Overview of our framework. It comprises two components: (a) a reference-based restoration backbone, and (b) a correlation-aware adaptive gating mechanism.
+  [3] imgs=['2602.01864v1/figure3.png'] | cap=Figure 4: Vanilla RA and ReFIR both introduce artifacts by overusing irrelevant reference regions (left: duplicate eye; right: cluttered background). Our gating mechanism suppresses these activations,
+  [4] imgs=['2602.01864v1/figure7.png'] | cap=Figure 5: A Case study on WRSR dataset: To highlight differences, we cropped key regions from HQ images and their References, showing comparisons across all methods.
+=== 2503.13074 (https://arxiv.org/html/2503.13074v1) ===
+  [0] imgs=['2503.13074v1/Figures/Fig3/Nikon_014_HR_rec.png', '2503.13074v1/Figures/Fig3/0833_rec.png'] | cap=(a)
+  [1] imgs=['2503.13074v1/Figures/Fig3/Nikon_014_HR_rec.png'] | cap=(a)
+  [2] imgs=['2503.13074v1/Figures/Fig3/0833_rec.png'] | cap=(b)
+  [3] imgs=['2503.13074v1/Figures/Fig3/sony_49_x4_rec.png'] | cap=(c)
+  [4] imgs=['2503.13074v1/Fig8.png'] | cap=(a)
+=== 2610.25770 (https://arxiv.org/html/2610.25770v1) ===
+  [0] imgs=['2610.25770v1/santorini_gt_panel.png', '2610.25770v1/santorini_stablesr_seed42_panel.png'] | cap=Figure 1: Limitation of conventional evaluation metrics. In the left example, PSNR favors a reconstruction that incorrectly depicts the building as a rock formation. In the right example, even the per
+  [1] imgs=['2610.25770v1/overview_vha_diagram.png'] | cap=Figure 2: Overview of our bidirectional VQA-based hallucination assessment. Taxonomy-guided question–answer pairs are generated from both ground truth and super-resolved images, and each answer is sco
+  [2] imgs=['2610.25770v1/overview_vha_plus_diagram.png'] | cap=Figure 3: Overview of our VHA+ training pipeline. (a) Diverse GT–SR pairs are constructed using PiSA-SR and labeled with our VHA scores. (b) VHA+ is trained to predict these scores directly from image
+  [3] imgs=['2610.25770v1/Canon_001_LR4__osediff_gt_overview.png', '2610.25770v1/Canon_001_LR4__osediff_sr_overview.png'] | cap=Figure 4: Examples of Q/A generation and scoring on VHA-bench. 𝒬GT\mathcal{Q}_{\mathrm{GT}} and 𝒬SR\mathcal{Q}_{\mathrm{SR}} denote Q/A sets generated from the GT image and SR outputs, respectively. F
+  [4] imgs=['2610.25770v1/Figures/sr_qual/Nikon_010_LR4/gt_crop.png', '2610.25770v1/Figures/sr_qual/Nikon_010_LR4/bicubic_crop.png'] | cap=Table 4: Quantitative comparison of SR methods on RealSR and DRealSR. VOSR∗ denotes VOSR fine-tuned with auxiliary losses based on our VHA+ score and MUSIQ.
+=== 2610.09077 (https://arxiv.org/html/2610.09077v1) ===
+  [0] imgs=['2610.09077v1/figure1.png'] | cap=Figure 1: Comparison of diffusion-based super-resolution methods. The number in parentheses below each super-resolved image denotes its mean opinion score (MOS). (a) The super-resolved image exhibits 
+  [1] imgs=['2610.09077v1/DiffSR_scheme.png'] | cap=Figure 2: DISRQAD construction: source selection, LR condition generation, SR outputs, and subjective subset selection.
+  [2] imgs=['2610.09077v1/DiffSR_metric_scheme.png'] | cap=Figure 3: The process of Q-Align pruning and fine-tuning.
+  [3] imgs=['2610.09077v1/Q-Align.png', '2610.09077v1/SI.png'] | cap=(a) Distribution of Q-Align feature in medoid images.
+  [4] imgs=['2610.09077v1/Q-Align.png'] | cap=(a) Distribution of Q-Align feature in medoid images.
+=== 2604.03198 (https://arxiv.org/html/2604.03198v1) ===
+  [0] imgs=['2604.03198v1/teams/team22_XiaomiMM/spanv2_arch.png'] | cap=Figure 1: Team XiaomiMM: SPANV2 overall architecture. The near-pixel branch (top) provides a pixel-repeat upsampling prior, while five SPABV2 blocks (bottom) extract deep features. The two paths are c
+  [1] imgs=['2604.03198v1/teams/team22_XiaomiMM/spanv2_op.png'] | cap=Figure 2: Team XiaomiMM: span_attn_op fuses the ×11\!\times\!1 attention convolution, element-wise addition, and element-wise multiplication into a single CUDA kernel, eliminating ×3\!\times redundant
+  [2] imgs=['2604.03198v1/teams/team05_CUIT_HTT/figure_team_05.png'] | cap=Figure 4: Team CUIT_HTT: Overall architecture of the proposed MambaGate-SR.
+  [3] imgs=['2604.03198v1/teams/team06_HAESR/HAESR.png'] | cap=Figure 5: Team HAESR: The architecture of HAESR
+  [4] imgs=['2604.03198v1/RFDN_SPAN.png'] | cap=Figure 6: Team IN2GM: Overview of the proposed RFDN_SPAN architecture.
+=== 2604.14558 (https://arxiv.org/html/2604.14558v1) ===
+  [0] imgs=['2604.14558v1/Team09-SamsungAICamera-main.png'] | cap=Figure 1: Team SamsungAICamera
+  [1] imgs=['2604.14558v1/Team02-pipeline-IW2M-JNU.png'] | cap=Figure 2: Team I2WM&JNU
+  [2] imgs=['2604.14558v1/Team05-NTIRE2026_VEPG.png'] | cap=Figure 3: Team VEPG
+  [3] imgs=['2604.14558v1/Team30-SRStrugglers-overall_flowchart.png'] | cap=Figure 4: Team SR-Strugglers
+  [4] imgs=['2604.14558v1/Team14-HONORAICamera.png'] | cap=Figure 5: Team HONORAICamera
+=== 2611.00963 (https://arxiv.org/html/2611.00963v1) ===
+  [0] imgs=['2611.00963v1/figs/image_a.png', '2611.00963v1/figs/image_b.png'] | cap=Figure 1: Sample crops from a 3X bicubically upscaled image and the target DIV2K [3] photo.
+  [1] imgs=['2611.00963v1/figs/ai_benchmark_custom.png'] | cap=Figure 2: Loading and running custom TensorFlow Lite models with AI Benchmark application. The currently supported acceleration options include Qualcomm QNN, Hexagon NN, MediaTek Neuron, TFLite GPU, A
+  [2] imgs=['2611.00963v1/figs/team-antysp.png'] | cap=Figure 3: LiteRF architecture proposed by team AntYSP
+  [3] imgs=['2611.00963v1/figs/team-antysp-track2.png'] | cap=Figure 4: WYRFBNet architecture proposed by team AntYSP
+  [4] imgs=['2611.00963v1/team-zte_cv.png'] | cap=Figure 5: SPAN hybrid architecture proposed by team ZTE_cv

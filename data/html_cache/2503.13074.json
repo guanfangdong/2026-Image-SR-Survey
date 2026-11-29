@@ -1,0 +1,431 @@
+{
+  "id": "2503.13074",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Fig3/Nikon_014_HR_rec.png",
+        "2503.13074v1/Figures/Fig3/0833_rec.png",
+        "2503.13074v1/Figures/Fig3/sony_49_x4_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Fig3/Nikon_014_HR_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Fig3/0833_rec.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Fig3/sony_49_x4_rec.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig8.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig8.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig3/0_0829_reg_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig3/1_0829_SeeSR_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig3/0_0809_reg_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig3/1_0809_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig3/0_0829_reg_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig3/1_0829_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig3/0_0809_reg_rec_downsampled.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig3/1_0809_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig4/0_Canon_029_rec.png",
+        "2503.13074v1/Figures/Sup-fig4/5_Canon_029_PASD_rec.png",
+        "2503.13074v1/Figures/Sup-fig4/0_Nikon_014_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig4/3_Nikon_014_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig4/0_Canon_029_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig4/5_Canon_029_PASD_rec.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig4/0_Nikon_014_rec_downsampled.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig4/3_Nikon_014_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig5/0_sony_54_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig5/1_sony_54_SeeSR_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig5/0_sony_100_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig5/1_sony_100_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig5/0_sony_54_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig5/1_sony_54_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig5/0_sony_100_rec_downsampled.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig5/1_sony_100_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig6/Set5_img_005_SRF_4_GT_rec.png",
+        "2503.13074v1/Figures/Sup-fig6/Set5_img_005_SRF_4_PASD_rec.png",
+        "2503.13074v1/Figures/Sup-fig6/Set14_img_006_SRF_4_GT_rec.png",
+        "2503.13074v1/Figures/Sup-fig6/Set14_img_006_SRF_4_PASD_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig6/Set5_img_005_SRF_4_GT_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig6/Set5_img_005_SRF_4_PASD_rec.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig6/Set14_img_006_SRF_4_GT_rec.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig6/Set14_img_006_SRF_4_PASD_rec.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/0_panasonic_187_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig7/1_panasonic_187_StableSR_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig7/7_panasonic_187_BSRGAN_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig7/0_Nikon_030_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig7/1_Nikon_030_StableSR_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig7/5_Nikon_030_HAT_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/0_panasonic_187_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/1_panasonic_187_StableSR_rec_downsampled.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/7_panasonic_187_BSRGAN_rec_downsampled.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/0_Nikon_030_rec_downsampled.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/1_Nikon_030_StableSR_rec_downsampled.png"
+      ],
+      "caption": "(e)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig7/5_Nikon_030_HAT_rec_downsampled.png"
+      ],
+      "caption": "(f)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/0_Canon_028_rec.png",
+        "2503.13074v1/Figures/Sup-fig8/2_Canon_028_SeeSR_rec.png",
+        "2503.13074v1/Figures/Sup-fig8/7_Canon_028_PASD_rec.png",
+        "2503.13074v1/Figures/Sup-fig8/0_Canon_012_rec.png",
+        "2503.13074v1/Figures/Sup-fig8/1_Canon_012_SeeSR_rec.png",
+        "2503.13074v1/Figures/Sup-fig8/6_Canon_012_HAT_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/0_Canon_028_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/2_Canon_028_SeeSR_rec.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/7_Canon_028_PASD_rec.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/0_Canon_012_rec.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/1_Canon_012_SeeSR_rec.png"
+      ],
+      "caption": "(e)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig8/6_Canon_012_HAT_rec.png"
+      ],
+      "caption": "(f)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/0_Canon_031_rec.png",
+        "2503.13074v1/Figures/Sup-fig9/7_Canon_031_PASD_rec.png",
+        "2503.13074v1/Figures/Sup-fig9/2_Canon_031_SeeSR_rec.png",
+        "2503.13074v1/Figures/Sup-fig9/0_Canon_008_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig9/7_Canon_008_PASD_rec_downsampled.png",
+        "2503.13074v1/Figures/Sup-fig9/2_Canon_008_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/0_Canon_031_rec.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/7_Canon_031_PASD_rec.png"
+      ],
+      "caption": "(b)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/2_Canon_031_SeeSR_rec.png"
+      ],
+      "caption": "(c)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/0_Canon_008_rec_downsampled.png"
+      ],
+      "caption": "(d)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/7_Canon_008_PASD_rec_downsampled.png"
+      ],
+      "caption": "(e)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Figures/Sup-fig9/2_Canon_008_SeeSR_rec_downsampled.png"
+      ],
+      "caption": "(f)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig10.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig10.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig11.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig11.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig12.png"
+      ],
+      "caption": "(a)"
+    },
+    {
+      "imgs": [
+        "2503.13074v1/Fig12.png"
+      ],
+      "caption": "(a)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Motivation",
+      "text": "Image super-resolution aims at reconstructing a high-resolution (HR) image from a low-resolution (LR) observation. The advance of recent image processing techniques [47, 20, 40, 19, 34, 31] has enabled realistic SR models to not only super-resolve images but also restore other types of degradations in the real world, such as noise, blurriness, and compression [31, 40]. However, recent studies have still found an inconsistency between human perceptual and model quantitative evaluations, i.e. models that achieve better visual quality can easily fail under existing evaluation metrics such as PSNR, SSIM, and LPIPS [16, 30, 34]. As a result, a growing distrust in existing image metrics emerges, and researchers have to conduct self-organized user studies [30, 34] or adopt varying image metrics [37, 35] to demonstrate their performances. In this paper, aside from ‘blaming’ the metrics, we aim to investigate and rethink the issue, so that a fair understanding of the SR evaluations can be reached and further justifications can be explored. Given an output image IH​RI_{HR} from a SR model, the evaluation of IH​RI_{HR} can be generally measured by: where IG​TI_{GT} is the GT image served as reference, and D⁡(⋅)D(\\cdot) can be any similarity metric such as PSNR and LPIPS. Thus, the evaluation results depend both on the choice of DD and the quality of IG​TI_{GT}. However, while a variety of image metrics are studied, few have investigated the roles of GTs during evaluation. Thus, it remains to ask: are GTs really 100% trustworthy? Or are image metrics, not the only one responsible for the growing inconsistency between perceptual and quantitative evaluations?"
+    },
+    {
+      "heading": "2 Related Work",
+      "text": "Image super-resolution reconstructs HR images from LR inputs, serving as a cornerstone for medical imaging, satellite analysis, video enhancement, etc. [11, 14, 8, 10, 45, 46, 48, 13, 20, 40, 31, 19, 9, 30, 37, 34]. Early approaches [13, 20, 47, 11, 14, 8] operate under the assumption of a predefined degradation process, such as bicubic downsampling or blurring with a known prior. However, their effectiveness is often constrained in real-world scenarios where noise or compression artifacts may occur. To handle practical SR, BSRGAN [40] and RealESRGAN [31] assume complex degradation in LR images and adversarially train models to remove multiple degradations. Transformer-based methods further improve HR quality by capturing long dependencies between pixels: SwinIR [19] utilizes window attention in Swin Transformer [22] for global dependencies, while HAT [9] optimizes hierarchical feature integration. With the emergence of diffusion techniques [15], diffusion-based SR models [30, 34, 37] are able to learn an even more powerful image representation and effectively handle various distortions in LR images. However, while the perceptual quality of SR outputs keeps improving, recent research finds a lingering inconsistency between perceptual quality and quantitative evaluations of SR models [30, 34, 37]. As a result, either cumbersome user studies or varying image metrics are sought to justify SR model performances. In this paper, we investigate the issue and propose a solution that better correlates with human perception. Image quality metrics are widely used as evaluation criteria for image processing systems. In most cases, the evaluations assume GTs are accessible for varying tasks, and thus, full-reference IQA (FR-IQA) approaches are applied. These approaches measure the similarity between the target and GT image to evaluate the performance. Common metrics include distortion-based metrics such as PSNR, SSIM [32] and FSIM [41], and recent perceptual-based metrics such as LPIPS [44] and DISTS [12]. However, since FR-IQA assumes references are perfect, only absolute similarity/dissimilarity is measured, thus failing in handling cases where reference images are perceptually poor."
+    },
+    {
+      "heading": "2.1 Image super-resolution",
+      "text": "Image super-resolution reconstructs HR images from LR inputs, serving as a cornerstone for medical imaging, satellite analysis, video enhancement, etc. [11, 14, 8, 10, 45, 46, 48, 13, 20, 40, 31, 19, 9, 30, 37, 34]. Early approaches [13, 20, 47, 11, 14, 8] operate under the assumption of a predefined degradation process, such as bicubic downsampling or blurring with a known prior. However, their effectiveness is often constrained in real-world scenarios where noise or compression artifacts may occur. To handle practical SR, BSRGAN [40] and RealESRGAN [31] assume complex degradation in LR images and adversarially train models to remove multiple degradations. Transformer-based methods further improve HR quality by capturing long dependencies between pixels: SwinIR [19] utilizes window attention in Swin Transformer [22] for global dependencies, while HAT [9] optimizes hierarchical feature integration. With the emergence of diffusion techniques [15], diffusion-based SR models [30, 34, 37] are able to learn an even more powerful image representation and effectively handle various distortions in LR images. However, while the perceptual quality of SR outputs keeps improving, recent research finds a lingering inconsistency between perceptual quality and quantitative evaluations of SR models [30, 34, 37]. As a result, either cumbersome user studies or varying image metrics are sought to justify SR model performances. In this paper, we investigate the issue and propose a solution that better correlates with human perception."
+    },
+    {
+      "heading": "2.2 Image quality metrics",
+      "text": "Image quality metrics are widely used as evaluation criteria for image processing systems. In most cases, the evaluations assume GTs are accessible for varying tasks, and thus, full-reference IQA (FR-IQA) approaches are applied. These approaches measure the similarity between the target and GT image to evaluate the performance. Common metrics include distortion-based metrics such as PSNR, SSIM [32] and FSIM [41], and recent perceptual-based metrics such as LPIPS [44] and DISTS [12]. However, since FR-IQA assumes references are perfect, only absolute similarity/dissimilarity is measured, thus failing in handling cases where reference images are perceptually poor. Noticing the inconsistency between human perception and some FR-IQA metrics, recent SR studies also adopt no-reference IQA (NR-IQA) metrics for evaluations. Widely applied metrics including Natural Scene Statistics (NSS) based metrics such as NIQE [24], IL-NIQE [42] and PI [5], and deep-learning based metrics such as MUSIQ [17], MANIQA [36] and Clip-IQA [29]. Since these metrics evaluate image quality without any reference, it is still doubtful if they make reliable predictions. As a result, current SR studies [30, 34, 37] widely conduct user studies to obtain convincing evaluations. Note that some IQA datasets (e.g. BAPPS [43] and PieAPP [26]) employ 2AFC (Two Alternative Forced Choice) strategy to collect user preferences over a pair of images, which resembles the proposed relative quality scheme. However, the logic is still different. In 2AFC, given a pair of images, users are asked to compare which one is closer to the reference, in contrast, in RQI, we only compare which image is relatively better than the other one without any reference, since we assume references can also show poor quality. Based on this assumption, we develop a different training strategy from traditional FR- or NR- metrics, showing its superiority over current schemes."
+    },
+    {
+      "heading": "3 How GTs Affect SR Model Evaluations",
+      "text": "We focus on the classic ×4\\times 4 SR task and evaluate seven representative SOTA SR models, including two GAN-based models RealESRGAN [31], BSRGAN [40], two transformer-based models SwinIR [19], HAT [9], and three difussion-based models StableSR [30], SeeSR [34] and PASD [37]. We evaluate all the models according to their official implementations on test sets from 3 real-world SR datasets, i.e. DIV2K-wild [2], DRealSR [33] and RealSR [6]. We first employ the NR-IQA metric KonIQ++ [27] to assess the quality and degradation of GTs from three datasets, and show their distributions in Figure 10. As can be seen from Figure 10. a), even for GT images, their quality can be limited as the highest quality score can reach 100. The issue is more apparent for DRealSR and RealSR, where most quality scores fall below 60. For degradation (Figure 10. b)-d)), while the contrast problem is small, blur and noise can exist in some images, potentially bringing biases for evaluations. In Figure 11, we intuitively show GT samples from three datasets, where they suffer from different degradation including blur, noise and vague details. After assessing the quality of GTs in three datasets, we investigate how their quality affects the evaluations of SR models. In Figure 12, we gradually discard images with the lowest GT quality according to the KonIQ++ scores from all three datasets and evaluate the model performance on the remaining images. We discard from 0% to 80% images in total and show average PSNR, SSIM, LPIPS, and DISTS scores with the amount of discarded images. From Figure 12, we make several observations and discussions: 1. A challenging image will always be challenging. We observe that in all the models, similar performance fluctuations occur when the same image is discarded, indicating that challenging images are always challenging regardless of SR models. This observation also provides insight into how to improve future SR models by troubleshooting those images that are challenging across models."
+    },
+    {
+      "heading": "4 How to Fairly Evaluate with Imperfect GTs",
+      "text": "Our solution is straightforward and simple: Since we do not recognize GTs as perfect references, we allow cases in which model outputs (i.e. target images) can achieve better quality than the GT. Therefore, instead of measuring absolute differences between target and reference (GT) images as adopted in previous FR metrics [32, 44, 12], we serve GTs as anchors and measure the relative quality from target images to GTs (i.e. either better or worse). We name the proposed scheme RQI (Relative Quality Index), and define it with the following property: This design is different from the current FR-IQA scheme in three aspects, shown in Figure 13: RQI is an order-sensitive metric. Thus, R​Q​I​(IA,IB)RQI(I_{A},I_{B}) and R​Q​I​(IB,IA)RQI(I_{B},I_{A}) can lead to opposite results. In contrast, in existing FR metrics [32, 44, 12], D⁡(IA,IB)D(I_{A},I_{B}) and D⁡(IB,IA)D(I_{B},I_{A}) have the same results, as they suppose that one of the inputs always shows the best quality."
+    },
+    {
+      "heading": "5 Evaluations",
+      "text": "In this section, we conduct two main types of evaluations: a subjective user study and quantitative comparisons regarding the consistency of image metrics. To analyze how existing image metrics correlate with human opinions, we first conduct a comprehensive user study to collect subjective scores on different SR models and their corresponding GTs. Specifically, we collect user opinions from seven selected SR models, tested on five SR test datasets DIV2K-wild [2], DRealSR [33], RealSR [6], Set5 [3] and Set14 [39]. Our experiment consists of a two-alternative forced choice (2AFC) paradigm. The observers were asked to select the HR image that showed better perceptual quality from a pair of images containing the same content. For each source scene, the users compared eight images (7 model outputs ++ GT). For each comparison, we collect opinions from at least 15 users, all of whom have passed the Ishihara test to avoid color blindness. Then, we use Thurstone’s model [28] to reconstruct a ranking from the user’s opinion."
+    },
+    {
+      "heading": "5.1 User study and discussion",
+      "text": "To analyze how existing image metrics correlate with human opinions, we first conduct a comprehensive user study to collect subjective scores on different SR models and their corresponding GTs. Specifically, we collect user opinions from seven selected SR models, tested on five SR test datasets DIV2K-wild [2], DRealSR [33], RealSR [6], Set5 [3] and Set14 [39]. Our experiment consists of a two-alternative forced choice (2AFC) paradigm. The observers were asked to select the HR image that showed better perceptual quality from a pair of images containing the same content. For each source scene, the users compared eight images (7 model outputs ++ GT). For each comparison, we collect opinions from at least 15 users, all of whom have passed the Ishihara test to avoid color blindness. Then, we use Thurstone’s model [28] to reconstruct a ranking from the user’s opinion. We carefully control the experiment in a matte dark room where the monitor is the only light source. Images are shown in a 3K resolution monitor set to sRGB. We randomize the order and placement (left or right) of image pairs to reduce potential biases. For the DRealSR dataset, since the HR images are more than 4K resolutions, we only compare the center-cropped images to avoid scaling effects. In total, we collect user scores on 8×312=2,4968\\times 312=2,496 images, far exceeding image opinions collected in previous SR studies [30, 34, 37]."
+    },
+    {
+      "heading": "5.2 The effectiveness of the RQI scheme",
+      "text": "We calculate the Spearman Rank order Correlation Coefficient (SRCC) between IQA model predictions and user opinions to show how model evaluations correlate with human perception. Specifically, for each source image, we obtain model predictions and Thurstone scores on the 7 SR model outputs and calculate their SRCC. For all images in a dataset, the averaged SRCC value is reported. As stated in Section 4, we train three IQA models (AHIQ [18], MANIQA [36] and TOPIQ [7]) on three IQA datasets (Kadid-10K [21], PieAPP [26] and PIPAL [16]), both in traditional FR-IQA setting and in our proposed RQI setting (with subscript ‘R’). In total 18 models are tested on user scores collected for four SR datasets. Table 1 shows the results and we make several observations. First, we observe a consistent SRCC improvement on all four testing sets by training under the RQI scheme, regardless of which IQA model or training set is applied. This indicates the effectiveness of the scheme. Second, by calculating the average improvement for each testing dataset, the improvements on DIV2K, RealSR, DRealSR, and Set5&Set14 are 0.077, 0.085, 0.146, and 0.138, respectively. The improvements on DRealSR and Set5&Set14 are relatively larger, consistent with our observation in Figure 14, resulting that when more outputs are preferred than GTs, the RQI becomes more effective. Third, among three selected IQA models, we observe MANIQA [36] achieves better consistency, while among all training sets, models trained on PIPAL [16] perform better. Therefore, we select the best-performing model RQIM​A​N​I​Q​A\\text{RQI}_{MANIQA} trained on the PIPAL dataset for analysis in the rest of the paper."
+    },
+    {
+      "heading": "5.3 Analysis of existing metrics",
+      "text": "We further analyze how current evaluation metrics correlate with human perception. The selected metrics include widely used distortion metrics SSIM [32] and PSNR, recent deep-learning based perception metrics DISTS [12] and LPIPS [44], traditional NR-IQA metrics NIQE [24] and PI [5], recent deep-learning based NR-IQA metrics Clip-IQA [29] and MANIQA [36], and the proposed RQI. We calculate, for each source image, SRCC and Pearson Linear Correlation Coefficient (PLCC) between metric evaluations and user opinions. We report the averaged values for each dataset. In addition, since in SR comparisons, the best-performing model is more valued, we also compute the prediction accuracy for the best-performing model within each dataset (Winning Rate). The results are shown in Table 2. Based on this table, we can make a detailed analysis of current image evaluation metrics. 1. Traditional distortion image metrics do not correlate with human perception. SSIM [32] and PSNR, though surprising, are making opposite evaluations with human perception on all the datasets. As we collect user opinions purely on their perceptual impressions of the images, the results further demonstrate the perception-distortion trade-off [4]. However, we believe the inconsistency partly stems from the issue of unreliable GTs, therefore, we urge for high-quality GTs in future SR datasets. 2. Deep-learning-based perceptual metrics perform similarly. Both DISTS [12] and LPIPS [44] show some consistency on the DIV2K and Set5&Set14 datasets but fail on the RealSR and DRealSR datasets. This is probably due to the poor image quality in the RealSR dataset and the larger image resolution size in the DRealSR dataset."
+    },
+    {
+      "heading": "5.4 Evaluation on other SR-IQA benchmarks",
+      "text": "We further evaluate all the metrics on other two SR-IQA benchmarks BSD-SR [23], QADS [49], and one general IQA dataset Kadid-10K [21]. The BSD-SR dataset contains 30 source images and 1,620 HR images generated from 6 scales, the QADS dataset contains 20 source images and 980 HR images with interpolation factors 2, 4, and 8, and the Kadid-10K dataset contains 81 source images and 10,125 distorted images. Images in BSD-SR and QADS are produced by varying SR methods, while the Kadid-10K dataset contains images generated from different distortions. All datasets collect Mean Opinion Scores (MOS) from users as perception scores. We test the metrics on the whole data of three datasets and report SRCC and PLCC values. Both mean consistency over each source image and overall consistency are reported. Note that we do not evaluate DISTS [12] on the Kadid-10K dataset since the model is pre-trained on this same dataset. We show the results in Table 3 and make the following observations. For the two SR-IQA datasets (BSD-SR and QADS), traditional metrics such as SSIM [32] achieve good consistency when evaluating outputs from the same source images. We attribute this to the simple SR models (interpolation, dictionary-based, and early CNN models) collected in the two datasets. Therefore, it is relatively easier to distinguish image quality in early SR models. Yet their performances are limited in evaluating all images across contents. Second, the FR-IQA metrics generally perform better than NR-IQA metrics, which seems to be contradictory with the results in Table 2. However, HR images in these two datasets are produced by earlier SR models, mostly showing poorer quality than GTs. As GTs in these datasets are serving as ‘better’ references, FR-IQA metrics are able to make better predictions than metrics that do not consider reference images. Third, among all the metrics, RQI can perform stably across all datasets and criteria. Note that we train RQI only by relative quality discrepancy, but it still achieves good consistency across image contents, on different SR scales, and even on the general IQA task. All the results validate the generalized ability of the RQI metric."
+    },
+    {
+      "heading": "5.5 Qualitative analysis",
+      "text": "Figure 16 shows how existing distortion FR-IQA metrics, perception FR-IQA metrics, and NR-IQA metrics can fail. Among them, the distortion FR-IQA metric SSIM [32] (the up-left case) tends to favor blur regions (RealESRGAN) more than textures (SeeSR), which also matches previous findings [44]. For NR-IQA metrics, though they perform well in evaluating overall image quality, they fail when image semantics change from GTs due to their lack of reference. As shown up-right, the multi-model based NR-IQA metric ClipIQA [29] fails to evaluate character consistency for BSRGAN and PASD, since it cannot refer to correct semantics. Finally, perceptual FR-IQA metrics can easily fail when GT quality is poor (two cases at the bottom). In these cases, we show that when GT contains either vague details or distortions, the two perceptual FR-IQA metrics LPIPS [44] and DISTS [12] favor blurred results (HAT) more than sharp ones (SeeSR) since they are perceptually closer to the reference GTs. In contrast, the proposed RQI is perceptually accurate, aware of semantic consistency, and avoids biased evaluations caused by unreliable GTs."
+    },
+    {
+      "heading": "6 Discussion",
+      "text": "We point out the existence of poor-quality GTs in existing SR datasets and raise discussions about how future SR research can be developed. First, we urge careful consideration in building future SR datasets, where GT quality should be meticulously controlled. Second, we observe certain images can be consistently challenging for existing SR models, suggesting a further development of the models upon the challenging cases. Third, with imperfect GTs in current SR datasets, we propose RQI to fairly evaluate models, and we expect the same consideration can be taken when future metrics are developed. Last, it will also be interesting to explore if the same issue exists in other low-level image processing tasks such as deblurring [25], denoising [1], and deraining [38], etc. and we leave this as a future work."
+    },
+    {
+      "heading": "7 Conclusion",
+      "text": "In this paper, we study the emerging inconsistency between perceptual and quantitative evaluations that bothers current SR models. We point out the poor quality of GTs is also responsible for this inconsistency. After demonstrating how GT quality affects SR model evaluations, we propose a simple yet effective scheme, RQI, to relieve the evaluation biases caused by imperfect GTs. We show that the proposed RQI can achieve better consistency with human perception data, both on a new user study and on existing benchmarks. We believe our research will shed light on both future SR research and evaluations."
+    },
+    {
+      "heading": "8 Supplementary Material",
+      "text": "In this supplementary, we provide additional results and discussions to complement our main submission, including: Impact of GT quality on SR evaluations. Implementation details."
+    },
+    {
+      "heading": "C.1 More examples of perceptually poorer GTs and better model outputs",
+      "text": "In Figures 11 - 14, we show cases in which model outputs are better than GTs from datasets DIV2K [2], RealSR [6], DRealSR [33], Set5 [3] and Set14 [39] respectively. As shown, GTs across datasets exhibit noise, blur, compression artifacts, and vague details. For DIV2K [2], the overall GT quality is better, thus less suffers from the problems. However, for Set5&Set14, where the images were collected in early ages, current models can easily produce better outputs than GT quality. This further indicates that, with the advancing of methods, it is also necessary to update corresponding datasets and evaluation metrics to match the renewing technology."
+    },
+    {
+      "heading": "C.2 More discussions about diffusion-based SR models and how they affect human perception",
+      "text": "Though generally, diffusion-based models can produce perceptually better images, from user preferences, we also find that the three evaluated diffusion-based models can perform differently from each other. In this part, we briefly discuss how the models perform and how the results affect the perceptual evaluations. StableSR [30] leans to increase image contrast by sharpening the edges. In cases where edges are thin, the overall image contrast is increased, leading to better perceptual quality. However, when images contain strong edges, StableSR tends to over-process the edges which brings artifacts, leading to poorer perceptual evaluations (see Figure 15). SeeSR [34] produces perceptually better images in most cases, due to its strong generation power. However, we find it sometimes changes image semantics, affecting user choices during experiments (see Figure 16)."
+    }
+  ],
+  "tables_count": 4,
+  "html_url": "https://arxiv.org/html/2503.13074v1",
+  "tables_text": [
+    "Table 1: The effectiveness of the proposed RQI scheme. We train varying IQA models on different datasets using traditional FR-IQA and the RQI scheme (with subscript ‘R’). SRCC consistency with user opinions are reported. Train Set Kadid KadidR{}_{\\text{R}} PieAPP PieAPPR{}_{\\text{R}} PIPAL PIPALR{}_{\\text{R}} Model AHIQ DIV2K 0.365 0.506 0.459 0.515 0.431 0.626 RealSR 0.196 0.181 0.095 0.284 0.452 0.474 DRealSR 0.267 0.350 0.244 0.378 0.413 0.467 Set5&14 0.292 0.426 0.203 0.378 0.280 0.472 Model MANIQA DIV2K 0.502 0.55 0.573 0.570 0.624 0.744 RealSR 0.238 0.258 0.098 0.208 0.470 0.504 DRealSR 0.343 0.343 0.285 0.417 0.372 0.529 Set5&14 0.472 0.504 0.386 0.483 0.544 0.588 Model TOPIQ DIV2K 0.462 0.490 0.374 0.414 0.490 0.561 RealSR 0.101 0.233 0.107 0.133 0.277 0.328 DRealSR 0.164 0.282 0.003 0.322 0.042 0.357 Set5&14 0.060 0.334 0.035 0.010 0.025 0.271",
+    "Table 2: Consistency evaluations of current metrics with human perception. SRCC, PLCC and winning rate are reported. Dataset Criterion SSIM PSNR DISTS LPIPS NIQE PI Clip-IQA MANIQA RQI DIV2K [2] SRCC -0.348 -0.079 0.610 0.415 0.516 0.565 0.593 0.554 0.744 PLCC -0.360 -0.124 0.627 0.452 0.492 0.549 0.593 0.553 0.785 Win Rate 0.05 0.19 0.44 0.41 0.44 0.57 0.50 0.47 0.65 RealSR [6] SRCC -0.220 -0.116 0.048 0.008 0.263 0.317 0.377 0.187 0.504 PLCC -0.289 -0.160 0.027 -0.031 0.282 0.325 0.437 0.212 0.484 Win Rate 0.04 0.05 0.12 0.11 0.47 0.51 0.58 0.32 0.49 DRealSR [33] SRCC -0.354 -0.355 -0.102 -0.141 0.240 0.303 0.268 0.284 0.529 PLCC -0.409 -0.405 -0.129 -0.143 0.222 0.301 0.268 0.331 0.603 Win Rate 0.02 0.01 0.10 0.04 0.44 0.46 0.38 0.35 0.53 Set5&Set14 [3, 39] SRCC -0.321 -0.204 0.403 0.282 0.578 0.466 0.642 0.437 0.664 PLCC -0.387 -0.239 0.414 0.293 0.527 0.506 0.683 0.443 0.673 Win Rate 0.06 0.06 0.35 0.24 0.41 0.29 0.29 0.24 0.35",
+    "Table 3: Consistency evaluations of image metrics on three IQA benchmarks. BSD-SR [23] and QADS [49] are two SR-IQA datasets, and Kadid-10K [21] is a general IQA dataset. The best and second best performances are in bold and underscore. Dataset Criterion SSIM PSNR DISTS LPIPS NIQE PI Clip-IQA MANIQA RQI BSD-SR [23] SRCCmean{}_{\\text{mean}} 0.949 0.945 0.947 0.901 0.668 0.875 0.793 0.789 0.901 PLCCmean{}_{\\text{mean}} 0.945 0.940 0.950 0.910 0.664 0.893 0.786 0.815 0.901 SRCCall{}_{\\text{all}} 0.617 0.438 0.827 0.624 0.639 0.849 0.703 0.759 0.842 PLCCall{}_{\\text{all}} 0.625 0.454 0.828 0.611 0.643 0.868 0.708 0.760 0.840 QADS [49] SRCCmean{}_{\\text{mean}} 0.927 0.727 0.887 0.832 0.420 0.760 0.704 0.842 0.912 PLCCmean{}_{\\text{mean}} 0.923 0.562 0.869 0.823 0.398 0.704 0.685 0.826 0.910 SRCCall{}_{\\text{all}} 0.552 0.193 0.703 0.619 0.394 0.708 0.489 0.759 0.828 PLCCall{}_{\\text{all}} 0.547 0.213 0.706 0.618 0.327 0.651 0.488 0.733 0.822 Kadid-10K [21] SRCCmean{}_{\\text{mean}} 0.649 0.261 - 0.809 0.393 0.406 0.558 0.548 0.669 PLCCmean{}_{\\text{mean}} 0.633 0.247 - 0.801 0.379 0.376 0.480 0.531 0.651 SRCCall{}_{\\text{all}} 0.595 0.231 - 0.741 0.435 0.474 0.534 0.574 0.666 PLCCall{}_{\\text{all}} 0.585 0.229 - 0.720 0.389 0.425 0.485 0.548 0.649",
+    "Table 4: Ablation study of the RQI scheme. Dataset DIV2K [2] RealSR [6] DRealSR [33] Set5&Set14 Creterion SRCC PLCC Win Rate SRCC PLCC Win Rate SRCC PLCC Win Rate SRCC PLCC Win Rate RQIsingle distortion{}_{\\text{single distortion}} 0.653 0.691 0.58 0.487 0.474 0.47 0.416 0.487 0.52 0.649 0.656 0.33 RQIsingle-scale{}_{\\text{single-scale}} 0.721 0.758 0.63 0.490 0.479 0.48 0.493 0.550 0.53 - - - RQIfull{}_{\\text{full}} 0.744 0.785 0.65 0.504 0.484 0.49 0.529 0.603 0.53 0.664 0.673 0.35"
+  ]
+}

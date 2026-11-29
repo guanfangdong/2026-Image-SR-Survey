@@ -1,0 +1,69 @@
+\section{Cross-Paper Synthesis}
+\label{sec:synthesis}
+
+Stepping back from individual architectures, six structural conclusions emerge only when experimental evidence across all 169 studies is read side by side.
+
+\subsection{Why Pixel Space, Pre-VAE Bypasses, and Visual Backbones Converge}
+Late-2026 works initially appear split into opposing camps: SPGSR~\cite{arxiv_2611_34418} and HiFiPix~\cite{arxiv_2610_35515} argue for leaving latent space for RGB pixels, PGSR~\cite{arxiv_2608_09133} injects pre-VAE bypasses into FLUX, and RAESR~\cite{arxiv_2610_04781} stays in latent space by replacing VAEs with frozen DINOv3-L. Under the data-processing inequality, however, all four fix the exact same flaw: VAEs trained for text-to-image synthesis maximize compression efficiency at the expense of erasing high-frequency subpixel geometry and pushing degraded inputs off the natural manifold. Both SPGSR's DINOv2 ablation (layer~8 balancing spatial alignment and semantics) and RAESR's layer sweep (40.95\,dB pixel fidelity at layer~1 vs. 83.6\% semantic separability at layer~24) converge on one principle: super-resolution backbones must preserve shallow geometric grounding alongside degradation-tolerant semantics.
+
+\subsection{Where Language Priors Help and Where They Hurt}
+Read together, VOSR~\cite{arxiv_2604_03225}, SPGSR~\cite{arxiv_2611_34418}, RAESR~\cite{arxiv_2610_04781}, and Reading the Unreadable~\cite{arxiv_2611_15449} establish clean operating boundaries for text conditioning. On standard natural-image textures ($\times 4$ RealSR/DRealSR/DIV2K), captions inferred from blurry inputs add spatial noise rather than helpful guidance, letting a 31.8M vision-only SPGSR model beat billion-parameter T2I pipelines in 18\,ms. Text priors become indispensable only when local visual entropy drops to zero, such as characters under 5 pixels tall or heavy occlusion, where an MLLM must reason over surrounding context rather than inject generic scene descriptions.
+
+\subsection{Which Efficiency Techniques Stack and Which Conflict}
+Combining compression studies with mobile NPU reports reveals clear composition rules. Time-step reduction (one-step flow or feature drift), structural depth pruning (TinySR~\cite{arxiv_2508_17434}), and non-uniform spatial sparsity (SkipSR~\cite{arxiv_2510_08799}, SAT's 97\% KV aggregation~\cite{arxiv_2604_07994}) act on orthogonal bottlenecks and stack cleanly for order-of-magnitude speedups. Conversely, extreme low-bit quantization (W4A4/W2) clashes with Mamba selective scans and local high-frequency refinements unless outliers are explicitly bounded via H-SVD (Q-DiT4SR~\cite{arxiv_2602_01273}) or frequency alignment (TGQ-MambaSR~\cite{arxiv_2610_16261}). Likewise, rotations or dynamic lookups that cut GPU FLOPs can silently fall back to software execution on mobile NPUs and spike latency by $100\times$.
+
+\subsection{Why Single Scalar Preference Mixing Fails}
+FoA-SR's 78.4\%--90.8\% disagreement between faithful and aesthetic candidate rankings~\cite{arxiv_2606_10275}, alongside DetailScale-SR's continuous slider~\cite{arxiv_2611_24212} and OFTSR's start-time tuning~\cite{arxiv_2412_09465}, confirms that under severe ill-posed blur no single scalar objective simultaneously maximizes true structural accuracy and sharp perceptual richness. Averaging conflicting rewards ($0.5 R_F + 0.5 R_A$) pushes networks into mediocre territory. Practical 2026 systems freeze structural restoration first and expose preference strength as an explicit inference-time knob or modular adapter.
+
+\subsection{The Feedback Loop Between Broken Metrics and RL Rewards}
+Pairing Bridging the Perception Gap~\cite{arxiv_2503_13074}, DISRQAD~\cite{arxiv_2610_09077}, and VHA~\cite{arxiv_2610_25770} with OARS's RL collapse analysis~\cite{arxiv_2603_12811} exposes a dangerous closed loop: optimizing diffusion policies directly against no-reference metrics such as MUSIQ, MANIQA, or CLIPIQA (which show $\rho \approx 0$ correlation with hallucination) and then claiming state-of-the-art progress on those exact scores creates reward hacking disguised as restoration gains.
+
+\subsection{Complementary Roles of Academic Diagnostics and Industrial Simplification}
+The 2026 output splits cleanly between academia and industry. University labs produced nearly every foundational diagnostic and theoretical reframe, exposing negative FR correlations~\cite{arxiv_2503_13074}, the diffusion IQA cliff~\cite{arxiv_2610_09077}, hallucination blindness~\cite{arxiv_2610_25770}, rotation-quantization myths~\cite{arxiv_2601_21069}, coordinate-MLP saturation~\cite{arxiv_2601_17723}, and scale-invariant or Riemannian formulations~\cite{arxiv_2605_26032,arxiv_2605_23264}. In the second half of 2026, industrial labs concentrated on cutting compute scaffolding back down to millisecond hardware budgets via pixel models, DINOv3 decoders, discriminator-free drift, NPU operator fusion, and calibrated smartphone pipelines.
+
+\section{Open Problems and Future Research Directions}
+\label{sec:future}
+
+Rather than generic appeals for better generalization and speed, the gaps identified above point to six concrete, falsifiable research problems summarized in Table~\ref{tab:future_agenda}.
+
+\begin{table*}[t]
+\centering
+\caption{Six Concrete Open Problems, Root Gaps, Technical Paths, and Falsifiable Verification Protocols}
+\label{tab:future_agenda}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.7cm} L{4.2cm} L{4.6cm} Y}
+\toprule
+\textbf{Open Research Problem} & \textbf{Why 2026 Methods Fall Short} & \textbf{Promising Technical Path} & \textbf{Falsifiable Test Protocol} \\
+\midrule
+1. Edge-NPU visual foundations (SPGSR + RAESR on phone NPUs) & RAESR still uses 719M total params; SPGSR uses 31.8M plus an 86M frozen DINOv2-B/14 without INT8 NPU verification. & Distill multi-layer foundation features into a single shared INT8 encoder using NPU-safe operator fusion (HarmoQ / SPANV2 rules). & Run real 720p$\to$4K zoom on Snapdragon~8 Elite Gen~5 / Dimensity~9500 under $<20$\,ms latency with zero GPU fallback and parity on DISTS/VHA+. \\
+\addlinespace[2pt]
+2. Hallucination-safe no-reference RL rewards & OARS/LucidNFT rely on VLM consistency; VHA+ hits 0.659 correlation but requires ground truth and cannot score wild images online. & Combine no-GT bidirectional VQA consistency across LR and SR scales with Sobolev spectral bounds (ASASR) and separated LoRA profiles (FoA-SR). & Audit via double-blind human 2AFC plus VHA+ and ReasonText GTTCA: raise MOS without raising VHA+ hallucination rate. \\
+\addlinespace[2pt]
+3. Real-degradation 2D Gaussian splatting & ContinuousSR, QuADA-GS, and MacroGS evaluate mostly on clean bicubic $\ell_1$, jitter under sensor noise, and spike to 14.7\,GB VRAM at $\times 3$. & Add structure-tensor variational smoothing (DTV-INR) before Gaussian parameters or predict coarse Gaussians from DINOv3 refined by flow residuals. & Compare against FPLIA on real RealSR/DRealSR crops at $\times 2.3, \times 4.7, \times 7.5$: beat LPIPS and cross-scale flicker under $<3$\,GB VRAM. \\
+\addlinespace[2pt]
+4. Sub-second MLLM reasoning & WorldSR needs $\sim$26\,min and 72\,GB RAM per image; Reading the Unreadable invokes a 31B MLLM over full images. & Route MLLM reasoning only to small uncertain ROIs flagged by TGSR ($\sim$3\% area) paired with PreciseRef gated injection. & Retain $>90\%$ of full-image 31B Level-2 GTTCA gains on ReasonText/VeriRef under $<0.5$\,s added latency and $<5\%$ reference leakage. \\
+\addlinespace[2pt]
+5. Clean-GT benchmarks \& unified evaluation harness & RealSR/DRealSR ground truths have KonIQ++ $<60$, distorting FR metrics; protocol differences add 1--3\,dB spread across papers. & Combine sharp optical captures (e.g., ScreenSR) with fixed open evaluation scripts (frozen crops, PyIQA weights, VHA+/RQI/GTTCA). & Re-evaluate 10 open 2026 models in one public harness and check combined metric correlation against DISRQAD human MOS ($>0.75$ SRCC). \\
+\addlinespace[2pt]
+6. Unbiased co-training of real camera optics and generative priors & UniTele gains 2.4\,dB on screen-captured pairs yet drops blind wild iPhone MUSIQ (65.60$\to$58.27) due to screen-domain shift. & Inject parameterized optical PSF and sensor RAW noise (RAW-Domain) with orthogonal gradient projection (FreqOrtho-SR) to isolate color shifts. & Evaluate jointly on unseen phone telephoto pairs and wild photos: improve paired MTF50/PSNR with zero loss in wild MUSIQ/2AFC preference. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+\FloatBarrier
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+The 2026 image super-resolution literature moved decisively past treating pretrained T2I VAEs, text captions, and standard FR/NR metrics as unquestioned defaults. Across 169 PRISMA-screened studies synthesized into 9 original analytical figures and 6 representative paper visuals, three conclusions stand out clearly. First, spatial compression inside reconstruction VAEs caused much of the perceived trade-off between distortion and realism, driving a broad convergence toward pixel-space residuals, pre-VAE feature grounding, and frozen vision-foundation encoders. Second, single-step flow matching and discrete autoregression matured by discarding heavy auxiliary training models, separating conflicting user preferences rather than averaging them, and reserving multimodal reasoning or external retrieval strictly for cases where local visual evidence vanishes. Third, empirical audits on human perception and mobile NPUs exposed negative correlations in PSNR/SSIM on flawed real-world ground truths, sharp drops in diffusion IQA reliability, and wide protocol discrepancies across papers.
+
+\subsection{Methodological Boundaries}
+Two scope limits apply to this review. First, to keep mechanistic comparisons focused, our PRISMA filter excluded 70 medical/microscopy, 68 remote-sensing/hyperspectral, and 39 video-only temporal SR studies; domain-specific priors such as $k$-space sampling or radiative transfer follow separate physics. Second, rather than retraining 169 checkpoints locally, we audited reported tables within their matched experimental harnesses and flagged protocol mismatches directly in Table~\ref{tab:protocol_audit}.
+
+\subsection{Practical Reading Paths by Research Goal}
+For readers entering specific subareas after 2026, four focused entry sequences map directly onto this survey:
+\begin{itemize}[leftmargin=*,nosep]
+    \item \emph{On-device and mobile NPU deployment:} Start with the MAI 2026 4K NPU~\cite{arxiv_2611_00963} and NTIRE Efficient~\cite{arxiv_2604_03198} reports to understand NPU fallback and operator fusion, then read Graphene~\cite{arxiv_2611_11139}, SFMformer~\cite{arxiv_2608_17966}, TGQ-MambaSR~\cite{arxiv_2610_16261}, and Q-DiT4SR~\cite{arxiv_2602_01273}.
+    \item \emph{Fast real-world generative SR beyond VAEs:} Begin with PGSR~\cite{arxiv_2608_09133}, then compare SPGSR~\cite{arxiv_2611_34418}, RAESR~\cite{arxiv_2610_04781}, HiFiPix~\cite{arxiv_2610_35515}, and DriftSR~\cite{arxiv_2610_04819}, followed by FoA-SR~\cite{arxiv_2606_10275} and ASASR~\cite{arxiv_2605_23264}.
+    \item \emph{Grounded text, world knowledge, and references:} Read Reading the Unreadable~\cite{arxiv_2611_15449}, PreciseRef~\cite{arxiv_2611_33455}, WorldSR~\cite{arxiv_2610_28423}, and TGSR~\cite{arxiv_2610_14281}.
+    \item \emph{Evaluation reform and anti-hacking:} Pair Bridging the Perception Gap~\cite{arxiv_2503_13074}, DISRQAD~\cite{arxiv_2610_09077}, and VHA/VHA+~\cite{arxiv_2610_25770} with the protocol checklist in Table~\ref{tab:protocol_audit}.
+\end{itemize}

@@ -1,0 +1,169 @@
+arxiv_2611_34418 | 2611.34418 | arXiv 2026 Preprint | SPGSR: A Small Pixel-Space Generator for One-Step Super-Resolution
+arxiv_2611_33455 | 2611.33455 | arXiv 2026 Preprint | Recovering What Matters, Transferring Only What Is Reliable: Toward Precise Refe
+arxiv_2611_31984 | 2611.31984 | IEEE Transactions on Multimedia | WaveSR: Physics-Inspired Wave Evolution Attention for Efficient Image Super-Reso
+arxiv_2611_26963 | 2611.26963 | arXiv 2026 Preprint | Causal Diffusion for Extreme Super-Resolution in Interactive Games
+arxiv_2611_24212 | 2611.24212 | arXiv 2026 Preprint | DetailScale-SR: Decoupling Restoration and Continuous Detail Control for Real-Wo
+arxiv_2611_23674 | 2611.23674 | arXiv 2026 Preprint | Learning What to Degrade: A Recoverability-Aware Curriculum for Reliable Smart-G
+arxiv_2611_21890 | 2611.21890 | SIGGRAPH Asia 2026 | Domain-Tuned Diffusion Super-Resolution for 4K Facial Asset Maps
+arxiv_2611_15449 | 2611.15449 | NeurIPS 2026 | Reading the Unreadable: Text-Aware Image Super-Resolution Needs Reasoning
+arxiv_2611_12025 | 2611.12025 | arXiv 2026 Preprint | Single Image Super-Resolution via Semantic Prompt and Cross-Modal Training on Co
+arxiv_2611_11139 | 2611.11139 | arXiv 2026 Preprint | Graphene: A Lightweight Transformer with Ising Mean-Field Refinement for Image S
+arxiv_2611_10485 | 2611.10485 | NeurIPS 2026 | Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Res
+arxiv_2611_18690 | 2611.18690 | arXiv 2026 Preprint | Perceptual Weight Space Programming for Diffusion Super-Resolution
+arxiv_2611_03390 | 2611.03390 | arXiv 2026 Preprint | Progressive Multi-Scale Super-Resolution via Cascaded Bicubic Anchors and Inter-
+arxiv_2611_00963 | 2611.00963 | arXiv 2026 Preprint | 4K Image Super-Resolution on Mobile NPUs: Mobile AI 2026 Challenge Report
+arxiv_2610_41258 | 2610.41258 | arXiv 2026 Preprint | PBSR: Pseudo-Burst Super-Resolution via Zero-Shot Novel View Synthesis
+arxiv_2610_39617 | 2610.39617 | arXiv 2026 Preprint | UniTele: Learning Device-Conditioned Degradations for Unified Smartphone Telepho
+arxiv_2610_35515 | 2610.35515 | arXiv 2026 Preprint | HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space
+arxiv_2610_31644 | 2610.31644 | arXiv 2026 Preprint | GigaBench: Benchmarking Learnable Representations for Gigapixel Image Compressio
+arxiv_2610_28423 | 2610.28423 | NeurIPS 2026 | WorldSR: Harnessing World Knowledge Search for Grounded Image Super-Resolution
+arxiv_2610_27759 | 2610.27759 | arXiv 2026 Preprint | PixelSR: Pixel-Space Orthogonal Flow Decoupling for Real-World Image Super-Resol
+arxiv_2610_25770 | 2610.25770 | arXiv 2026 Preprint | VHA: VQA-based Hallucination Assessment for Generative Image Super-Resolution
+arxiv_2610_16261 | 2610.16261 | NeurIPS 2026 | Hardware-Friendly Token-Group Activation Quantization for Low-Bit Mamba Super-Re
+arxiv_2610_14630 | 2610.14630 | IEEE Transactions on Multimedia | DuSRFlow: Dual-Lens Super-Resolution via Parallax-Aware Flow Estimation and Comp
+arxiv_2610_14281 | 2610.14281 | arXiv 2026 Preprint | TGSR: Text-Grounded Diffusion for Faithful Image Super-Resolution
+arxiv_2610_09077 | 2610.09077 | arXiv 2026 Preprint | DISRQAD: Diffusion Image Super-Resolution Quality Assessment Dataset and Benchma
+arxiv_2610_04819 | 2610.04819 | arXiv 2026 Preprint | DriftSR: One-Step Real-World Image Super-Resolution via Distribution Drifting
+arxiv_2610_04781 | 2610.04781 | arXiv 2026 Preprint | Super-Resolution in The Right Latent Space: A Frozen Vision-Foundation Substrate
+arxiv_2609_33582 | 2609.33582 | ECCV 2026 | Fill2SR: Repurposing Inpainting Diffusion Transformers for Real-World Super-Reso
+arxiv_2609_32705 | 2609.32705 | arXiv 2026 Preprint | DPAMixerSR: An Efficient Degradation-Pattern-Aware Model for Image Super-Resolut
+arxiv_2609_32323 | 2609.32323 | arXiv 2026 Preprint | FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for
+arxiv_2609_30988 | 2609.30988 | arXiv 2026 Preprint | PhoenixSR: Generative Heterogeneous Distillation Unleashes Efficient Models for 
+arxiv_2609_29240 | 2609.29240 | arXiv 2026 Preprint | TOLA: Text-aware One-Step Latent Adaptation for Diffusion-based Text Image Super
+arxiv_2609_25429 | 2609.25429 | arXiv 2026 Preprint | Directional Total Variation-Regularized Implicit Neural Representations (DTV-INR
+arxiv_2609_15120 | 2609.15120 | CVPR 2026 | DNF-SR: Dual-Input and Negative-Aware Feature Fine-Tuning for Real-World Image S
+arxiv_2609_11201 | 2609.11201 | arXiv 2026 Preprint | CEM-TUDASR: Computationally efficient multi-modality transformer based unsupervi
+arxiv_2609_06490 | 2609.06490 | arXiv 2026 Preprint | OracleZoom: Reference-Constrained Recursive Image Super-Resolution Beyond Ground
+arxiv_2609_05912 | 2609.05912 | arXiv 2026 Preprint | FreeTransformSR: Efficient Lightweight Image Super-Resolution via Free Low-Rank 
+arxiv_2609_03813 | 2609.03813 | arXiv 2026 Preprint | SPARK: Input-Conditioned Sparse Activation Modulation for Frozen DiT-based Super
+arxiv_2609_02063 | 2609.02063 | arXiv 2026 Preprint | LaST-SR: Laplace-Inspired Steady-Transient Complex-Frequency Decomposition for S
+arxiv_2609_02016 | 2609.02016 | arXiv 2026 Preprint | Perceptually Regularized Diffusion Model for Image Super-Resolution
+arxiv_2608_30782 | 2608.30782 | arXiv 2026 Preprint | PixelIR: Fidelity-Perception Decoupling via Pixel-Space Image-Residual Flow Matc
+arxiv_2608_25998 | 2608.25998 | ICIP 2026 | Uncertainty-Guided Latent Diffusion Models for Faithful Super Resolution
+arxiv_2608_25334 | 2608.25334 | arXiv 2026 Preprint | GraftSR: Grafting Authentic Textures for Real-World Image Super-Resolution via I
+arxiv_2608_17966 | 2608.17966 | arXiv 2026 Preprint | SFMformer: A Spatial-Frequency Modulation Transformer for Lightweight Image Supe
+arxiv_2608_15349 | 2608.15349 | arXiv 2026 Preprint | ENAF: A Multi-Exit Network with an Adaptive Patch Fusion for Large Image Super R
+arxiv_2608_09405 | 2608.09405 | arXiv 2026 Preprint | MeanSR: Restoration Trajectory Learning for One-Step Perceptual Super-Resolution
+arxiv_2608_09373 | 2608.09373 | ACM MM 2026 | Preserve More Details: Mitigating Content Drift in Real-World Image Super-Resolu
+arxiv_2608_09133 | 2608.09133 | NeurIPS 2026 | When Latents Forget Pixels: Restoring Fidelity in Diffusion Transformer Super-Re
+arxiv_2608_08508 | 2608.08508 | arXiv 2026 Preprint | Towards Adaptive Super-Resolution and Quality Assessment via Test-Time Adaptatio
+arxiv_2608_04525 | 2608.04525 | arXiv 2026 Preprint | Coupled Continuous-Discrete Generation for Scene Text Image Super-Resolution
+arxiv_2608_03664 | 2608.03664 | arXiv 2026 Preprint | Morphology-Aware Implicit Super-Resolution Network for Pathological Images
+arxiv_2608_03540 | 2608.03540 | arXiv 2026 Preprint | S$^3$-Diff: Structural Semantic Synergy Diffusion Model for High Fidelity Super 
+arxiv_2608_01823 | 2608.01823 | ACM MM 2026 | Detail Continuation over a Trustworthy Coarse Scale for Autoregressive Super-Res
+arxiv_2608_00646 | 2608.00646 | arXiv 2026 Preprint | PixelSR: Efficient Screen Content Super-Resolution via Pixel Classification
+arxiv_2607_28130 | 2607.28130 | arXiv 2026 Preprint | Collaborative Feature Aggregation for Face Super-Resolution and Robust Re-Identi
+arxiv_2607_17612 | 2607.17612 | arXiv 2026 Preprint | Rarity-Aware Discrete Diffusion with Spatially Consistent Decoding for Photo-Rea
+arxiv_2607_15711 | 2607.15711 | ICML 2026 | Efficient Difficulty-Aware Dynamic Routing for Diffusion-Based Real-World Image 
+arxiv_2607_12753 | 2607.12753 | arXiv 2026 Preprint | RFMSR: Residual Flow Matching for Image Super-Resolution
+arxiv_2607_11088 | 2607.11088 | arXiv 2026 Preprint | CUST: Clustered Unit-level Similarity Transformer for Lightweight Image Super-Re
+arxiv_2607_11025 | 2607.11025 | arXiv 2026 Preprint | Reference-Based Face Super-Resolution Using the Spatial Transformer
+arxiv_2607_09351 | 2607.09351 | arXiv 2026 Preprint | Simon-SR: Spatially Adaptive Modulation and Visual Prompt Adaptation for Text-Re
+arxiv_2607_08896 | 2607.08896 | ICIP 2026 | HAT Super-Resolution and a PARSeq+CLIP4STR Voting Ensemble for Extreme In-the-Wi
+arxiv_2607_05702 | 2607.05702 | arXiv 2026 Preprint | Robust Face Super-Resolution and Recognition Through Multi-Feature Aggregation i
+arxiv_2606_31363 | 2606.31363 | arXiv 2026 Preprint | Language-Assisted Super-Resolution from Real-World Low-Resolution Patches
+arxiv_2606_29453 | 2606.29453 | arXiv 2026 Preprint | Resonant Brane Splatting for Arbitrary-Scale Super-Resolution
+arxiv_2606_29400 | 2606.29400 | arXiv 2026 Preprint | Adaptive Densification for High-Fidelity and Efficient Sparse Gaussian Splatting
+arxiv_2606_28745 | 2606.28745 | ECCV 2026 | FreqOrtho-SR: Frequency-Guided Orthogonal Expert Learning for Real-World Image S
+arxiv_2606_28039 | 2606.28039 | arXiv 2026 Preprint | Mind the Gap: Quantifying the Domain Gap in Cross-Sensor Diffusion Super-Resolut
+arxiv_2606_22353 | 2606.22353 | arXiv 2026 Preprint | Interest Entanglement: The Hidden Barrier to Blind Super-Resolution Optimization
+arxiv_2606_21910 | 2606.21910 | ECCV 2026 | Fidelity- and Perception-Aware Local Implicit Attention for Arbitrary-Scale Imag
+arxiv_2606_19901 | 2606.19901 | CVPR 2026 | Linear Recurrent Unit with Semantic Modulation for Image Super-Resolution
+arxiv_2606_16188 | 2606.16188 | ECCV 2026 | TEASR: Training-Efficient Any-Step Diffusion Transformer for Real-World Image Su
+arxiv_2606_15158 | 2606.15158 | arXiv 2026 Preprint | RefGC-SR$^2$: Reference-guided Super-Resolution and Refinement of AI Generated C
+arxiv_2606_10275 | 2606.10275 | arXiv 2026 Preprint | FoA-SR: Faithful or Aesthetic? Profile-Aware Preference Optimization for Real-Wo
+arxiv_2606_09608 | 2606.09608 | arXiv 2026 Preprint | TUDSR: Twice Upsampling-Diffusion for Higher Super-Resolution
+arxiv_2606_09029 | 2606.09029 | arXiv 2026 Preprint | Frequency Decoupled Framework for Screen Content Image Super-Resolution
+arxiv_2606_05068 | 2606.05068 | arXiv 2026 Preprint | MaCo-GAN: Manifold-Contrastive Adversarial Learning for Single Image Super-Resol
+arxiv_2606_01157 | 2606.01157 | arXiv 2026 Preprint | HiTokSR: A Coarse-to-Fine Tokenizer with Hierarchical Codebooks for High-Fidelit
+arxiv_2606_00704 | 2606.00704 | arXiv 2026 Preprint | VICR: Visual In-Context Restoration for Real-World Image Super-Resolution
+arxiv_2605_26032 | 2605.26032 | NeurIPS 2026 | Everything at Every Scale: Scale-Invariant Diffusion with Continuous Super-Resol
+arxiv_2605_25892 | 2605.25892 | arXiv 2026 Preprint | SP-MoMamba: Superpixel-driven Mixture of State Space Experts for Efficient Image
+arxiv_2605_23264 | 2605.23264 | ICML 2026 | Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resol
+arxiv_2605_22351 | 2605.22351 | arXiv 2026 Preprint | QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks
+arxiv_2605_17588 | 2605.17588 | arXiv 2026 Preprint | MSIQ: Moment-based Scale-Invariant Quality Measure for Single Image Super-Resolu
+arxiv_2605_17470 | 2605.17470 | Information Fusion | EchoSR: Efficient Context Harnessing for Lightweight Image Super-Resolution
+arxiv_2605_15682 | 2605.15682 | arXiv 2026 Preprint | DreamSR: Towards Ultra-High-Resolution Image Super-Resolution via a Receptive-Fi
+arxiv_2605_14891 | 2605.14891 | ICML 2026 | Hierarchical Image Tokenization for Multi-Scale Image Super Resolution
+arxiv_2605_14166 | 2605.14166 | arXiv 2026 Preprint | You Only Landmark Once: Lightweight U-Net Face Super Resolution with YOLO-World 
+arxiv_2605_13027 | 2605.13027 | arXiv 2026 Preprint | PRISM: Prior Rectification and Uncertainty-Aware Structure Modeling for Diffusio
+arxiv_2605_12377 | 2605.12377 | arXiv 2026 Preprint | Fast Image Super-Resolution via Consistency Rectified Flow
+arxiv_2605_10470 | 2605.10470 | arXiv 2026 Preprint | Adaptive Context Matters: Towards Provable Multi-Modality Guidance for Super-Res
+arxiv_2605_09328 | 2605.09328 | arXiv 2026 Preprint | Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanF
+arxiv_2605_03399 | 2605.03399 | ICML 2026 | PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific
+arxiv_2605_08173 | 2605.08173 | arXiv 2026 Preprint | CASISR: Circular Arbitrary-Scale Image Super-Resolution
+arxiv_2605_01459 | 2605.01459 | arXiv 2026 Preprint | SRGAN-CKAN: Expressive Super-Resolution with Nonlinear Functional Operators unde
+arxiv_2604_26244 | 2604.26244 | arXiv 2026 Preprint | MetaSR: Content-Adaptive Metadata Orchestration for Generative Super-Resolution
+arxiv_2604_25457 | 2604.25457 | arXiv 2026 Preprint | GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution
+arxiv_2604_24136 | 2604.24136 | arXiv 2026 Preprint | Bridging Restoration and Generation in One-step Diffusion for Real-World Image S
+arxiv_2604_23508 | 2604.23508 | arXiv 2026 Preprint | BurstGP: Enhancing Raw Burst Image Super Resolution with Generative Priors
+arxiv_2604_23268 | 2604.23268 | arXiv 2026 Preprint | LatentBurst: A Fast and Efficient Multi Frame Super-Resolution for Hexadeca-Baye
+arxiv_2604_21810 | 2604.21810 | arXiv 2026 Preprint | Multiscale Super Resolution without Image Priors
+arxiv_2604_21450 | 2604.21450 | ICLR 2026 | VARestorer: One-Step VAR Distillation for Real-World Image Super-Resolution
+arxiv_2604_20291 | 2604.20291 | CVPR 2026 | Efficient INT8 Single-Image Super-Resolution via Deployment-Aware Quantization a
+arxiv_2604_19238 | 2604.19238 | ECCV 2026 | Allo{SR}$^2$: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic 
+arxiv_2604_17306 | 2604.17306 | NTIRE 2026 | The First Challenge on Mobile Real-World Image Super-Resolution at NTIRE 2026: B
+arxiv_2604_14558 | 2604.14558 | NTIRE 2026 | The Fourth Challenge on Image Super-Resolution ($\times$4) at NTIRE 2026: Benchm
+arxiv_2604_11564 | 2604.11564 | arXiv 2026 Preprint | Training-Free Model Ensemble for Single-Image Super-Resolution via Strong-Branch
+arxiv_2604_11470 | 2604.11470 | arXiv 2026 Preprint | Degradation-Aware and Structure-Preserving Diffusion for Real-World Image Super-
+arxiv_2604_07994 | 2604.07994 | CVPR 2026 | SAT: Selective Aggregation Transformer for Image Super-Resolution
+arxiv_2604_07000 | 2604.07000 | arXiv 2026 Preprint | IQ-LUT: interpolated and quantized LUT for efficient image super-resolution
+arxiv_2604_06816 | 2604.06816 | arXiv 2026 Preprint | Enhanced Self-Supervised Multi-Image Super-Resolution for Camera Array Images
+arxiv_2604_03225 | 2604.03225 | CVPR 2026 | VOSR: A Vision-Only Generative Model for Image Super-Resolution
+arxiv_2604_03198 | 2604.03198 | CVPR 2026 | The Eleventh NTIRE 2026 Efficient Super-Resolution Challenge Report
+arxiv_2603_27301 | 2603.27301 | arXiv 2026 Preprint | Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware F
+arxiv_2603_24240 | 2603.24240 | ICASSP 2026 | InstanceRSR: Real-World Super-Resolution via Instance-Aware Representation Align
+arxiv_2603_24198 | 2603.24198 | arXiv 2026 Preprint | RefReward-SR: LR-Conditioned Reward Modeling for Preference-Aligned Super-Resolu
+arxiv_2603_21045 | 2603.21045 | arXiv 2026 Preprint | LPNSR: Learnable Noise Prediction for Diffusion-Based Image Super-Resolution
+arxiv_2603_20690 | 2603.20690 | arXiv 2026 Preprint | MFSR: MeanFlow Distillation for One Step Real-World Image Super Resolution
+arxiv_2603_19187 | 2603.19187 | arXiv 2026 Preprint | GenMFSR: Generative Multi-Frame Image Restoration and Super-Resolution
+arxiv_2603_17408 | 2603.17408 | arXiv 2026 Preprint | Joint Degradation-Aware Arbitrary-Scale Super-Resolution for Variable-Rate Extre
+arxiv_2603_14207 | 2603.14207 | arXiv 2026 Preprint | DualTSR: Unified Dual-Diffusion Transformer for Scene Text Image Super-Resolutio
+arxiv_2603_14112 | 2603.14112 | arXiv 2026 Preprint | Revisiting the Perception-Distortion Trade-off with Spatial-Semantic Guided Supe
+arxiv_2603_12811 | 2603.12811 | arXiv 2026 Preprint | OARS: Process-Aware Online Alignment for Generative Real-World Image Super-Resol
+arxiv_2603_12493 | 2603.12493 | arXiv 2026 Preprint | RAW-Domain Degradation Models for Realistic Smartphone Super-Resolution
+arxiv_2603_11680 | 2603.11680 | CVPR 2026 | UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in 
+arxiv_2603_09125 | 2603.09125 | ICASSP 2026 | QUSR: Quality-Aware and Uncertainty-Guided Image Super-Resolution Diffusion Mode
+arxiv_2603_07430 | 2603.07430 | CVPR 2026 | Disentangled Textual Priors for Diffusion-based Image Super-Resolution
+arxiv_2603_07234 | 2603.07234 | arXiv 2026 Preprint | Single Image Super-Resolution via Bivariate `A Trous Wavelet Diffusion
+arxiv_2603_05947 | 2603.05947 | arXiv 2026 Preprint | LucidNFT: LR-Anchored Multi-Reward Preference Optimization for Flow-Based Real-W
+arxiv_2603_02692 | 2603.02692 | CVPR 2026 | FiDeSR: High-Fidelity and Detail-Preserving One-Step Diffusion Super-Resolution
+arxiv_2603_00589 | 2603.00589 | CVPR 2026 | AlignVAR: Towards Globally Consistent Visual Autoregression for Image Super-Reso
+arxiv_2602_24240 | 2602.24240 | arXiv 2026 Preprint | Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Supe
+arxiv_2602_23890 | 2602.23890 | TIP | DACESR: Degradation-Aware Conditional Embedding for Real-World Image Super-Resol
+arxiv_2602_22159 | 2602.22159 | arXiv 2026 Preprint | CASR: A Robust Cyclic Framework for Arbitrary Large-Scale Super-Resolution with 
+arxiv_2602_21513 | 2602.21513 | arXiv 2026 Preprint | Deep Unfolding Real-Time Super-Resolution Using Subpixel-Shift Twin Image and Co
+arxiv_2602_21482 | 2602.21482 | arXiv 2026 Preprint | Perceptual Quality Optimization of Image Super-Resolution
+arxiv_2602_19736 | 2602.19736 | arXiv 2026 Preprint | InfScene-SR: Seamless Super-Resolution of Arbitrarily Large Remote-Sensing Scene
+arxiv_2603_00118 | 2603.00118 | arXiv 2026 Preprint | Efficient Image Super-Resolution with Multi-Scale Spatial Adaptive Attention Net
+arxiv_2602_18822 | 2602.18822 | ECCV 2026 | Robust Self-Supervised Cross-Modal Super-Resolution against Real-World Misaligne
+arxiv_2602_10744 | 2602.10744 | arXiv 2026 Preprint | Self-Supervised Image Super-Resolution Quality Assessment based on Content-Free 
+arxiv_2602_07251 | 2602.07251 | arXiv 2026 Preprint | The Double-Edged Sword of Data-Driven Super-Resolution: Adversarial Super-Resolu
+arxiv_2602_07069 | 2602.07069 | arXiv 2026 Preprint | Bird-SR: Bidirectional Reward-Guided Diffusion for Real-World Image Super-Resolu
+arxiv_2602_04193 | 2602.04193 | AAAI 2026 | Continuous Degradation Modeling via Latent Flow Matching for Real-World Super-Re
+arxiv_2602_03342 | 2602.03342 | arXiv 2026 Preprint | Tiled Prompts: Overcoming Prompt Misguidance in Image and Video Super-Resolution
+arxiv_2602_01864 | 2602.01864 | ICLR 2026 | Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Reso
+arxiv_2602_01273 | 2602.01273 | ICML 2026 | Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization fo
+arxiv_2601_21069 | 2601.21069 | arXiv 2026 Preprint | Any Orthogonal Transform Will Do: Range Reduction Explains Rotation-Based Quanti
+arxiv_2601_19157 | 2601.19157 | arXiv 2026 Preprint | GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhance
+arxiv_2601_17723 | 2601.17723 | arXiv 2026 Preprint | Implicit Neural Representation-Based Continuous Single Image Super-Resolution: A
+arxiv_2601_17340 | 2601.17340 | ICASSP 2026 | TEXTS-Diff: TEXTS-Aware Diffusion Model for Real-World Text Image Super-Resoluti
+arxiv_2601_16660 | 2601.16660 | arXiv 2026 Preprint | Fast, faithful and photorealistic diffusion-based image super-resolution with en
+arxiv_2601_16413 | 2601.16413 | IEEE Transactions on Image Processing | A Cosine Network for Image Super-Resolution
+arxiv_2601_14741 | 2601.14741 | arXiv 2026 Preprint | Enhancing Text-to-Image Generation via End-Edge Collaborative Hybrid Super-Resol
+arxiv_2601_09410 | 2601.09410 | arXiv 2026 Preprint | Detail Loss in Super-Resolution Models Based on the Laplacian Pyramid and Repeat
+arxiv_2601_01406 | 2601.01406 | arXiv 2026 Preprint | SwinIFS: Landmark Guided Swin Transformer For Identity Preserving Face Super Res
+arxiv_2601_01202 | 2601.01202 | arXiv 2026 Preprint | RefSR-Adv: Adversarial Attack on Reference-based Image Super-Resolution Models
+arxiv_2512_09115 | 2512.09115 | ICLR 2026 | SuperF: Neural Implicit Fields for Multi-Image Super-Resolution
+arxiv_2512_01390 | 2512.01390 | CVPR 2026 | FRAMER: Frequency-Aligned Self-Distillation with Adaptive Modulation Leveraging 
+arxiv_2511_16024 | 2511.16024 | AAAI 2026 | Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Su
+arxiv_2511_13175 | 2511.13175 | arXiv 2026 Preprint | HDW-SR: High-Frequency Guided Diffusion Model based on Wavelet Decomposition for
+arxiv_2510_26339 | 2510.26339 | ICLR 2026 | GLYPH-SR: Can We Achieve Both High-Quality Image Super-Resolution and High-Fidel
+arxiv_2510_08799 | 2510.08799 | arXiv 2026 Preprint | SkipSR: Faster Super Resolution with Token Skipping
+arxiv_2509_23774 | 2509.23774 | ICLR 2026 | Texture Vector-Quantization and Reconstruction Aware Prediction for Generative S
+arxiv_2509_10122 | 2509.10122 | AAAI 2026 | Realism Control One-step Diffusion for Real-World Image Super-Resolution
+arxiv_2508_17434 | 2508.17434 | arXiv 2026 Preprint | TinySR: Pruning Diffusion for Real-World Image Super-Resolution
+arxiv_2503_13358 | 2503.13358 | arXiv 2026 Preprint | One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation
+arxiv_2503_13074 | 2503.13074 | CVPR 2026 | Bridging the Perception Gap in Image Super-Resolution Evaluation
+arxiv_2503_06617 | 2503.06617 | arXiv 2026 Preprint | Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Model
+arxiv_2412_09465 | 2412.09465 | ICLR 2026 | OFTSR: One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Tr

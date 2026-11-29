@@ -1,0 +1,592 @@
+{
+  "id": "2508.17434",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2508.17434v1/teazer.png"
+      ],
+      "caption": "Figure 1: A comprehensive comparison of recent Real-ISR models in terms of visual quality, inference time, computational cost (MACs), and parameter count, highlighting the superior efficiency and performance of our proposed method."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/bubble.png"
+      ],
+      "caption": "Figure 2: Performance and efficiency comparison among DMs-based Real-ISR methods on an NVIDIA V100 GPU. All metrics are evaluated on the RealSR benchmark. TinySR achieves the fastest inference, lightest computation (low MACs) and commendable performance (high CLIPIQA)."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/speed.png"
+      ],
+      "caption": "Figure 3: Depth pruning closely aligns with the theoretical linear acceleration curve compared with width pruning."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/pipeline.png"
+      ],
+      "caption": "Figure 4: Our proposed mask learning method performs a probability-based decision for candidate solutions, jointly optimized with network weight updates. p⁡(m)p(m) characterizes the probability distribution for each block’s pruning scheme. We perform a transformation probability q⁡(t)q(t) to facilitate dynamic interaction between masks in different blocks, namely Dynamic Inter-block Activation. Leveraging the transfer scheme, we employ an Expansion-Corrosion Strategy to determine the final mask by expanding on elements with maximum marginal probability and corroding those with low marginal probability."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/bar.png"
+      ],
+      "caption": "Figure 5: Comparisons of performance and efficiency for various design of efficient TinySR. Quality is measured by the MANIQA score, calculated on RealSR dataset. Efficiency is assessed via latency, MACs, and parameters. Latency and MACs are benchmarked for super-resolution a 128 × 128 low-quality image on a n NVIDIA V100 GPU. Our model achieves a 5.68×\\times acceleration with 83% fewer parameters and 84% lower MACs, while maintaining comparable quality to the baseline."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vae.png"
+      ],
+      "caption": "Figure 6: Left: Channel pruning effectively reduces MACs across all modules, particularly in the computationally intensive down/up and middle blocks. Right: Attention mechanism dominates the computational cost in a 64-channel VAE."
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/lr_token.png",
+        "2508.17434v1/fig/token_pruning/tsd_token.png",
+        "2508.17434v1/fig/token_pruning/out_token.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/lr_token.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/tsd_token.png"
+      ],
+      "caption": "(b) (b) Baseline"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/out_token.png"
+      ],
+      "caption": "(c) (c) 90% TP Result"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/lr_vis1.png",
+        "2508.17434v1/fig/vis1/stablesr.png",
+        "2508.17434v1/fig/vis1/seesr.png",
+        "2508.17434v1/fig/vis1/diffbir.png",
+        "2508.17434v1/fig/vis1/resshift.png",
+        "2508.17434v1/fig/vis1/ours_vis1.png",
+        "2508.17434v1/fig/vis2/lr_vis2.png",
+        "2508.17434v1/fig/vis2/osediff_vis2.png",
+        "2508.17434v1/fig/vis2/tsdsr_vis2.png",
+        "2508.17434v1/fig/vis2/adcsr_vis2.png",
+        "2508.17434v1/fig/vis2/sinsr_vis2.png",
+        "2508.17434v1/fig/vis2/ours_vis2.png"
+      ],
+      "caption": "(a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/lr_vis1.png"
+      ],
+      "caption": "(a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/stablesr.png"
+      ],
+      "caption": "(b) StableSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/seesr.png"
+      ],
+      "caption": "(c) SeeSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/diffbir.png"
+      ],
+      "caption": "(d) DiffBIR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/resshift.png"
+      ],
+      "caption": "(e) ResShift"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis1/ours_vis1.png"
+      ],
+      "caption": "(f) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/lr_vis2.png"
+      ],
+      "caption": "(g) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/osediff_vis2.png"
+      ],
+      "caption": "(h) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/tsdsr_vis2.png"
+      ],
+      "caption": "(i) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/adcsr_vis2.png"
+      ],
+      "caption": "(j) AdcSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/sinsr_vis2.png"
+      ],
+      "caption": "(k) SinSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis2/ours_vis2.png"
+      ],
+      "caption": "(l) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/lr.png",
+        "2508.17434v1/fig/vis4/osediff.png",
+        "2508.17434v1/fig/vis4/tsdsr.png",
+        "2508.17434v1/fig/vis4/adcsr.png",
+        "2508.17434v1/fig/vis4/sinsr.png",
+        "2508.17434v1/fig/vis4/ours.png",
+        "2508.17434v1/fig/vis8/lr.png",
+        "2508.17434v1/fig/vis8/stablesr.png",
+        "2508.17434v1/fig/vis8/seesr.png",
+        "2508.17434v1/fig/vis8/diffbir.png",
+        "2508.17434v1/fig/vis8/resshift.png",
+        "2508.17434v1/fig/vis8/ours.png",
+        "2508.17434v1/fig/vis9/lr.png",
+        "2508.17434v1/fig/vis9/bsrgan.png",
+        "2508.17434v1/fig/vis9/realesr.png",
+        "2508.17434v1/fig/vis9/fe.png",
+        "2508.17434v1/fig/vis9/LDL.png",
+        "2508.17434v1/fig/vis9/ours.png",
+        "2508.17434v1/fig/vis10/lr.png",
+        "2508.17434v1/fig/vis10/bsrgan.png",
+        "2508.17434v1/fig/vis10/LDL.png",
+        "2508.17434v1/fig/vis10/resshift.png",
+        "2508.17434v1/fig/vis10/sinsr.png",
+        "2508.17434v1/fig/vis10/ours.png",
+        "2508.17434v1/fig/vis6/lr_vis6.png",
+        "2508.17434v1/fig/vis6/osediff.png",
+        "2508.17434v1/fig/vis6/tsdsr.png",
+        "2508.17434v1/fig/vis6/adcsr.png",
+        "2508.17434v1/fig/vis6/sinsr.png",
+        "2508.17434v1/fig/vis6/ours.png",
+        "2508.17434v1/fig/vis11/lr.png",
+        "2508.17434v1/fig/vis11/seesr.png",
+        "2508.17434v1/fig/vis11/diffbir.png",
+        "2508.17434v1/fig/vis11/realsrgan.png",
+        "2508.17434v1/fig/vis11/fe.png",
+        "2508.17434v1/fig/vis11/ours.png"
+      ],
+      "caption": "(a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/lr.png"
+      ],
+      "caption": "(a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/osediff.png"
+      ],
+      "caption": "(b) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/tsdsr.png"
+      ],
+      "caption": "(c) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/adcsr.png"
+      ],
+      "caption": "(d) AdcSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/sinsr.png"
+      ],
+      "caption": "(e) SinSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis4/ours.png"
+      ],
+      "caption": "(f) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/lr.png"
+      ],
+      "caption": "(g) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/stablesr.png"
+      ],
+      "caption": "(h) StableSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/seesr.png"
+      ],
+      "caption": "(i) SeeSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/diffbir.png"
+      ],
+      "caption": "(j) DiffBIR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/resshift.png"
+      ],
+      "caption": "(k) ResShift"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis8/ours.png"
+      ],
+      "caption": "(l) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/lr.png"
+      ],
+      "caption": "(m) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/bsrgan.png"
+      ],
+      "caption": "(n) BSRGAN"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/realesr.png"
+      ],
+      "caption": "(o) Real-ESRGAN"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/fe.png"
+      ],
+      "caption": "(p) FeMASR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/LDL.png"
+      ],
+      "caption": "(q) LDL"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis9/ours.png"
+      ],
+      "caption": "(r) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/lr.png"
+      ],
+      "caption": "(s) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/bsrgan.png"
+      ],
+      "caption": "(t) BSRGAN"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/LDL.png"
+      ],
+      "caption": "(u) LDL"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/resshift.png"
+      ],
+      "caption": "(v) ResShift"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/sinsr.png"
+      ],
+      "caption": "(w) SinSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis10/ours.png"
+      ],
+      "caption": "(x) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/lr_vis6.png"
+      ],
+      "caption": "(y) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/osediff.png"
+      ],
+      "caption": "(z) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/tsdsr.png"
+      ],
+      "caption": "(aa) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/adcsr.png"
+      ],
+      "caption": "(ab) AdcSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/sinsr.png"
+      ],
+      "caption": "(ac) SinSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis6/ours.png"
+      ],
+      "caption": "(ad) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/lr.png"
+      ],
+      "caption": "(ae) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/seesr.png"
+      ],
+      "caption": "(af) SeeSR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/diffbir.png"
+      ],
+      "caption": "(ag) DiffBIR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/realsrgan.png"
+      ],
+      "caption": "(ah) Real-ESRGAN"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/fe.png"
+      ],
+      "caption": "(ai) FeMASR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/vis11/ours.png"
+      ],
+      "caption": "(aj) Ours"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/lr.png",
+        "2508.17434v1/fig/token_pruning/tea.png",
+        "2508.17434v1/fig/token_pruning/ours.png",
+        "2508.17434v1/fig/token_pruning/lr2.png",
+        "2508.17434v1/fig/token_pruning/tea2.png",
+        "2508.17434v1/fig/token_pruning/ours2.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/lr.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/tea.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/ours.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/lr2.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/tea2.png"
+      ],
+      "caption": "(b) (b) Baseline"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/token_pruning/ours2.png"
+      ],
+      "caption": "(c) (c) 90% TP Result"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/lr.png",
+        "2508.17434v1/fig/ablation_latent/hr.png",
+        "2508.17434v1/fig/ablation_latent/ours.png",
+        "2508.17434v1/fig/ablation_latent/lr_2.png",
+        "2508.17434v1/fig/ablation_latent/hr_2.png",
+        "2508.17434v1/fig/ablation_latent/ours_2.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/lr.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/hr.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/ours.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/lr_2.png"
+      ],
+      "caption": "(a) (a) Low-Quality"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/hr_2.png"
+      ],
+      "caption": "(b) (b) Distill HR"
+    },
+    {
+      "imgs": [
+        "2508.17434v1/fig/ablation_latent/ours_2.png"
+      ],
+      "caption": "(c) (c) Distill Tea."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Real-world image super-resolution (Real-ISR) (Zhang et al. 2021; Wang et al. 2021) aims to reconstruct high-fidelity images from low-quality observations corrupted by compound degradations including noise contamination, nonlinear blur, and compression artifacts. Recently, diffusion models (DMs) have demonstrated significant promise for Real-ISR by leveraging their powerful priors to effectively address complex degradation patterns while recovering realistic textures and details (Ho, Jain, and Abbeel 2020; Nichol and Dhariwal 2021). Their impressive performance over GAN-based Real-ISR methods (Liang, Zeng, and Zhang 2022) has driven their widespread adoption in practical downstream applications. However, for resource-constrained environments, the iterative sampling nature and high computational demands of DMs fundamentally limit their deployment (Chen et al. 2025). Significant efforts in reducing diffusion model sampling steps have dramatically improved the inference latency of DM-based Real-ISR approaches. Recent advancements in efficient Real-ISR models, such as OSEDiff (Wu et al. 2024a) and TSD-SR (Dong et al. 2025) seek to condense the denoising process into a single step by carefully designed distillation while preserving high-quality restoration performance. However, these methods still depend on large pre-trained models, which require significant computational resources and footprint, posing challenges for real-time applications and edge-device deployment. There is a critical demand for more efficient and compact models that can be readily achieved while maintaining competitive performance. Diffusion compression primarily involves several key techniques, including operator optimization (Dao et al. 2022; Teng et al. 2024), precision quantization (He et al. 2023; Li et al. 2023a), width pruning (Wang et al. 2023; Castells et al. 2024), and depth pruning (Daniel Verdú 2024; Fang et al. 2024). Depth pruning serves as a simple but effective technique, favored for its linear acceleration and straightforward implementation. The conventional paradigm for depth pruning is dependent upon empirical (Kim et al. 2024) or importance-based metrics (Men et al. 2024; Han et al. 2015) to guide layer selection, yet it overlooks the recoverability of the model’s performance on its target task after being pruned. Instead of relying on static importance scores, probability-based mask learning aims to iteratively refine this sampling distribution, such that layers with gre"
+    },
+    {
+      "heading": "2 Related Work",
+      "text": "Real-world image super-resolution (Real-ISR) addresses the challenges of reconstructing high-resolution images from low-quality inputs affected by complex, unknown degradations. Early approaches like BSRGAN (Zhang et al. 2021) and Real-ESRGAN (Wang et al. 2021) pioneered synthetic degradation modeling using random blur, noise, and compression patterns to enhance generalization. While these methods improved the model’s performance, they often introduced undesirable artifacts. The emergence of diffusion models, particularly Stable Diffusion (Rombach et al. 2022; Esser et al. 2024), marked a significant advancement in perceptual quality. Techniques incorporating StableSR (Wang, Chan, and Loy 2023) , DiffBIR (Lin et al. 2023) and SeeSR (Wu et al. 2024b) demonstrated remarkable results in SR tasks, but their iterative denoising process rendered them impractical for time-sensitive applications. Recent efforts have focused on distilling multi-step diffusion processes into efficient one-step networks. Real-ISR methods such as OSEDiff (Wu et al. 2024a) and TSD-SR (Dong et al. 2025) introduced specialized distillation techniques for this purpose. Nevertheless, these models still inherit the substantial computational overhead of their diffusion backbones, with parameter counts often exceeding one billion. This high complexity poses a significant challenge for their deployment on mobile and edge devices. The deployment of large diffusion models on resource-constrained hardware necessitates efficient model compression techniques. TinyFusion (Fang et al. 2024) enables real-time generation by using learnable depth pruning, which is optimized with LoRA-based fine-tuning and Gumbel-Softmax sampling. Other methods, such as BK-SDM (Kim et al. 2024) and SnapFusion (Li et al. 2023b), reduce model size and latency through structural pruning and on-the-fly architecture modification. In the domain of super-resolution, AdcSR (Chen et al. 2024a) introduces an adversarial compression methodology that achieves a 3.7×\\times speedup and a 74% reduction in parameters, while preserving output quality through adversarial distillation. Collectively, these methods represent a substantial advancement in model compression, enabling resource-constrained hardware to generate high-quality outputs with improved computational efficiency."
+    },
+    {
+      "heading": "3 Methodology",
+      "text": "We aim to learn a compact but effective diffusion model for real-world image super-resolution (Real-ISR). To mitigate the computational load and inference latency caused by the excessively deep architecture of the TSD-SR network, we prioritize depth pruning (Section 3.1) due to its superior pruning efficiency, as shown in Fig. 3. In Section 3.2, we introduce several key innovations to improve computational efficiency, including a lightweight VAE, a conditional information removal strategy, and a pre-caching technology. Last, the complete training recipes are given in Section 3.3. Consider an NN-layers transformer parameterized by Φ=[ϕ1,ϕ2,…,ϕN]T\\Phi=[\\phi_{1},\\phi_{2},\\dots,\\phi_{N}]^{T}, where each ϕi∈ℝD\\phi_{i}\\in\\mathbb{R}^{D}. Our goal is to identify an optimal binary mask m∈{0,1}Nm\\in\\{0,1\\}^{N} that enables effective pruning while maintaining strong Super-Resolution (SR) performance. The pruning mechanism is defined by: Here, xix_{i} is the input to the ii-th layer, and ϕi​(xi)\\phi_{i}(x_{i}) is its output. Traditional methods for determining the masking scheme commonly rely on heuristic-based layer importance (e.g., sensitivity analysis) or empirical manual configurations. However, these carefully designed strategies typically overlook the intricate and interdependent layer dynamics within SR diffusion transformers, leading to suboptimal optimization and potentially weak recoverability in the retained layers."
+    },
+    {
+      "heading": "3.1 Dynamic Depth Pruning",
+      "text": "Consider an NN-layers transformer parameterized by Φ=[ϕ1,ϕ2,…,ϕN]T\\Phi=[\\phi_{1},\\phi_{2},\\dots,\\phi_{N}]^{T}, where each ϕi∈ℝD\\phi_{i}\\in\\mathbb{R}^{D}. Our goal is to identify an optimal binary mask m∈{0,1}Nm\\in\\{0,1\\}^{N} that enables effective pruning while maintaining strong Super-Resolution (SR) performance. The pruning mechanism is defined by: Here, xix_{i} is the input to the ii-th layer, and ϕi​(xi)\\phi_{i}(x_{i}) is its output. Traditional methods for determining the masking scheme commonly rely on heuristic-based layer importance (e.g., sensitivity analysis) or empirical manual configurations. However, these carefully designed strategies typically overlook the intricate and interdependent layer dynamics within SR diffusion transformers, leading to suboptimal optimization and potentially weak recoverability in the retained layers. Inspired by TinyFusion (Fang et al. 2024), instead of pursuing models that rely on immediate high-importance feedback, we propose identifying candidate layers with strong recoverability, enabling more efficient teacher-student knowledge distillation. We formalize the pruning process as a bi-level optimization problem:"
+    },
+    {
+      "heading": "3.2 Component Streamlining",
+      "text": "We identify three primary performance bottlenecks in the VAE of the TSD-SR framework: 1) Excessively large channel dimensions. As shown in Fig. 6(a), the MACs of components exhibit significant and widely varying reductions after pruning, particularly across compute-intensive modules such as the down, up and mid blocks. 2) Computationally intensive attention mechanisms. As shown in Fig. 6(b), compared to the resnet block, the attention block poses a more significant computational bottleneck, primarily due to its considerably higher MAC count. 3) Time-consuming standard convolution. Convolutional operations are computationally dominant within the VAE, constituting more than 85% of the overall computational workload. To address the above problem, we perform pruning on both the encoder and decoder. Specifically, following (Bohan 2023), we first prune the maximum channel width to 64 throughout the network, substantially reducing both parameter count and computational complexity. All self-attention modules are subsequently removed from the architecture to mitigate their substantial computational expense. To better accommodate higher compression rates, we integrate depthwise separable convolutions (Howard et al. 2017; Chollet 2017) into the encoder. However, the same modification proves detrimental to the decoder’s performance, leading us to restrict the use of lightweight convolutions to the encoder alone. In the TSD-SR model (our teacher), prompt embeddings, essential for text-to-image generation, contribute minimally to image SR tasks (Fig. 7), as it uses the default prompt embedding. Similarly, the time embedding layers, crucial for multi-step diffusion, are redundant in single-step SR and can be removed to reduce computational cost without affecting output quality. In TSD-SR architecture, shift and scale parameters are generated by adaLN-Zero modulation (Esser et al. 2024; Peebles and Xie 2023). A key finding is that these modulation parameters generated by our model stabilize post-training and no longer exhibit input dependency. This property enables us to pre-compute and cache these parameters, which are then loaded for inference, leading to a significant reduction in computational overhead."
+    },
+    {
+      "heading": "3.3 Training Scheme",
+      "text": "The Tiny encoder aligns with the teacher’s latent representations using MSE\\mathrm{MSE} loss, and the Tiny decoder is regularized by LPIPS\\mathrm{LPIPS} and GAN\\mathrm{GAN} losses to improve the fidelity and perceptual quality of the reconstructed images. To ensure the recoverability of pruning, we design the optimization of mask learning using distillation and task loss. Specifically, distillation loss is defined as L1\\mathrm{L}_{1} loss and task loss is defined as LPIPS\\mathrm{LPIPS} loss. A two-stage training approach is utilized to expedite model convergence. The first stage involves latent space training with a distillation loss for efficient feature alignment. The second stage then adds LPIPS\\mathrm{LPIPS} and GAN\\mathrm{GAN} losses in the pixel space to improve image-level fidelity."
+    },
+    {
+      "heading": "4 Experiments",
+      "text": "We utilize DIV2K (Agustsson and Timofte 2017), Flickr2K (Timofte et al. 2017), LSDIR (Li et al. 2023c), and FFHQ (Karras, Laine, and Aila 2019) for training. To synthesize low-resolution and high-resolution image pairs, we employ the same degradation pipeline as described in Real-ESRGAN (Wang et al. 2021). We evaluate the performance of our model on the synthetic DIV2K-Val (Agustsson and Timofte 2017) dataset, alongside two real-world datasets, RealSR (Cai et al. 2019) and DRealSR (Wei et al. 2020). The datasets consist of paired images with 128x128 low-quality and 512x512 high-quality resolutions. For evaluating our method, we apply both full-reference and no-reference metrics. Full-reference metrics include PSNR and SSIM (Wang et al. 2004) (calculated on the Y channel in YCbCr space) for fidelity, LPIPS (Zhang et al. 2018) and DISTS (Ding et al. 2020) for perceptual quality, and FID (Heusel et al. 2017) for distribution comparison. No-reference metrics include NIQE (Zhang, Zhang, and Bovik 2015), MUSIQ (Ke et al. 2021), MANIQA (Yang et al. 2022), CLIPIQA (Wang, Chan, and Loy 2023), TOPIQ (Chen et al. 2024b) and Q-Align (Wu et al. 2023). We categorize existing outstanding SR models into two groups, single-step and multi-step diffusion models. Single-step models include SinSR (Wang et al. 2024b), OSEDiff (Wu et al. 2024a), TSD-SR (Dong et al. 2025), and AdcSR (Chen et al. 2024a), and multi-step models include StableSR (Wang et al. 2024a), DiffBIR (Lin et al. 2023), SeeSR (Wu et al. 2024b), and ResShift (Yue, Wang, and Loy 2024). Additional details of GAN-based Real-ISR methods (Zhang et al. 2021; Chen et al. 2022; Liang, Zeng, and Zhang 2022; Wang et al. 2021) are given in the supplementary material."
+    },
+    {
+      "heading": "4.1 Experimental Settings",
+      "text": "We utilize DIV2K (Agustsson and Timofte 2017), Flickr2K (Timofte et al. 2017), LSDIR (Li et al. 2023c), and FFHQ (Karras, Laine, and Aila 2019) for training. To synthesize low-resolution and high-resolution image pairs, we employ the same degradation pipeline as described in Real-ESRGAN (Wang et al. 2021). We evaluate the performance of our model on the synthetic DIV2K-Val (Agustsson and Timofte 2017) dataset, alongside two real-world datasets, RealSR (Cai et al. 2019) and DRealSR (Wei et al. 2020). The datasets consist of paired images with 128x128 low-quality and 512x512 high-quality resolutions. For evaluating our method, we apply both full-reference and no-reference metrics. Full-reference metrics include PSNR and SSIM (Wang et al. 2004) (calculated on the Y channel in YCbCr space) for fidelity, LPIPS (Zhang et al. 2018) and DISTS (Ding et al. 2020) for perceptual quality, and FID (Heusel et al. 2017) for distribution comparison. No-reference metrics include NIQE (Zhang, Zhang, and Bovik 2015), MUSIQ (Ke et al. 2021), MANIQA (Yang et al. 2022), CLIPIQA (Wang, Chan, and Loy 2023), TOPIQ (Chen et al. 2024b) and Q-Align (Wu et al. 2023)."
+    },
+    {
+      "heading": "4.2 Comparison with Existing SR Methods",
+      "text": "We categorize existing outstanding SR models into two groups, single-step and multi-step diffusion models. Single-step models include SinSR (Wang et al. 2024b), OSEDiff (Wu et al. 2024a), TSD-SR (Dong et al. 2025), and AdcSR (Chen et al. 2024a), and multi-step models include StableSR (Wang et al. 2024a), DiffBIR (Lin et al. 2023), SeeSR (Wu et al. 2024b), and ResShift (Yue, Wang, and Loy 2024). Additional details of GAN-based Real-ISR methods (Zhang et al. 2021; Chen et al. 2022; Liang, Zeng, and Zhang 2022; Wang et al. 2021) are given in the supplementary material. Tab. 1 shows a comparison with DMs-based baselines in Real-ISR tasks. For the first four full-reference metrics, our model achieves performance comparable to its teacher TSD-SR and outperforms most other models, securing the second rank for LPIPS and DISTS. Furthermore, our model achieves the best result for the distribution metric FID. For the latter three no-reference metrics, it demonstrates competitive performance: outperforming all other models for NIQE, and ranking second for both MUSIQ and CLIPIQA, thereby surpassing most other methods. As illustrated in Fig. 1 and Fig. 8, TinySR achieves competitive performance in recovering high-quality, sharp, and photorealistic images. Visual artifacts, specifically the generation of fake textures, are frequently observed in outputs from multi-step models such as StableSR, SeeSR, DiffBIR, and ResShift due to their propensity for over-generation. A clear example, demonstrated in Fig. 8 (top), is the spurious generation of hair patterns in regions where they should not exist. OSEDiff and AdcSR consistently demonstrate suboptimal restoration performance, frequently yielding outputs with discernible blur. While TSD-SR exhibits excellent generation capabilities, it also tends to produce fake textures, as shown in Fig. 8 (bottom). TinySR, by contrast, demonstrates robust capabilities in reconstructing natural textures, notably encompassing structural integrity, botanical patterns, and sculpted surface details."
+    },
+    {
+      "heading": "4.3 Comparison with Depth Pruning Methods",
+      "text": "We evaluate the depth pruning methods following these baselines: (1) Perturbation-based – We randomly prune models and select one with minimal task loss (LPIPS) for training; (2) Similarity-based – Typically, these methods base their decisions on an analysis of the similarity between each layer’s input and output, such as Flux-Lite (Daniel Verdú 2024) and ShortGPT (Men et al. 2024); (3) Metric-based – Decision-making through metric in general, such as Sensitivity Analysis (Han et al. 2015) and SnapFusion (Li et al. 2023b). (4) Experience-based - We follow the design of BK-SDM (Kim et al. 2024) for corresponding pruning; (5) Probability-based – Decision by optimized probability parameters, such as TinyFusion (Fang et al. 2024) and our method. Randomly generating and then selecting the minimum loss yields a low initial loss, but exhibits extremely weak recovery ability after training. Similarity-based methods demonstrate suboptimal fidelity (poor DISTS) and pronounced inconsistencies across various no-reference metrics. For example, ShortGPT performs well on CLIPIQA but struggles considerably on MANIQA. Metric-based methods often exhibit a bias towards the metrics they optimize. For instance, while Sensitivity Analysis performs well on reference metrics, and SnapFusion excels on CLIPIQA due to its pruning scheme’s relation to it, both approaches demonstrate shortcomings in other metrics. Although BK-SDM and TinyFusion show some effectiveness, our method exhibits enhanced recoverability over all other approaches, performing favorably across both full-reference and no-reference evaluation metrics."
+    },
+    {
+      "heading": "4.4 Ablation Study",
+      "text": "Tab. 3 presents the ablation studies of VAE compression process. Channel pruning offers a significant reduction in computational overhead, with only a minor compromise to perceptual reconstruction fidelity. While removing the attention module effectively doubles inference speed, it can somewhat impact reconstruction quality. For lightweight convolution, an alternative approach, employing SnapGen’s (Chen et al. 2025) strategy of expanding channels in SepConv intermediate layers, yields performance comparable to our proposed solution. However, our method notably exhibit reduced computational overhead and superior inference efficiency. Our efforts culminated in a lightweight VAE that delivers reconstruction quality on par with the teacher, concurrently achieving a 10×\\times increase in inference speed and a 22×\\times reduction in MACs. Tab. 4 presents the ablation study on the elimination of text and time conditions, which demonstrates that our approach achieves a highly favorable trade-off between efficiency and quality. Excising the text embeddings and related context modules yields a 486M parameter, 108G MACs, and 8ms time reduction, while only marginally decreasing the CLIPIQA score by 0.0046 and the MANIQA score by 0.0048. Subsequent removal of the time modules further reduces parameters by 8M with a negligible impact on reconstruction quality. Given these results, these modules are omitted from our final design."
+    },
+    {
+      "heading": "5 Conclusion",
+      "text": "In this paper, we propose TinySR, a highly efficient model that incorporates several novel contributions. For depth pruning, we introduce a Dynamic Inter-block Activation mechanism and an Expansion-Corrosion Strategy to facilitate mask learning optimization. These proposed techniques involve a strategic trade-off between optimization complexity and exploratory potential. To further reduce computational load, we compress the VAE via channel pruning, attention module removal, and the use of lightweight SepConv. Finally, we accelerate inference by eliminating time- and prompt-conditioning modules and implementing pre-caching techniques. Consequently, TinySR achieves up to a 5.68×\\times speedup and a 83% parameter reduction compared to its teacher, TSD-SR, while maintaining high-quality results."
+    },
+    {
+      "heading": "B.1 More Quantitative Comparisons",
+      "text": "We compared GAN-based and diffusion-based methods across various datasets (DIV2K-Val (Agustsson and Timofte 2017), DrealSR (Wei et al. 2020), RealSR (Cai et al. 2019)), with the results presented in Tab. A.1. We observe that traditional GAN-based approaches (Zhang et al. 2021; Chen et al. 2022; Liang, Zeng, and Zhang 2022; Wang et al. 2021) generally excel on full-reference metrics, particularly PSNR and SSIM. However, some studies indicate that PSNR and SSIM often do not accurately reflect fidelity under more complex degradation conditions (Xie et al. 2024; Dong et al. 2025; Yu et al. 2024). In most perceptual quality metrics, such as NIQE (Zhang, Zhang, and Bovik 2015), MUSIQ (Ke et al. 2021), MANIQA (Yang et al. 2022) and CLIPIQA (Wang, Chan, and Loy 2023), diffusion-based methods demonstrate superior performance compared to these GANs, highlighting their enhanced capability in generating natural textures. TinySR achieved competitive performance across most metrics, demonstrating comparable results to its teacher model, TSD-SR, and showcasing the robust recoverability of the pruning methods."
+    },
+    {
+      "heading": "B.2 More Qualitative Comparisons",
+      "text": "Fig. B.1 presents a visual comparison between the GAN-based and diffusion-based methods. GAN-based methods often struggle to recover fine, high-frequency details, resulting in blurred textures. For instance, models such as BSRGAN, Real-ESRGAN, LDL, and FeMASR produce blurring on petal textures. Similarly, BSRGAN and LDL create overly smooth butterfly wings, while Real-ESRGAN and FeMASR fail to reconstruct crisp mushroom textures. This consistent lack of detail suggests a fundamental limitation in the ability of these GAN-based approaches to restore high-frequency information. Multi-step diffusion-based methods, such as StableSR, DiffBIR, SeeSR, and ResShift, can introduce artifacts when restoring natural textures like water and rocks, and may also produce blurred details. Notably, DiffBIR is particularly susceptible to over-generation, which can result in illogical or unnatural textures, as has been observed in the restoration of images containing mushrooms. Methods like OSEdiff, AdcSR, and SinSR can suffer from incomplete denoising and are prone to generating broken or fragmented textures during the super resolution process. Our model demonstrates highly competitive performance, excelling in both structural and texture recovery. Compared to other methods, it restores a greater degree of high-frequency detail while rigorously maintaining overall structural integrity."
+    },
+    {
+      "heading": "C.1 Ablation Study on Prompt Condition",
+      "text": "Tab. C.1 presents the results of token pruning of the teacher model. We found that pruning prompt information does not negatively impact certain full-referenced metrics. In fact, some metrics, such as LPIPS and DISTS, even show improvement at specific pruning rates. Token pruning primarily affects no-referenced metrics. However, we observe no significant performance degradation even at a 50% pruning ratio. Furthermore, performance degrades gracefully at higher pruning percentages without a sharp decline, which suggests that the contribution of textual information to the final image synthesis is limited. As shown in Fig. C.1, although TP 90% token’s output contains less fine-grained detail than the baseline, it effectively removes the noise from the low-quality input, resulting in an image with high visual quality."
+    },
+    {
+      "heading": "C.2 Ablation Study on Pruning Ratio",
+      "text": "Tab. C.2 compares the performance of our method against ShortGPT and TinyFusion across various metrics at token pruning ratios of 33%, 50%, and 67%. The results show our approach surpassing TinyFusion (Fang et al. 2024) and ShotGPT (Men et al. 2024) at every pruning ratio, which demonstrates its robust ability to recover performance. Furthermore, the model exhibits only a slight degradation in performance as the pruning ratio is increased from 33% to 50%, indicating the continued presence of parameter redundancy at the 33% level. However, as the pruning rate increases from 50% to 67%, the model’s performance on metrics such as DISTS and MANIQA declines sharply, indicating that excessive pruning leads to irreversible performance degradation."
+    },
+    {
+      "heading": "C.3 Ablation Study of Knowledge Distillation",
+      "text": "Tab. C.3 demonstrates the effectiveness of our knowledge distillation method under stage 1. We can draw the following conclusions: (1) Distillation employing GT (High-Quality) data consistently resulted in unsatisfactory performance, whether applied in the image space or the latent space. As illustrated in Fig. C.2, distillation using GT data yields smooth, blurred results, whereas using the teacher produces clearer textures. (2) Distillation performed in the image space achieves better scores on full-reference metrics such as SSIM, LPIPS, and DISTS. Distillation in the latent space yields superior no-reference metrics (MUSIQ, CLIPIQA, TOPIQ and Q-Align), with most even matching those of the teacher model. However, a potential compromise in reference metrics necessitates a second stage of training, which we perform in the image space."
+    },
+    {
+      "heading": "C.4 Ablation Study of Losses in Stage 2",
+      "text": "We conduct an ablation study on the Stage 2 training losses, as shown in Tab. C.4. The results indicate that Stage 2 training significantly improved image quality, particularly in terms of image fidelity. Specifically, we find that the inclusion of LPIPS loss is highly beneficial for improving reference metrics such as DISTS and FID. The addition of GAN loss, in turn, is helpful for enhancing several no-reference metrics, including NIQE and MANIQA. We ultimately weighted the two new losses to balance the trade-off between fidelity and the generative ability."
+    }
+  ],
+  "tables_count": 9,
+  "html_url": "https://arxiv.org/html/2508.17434v1",
+  "tables_text": [
+    "Table 1: Quantitative comparison of various methods on the DIV2K-Val dataset, with all efficiency metrics benchmarked on a NVIDIA V100 GPU. The best and second-best results are highlighted in bold, italic, respectively. Method SSIM ↑\\uparrow LPIPS ↓\\downarrow DISTS ↓\\downarrow FID ↓\\downarrow NIQE ↓\\downarrow MUSIQ ↑\\uparrow CLIPIQA ↑\\uparrow #Steps Time (s) MACs (G) #Param. (M) StableSR 0.5722 0.3111 0.2046 24.95 4.7737 65.78 0.6764 200 12.731 79940 1410 DiffBIR 0.5717 0.3469 0.2108 33.93 4.6056 68.54 0.7125 50 6.435 24234 1717 SeeSR 0.6057 0.3198 0.1953 25.81 4.8322 68.49 0.6899 50 5.722 65857 2524 ResShift 0.6234 0.3473 0.2253 42.01 6.3615 60.63 0.5962 15 0.755 5491 174 SinSR 0.6018 0.3262 0.2069 35.55 5.9981 62.95 0.6501 1 0.210 2095 174 OSEDiff 0.6109 0.2942 0.1975 26.34 4.7089 67.31 0.6681 1 0.168 2269 1761 AdcSR 0.6017 0.2853 0.1899 25.52 4.3580 68.00 0.6764 1 0.048 1049 456 TSD-SR 0.5808 0.2673 0.1821 29.16 4.3224 71.69 0.7416 1 0.147 2700 2112 Ours 0.5725 0.2793 0.1883 22.44 4.1500 69.90 0.7201 1 0.026 427 341",
+    "Table 2: Performance comparison of depth pruning methods on the DIV2K-Val dataset. Our method exhibits superior recovery performance relative to other pruning strategies. Method DISTS↓\\downarrow FID↓\\downarrow MANIQA↑\\uparrow CLIPIQA↑\\uparrow TOPIQ↑\\uparrow Q-Align↑\\uparrow Random-Min. 0.2012 31.40 0.5629 0.6944 0.6314 3.5698 Flux-Lite 0.2001 30.36 0.5822 0.6983 0.6529 3.6312 ShortGPT 0.2034 32.45 0.5681 0.7116 0.6584 3.6110 Sensitivity 0.1914 26.25 0.5879 0.6900 0.6583 3.7135 SnapFusion 0.2018 31.18 0.5788 0.7112 0.6579 3.6468 BK-SDM 0.1974 29.27 0.5792 0.6985 0.6562 3.6466 TinyFusion 0.1904 26.46 0.5880 0.6995 0.6580 3.7301 Ours 0.1883 22.44 0.6083 0.7201 0.6629 3.7774",
+    "Table 3: Ablation study of VAE compression on DrealSR. Method PSNR ↑\\uparrow SSIM ↑\\uparrow LPIPS ↓\\downarrow Time(ms) MACs(G) Tea. VAE 27.77 0.7559 0.2967 95.36 1781.91 + Chan. Pruning 27.49 0.7544 0.3052 22.79 146.56 + Rm. Attn. 27.36 0.7420 0.3222 11.22 131.91 SnapGen SepConv 27.50 0.7497 0.3054 10.75 89.74 Ours 27.56 0.7514 0.3038 9.25 78.48",
+    "Table 4: Ablation study of removing the text embeddings, time embeddings, and related modules on RealSR. Method CLIPIQA ↑\\uparrow MANIQA ↑\\uparrow Time (ms) MACs(G) #Param. (M) w/ Text & Time 0.7081 0.6283 35.7 535 1010 Ours 0.7035 0.6235 27.4 427 516",
+    "Table A.1: Quantitative comparison among different GAN-based and diffusion-based Real-ISR approaches on both synthetic and real-world benchmarks. “s” denotes the required number of sampling steps in the diffusion-based method. The best and second-best results are highlighted in bold, italic, respectively Dataset Method PSNR ↑\\uparrow SSIM ↑\\uparrow LPIPS ↓\\downarrow DISTS ↓\\downarrow FID ↓\\downarrow NIQE ↓\\downarrow MUSIQ ↑\\uparrow MANIQA ↑\\uparrow CLIPIQA ↑\\uparrow DIV2K-Val BSRGAN 24.58 0.6269 0.3502 0.2280 49.55 4.75 61.68 0.5071 0.5386 Real-ESRGAN 24.02 0.6387 0.3150 0.2123 38.87 4.83 61.06 0.5401 0.5251 LDL 23.83 0.6344 0.3256 0.2227 42.29 4.86 60.04 0.5350 0.5180 FeMASR 23.06 0.5887 0.3126 0.2057 35.87 4.74 60.83 0.5074 0.5997 StableSR-s200 23.27 0.5722 0.3111 0.2046 24.95 4.77 65.78 0.6164 0.6764 DiffBIR-s50 23.13 0.5717 0.3469 0.2108 33.93 4.61 68.54 0.6360 0.7125 SeeSR-s50 23.73 0.6057 0.3198 0.1953 25.81 4.83 68.49 0.6198 0.6899 ResShift-s15 24.71 0.6234 0.3473 0.2253 42.01 6.36 60.63 0.5283 0.5962 SinSR-s1 24.41 0.6018 0.3262 0.2069 35.55 6.00 62.95 0.5430 0.6501 OSEDiff-s1 23.72 0.6109 0.2942 0.1975 26.34 4.71 67.31 0.6131 0.6681 AdcSR-s1 23.74 0.6017 0.2853 0.1899 25.52 4.36 68.00 0.6090 0.6764 TSD-SR-s1 23.02 0.5808 0.2673 0.1821 29.16 4.32 71.69 0.6192 0.7416 TinySR-s1 (Ours) 22.76 0.5725 0.2793 0.1883 24.44 4.15 69.90 0.6083 0.7201 DRealSR BSRGAN 28.70 0.8028 0.2858 0.2143 155.61 6.54 57.15 0.4847 0.5091 Real-ESRGAN 28.61 0.8051 0.2818 0.2088 147.66 6.70 54.27 0.4888 0.4512 LDL 28.20 0.8124 0.2791 0.2127 155.51 7.14 53.94 0.4894 0.4476 FeMASR 26.87 0.7569 0.3156 0.2238 157.72 5.91 53.70 0.4413 0.5633 StableSR-s200 28.04 0.7454 0.3279 0.2272 144.15 6.60 58.53 0.5603 0.6250 DiffBIR-s50 25.93 0.6525 0.4518 0.2761 177.04 6.23 65.66 0.6296 0.6860 SeeSR-s50 28.14 0.7712 0.3141 0.2297 146.95 6.46 64.74 0.6022 0.6893 ResShift-s15 28.69 0.7874 0.3525 0.2541 176.77 7.88 52.40 0.4756 0.5413 SinSR-s1 28.38 0.7499 0.3669 0.2484 172.72 6.96 55.03 0.4904 0.6412 OSE",
+    "Table C.1: Ablation study of prompt token pruning (TP) on DrealSR dataset. The best is highlighted in bold. Method PSNR ↑\\uparrow LPIPS ↓\\downarrow DISTS ↓\\downarrow NIQE ↓\\downarrow MUSIQ ↑\\uparrow MANIQA ↑\\uparrow Baseline 27.77 0.2967 0.2136 5.9131 66.62 0.5927 TP 10% token 27.66 0.2945 0.2135 5.9536 66.57 0.5870 TP 25% token 27.65 0.2947 0.2135 5.9510 66.53 0.5861 TP 50% token 27.66 0.2924 0.2120 5.9350 66.35 0.5801 TP 75% token 27.62 0.2860 0.2122 6.0142 65.79 0.5783 TP 90% token 27.59 0.2866 0.2144 6.1461 65.01 0.5721"
+  ]
+}

@@ -1,0 +1,136 @@
+\section{Pixel Flows, Visual Backbones, and Preference Alignment}
+\label{sec:sec4_pixel}
+
+Accounting for 75 of the 169 papers (44.4\%), work around generative flows and representation backbones formed the main battleground of 2026 super-resolution. Across these studies, industrial and academic teams dismantled the standard combination of T2I captions, lossy compression VAEs, and multi-step latent diffusion along three fronts: replacing or bypassing reconstruction VAEs, simplifying probability-flow transport without heavy auxiliary networks, and aligning outputs to explicit user preferences rather than scalar metric compromises.
+
+\subsection{Escaping Lossy VAEs: Pre-VAE Grounding, Pixel Space, and Vision Backbones}
+For years, generative SR attributed the fidelity-realism gap solely to Blau and Michaeli's perception-distortion tradeoff~\cite{blau2018perception}. In late 2026, six independent works established a simpler engineering culprit: encoding an image through SD-VAE or FLUX-VAE erases subpixel structure and character edges before denoising even starts (Fig.~\ref{fig:p4_own_vae}).
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+  \tikzset{blk/.style={draw=ieeeedge, fill=ieeepanel, rounded corners=2.5pt, minimum height=0.52cm, inner sep=3pt, align=center}}
+  % Row 1: Legacy 2023-2025 Lossy VAE
+  \node[anchor=west, font=\scriptsize\bfseries, color=ieeecrit] at (0, 2.85) {2023--2025 Legacy:};
+  \node[blk] (l1) at (3.2, 2.85) {LR Input};
+  \node[blk, draw=ieeecrit, fill=red!6] (l2) at (5.6, 2.85) {Lossy SD/FLUX VAE\\[-1pt]\tiny($4\times$--$8\times$ compression)};
+  \node[blk] (l3) at (8.5, 2.85) {T2I Latent DiT\\[-1pt]\tiny(+ Text Captions)};
+  \node[blk, draw=ieeecrit, fill=red!6] (l4) at (11.3, 2.85) {VAE Decoder};
+  \node[blk] (l5) at (13.6, 2.85) {Subpixel Loss /\\[-1pt]\tiny Drift Risk};
+  \draw[->, ieeecrit] (l1) -- (l2); \draw[->, ieeecrit] (l2) -- (l3); \draw[->, ieeecrit] (l3) -- (l4); \draw[->, ieeecrit] (l4) -- (l5);
+
+  % Row 2: Route A - Pre-VAE Bypass (PGSR)
+  \node[anchor=west, font=\scriptsize\bfseries, color=ieeeblue] at (0, 1.95) {Route A (PGSR):};
+  \node[blk] (a1) at (3.2, 1.95) {Upsampled LR};
+  \node[blk] (a2) at (5.6, 1.95) {FLUX-VAE};
+  \node[blk, draw=ieeeblue, fill=ieeeblue!10] (a3) at (8.5, 1.95) {Pre-VAE Evidence\\[-1pt]\tiny(Gate $\sigma(g)$ + DFM)};
+  \node[blk] (a4) at (11.3, 1.95) {Modulated\\[-1pt]\tiny VAE Dec};
+  \node[blk, draw=ieeeteal, fill=teal!8] (a5) at (13.6, 1.95) {Grounded HR};
+  \draw[->] (a1) -- (a2); \draw[->] (a2) -- (a4);
+  \draw[->, ieeeblue, line width=0.8pt] (a1.north) -- ++(0,0.22) -| (a3.north);
+  \draw[->, ieeeblue, line width=0.8pt] (a3) -- (a4); \draw[->] (a4) -- (a5);
+
+  % Row 3: Route B - Vision Foundation Substrate (RAESR)
+  \node[anchor=west, font=\scriptsize\bfseries, color=cyan!70!black] at (0, 1.05) {Route B (RAESR):};
+  \node[blk] (b1) at (3.2, 1.05) {Degraded LR};
+  \node[blk, draw=cyan!70!black, fill=cyan!8, text width=4.6cm] (b2) at (6.9, 1.05) {Frozen 23-Layer DINOv3-L\\[-1pt]\tiny(Pixel Fidelity Layer 1 + Semantics Layer 24)};
+  \node[blk, draw=cyan!70!black, fill=cyan!8] (b3) at (11.3, 1.05) {1-Step ViT\\[-1pt]\tiny Decoder (37.2\,ms)};
+  \node[blk, draw=ieeeteal, fill=teal!8] (b4) at (13.6, 1.05) {Natural Manifold};
+  \draw[->, cyan!70!black, line width=0.8pt] (b1) -- (b2); \draw[->, cyan!70!black, line width=0.8pt] (b2) -- (b3); \draw[->] (b3) -- (b4);
+
+  % Row 4: Route C - Pure Pixel Space (SPGSR / PixelIR / HiFiPix)
+  \node[anchor=west, font=\scriptsize\bfseries, color=ieeeteal] at (0, 0.15) {Route C (Pixel SR):};
+  \node[blk] (c1) at (3.2, 0.15) {Bicubic LR};
+  \node[blk, draw=ieeeteal, fill=teal!8, text width=4.6cm] (c2) at (6.9, 0.15) {RGB Pixel Residual / Two-Flow\\[-1pt]\tiny(DINOv2 Layer-8 Route / CSWD Wavelet)};
+  \node[blk, draw=ieeeteal, fill=teal!8] (c3) at (11.3, 0.15) {Direct RGB Add\\[-1pt]\tiny(8.5--18.1\,ms)};
+  \node[blk, draw=ieeeteal, fill=teal!8] (c4) at (13.6, 0.15) {No VAE Loss};
+  \draw[->, ieeeteal, line width=0.8pt] (c1) -- (c2); \draw[->, ieeeteal, line width=0.8pt] (c2) -- (c3); \draw[->] (c3) -- (c4);
+\end{tikzpicture}
+\caption{How 2026 architectures bypass the lossy VAE bottleneck: legacy T2I pipelines erase high-frequency evidence during encoding, whereas PGSR injects pre-VAE bypasses, RAESR replaces the VAE with frozen DINOv3-L features, and SPGSR/PixelIR/HiFiPix operate directly in RGB pixel space.}
+\label{fig:p4_own_vae}
+\end{figure*}
+
+Dartmouth's PGSR (NeurIPS 2026)~\cite{arxiv_2608_09133} leaves FLUX.1-dev intact, extracts pixel evidence from the upsampled LR image prior to VAE encoding, and injects it along two paths: gated conditioning on the flow trajectory and multiscale modulation inside the frozen VAE decoder. Removing pixel grounding drops DIV2K-Val PSNR from 25.89 to 23.68\,dB (LPIPS worsens from 0.2104 to 0.2431), beating PiSA-SR~\cite{sun2025pisasr} (23.59\,dB) and OSEDiff~\cite{wu2024osediff} (23.16\,dB) by over 2.3\,dB.
+
+Rather than patching a VAE, vivo BlueImage Lab and BUPT's HiFiPix~\cite{arxiv_2610_35515} moves one-step Real-ISR directly onto the pixel-space HiDream-O1-Image generator. Leaving the VAE behind immediately surfaces two new pathologies: severe degradations trigger periodic grid artifacts across patches without VAE smoothing, and naive LoRA adaptation chokes texture generation non-uniformly across layers. Combining a cross-scale wavelet discriminator (CSWD), mixup contrastive self-distillation (MixCSD), and selective LoRA pruning brings DRealSR to 29.62\,dB PSNR / 0.7990 SSIM / 68.18 MUSIQ in 0.27\,s per image ($213\times$ faster than DiT4SR's 57.6\,s~\cite{duan2025dit4sr}; qualitative results in Fig.~\ref{fig:p4_hifipix_vis}).
+
+PixelSR~\cite{arxiv_2610_27759} and PixelIR~\cite{arxiv_2608_30782} train Rectified Flow directly in RGB pixel space and reveal why standard formulations fail there. PixelSR (773.4M, 25 steps) shows that standard velocity prediction ($\mathbf{v} = \boldsymbol{\epsilon} - \mathbf{x}_0$) diverges in full pixel space (LSDIR PSNR collapses to 15.02\,dB, LPIPS 1.248) because small low-noise errors amplify huge high-frequency variance. Switching to noise-floor-protected $\mathbf{u}_A$-prediction and Procrustes orthogonal flow decomposition restores balance (20.69\,dB / 0.2203 LPIPS / 73.19 MUSIQ), while scaling the orthogonal texture coefficient $\alpha$ smoothly adjusts high-frequency spectral power. PixelIR separates faithful structure recovery from detail synthesis via a two-flow student pyramid, condensing the final model to 32.9M parameters, 89.7G MACs, and 8.5\,ms latency (29.09\,dB PSNR / 0.269 LPIPS on DRealSR).
+
+Meanwhile, VOSR (CVPR 2026, OPPO \& PolyU)~\cite{arxiv_2604_03225} and SPGSR (Microsoft)~\cite{arxiv_2611_34418} refute the belief that Real-ISR depends on T2I text priors. VOSR stabilizes scratch-trained vision-only DiTs via restoration-oriented classifier-free guidance that retains an LR anchor, beating StableSR, SeeSR~\cite{wu2024seesr}, and OSEDiff at $<10\%$ of T2I training cost. Seven months later, Microsoft's SPGSR pushes this further: predicting an RGB residual with only 31.8M parameters guided by frozen DINOv2 routing (peaking around layer~8, MUSIQ 69.35 alone and 70.05 fused) plus a 0.3M local convolution to erase patch seams (lifting RealSR CLIPIQA from 0.6500 to 0.6765). On RTX PRO 6000 ($128\to 512$, FP16), SPGSR runs in 18.05\,ms using 0.293\,GiB memory ($3.35\times$ faster and $12\times$ leaner than VOSR-1.4B's 60.46\,ms / 3.628\,GiB) while training on 0.60\% of VOSR's HR pixels and outperforming VOSR across RealSR, DRealSR, and DIV2K-Val.
+
+Taking a distinct route, Alibaba Group and UC Berkeley's RAESR~\cite{arxiv_2610_04781} argues that the latent substrate, not latent restoration itself, is at fault. Replacing VAEs with fused features across 23 frozen layers of DINOv3-L unifies shallow pixel fidelity (40.95\,dB linear reconstruction at layer~1) and deep degradation-invariant semantics (83.6\% ImageNet probe accuracy at layer~24). Because degraded images stay near the natural manifold inside DINOv3-L space, a single-pass 415M ViT decoder (719M total) recovers pixel detail in 37.2\,ms on an H20 GPU ($227\times$ faster than multi-step VOSR) and wins 52.6\%, 57.7\%, and 70.7\% of human 2AFC preferences over TSD-SR, SUPIR, and DiffBIR. Thus, PGSR, SPGSR, HiFiPix, and RAESR all implement the same architectural fix from different angles: preserving shallow geometric anchoring alongside degradation-robust semantics.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{p4_hifipix_vis.png}
+\caption{Representative visual comparison across latent and pixel-space generative models (HiFiPix~\cite{arxiv_2610_35515}, Fig.~5), contrasting text and structural drift in SUPIR, DiT4SR, OSEDiff, and PiSA-SR against pixel-space restoration.}
+\label{fig:p4_hifipix_vis}
+\end{figure*}
+
+\subsection{Flow-Start Geometry, Teacher-Free Distillation, and 4K Tiling}
+The second front reexamined how noisy or degraded inputs should be transported to clean images in one or a few steps, and how multi-billion-parameter DiTs behave on ultra-high-resolution images.
+
+Early one-step distillation suffered from rigid fidelity-realism trade-offs and singular supports when flowing straight from $p_{\text{LR}}$ to $p_{\text{HR}}$. OFTSR (ICLR 2026)~\cite{arxiv_2412_09465} augments the LR start with Gaussian noise and constrains student and teacher onto the same ODE path, letting one model sweep from 28.99\,dB ($t=0$) to 0.127 LPIPS ($t=1$) by tuning the start time $t$. RFMSR~\cite{arxiv_2607_12753} sets the source distribution directly to an LQ-centered Gaussian $\mathcal{N}(y_0, I)$ and trains with joint one-step and conditional flow losses, supporting 1-to-many-step sampling with zero teacher distillation (ImageNet 1-step LPIPS 0.1961 vs. OSEDiff's 0.2675). AlloSR$^2$ (ECCV 2026)~\cite{arxiv_2604_19238} fixes prior collapse caused by swapping noise for raw LR latents through SNR-guided trajectory alignment (RealSR FID 112.88). Meanwhile, MFSR~\cite{arxiv_2603_20690} and Huawei/NJU's SMFSR~\cite{arxiv_2605_09328} introduce two-time-step average velocity fields (MeanFlow), avoiding explicit ODE unrolling while reaching 0.7545 CLIPIQA and 0.6611 MANIQA on DIV2K. MeanSR~\cite{arxiv_2608_09405} and IDaS-SR~\cite{arxiv_2604_24136} push teacher-free velocity learning and manifold inversion further, while SubDAPS~\cite{subdaps_2026} accelerates posterior sampling in lower-resolution subspaces and StrSR~\cite{strsr_2026} adds spectral trajectory regularization.
+
+Conventional variational score distillation (VSD) keeps three large models alive in GPU memory during training: frozen teacher, trainable student, and trainable fake-score LoRA. Huawei and NJU's DriftSR~\cite{arxiv_2610_04819} drops both the fake-score LoRA and adversarial discriminator by constructing a structure-modulated spatial drifting field directly inside the frozen teacher's intermediate features, reaching 0.7442 CLIPIQA / 67.49 MUSIQ on DRealSR in 0.195\,s per image. Similarly, TEASR (ECCV 2026)~\cite{arxiv_2606_16188} distills 20B-class DiTs on a single GPU for 1--30 steps (RealSR FID 103.97 in 1 step). Focusing on detail erosion during one-step compression, FiDeSR~\cite{arxiv_2603_02692} adds lightweight pixel-level residual refinement (DRealSR 28.90\,dB / 0.2836 LPIPS), FRAMER~\cite{arxiv_2512_01390} corrects internal low-frequency-first bias via frequency self-distillation, and Xiaomi's FSP-Diff~\cite{arxiv_2608_09373} injects ViT structural details along both denoising and text paths (28.85\,dB / 0.2741 LPIPS). On lighter residual chains, RSD~\cite{arxiv_2503_13358} beats its 15-step ResShift teacher in one step (RealSR LPIPS 0.273 vs. 0.360) and GTASR~\cite{arxiv_2602_24240} fixes consistency geometric distortion.
+
+When inference scales to 2560$\times$1440 or 4K, tiling introduces a thorny semantic trap diagnosed by ByteDance's DreamSR~\cite{arxiv_2605_15682}: feeding whole-image prompts to local patches hallucinates irrelevant objects (such as people among tree leaves), whereas local patch prompts under-generate texture. DreamSR's dual-branch MM-ControlNet routes global and patch captions separately, cutting 2560$\times$1440 runtime to 86\,s vs. DiT4SR's 228\,s on H20. Fill2SR (ECCV 2026)~\cite{arxiv_2609_33582} avoids an extra ControlNet entirely by reusing an inpainting DiT's native mask channel for LR evidence ($512\text{--}2048$ resolutions, up to $8\times$). Complementary approaches include TUDSR~\cite{arxiv_2606_09608} and VICR~\cite{arxiv_2606_00704} for resolution extrapolation and context completion, DNF-SR~\cite{arxiv_2609_15120} using Flux-Kontext dual inputs with negative-perception feature tuning, SPARK~\cite{arxiv_2609_03813} modulating just 8 dominant activation channels per DiT block, and dynamic routing via DDR~\cite{arxiv_2607_15711} and MoR-DASR~\cite{arxiv_2511_16024}. Beyond photography, Intel/NYU's CIDER~\cite{arxiv_2611_26963} pairs causal diffusion with game G-buffers for real-time 120p$\to$960p ($8\times$, ~13 FPS) rendering, while EA (SIGGRAPH Asia 2026)~\cite{arxiv_2611_21890} tunes diffusion LoRAs for 4K facial albedo and displacement assets without geometric skew.
+
+\subsection{Preference Alignment, Profile Separation, and Riemannian Noise}
+
+As fast generators saturated standard distortion benchmarks, four alignment methods addressed reward hacking and preference conflicts (Fig.~\ref{fig:p4_own_runtime}). ByteDance's OARS~\cite{arxiv_2603_12811} curates COMPASS-20K (19,200 labeled comparisons) to train a Qwen-3-VL process reward model balancing fidelity and quality gain (83.1\% SRIQA-Bench accuracy vs. PSNR's 34.7\%). Its ablations prove that optimizing purely for perceptual gain $\Delta Q = Q_{\text{SR}} - Q_{\text{LR}}$ triggers rapid policy collapse and high-frequency artifacts; only a three-stage schedule (cold-start flow, full-reference RL, and anchored shallow online RL) stabilizes LIQE at 4.3045 and MUSIQ at 71.41 on RealSR.
+
+FoA-SR~\cite{arxiv_2606_10275} runs a decisive test on FLUX.2-dev candidate pools ($M=4\text{--}8$): winners ranked by faithfulness $R_F$ and aesthetics $R_A$ disagree 78.4\% to 90.8\% of the time, with near-zero or slightly negative rank correlation ($-0.031$ to $-0.169$). Training a mixed adapter with $0.5 R_F + 0.5 R_A$ satisfies neither goal, collapsing PSNR from 24.86 to 22.64\,dB and worsening LPIPS from 0.2502 to 0.3252; separating Faithful and Aesthetic LoRA profiles resolves this conflict (Fig.~\ref{fig:p4_own_runtime}b). Similarly, LucidNFT~\cite{arxiv_2603_05947} normalizes multiple LR-anchored rewards within groups (winning 72.5\% human fidelity preference), while Alibaba's DetailScale-SR~\cite{arxiv_2611_24212} freezes restoration in stage one and binds detail richness to a single user slider $s \in [0,1]$ in stage two, moving cleanly from 26.52\,dB ($s=0.2$) to FID 88.40 ($s=1.0$) with zero text drift (whereas single-stage joint training loses 2\,dB PSNR).
+
+Addressing geometry in preference tuning, Kuaishou and CASIA's ASASR (ICML 2026)~\cite{arxiv_2605_23264} points out that flat Gaussian likelihood ratios ignore the steep power-law frequency decay of natural images, making isotropic noise unable to separate real texture from high-frequency hallucinations. Coloring the noise kernel under Sobolev Riemannian geometry hits 0.2784 LPIPS / 71.40 MUSIQ on DIV2K-Val and boosts downstream object detection ($\text{AP}^b$ 35.62 vs. 28.20 supervised). Parallel efforts include group DPO (GDPO-SR~\cite{gdpo_sr_2026}), LR-anchored MLLM GRPO rewards (RefReward-SR~\cite{arxiv_2603_24198}), and late-trajectory perceptual reinforcement (Bird-SR~\cite{arxiv_2602_07069}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{own_p4_runtime_pref.pdf}
+\caption{2026 generative runtime progress and preference conflicts: (a) shifting to pixel space and vision backbones slashes $512^2$ latency from 57.6\,s (DiT4SR) to 8.5--37.2\,ms; (b) mixing conflicting faithfulness and aesthetics rewards degrades both PSNR and LPIPS in FoA-SR~\cite{arxiv_2606_10275}.}
+\label{fig:p4_own_runtime}
+\end{figure*}
+
+\subsection{Cross-Method Synthesis and Open Tensions}
+Tables~\ref{tab:loss_evolution} and~\ref{tab:p4_architectures} summarize the four-generation progression of optimization objectives and compare representative 2026 generative architectures alongside hardware runtimes. Even after these breakthroughs, three unresolved tensions remain across RealSR and DRealSR: (1) high-MUSIQ/CLIPIQA alignment methods (0.71--0.76 CLIPIQA) still exhibit degraded LPIPS (0.29--0.36) and PSNR (21--23\,dB) relative to pixel-grounded models (25.5--29.6\,dB, LPIPS 0.22--0.28); (2) sub-40\,ms runtimes at $512^2$ do not yet scale directly to 4K smartphone photos (where HiFiPix uses 17.63\,GB VRAM and PGSR/DreamSR still require 39--86\,s); and (3) single-step predictors still lose long-horizon structural planning under extreme occlusion or darkness, driving methods such as MFSR, RFMSR, TEASR, and OFTSR to preserve elastic any-step interfaces.
+
+\begin{table*}[t]
+\centering
+\caption{Four-Generation Evolution of Super-Resolution Loss Functions and Alignment Objectives}
+\label{tab:loss_evolution}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.8cm} L{4.5cm} L{3.0cm} Y}
+\toprule
+\textbf{Objective Generation} & \textbf{Mathematical Mechanism} & \textbf{Representative Methods} & \textbf{Solved Issue \& Remaining Limitation} \\
+\midrule
+1. Static scalar mix & Linearly sums $\mathcal{L}_1 + \lambda_p \mathcal{L}_{\text{LPIPS}} + \lambda_g \mathcal{L}_{\text{GAN}}$ in shared weights & Real-ESRGAN, early 1-step baselines & Regression and perceptual gradients cancel at high frequencies; unstable reweighting. \\
+\addlinespace[2pt]
+2. Variational score distillation & Gradient difference between frozen teacher and fake-score LoRA & OSEDiff, TSD-SR, VARestorer & Removes multi-step latency, but trains three large models and suffers VAE/teacher drift. \\
+\addlinespace[2pt]
+3. Orthogonal projection \& feature drift & SVD null-space gradient projection or frozen-teacher feature drift & FreqOrtho-SR, PixelSR, DriftSR, RAESR & Eliminates dual-loss conflict and removes discriminators, yet lacks semantic reasoning on obliterated text. \\
+\addlinespace[2pt]
+4. Profile-aware RL \& Riemannian bounds & LR-anchored RL, dual-profile DPO, or Sobolev colored-noise constraints & OARS, FoA-SR, LucidNFT, ASASR, DetailScale-SR & Supports tunable sharpness without collapse, but remains vulnerable if NR-IQA metrics can be hacked. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Architectural Substrate, Bottleneck Removal, and Hardware Speed of Representative 2026 Generative SR Models}
+\label{tab:p4_architectures}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.6cm} L{3.1cm} L{5.8cm} Y}
+\toprule
+\textbf{Method} & \textbf{Representation Space} & \textbf{Core Mechanism} & \textbf{Steps / Params / Runtime} \\
+\midrule
+SPGSR~\cite{arxiv_2611_34418} (Microsoft) & RGB pixel + frozen DINOv2 & Learns RGB residual over bicubic LR via layer-8 DINO routing & 1 step / 31.8M (53.9M total) / 18.05\,ms (RTX PRO 6000, $512^2$) \\
+PixelIR~\cite{arxiv_2608_30782} (SAIL/SJTU) & RGB pixel pyramid & Distills 4-step image flow + detail residual flow into fast pyramid & 1 step / 32.9M / 89.7G MACs / 8.5\,ms \\
+RAESR~\cite{arxiv_2610_04781} (Alibaba/UCB) & Frozen 23-layer DINOv3-L & Replaces VAE entirely; decodes once from semantic-pixel continuum & 1 step / 415M dec (719M total) / 37.2\,ms (H20, $512^2$) \\
+HiFiPix~\cite{arxiv_2610_35515} (vivo/BUPT) & RGB pixel (HiDream-O1) & Cross-scale wavelet discriminator + MixCSD + selective LoRA prune & 1 step / 17.63\,GB VRAM / 0.27\,s (DRealSR 29.62\,dB) \\
+PGSR~\cite{arxiv_2608_09133} (NeurIPS 26) & Pre-VAE pixels + FLUX-VAE & Pre-VAE gating on flow + multiscale decoder feature modulation & 20 steps / 1.95\,s per step ($1792^2$ sparse attn) \\
+VOSR~\cite{arxiv_2604_03225} (CVPR 26) & Vision-only latent DiT & Dual visual conditioning + restoration CFG; $<10\%$ T2I cost & 1 step / 620.7M \& 1.74B / 94--95\,ms (A100 FP16, $512^2$) \\
+DriftSR~\cite{arxiv_2610_04819} (Huawei/NJU) & SD2.1 latent (no aux net) & Teacher intermediate feature drift field + DWT structure map & 1 step / 1,777M loaded / 0.195\,s ($512^2$) \\
+OARS / FoA-SR / DetailScale-SR & MLLM-RL / FLUX.2 / Qwen & Process RL / split Faithful-Aesthetic LoRAs / continuous slider $s$ & 1--many controllable steps \\
+\bottomrule
+\end{tabularx}
+\end{table*}

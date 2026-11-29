@@ -1,0 +1,5 @@
+Zhiheng Li Lei Chen Jie Zhou Jiwen Lu † † thanks: This work was supported in part by the National Key Research and Development Program of China under Grant 2023YFB280690, and in part by the National Natural Science Foundation of China under Grant 62321005, Grant 62336004, and Grant 62125603. (Corresponding author: Lei Chen) The authors are with the Department of Automation, Tsinghua University, Beijing, 100084, China. (E-mail:
+lizhihan21@mails.tsinghua.edu.cn;
+leichenthu@tsinghua.edu.cn;
+jzhou @tsinghua.edu.cn;
+lujiwen@tsinghua.edu.cn.) Abstract Screen content images are generally composed of texts and graphics. Compared to natural images, these man-made images contain a large quantity of sharp but repetitive structures. However, existing works in screen content super-resolution underutilize the special characteristics of screen content, leaving a large room to improve model performance and speed up. In this paper, we propose PixelSR, a simple yet effective method to improve super-resolution performance but with faster inferenc | emails: lizhihan21@mails.tsinghua.edu.cn,leichenthu@tsinghua.edu.cn,lujiwen@tsinghua.edu.cn

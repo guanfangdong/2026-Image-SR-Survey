@@ -1,0 +1,35 @@
+name: "Survey Correction, Omission, or Update"
+description: "Report a factual error, metric/table discrepancy, missing 2026 paper, or updated venue status."
+title: "[Correction] "
+labels: ["correction", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Image Super-Resolution in 2026**! Please provide details below and the author (Guanfang Dong, guanfang@ualberta.ca) will verify and update the survey promptly.
+  - type: dropdown
+    id: target
+    attributes:
+      label: Affected Version / Location
+      options:
+        - IEEE Transactions PDF (`2026_Image_SR_Survey_IEEE.pdf`)
+        - English Web Survey (`index.en.html`)
+        - Chinese Web Survey (`index.html`)
+        - Paper Catalog (`data/papers_catalog.js`)
+        - Multiple / All
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section, Table, Figure, or Paper ID
+      placeholder: "e.g., Table IX, Fig. 12, or arXiv:2610.04781"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue Details & Suggested Fix
+      description: Please quote the current text/number and link to the primary paper, official code, or venue page.
+    validations:
+      required: true

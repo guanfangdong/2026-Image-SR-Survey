@@ -1,0 +1,17 @@
+Chih-Hsiang Yang Email: FILL-IN-BEFORE-UPLOAD Address: Department of Electrical and Computer Engineering, Tamkang
+University, No. 151, Yingzhuan Rd., Tamsui District, New Taipei City 251301,
+Taiwan Chia-Min Lin Email: FILL-IN-BEFORE-UPLOAD Address: Department of Electrical and Computer Engineering, Tamkang
+University, No. 151, Yingzhuan Rd., Tamsui District, New Taipei City 251301,
+Taiwan Ching-Yu Tsai Email: FILL-IN-BEFORE-UPLOAD Address: Department of Electrical and Computer Engineering, Tamkang
+University, No. 151, Yingzhuan Rd., Tamsui District, New Taipei City 251301,
+Taiwan Yung-Che Wang Email: FILL-IN-BEFORE-UPLOAD Address: Department of Electrical and Computer Engineering, Tamkang
+University, No. 151, Yingzhuan Rd., Tamsui District, New Taipei City 251301,
+Taiwan Jen-Shiun Chiang Email: jsken.chiang@gmail.com Corresponding author: Corresponding author. Address: Department of Electrical and Computer Engineering, Tamkang
+University, No. 151, Yingzhuan Rd., Tamsui District, New Taipei City 251301,
+Taiwan Abstract Sparse attention mechanisms, which score all token pairs but propagate only the
+strongest, now underpin the most efficient Transformers for lightweight image
+super-resolution. This paper observes that sparsification changes what it means
+to improve such a network. A dense attention layer has one place where
+representation quality matters: the aggregation of attended features. A sparse
+layer has two, because the top- k k operator first decides which tokens
+survive and only then decides w | emails: jsken.chiang@gmail.com

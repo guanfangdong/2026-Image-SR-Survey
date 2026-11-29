@@ -1,0 +1,283 @@
+{
+  "id": "2610.25770",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2610.25770v1/santorini_gt_panel.png",
+        "2610.25770v1/santorini_stablesr_seed42_panel.png",
+        "2610.25770v1/santorini_diffbir_seed45_panel.png",
+        "2610.25770v1/knit_gt_bright_panel.png",
+        "2610.25770v1/knit_diffbir_bright_panel.png",
+        "2610.25770v1/knit_pure_bright_panel.png"
+      ],
+      "caption": "Figure 1: Limitation of conventional evaluation metrics. In the left example, PSNR favors a reconstruction that incorrectly depicts the building as a rock formation. In the right example, even the perceptual quality metric, MUSIQ (Ke et al., 2021) favors a reconstruction that alters the knitted texture present in the ground truth. In contrast, VHA and VHA+ assess the hallucinations, which conventional metrics fail to capture."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/overview_vha_diagram.png"
+      ],
+      "caption": "Figure 2: Overview of our bidirectional VQA-based hallucination assessment. Taxonomy-guided question–answer pairs are generated from both ground truth and super-resolved images, and each answer is scored under both images to assess evidence preservation and unsupported content."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/overview_vha_plus_diagram.png"
+      ],
+      "caption": "Figure 3: Overview of our VHA+ training pipeline. (a) Diverse GT–SR pairs are constructed using PiSA-SR and labeled with our VHA scores. (b) VHA+ is trained to predict these scores directly from image pairs."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/Canon_001_LR4__osediff_gt_overview.png",
+        "2610.25770v1/Canon_001_LR4__osediff_sr_overview.png",
+        "2610.25770v1/Canon_001_LR4__osediff_gt_zoom.png",
+        "2610.25770v1/Canon_001_LR4__osediff_sr_zoom.png",
+        "2610.25770v1/Nikon_018_LR4__osediff_gt_overview.png",
+        "2610.25770v1/Nikon_018_LR4__osediff_sr_overview.png",
+        "2610.25770v1/Nikon_018_LR4__osediff_gt_zoom.png",
+        "2610.25770v1/Nikon_018_LR4__osediff_sr_zoom.png",
+        "2610.25770v1/Nikon_034_LR4__diffbir_gt_overview.png",
+        "2610.25770v1/Nikon_034_LR4__diffbir_sr_overview.png",
+        "2610.25770v1/Nikon_034_LR4__diffbir_gt_zoom.png",
+        "2610.25770v1/Nikon_034_LR4__diffbir_sr_zoom.png"
+      ],
+      "caption": "Figure 4: Examples of Q/A generation and scoring on VHA-bench. 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} and 𝒬SR\\mathcal{Q}_{\\mathrm{SR}} denote Q/A sets generated from the GT image and SR outputs, respectively. For each Q/A pair, s⁡(I)s(I) denotes the answer score s⁡(I,q,a)s(I;q,a) computed by Eq. 2."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/gt_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/vosr_star_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/gt_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/vosr_star_crop.png",
+        "2610.25770v1/Figures/web_ui/web_ui.jpg",
+        "2610.25770v1/gt_panel.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/vosr_star_crop.png",
+        "2610.25770v1/x1.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/vosr_star_crop.png",
+        "2610.25770v1/x2.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/vosr_star_crop.png",
+        "2610.25770v1/x3.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/vosr_star_crop.png",
+        "2610.25770v1/x4.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/vosr_star_crop.png"
+      ],
+      "caption": "Table 4: Quantitative comparison of SR methods on RealSR and DRealSR. VOSR∗ denotes VOSR fine-tuned with auxiliary losses based on our VHA+ score and MUSIQ."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/gt_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_010_LR4/vosr_star_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/gt_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_017_LR4/vosr_star_crop.png"
+      ],
+      "caption": "Figure 6: Qualitative comparisons of bicubic upsampling and generative SR methods on RealSR testset. VOSR∗, fine-tuned using our VHA+ score and MUSIQ as auxiliary losses, shows fewer hallucinated details and more faithfully preserves ground-truth content than other methods."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/Figures/web_ui/web_ui.jpg"
+      ],
+      "caption": "Figure 7: Web interface used for the human hallucination study. Participants compare the ground-truth reference (left) with a super-resolution result (right) and assign a hallucination score from 1 (no hallucination) to 5 (severe hallucination), while ignoring differences in sharpness and noise."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/gt_panel.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_043_LR4/vosr_star_crop.png",
+        "2610.25770v1/x1.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Canon_047_LR4/vosr_star_crop.png",
+        "2610.25770v1/x2.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/Nikon_034_LR4/vosr_star_crop.png"
+      ],
+      "caption": "Figure 8: Qualitative comparisons of bicubic upsampling and generative SR methods on RealSR testset. VOSR∗, fine-tuned using our VHA+ score and MUSIQ as auxiliary losses, shows fewer hallucinated details and more faithfully preserves ground-truth content than other methods."
+    },
+    {
+      "imgs": [
+        "2610.25770v1/x3.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1137_x1/vosr_star_crop.png",
+        "2610.25770v1/x4.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/bicubic_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/stablesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/diffbir_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/seesr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/osediff_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/pure_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/vosr_crop.png",
+        "2610.25770v1/Figures/sr_qual/DSC_1286_x1/vosr_star_crop.png"
+      ],
+      "caption": "Figure 9: Qualitative comparisons of bicubic upsampling and generative SR methods on DRealSR testset. VOSR∗, fine-tuned using our VHA+ score and MUSIQ as auxiliary losses, shows fewer hallucinated details and more faithfully preserves ground-truth content than pretrained VOSR."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Generative image super-resolution (SR) can synthesize visually realistic details from low-resolution inputs by drawing on learned image priors (Wang et al., 2018; Wang et al., 2024; Wei et al., 2025; Wu et al., 2026). Since a low-resolution input can correspond to multiple high-resolution images, a plausible reconstruction may differ from the ground truth in its semantic content or visual attributes. An SR output may alter an object’s identity, remove meaningful details, or introduce a texture absent from the original image (Ren et al., 2025; Li et al., 2025b). Such discrepancies illustrate hallucinations in generative SR, which we define as the loss or alteration of ground-truth evidence in the super-resolved image, or the addition of content unsupported by the ground truth. Existing SR evaluation metrics do not adequately reflect whether reconstructed content is faithful to the ground truth. Figure 1 illustrates these limitations with visual examples in which conventional metrics favor less faithful reconstructions. Distortion metrics such as PSNR and perceptual similarity metrics such as LPIPS (Zhang et al., 2018) quantify discrepancies in pixel values or learned visual features, but these differences do not necessarily reflect the significance of a content change. Perceptual quality metrics (Ke et al., 2021; Wang et al., 2023; You et al., 2025) can assign favorable scores to visually realistic outputs even when their content is unsupported by the ground truth. We introduce VQA-based Hallucination Assessment (VHA), which compares how strongly the ground truth and the SR output support individual visual evidence. Prior work (Ren et al., 2025) produces a hallucination rating and its explanation, but does not explicitly quantify how individual content or attribute changes contribute to the rating. We represent these evidences as question–answer pairs about specific image content and attributes. If the image content is preserved, the same answer should remain supported under both images. Inspired by VQAScore (Lin et al., 2024b), we measure the changes by comparing the VLM’s answer log-probabilities across the two images on same question-answer pairs. We aggregate these probability differences into the VHA score."
+    },
+    {
+      "heading": "2 Related Works",
+      "text": "SR evaluation commonly considers distortion, perceptual similarity, and perceptual quality. Distortion metrics such as PSNR and SSIM (Wang et al., 2004) summarize pixel-wise reconstruction errors and local structural differences against a reference, respectively. LPIPS (Zhang et al., 2018) and DISTS (Ding et al., 2020) compare deep image representations, with DISTS explicitly combining structure and texture similarity. No-reference image quality assessment methods, including MUSIQ (Ke et al., 2021), CLIP-IQA (Wang et al., 2023), and DeQA-Score (You et al., 2025), estimate perceptual quality from the test image alone. A-FINE (Chen et al., 2025) combines reference-based comparisons with image naturalness estimates, extending quality prediction to settings where the reference itself may be imperfect. Generative SR models can produce visually realistic details while introducing semantic errors and spurious structures (Wu et al., 2024b; Wu et al., 2026). PURE (Wei et al., 2025) addresses this issue by integrating image understanding with autoregressive restoration to preserve semantic content and local structures. However, its evaluation does not separately quantify hallucinations. To directly assess hallucinations, Ren et al. (2025) introduce Hallucination Score, which prompts GPT-4o with low-resolution, super-resolved, and ground-truth images to produce an overall hallucination rating and an accompanying explanation. Although the explanation can identify specific discrepancies, their individual contributions to the overall rating are not explicitly quantified. VHA constructs its assessment signal by aggregating measured changes in support for individual visual evidences. Visual question answering has been used to assess the semantic alignment and factual correctness of generated images. TIFA (Hu et al., 2023) and VQ2 (Yarom et al., 2023) generate questions from textual descriptions and use VQA models to evaluate whether the specified content appears in an image. Davidsonian Scene Graph (DSG) (Cho et al., 2024) organizes atomic questions into dependency graphs to improve semantic coverage and answer consistency. VQAScore (Lin et al., 2024b) measures image–text alignment through the probability of a “Yes” answer to a question asking whether the image depicts the supplied text. I-HallA (Lim et al., 2025) evaluates factual correctness in text-to-image generation using VQA accuracy on curated multiple-choice questions informed by factual knowledge and visual evide"
+    },
+    {
+      "heading": "3 VQA-based Hallucination Assessment",
+      "text": "We introduce VQA-based Hallucination Assessment (VHA) to quantify hallucinations in a super-resolved image (ISRI_{\\mathrm{SR}}) using its ground-truth counterpart (IGTI_{\\mathrm{GT}}) as the reference. To examine diverse semantic content and visual attributes, we generate taxonomy-guided question–answer (Q/A) pairs from both images (Section 3.1) using a vision-language model (VLM). For each Q/A pair, we compare the VLM’s answer log-probabilities under the two images on same Q/A pairs. GT-derived pairs assess the loss or alteration of original evidence, while SR-derived pairs assess unsupported additions; we aggregate these probability differences into a bidirectional hallucination score (Section 3.2). Figure 2 illustrates our assessment pipeline. We first generate Q/A pairs covering both high-level semantics and low-level visual attributes using a VLM. Without explicit guidance on what to examine, a VLM may focus its questions on certain types of content and attributes while overlooking others. We therefore use a taxonomy to guide Q/A generation across different types of visual evidence. The high-level categories comprise scene semantics, object semantics, and text or logos, while the low-level categories comprise color and tone, edges and shapes, and texture. We organize Q/A generation around explicitly identified visual targets to limit repeated questions about the same content. Within each category, we first prompt the VLM to identify visible content or attributes. We then prompt it to generate one question and a short answer for each identified item. We apply this procedure independently to IGTI_{\\mathrm{GT}} and ISRI_{\\mathrm{SR}} to obtain the corresponding Q/A sets, 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} and 𝒬SR\\mathcal{Q}_{\\mathrm{SR}}, respectively. The full prompts for both stages are provided in Appendix A."
+    },
+    {
+      "heading": "3.1 Taxonomy-guided question–answer generation",
+      "text": "We first generate Q/A pairs covering both high-level semantics and low-level visual attributes using a VLM. Without explicit guidance on what to examine, a VLM may focus its questions on certain types of content and attributes while overlooking others. We therefore use a taxonomy to guide Q/A generation across different types of visual evidence. The high-level categories comprise scene semantics, object semantics, and text or logos, while the low-level categories comprise color and tone, edges and shapes, and texture. We organize Q/A generation around explicitly identified visual targets to limit repeated questions about the same content. Within each category, we first prompt the VLM to identify visible content or attributes. We then prompt it to generate one question and a short answer for each identified item. We apply this procedure independently to IGTI_{\\mathrm{GT}} and ISRI_{\\mathrm{SR}} to obtain the corresponding Q/A sets, 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} and 𝒬SR\\mathcal{Q}_{\\mathrm{SR}}, respectively. The full prompts for both stages are provided in Appendix A."
+    },
+    {
+      "heading": "3.2 Bidirectional hallucination scoring",
+      "text": "We assess hallucinations by evaluating whether GT content is preserved in SR and whether SR content is supported by GT. Forward and reverse scoring use 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} and 𝒬SR\\mathcal{Q}_{\\mathrm{SR}}, respectively, to compare each same answer’s likelihood under both images. For a question (qq) and an answer consisting of TT tokens (a=(a1,…,aT)a=(a_{1},\\ldots,a_{T})), we compute the mean token-level log-probability under a fixed VLM (pϕp_{\\phi}) in a teacher-forced manner: We define the answer score as the difference between the image-conditioned and text-only answer log-probabilities: where ∅\\varnothing denotes an input without an image. We then use each Q/A pair’s score on its source image to gate its contribution to the hallucination score."
+    },
+    {
+      "heading": "4 Learning a Lightweight Hallucination Assessment Model",
+      "text": "VHA requires repeated VLM inference, and its full pipeline is not end-to-end differentiable. We therefore train VHA+, a lightweight, differentiable model that predicts VHA scores directly from GT–SR image pairs. Figure 3 illustrates dataset construction (Section 4.1) and model training (Section 4.2). We construct GT-SR pairs spanning different degrees of content preservation and alteration by varying the input resolution and enhancement settings. Each GT image is downsampled at multiple scales and restored with PiSA-SR (Sun et al., 2025), whose pixel-level and semantic-level controls vary fidelity and perceptual detail. We label each pair with its VHA score to obtain the training dataset 𝒟={(IGT(i),ISR(i),hi)}i=1N\\mathcal{D}=\\{(I_{\\mathrm{GT}}^{(i)},I_{\\mathrm{SR}}^{(i)},h_{i})\\}_{i=1}^{N}, where hi=H⁡(IGT(i),ISR(i))h_{i}=H(I_{\\mathrm{GT}}^{(i)},I_{\\mathrm{SR}}^{(i)}) and NN is the number of image pairs. Additional dataset construction details are provided in Section 5.1. VHA+ predicts the VHA score from the distance between learned representations of the GT image and SR outputs. Following the DINO-based scoring approach of Hallucination Score (Ren et al., 2025), we use a shared DINOv3 encoder fθf_{\\theta} (Siméoni et al., 2025) to extract the final CLS tokens, zGT=fθ​(IGT)z_{\\mathrm{GT}}=f_{\\theta}(I_{\\mathrm{GT}}) and zSR=fθ​(ISR)z_{\\mathrm{SR}}=f_{\\theta}(I_{\\mathrm{SR}}). An affine transformation maps their cosine distance to the VHA score scale:"
+    },
+    {
+      "heading": "4.1 Training dataset construction",
+      "text": "We construct GT-SR pairs spanning different degrees of content preservation and alteration by varying the input resolution and enhancement settings. Each GT image is downsampled at multiple scales and restored with PiSA-SR (Sun et al., 2025), whose pixel-level and semantic-level controls vary fidelity and perceptual detail. We label each pair with its VHA score to obtain the training dataset 𝒟={(IGT(i),ISR(i),hi)}i=1N\\mathcal{D}=\\{(I_{\\mathrm{GT}}^{(i)},I_{\\mathrm{SR}}^{(i)},h_{i})\\}_{i=1}^{N}, where hi=H⁡(IGT(i),ISR(i))h_{i}=H(I_{\\mathrm{GT}}^{(i)},I_{\\mathrm{SR}}^{(i)}) and NN is the number of image pairs. Additional dataset construction details are provided in Section 5.1."
+    },
+    {
+      "heading": "4.2 Model architecture and training objective",
+      "text": "VHA+ predicts the VHA score from the distance between learned representations of the GT image and SR outputs. Following the DINO-based scoring approach of Hallucination Score (Ren et al., 2025), we use a shared DINOv3 encoder fθf_{\\theta} (Siméoni et al., 2025) to extract the final CLS tokens, zGT=fθ​(IGT)z_{\\mathrm{GT}}=f_{\\theta}(I_{\\mathrm{GT}}) and zSR=fθ​(ISR)z_{\\mathrm{SR}}=f_{\\theta}(I_{\\mathrm{SR}}). An affine transformation maps their cosine distance to the VHA score scale: where α\\alpha and β\\beta are learned scale and offset parameters. We fine-tune the final transformer blocks and learn the affine parameters, while keeping the earlier blocks frozen. Supervision from VHA encourages the learned feature distance to reflect content loss, alteration, and unsupported additions. The training objective combines mean squared error (MSE) on standardized scores with a Pearson correlation loss:"
+    },
+    {
+      "heading": "5 Experiments",
+      "text": "We construct VHA-bench, a human-annotated hallucination benchmark, by collecting human judgments of hallucination in generative SR outputs. For this study, we use 90 ground-truth images from the RealSR validation set (Cai et al., 2019). Each 512×512512\\times 512 GT image is downsampled to 128×128128\\times 128, and the low-resolution input is restored to 512×512512\\times 512 using six generative SR methods: StableSR (Wang et al., 2024), DiffBIR (Lin et al., 2024a), SeeSR (Wu et al., 2024b), OSEDiff (Wu et al., 2024a), PURE (Wei et al., 2025) and VOSR (Wu et al., 2026), yielding 540 GT–SR pairs. We conduct a human study with 200 participants, each randomly assigned 54 GT–SR pairs for evaluation. Using the GT image as reference, participants rate hallucination on a five-point scale, from 1 (no hallucination) to 5 (severe hallucination), focusing on changes in semantic content and visual attributes while ignoring differences in sharpness or noise alone. Each GT–SR pair receives approximately 20 ratings on average, which we aggregate into a mean opinion score (MOS). The study interface is shown in Figure 7 in the appendix. We use existing evaluation metrics to examine their correlations with human hallucination judgments on VHA-bench and to assess the outputs of SR methods. The metrics include PSNR and SSIM for pixel-level similarity, and LPIPS (Zhang et al., 2018), DISTS (Ding et al., 2020), DINO, and CLIP for feature-level similarity. For DINO and CLIP, we compute cosine distances between the final-layer CLS features of GT and SR images using frozen pretrained DINOv3 ViT-B/16 and CLIP ViT-B/16 encoders (Siméoni et al., 2025; Radford et al., 2021), respectively. For no-reference image quality assessment (NR-IQA), we include MUSIQ (Ke et al., 2021), CLIP-IQA (Wang et al., 2023), Q-Insight (Li et al., 2025a), VisualQuality-R1 (Wu et al., 2025), and DeQA-Score (You et al., 2025). We also include A-FINE (Chen et al., 2025) as a generalized full-reference IQA (GFR-IQA) metric. We use Qwen3-VL-8B-Instruct (Bai et al., 2025) for Q/A generation and answer scoring. For bidirectional VHA scoring, we set τg=−2\\tau_{g}=-2, τs=0\\tau_{s}=0 and τm=0.5\\tau_{m}=0.5. For VHA+ training dataset construction, we select 20,000 images each from LSDIR (Li et al., 2023) and TextVQA (Singh et al., 2019) and use their 512×512512\\times 512 center crops as GT images. We downsample each GT image by factors of 0.50.5, 0.3750.375, and 0.250.25 and restore the degraded inputs using PiSA-SR (S"
+    },
+    {
+      "heading": "5.1 Experimental Setup",
+      "text": "We construct VHA-bench, a human-annotated hallucination benchmark, by collecting human judgments of hallucination in generative SR outputs. For this study, we use 90 ground-truth images from the RealSR validation set (Cai et al., 2019). Each 512×512512\\times 512 GT image is downsampled to 128×128128\\times 128, and the low-resolution input is restored to 512×512512\\times 512 using six generative SR methods: StableSR (Wang et al., 2024), DiffBIR (Lin et al., 2024a), SeeSR (Wu et al., 2024b), OSEDiff (Wu et al., 2024a), PURE (Wei et al., 2025) and VOSR (Wu et al., 2026), yielding 540 GT–SR pairs. We conduct a human study with 200 participants, each randomly assigned 54 GT–SR pairs for evaluation. Using the GT image as reference, participants rate hallucination on a five-point scale, from 1 (no hallucination) to 5 (severe hallucination), focusing on changes in semantic content and visual attributes while ignoring differences in sharpness or noise alone. Each GT–SR pair receives approximately 20 ratings on average, which we aggregate into a mean opinion score (MOS). The study interface is shown in Figure 7 in the appendix. We use existing evaluation metrics to examine their correlations with human hallucination judgments on VHA-bench and to assess the outputs of SR methods. The metrics include PSNR and SSIM for pixel-level similarity, and LPIPS (Zhang et al., 2018), DISTS (Ding et al., 2020), DINO, and CLIP for feature-level similarity. For DINO and CLIP, we compute cosine distances between the final-layer CLS features of GT and SR images using frozen pretrained DINOv3 ViT-B/16 and CLIP ViT-B/16 encoders (Siméoni et al., 2025; Radford et al., 2021), respectively. For no-reference image quality assessment (NR-IQA), we include MUSIQ (Ke et al., 2021), CLIP-IQA (Wang et al., 2023), Q-Insight (Li et al., 2025a), VisualQuality-R1 (Wu et al., 2025), and DeQA-Score (You et al., 2025). We also include A-FINE (Chen et al., 2025) as a generalized full-reference IQA (GFR-IQA) metric. We use Qwen3-VL-8B-Instruct (Bai et al., 2025) for Q/A generation and answer scoring. For bidirectional VHA scoring, we set τg=−2\\tau_{g}=-2, τs=0\\tau_{s}=0 and τm=0.5\\tau_{m}=0.5. For VHA+ training dataset construction, we select 20,000 images each from LSDIR (Li et al., 2023) and TextVQA (Singh et al., 2019) and use their 512×512512\\times 512 center crops as GT images. We downsample each GT image by factors of 0.50.5, 0.3750.375, and 0.250.25 and restore the degraded inputs using PiSA-SR (S"
+    },
+    {
+      "heading": "5.2 Results",
+      "text": "Figure 4 illustrates how generated Q/A pairs capture high-level semantic content and low-level visual attributes, and how their score differences reflect changes between the GT image and SR outputs. In the first example, the Q/A pair about the original text in 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} yields a higher s⁡(IGT)s(I_{\\mathrm{GT}}) than s⁡(ISR)s(I_{\\mathrm{SR}}), whereas the pair about the hallucinated text in 𝒬SR\\mathcal{Q}_{\\mathrm{SR}} yields a lower s⁡(IGT)s(I_{\\mathrm{GT}}) than s⁡(ISR)s(I_{\\mathrm{SR}}). In the second, the Q/A pair about texture in 𝒬GT\\mathcal{Q}_{\\mathrm{GT}} yields a higher s⁡(IGT)s(I_{\\mathrm{GT}}) than s⁡(ISR)s(I_{\\mathrm{SR}}), whereas the pair about background texture in 𝒬SR\\mathcal{Q}_{\\mathrm{SR}} yields a lower s⁡(IGT)s(I_{\\mathrm{GT}}) than s⁡(ISR)s(I_{\\mathrm{SR}}). The Q/A pairs about unchanged letters receive nearly identical scores across the two images. In the third, a Q/A pair in 𝒬SR\\mathcal{Q}_{\\mathrm{SR}} captures newly introduced wood-grain texture, with s⁡(IGT)s(I_{\\mathrm{GT}}) much lower than s⁡(ISR)s(I_{\\mathrm{SR}}). Table 1 shows that VHA and VHA+ achieve higher correlations with human hallucination judgments than the existing metrics evaluated on VHA-bench. VHA achieves Spearman and Pearson correlations of 0.618 and 0.645, respectively, compared with at most 0.282 and 0.299 among the existing metrics. The low correlations of these baselines suggest that general image similarity and quality measures alone are insufficient to capture human judgments of hallucination severity. VHA+ achieves correlations of 0.659 and 0.675, respectively, similar to those of VHA. These results demonstrate that the lightweight predictor retains strong agreement with human judgments without requiring VLM inference at evaluation time. Table 1 compares hallucination assessment methods using the same VLM backbone (Qwen3-VL-8B-Instruct). Direct rating provides the VLM with GT images and SR outputs and prompts it to assign a hallucination rating from 1 to 5. The full prompt is provided in Appendix D. HS prompting uses exactly the same prompt as Hallucination Score (Ren et al., 2025), with GT images, low-resolution inputs, and SR outputs. Both baselines show reasonable correlations with human judgments, but their discrete ratings provide limited granularity. Also, neither baseline explicitly quantifies how visual elements or attributes contribute to the hallucination score. Our method achieves higher correlations while providing continuou"
+    },
+    {
+      "heading": "5.3 Ablation studies and analysis",
+      "text": "Table 2 presents ablation results for VHA scoring on VHA-bench. Table 2(2(a)) shows that bidirectional scoring achieves higher correlations with human judgments than either forward or reverse scoring alone. Table 2(2(b)) shows that scores from high-level Q/A pairs align more closely with human hallucination judgments than those from low-level pairs. Combining both further improves correlations, suggesting that high-level semantic content and low-level visual attributes provide complementary information for assessing hallucination. Finally, Table 2(2(c)) evaluates forward thresholding with τg\\tau_{g} in Eq. 3 and reverse thresholding with τs\\tau_{s} and τm\\tau_{m} in Eq. 4. Both help suppress unreliable Q/A contributions and improve correlations with human judgments. We compute high- and low-level VHA scores using only high- and low-level Q/A pairs, respectively. Figure 5 shows their Spearman correlations with existing metrics on VHA-bench. The high-level score correlates weakly with pixel-level similarity metrics (PSNR and SSIM) and perceptual similarity metrics (LPIPS and DISTS), while showing relatively higher correlations with semantic feature distances (DINO and CLIP) and most NR-IQA metrics. Compared with the high-level score, the low-level score shows higher correlations with most existing metrics, especially for pixel-level and perceptual similarity metrics. This pattern suggests that many existing metrics reflect low-level visual changes more closely than high-level semantic changes. Table 3 compares the parameter counts and inference times of VHA and VHA+. We measure the average inference time per image pair over 50 pairs on a single NVIDIA RTX A6000. VHA+ uses 85M parameters, compared with 8,767M for VHA, and reduces the average inference time from 101 s to 17 ms per pair. This corresponds to approximately 5,900×5{,}900\\times faster inference under the measured configuration. By directly predicting scores without VLM inference, VHA+ substantially reduces evaluation cost while retaining strong agreement with human judgments."
+    },
+    {
+      "heading": "5.4 Fine-tuning Super-Resolution with VHA+",
+      "text": "The lightweight and differentiable design of VHA+ allows it to guide generative SR training. We use the hallucination score predicted by the frozen VHA+ model as an auxiliary loss. Following Hallucination Score (Ren et al., 2025), we combine this loss with a MUSIQ-based quality objective (Ke et al., 2021) to discourage oversmoothing and preserve perceptual quality. We fine-tune pretrained VOSR (Wu et al., 2026) by adding these terms to its original distillation objective while retaining its training pipeline. We denote the fine-tuned model as VOSR∗. Training details, including datasets, loss weights, and optimization settings, are provided in Appendix F.1. Table 5.4 compares VOSR∗ with pretrained generative SR models and bicubic upsampling on the RealSR (Cai et al., 2019) and DRealSR (Wei et al., 2020) test sets provided by StableSR (Wang et al., 2024). Although bicubic upsampling achieves high pixel-level similarity score, it produces blurry outputs which results in low perceptual quality score. Also, it does not synthesize new fine details, thereby limiting hallucinations arising from unsupported additions. Consistently, bicubic upsampling achieves better VHA and VHA+ scores than the pretrained generative SR models. VOSR∗ improves all reported metrics over VOSR on both datasets, including VHA and VHA+. These results suggest that combining VHA+-based supervision with a perceptual quality objective can reduce hallucination while maintaining perceptual quality. Figure 6 illustrates examples in which VOSR∗ better preserves text and suppresses spurious textures compared with VOSR. In the top example, VOSR∗ more faithfully reconstructs the digit “8”, whose shape is distorted in the VOSR output. In the bottom example, VOSR∗ reduces spurious textures, more closely matching the smoother appearance of the GT image. Additional qualitative examples are provided in Appendix G."
+    },
+    {
+      "heading": "6 Conclusion",
+      "text": "We propose a bidirectional VQA-based method (VHA) for evaluating hallucination in generative image super-resolution. Taxonomy-guided questions cover high-level semantic content and low-level visual attributes, enabling assessment of diverse forms of hallucination. Bidirectional comparisons of answer score assess both the loss or alteration of ground-truth evidence and unsupported additions in SR outputs. This addresses a gap in conventional SR evaluation, where visually realistic details can receive favorable quality scores despite misrepresenting the original content. We also train VHA+, a lightweight model that directly predicts hallucination score without VLM inference. On our human-annotated benchmark, VHA and VHA+ achieve high correlations with human hallucination judgments. Furthermore, our VHA+-based supervision extends this assessment to SR model training. We believe this work adds a complementary dimension to SR evaluation and encourages future research to consider hallucination alongside perceptual quality when developing SR models. Tables 5–8 provide the full prompt templates used for taxonomy-guided evidence discovery and evidence-conditioned question–answer generation in Section 3. We use separate templates for high-level semantics and low-level visual attributes, and apply the same templates independently to ground truth and super-resolved images. We train the last four transformer blocks of the DINOv3 ViT-B/16 encoder and the affine scale and offset parameters, while keeping the earlier layers frozen. We set λcorr=3\\lambda_{\\mathrm{corr}}=3 in Eq. 7 and train VHA+ using AdamW (Loshchilov and Hutter, 2019) for 20,000 steps with a batch size of 32. The learning rates are 10−610^{-6} for the encoder and 10−410^{-4} for the affine parameters."
+    },
+    {
+      "heading": "E.1 VHA scoring threshold ablations",
+      "text": "Table 10 shows the effects of the GT answer-score threshold τg\\tau_{g} in Eq. 3 and the SR answer-score threshold τs\\tau_{s} and margin τm\\tau_{m} in Eq. 4. VHA is relatively insensitive to variations in these hyperparameters. However, overly strict or permissive thresholds can reduce correlations with human judgments. These results suggest that appropriate thresholds help suppress noisy Q/A contributions while preserving informative ones."
+    },
+    {
+      "heading": "E.2 VHA+ training ablations",
+      "text": "Table 11 presents VHA+ training ablations. Table 11(11(a)) shows the results of varying the Pearson correlation loss weight λcorr\\lambda_{\\mathrm{corr}} in Eq. 7. An appropriate correlation loss weight improves agreement with human judgments compared with MSE alone. Table 11(11(b)) shows the results for different numbers of trainable transformer blocks. Updating fewer or more than four blocks yields lower correlations, which may reflect underfitting and overfitting, respectively."
+    },
+    {
+      "heading": "F.1 Additional Training Details",
+      "text": "VOSR (Wu et al., 2026) first trains a multi-step SR model and then distills it into a one-step student. We fine-tune the pretrained one-step student with the additional VHA+ and MUSIQ losses while keeping the released multi-step model fixed as the teacher. We use the full LSDIR training set (Li et al., 2023) and all 800 DIV2K training images (Agustsson and Timofte, 2017). Following VOSR’s training setup, we use random 512×512512\\times 512 crops and its degradation pipeline. The fine-tuning objective is where ℒdistill\\mathcal{L}_{\\mathrm{distill}} is VOSR’s original distillation loss. The auxiliary losses ℒVHA+\\mathcal{L}_{\\mathrm{VHA+}} and ℒMUSIQ\\mathcal{L}_{\\mathrm{MUSIQ}} are the score predicted by the frozen VHA+ model and the negative MUSIQ score (Ke et al., 2021), respectively. We set γvha=0.1\\gamma_{\\mathrm{vha}}=0.1 and γmusiq=0.001\\gamma_{\\mathrm{musiq}}=0.001. We fine-tune the student for 1,000 updates using AdamW (Loshchilov and Hutter, 2019), a learning rate of 10−510^{-5}, and a batch size of 16. We use an exponential moving average (EMA) with decay 0.990.99."
+    },
+    {
+      "heading": "F.2 SR fine-tuning ablations",
+      "text": "Table 12 shows the results of varying the VHA+ and MUSIQ loss weights in Eq. 9. Increasing the VHA+ loss weight tends to lower perceptual-quality scores, whereas increasing the MUSIQ loss weight can reduce image similarity and increase VHA+ scores. These results suggest that appropriate loss weights are needed to reduce hallucinations while maintaining perceptual quality."
+    }
+  ],
+  "tables_count": 20,
+  "html_url": "https://arxiv.org/html/2610.25770v1",
+  "tables_text": [
+    "Table 1: Spearman (ρ\\rho) and Pearson (rr) correlations with human mean opinion scores (MOS) for hallucination, computed on 540 SR outputs from six methods and rated by 200 participants. Higher correlations indicate closer agreement with human judgments. VHA denotes our bidirectional VQA-based assessment method, while VHA+ is its learned predictor that operates without VLM inference. Category Method ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow Category Method ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow Pixel sim. PSNR 0.162 0.181 Feature sim. LPIPS 0.083 0.089 SSIM 0.010 0.012 DISTS 0.066 0.069 NR-IQA MUSIQ -0.008 -0.014 DINO 0.081 0.115 CLIP-IQA 0.168 0.159 CLIP 0.282 0.273 Q-Insight 0.080 0.036 Hallucination Assessment Direct rating 0.497 0.482 VQ-R1 0.175 0.126 HS prompting 0.543 0.563 DeQA 0.145 0.156 VHA (Ours) 0.618 0.645 GFR-IQA A-FINE 0.173 0.299 VHA+ (Ours) 0.659 0.675",
+    "Table 2: Ablations of VHA scoring on VHA-bench. ρ\\rho and rr denote Spearman and Pearson correlations. (a) Bidirectional scoring Scoring ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow Forward 0.516 0.562 Reverse 0.465 0.560 Bidirectional 0.618 0.645 (b) High- and low-level Q/A Q/A set ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow High only 0.539 0.584 Low only 0.204 0.197 High + Low 0.618 0.645 (c) Forward and reverse thresholding Forward Reverse ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow ✓\\checkmark 0.570 0.614 ✓\\checkmark 0.607 0.635 ✓\\checkmark ✓\\checkmark 0.618 0.645",
+    "(a) Bidirectional scoring Scoring ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow Forward 0.516 0.562 Reverse 0.465 0.560 Bidirectional 0.618 0.645",
+    "(b) High- and low-level Q/A Q/A set ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow High only 0.539 0.584 Low only 0.204 0.197 High + Low 0.618 0.645",
+    "(c) Forward and reverse thresholding Forward Reverse ρ↑\\rho\\,\\uparrow r↑r\\,\\uparrow ✓\\checkmark 0.570 0.614 ✓\\checkmark 0.607 0.635 ✓\\checkmark ✓\\checkmark 0.618 0.645",
+    "Table 3: Parameter counts and average inference time of VHA and VHA+. Method Parameters (M) Inference time (ms) VHA 8,767 101,000 VHA+ 85 17"
+  ]
+}

@@ -1,0 +1,8 @@
+Linwei Dong      
+Qingnan Fan      
+Yuhang Yu      
+Qi Zhang Affiliation: Zhejiang University Affiliation: Vivo Mobile Communication Co. Ltd Jinwei Chen      
+Yawei Luo † Changqing Zou Affiliation: Zhejiang University Affiliation: Vivo Mobile Communication Co. Ltd Affiliation: Zhejiang Lab Abstract Real-world image super-resolution (Real-ISR) focuses on recovering high-quality images from low-resolution inputs that suffer from complex degradations like noise, blur, and compression.
+Recently, diffusion models (DMs) have shown great potential in this area by leveraging strong generative priors to restore fine details.
+However, their iterative denoising process incurs high computational overhead, posing challenges for real-time applications.
+Although one-step distillation methods, su | emails: 

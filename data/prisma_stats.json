@@ -1,0 +1,22 @@
+{
+  "total_raw_merged": 395,
+  "excluded_pre2026": 2,
+  "time_eligible_2026": 393,
+  "excluded_by_domain": {
+    "Remote Sensing / Hyperspectral / Thermal / Astronomical": 68,
+    "Medical / Bio / Microscopy Imaging": 70,
+    "Video / Streaming / Temporal SR": 39,
+    "Non-SR / False Positive": 11,
+    "Scientific Fields / PDE / Non-Visual Signals": 13,
+    "3D / Light Field / Depth / LiDAR / Point Cloud / Spherical": 23
+  },
+  "total_included": 169,
+  "pillar_counts": {
+    "P4_Generative_Flow": 75,
+    "P5_Semantic_Reference": 27,
+    "P1_Physical_Efficient": 31,
+    "P6_Audit_Eval": 14,
+    "P2_Continuous_Primitives": 14,
+    "P3_Discrete_VAR": 8
+  }
+}

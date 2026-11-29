@@ -1,0 +1,205 @@
+{
+  "id": "2503.13358",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2503.13358v1/teaser_ours_final_image_realset65_panda_crop_8.png"
+      ],
+      "caption": "Figure 1: A comparison between the recent diffusion-based methods for SR - ResShift [72], SinSR [58], OSEDiff [62], SUPIR [70] - and the proposed RSD method. Our model has two advantages compared with other distillation-based models: (1) It achieves superior perceptual quality compared to SinSR; (2) It requires less computational resources compared to OSEDiff, see Tab. 4. (”-N” behind the method name represents the number of inference steps, and the value in the bracket is MUSIQ↑\\uparrow [26] for full images). Please zoom in ×5\\times 5 times for a better view."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/RSD_Scheme.png"
+      ],
+      "caption": "Figure 3: The training framework of RSD. We begin by encoding the (LR, HR) pair (y0,x0)(y_{0},x_{0}) into the latent space (zy,z0)(z_{y},z_{0}). First, to compute the LPIPS loss ℒLPIPS\\mathcal{L}_{\\text{LPIPS}}, we use zyz_{y} to sample zTz_{T} and generate the output z^0\\widehat{z}_{0} from timestep TT (following procedure of one-step inference), then decode it back to pixel space to obtain x^0\\widehat{x}_{0}. Second, for the multistep distillation loss, we obtain input data ztnz_{t_{n}} from the forward diffusion process in latent space (1) and generate z^0tn\\widehat{z}_{0}^{t_{n}}. We then perform posterior sampling (2) to obtain ztz_{t}, process it using both the fake and teacher ResShift models, and compute the distillation losses ℒθ\\mathcal{L}_{\\theta} and ℒfake\\mathcal{L}_{\\text{fake}} from Proposition 3.1. Finally, to compute the GAN loss ℒGAN\\mathcal{L}_{\\text{GAN}}, we extract features from the encoder part of the fake U-Net model fϕf_{\\phi} and use an additional discriminator head."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_bike1_crop_7.png",
+        "2503.13358v1/main_text_ours_final_image_realset65_vegetable1_crop_2.png",
+        "2503.13358v1/main_text_ours_final_image_realset65_bears_crop_17.png",
+        "2503.13358v1/main_text_ours_final_image_realset65_street1_crop_1.png",
+        "2503.13358v1/main_text_ours_final_image_realset65_0032_crop_0.png",
+        "2503.13358v1/main_text_ours_final_image_realset65_urban1_crop_19.png"
+      ],
+      "caption": "Figure 4: Visual comparison on real-world samples from RealSet65 [72]. Please zoom in ×5\\times 5 times for a better view."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_bike1_crop_7.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_vegetable1_crop_2.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_bears_crop_17.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_street1_crop_1.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_0032_crop_0.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/main_text_ours_final_image_realset65_urban1_crop_19.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realset65_im_lq1_crop_3.png"
+      ],
+      "caption": "Figure 6: Failure case from RealSet65 [72]. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_004_crop_14.png",
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_045_crop_0.png",
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_047_crop_0.png",
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_022_crop_2.png"
+      ],
+      "caption": "Figure 7: Visual comparison on real-world samples from RealSR [3]. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_004_crop_14.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_045_crop_0.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_047_crop_0.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_realsr_Nikon_022_crop_2.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_drealsr_P1171010_crop_0.png",
+        "2503.13358v1/appendix_ours_final_image_drealsr_sony_1_crop_1.png",
+        "2503.13358v1/appendix_ours_final_image_drealsr_Canon_40_crop_3.png",
+        "2503.13358v1/appendix_ours_final_image_drealsr_DSC_1326_crop_0.png"
+      ],
+      "caption": "Figure 8: Visual comparison on real-world samples from DRealSR [61]. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_drealsr_P1171010_crop_0.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_drealsr_sony_1_crop_1.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_drealsr_Canon_40_crop_3.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2503.13358v1/appendix_ours_final_image_drealsr_DSC_1326_crop_0.png"
+      ],
+      "caption": ""
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Single image super-resolution (SR) [12, 16, 24] belongs to the category of inverse imaging problems aiming to reconstruct the high-resolution (HR) image given its low-resolution (LR) observation suffering from degradations. These degradations are usually complex and unknown for real-world scenarios when dealing with digital single-lens reflex cameras [3, 61, 23], referred to as the blind real-world SR problem. The SR problem is highly ill-posed, and many methods have been proposed in the literature to address it. Recently, diffusion models have been developed for the blind SR problem [72, 44, 42, 40, 55, 6, 7] and became a strong alternative for methods based on generative adversarial networks (GAN) [57, 73, 25] due to their good capabilities to learn complex data distributions [10]. The competitive perceptual quality of diffusion models for different real-world SR problems is also supported by bigger human evaluation preferences compared to GAN-based methods, as shown in [44, 55]. Early diffusion methods for SR constructed a denoising process, which starts from Gaussian prior and ends in the HR image, while the LR image is used as a condition for the input of the denoiser [44, 42, 40]. However, this strategy also leads to significant computational resources and slow inference time, requiring dozens or hundreds for the number of function evaluations (NFE) of the denoiser and limiting diffusion models based on these strategies from practically important real-time SR on consumer devices. Consequent research works for diffusion-based SR methods developed different approaches to accelerate those models while maintaining their high quality. Among them, ResShift [72] achieves perceptually high results in solving the real-world SR problem using only 15 NFE. This model surpasses or provides competitive performance when compared with state-of-the-art (SOTA) models from the other classes, including GANs [57, 73, 25, 33], transformers [31] and previous diffusion models [42]. However, the inference time for ResShift still remains 10x times larger than that of GAN-based models, as shown in [72, Tab. 2]. The challenge arises when considering the problem of further acceleration of diffusion models while maintaining their perceptual quality at the same level. As shown in SinSR [58], ResShift exhibits degraded performance with artifacts if NFE is further reduced. To overcome this problem, SinSR [58] proposed a knowledge distillation algorithm for ResShift in 1 NFE, which i"
+    },
+    {
+      "heading": "2 Related work",
+      "text": "GAN-based SR models. With the rise of GAN perspective [17], one line of research works adapted the GAN framework to the SR problem [28, 45, 57, 73] and achieved much better perceptual quality of the generated HR images than previously developed regression-based methods [12, 27, 13, 34, 77], which minimize the mean squared error (MSE) between the recovered HR image and the ground truth. Among those works, Real-ESRGAN [57] and BSRGAN [73] suggested effective degradation pipelines to synthesize explicitly LR-HR image pairs for modeling real-world data. Previous methods assumed a pre-defined degradation process (e.g., bicubic), which leads to limited generalizability. The degradation pipelines of [57, 73] improved the results of GAN-based SR models for real-world images and have also been widely used by diffusion-based [72, 62, 55] and transformer-based SR models [31]. Diffusion-based SR Models. Existing methods, which adapt diffusion models [20, 50, 49, 47] for the blind SR problem, can be split into several categories depending on how they utilize the LR image. The first category of methods uses the LR image as an additional condition for the input of the denoiser and trains the denoiser from scratch [44, 42, 40]. The second category of methods utilizes unconditional to the LR image pre-trained diffusion priors and modifies the reverse process of diffusion models [55, 6, 7]. The third category of diffusion-based SR methods argues that big NFE is needed for those models due to the Gaussian prior, which is not optimal for an SR problem where the LR image already contains structural information about the HR image. Following this motivation, methods from the third category suggest starting the denoising process from the combination of the LR image and a random noise while solving the blind SR problem [72, 36, 71]. As a representative SR model from this class, ResShift [72] has several advantages: (1) it achieves SOTA results for blind real-world SR using only 15 NFE; at the same time methods [36, 71] considered only simple degradations and used hundreds of NFE; (2) similar to LDM [42], ResShift performs a diffusion process in the latent space of an autoencoder [15], but also is 2-4 times faster and provides better perception-distortion trade-off than LDM. Acceleration of diffusion-based SR Models. While diffusion models surpass GANs in generative performance [10], their slow inference remains the key challenge. To mitigate this issue, various acceleration techni"
+    },
+    {
+      "heading": "3 Method",
+      "text": "We start with recalling the ResShift formulation in \\wasyparagraph3.1. Then, we propose our method for distillation of the ResShift teacher model in a one-step generator and derive its computationally tractable form in \\wasyparagraph3.2. We expand the method for the multistep generator in \\wasyparagraph3.3 and add additional supervised losses in \\wasyparagraph3.4. We then combine everything and finalize the total objective for our RSD method in \\wasyparagraph3.5. Remark. While we derive our distillation method RSD for ResShift, we note that ResShift is essentially a conditional DDPM [20] diffusion, where the forward process ends in a Gaussian centered at the LR image. Therefore, our distillation method can be generalized, if needed, to any diffusion model built on the DDPM framework. As a part of the diffusion model class, ResShift can be described by specifying the forward (noising) process, the parametrization of the reverse (denoising) process, and the objective for training the reverse process."
+    },
+    {
+      "heading": "3.1 Background",
+      "text": "As a part of the diffusion model class, ResShift can be described by specifying the forward (noising) process, the parametrization of the reverse (denoising) process, and the objective for training the reverse process. Forward process. Consider pair of (LR,HR)(\\text{LR},\\text{HR}) images (y0,x0)∼pdata​(y0,x0){(y_{0},x_{0})\\!\\sim\\!p_{\\text{data}}(y_{0},x_{0})}. For a residual e0=y0−x0{e_{0}\\!=\\!y_{0}\\!-\\!x_{0}}, ResShift uses the forward process with Gaussian kernel: where αt=ηt−ηt−1\\alpha_{t}=\\eta_{t}-\\eta_{t-1}, α1=η1\\alpha_{1}=\\eta_{1} and {η}t=1T\\{\\eta\\}_{t=1}^{T} is a schedule, while kk is a hyper-parameter controlling the noise variance. The corresponding posterior distribution is given as:"
+    },
+    {
+      "heading": "3.2 Residual Shifting Distillation (RSD)",
+      "text": "Our goal is to distill a given ResShift teacher model f∗​(xt,y0,t)f^{*}(x_{t},y_{0},t) into a stochastic one-step student generator GθG_{\\theta}, which maps the LR image y0y_{0} to the HR image x0x_{0}. To achieve this goal, we parametrize the generator x^0=Gθ​(xT,y0,ϵ)\\widehat{x}_{0}=G_{\\theta}(x_{T},y_{0},\\epsilon) to have three inputs: the LR image y0y_{0}, its noisy version xT∼q⁡(xT|y0)x_{T}\\sim q(x_{T}|y_{0}) and additional noise input ϵ∼𝒩⁡(ϵ|0,I)\\epsilon\\sim\\mathcal{N}(\\epsilon|0,I). We denote by pθ​(x^0|xT,y0)p_{\\theta}(\\widehat{x}_{0}|x_{T},y_{0}) the distribution of GθG_{\\theta} produced for given y0,xTy_{0},x_{T} and random ϵ\\epsilon. Then, we force the generator to produce such data pθ​(x^0|y0)p_{\\theta}(\\widehat{x}_{0}|y_{0}), that ResShift trained on it will coincide with the teacher model f∗​(xt,y0,t)f^{*}(x_{t},y_{0},t). We consider the following objective: where pθ​(x^0,y0,xt)p_{\\theta}(\\widehat{x}_{0},y_{0},x_{t}) is provided by mapping LR image by a generator x^0=Gθ​(xT,y0,ϵ)\\widehat{x}_{0}=G_{\\theta}(x_{T},y_{0},\\epsilon) and using posterior distirbution q⁡(xt|x^0,y0)q(x_{t}|\\widehat{x}_{0},y_{0}) given in (2). In turn, fGθ​(xt,y0,t)f_{G_{\\theta}}(x_{t},y_{0},t) is the ResShift model trained on the generator data pθ​(x^0|y0)p_{\\theta}(\\widehat{x}_{0}|y_{0}). The gradient ∇θℒθ\\nabla_{\\theta}\\mathcal{L}_{\\theta} includes the term ∇θfGθ​(xt,y0,t)\\nabla_{\\theta}f_{G_{\\theta}}(x_{t},y_{0},t), which is not tractable since the backpropagation through the whole learning of the ResShift model fGθ​(xt,y0,t)f_{G_{\\theta}}(x_{t},y_{0},t) is computationally not feasible. To alleviate the problem, we propose another expression of ℒθ\\mathcal{L}_{\\theta}: For a given teacher model f∗​(xt,y0,t)f^{*}(x_{t},y_{0},t), objective (6) can be expanded in a tractable form as:"
+    },
+    {
+      "heading": "3.3 Multistep RSD training",
+      "text": "To further improve the quality of images produced by our method, we consider the multistep training of the generator following previous diffusion distillation works [68, 79, 51]. We fix a subset of NN timesteps 1<t1<⋯<tN=T1<t_{1}<\\dots<t_{N}=T and append additional time conditioning for the generator Gθ​(xt,t,y0,ϵ)G_{\\theta}(x_{t},t,y_{0},\\epsilon). We denote by x^0tn\\widehat{x}_{0}^{t_{n}} output of generator Gθ​(xt,t,y0,ϵ)G_{\\theta}(x_{t},t,y_{0},\\epsilon) at timestep tnt_{n}. In this setup the generator GθG_{\\theta} should approximate distributions pθ​(x^0|xtn,y0)≈q⁡(x0|xtn,y0)p_{\\theta}(\\widehat{x}_{0}|x_{t_{n}},y_{0})\\approx q(x_{0}|x_{t_{n}},y_{0}) for all fixed timesteps tnt_{n} instead of only approximation the distribution pθ​(x^0|xT,y0)≈q⁡(x0|xT,y0)p_{\\theta}(\\widehat{x}_{0}|x_{T},y_{0})\\approx q(x_{0}|x_{T},y_{0}) in one step training. For multistep training, we generate input data q⁡(xtn|y0)q(x_{t_{n}}|y_{0}) using ground truth data distribution p⁡(x0|y0)p(x_{0}|y_{0}) of LR and HR images and posterior distribution (2). Then, we use the objective from Proposition 3.1 to train the generator for all tnt_{n} simultaneously. At inference, we use a single sampling step to maximize speed. This strategy shows better results than one-step training since training across multiple time steps appears to help the network learn more robust mappings (see Tab. 5). For consistency, we denote x^0\\widehat{x}_{0} single-step network output at the timestep TT."
+    },
+    {
+      "heading": "3.4 Supervised losses",
+      "text": "In our distillation approach, we rely on the teacher’s prediction to guide the solution. However, this approach may yield suboptimal results due to inherent approximation errors in the estimation of x0x_{0}. To mitigate this issue, we integrate additional losses into the distillation process. LPIPS Loss. Inspired by OSEDiff [62], we used LPIPS loss in our approach. By employing LPIPS loss (ℒLPIPS\\mathcal{L}_{\\mathrm{LPIPS}} [76]), we enable the student model to directly compare its output with the high-resolution ground truth in terms of perceptually features. This comparison helps the network to recover essential textures and structural details that might be missed when relying on the teacher’s guidance. Despite OSEDiff also used MSE loss for better fidelity alignment we found that it did not help in our setup. GAN Loss. In line with DMD2 [68], we integrate a GAN loss into our framework. Incorporating the GAN loss enhances the student model’s capacity to align its predictions with the distribution of high-resolution images, thereby yielding overall superior image quality. Our minimalist design - adding a classification branch to the bottleneck of the fake ResShift (see Fig. 3) - mirrors DMD2. While previous works [68, 65] implemented GAN loss for comparing marginal distributions of noised data and generator ouput, we notice, that using GAN loss to compare clean data distribution pd​a​t​a​(x0|y0)p_{data}(x_{0}|y_{0}) with clean generator distribution pθ​(x^0tn|y0)p_{\\theta}(\\widehat{x}_{0}^{t_{n}}|y_{0}) at each timestep tnt_{n} is more effective:"
+    },
+    {
+      "heading": "3.5 Putting everything together",
+      "text": "Translation into a Latent Space. Thus far, we assumed that loss functions operate in the image space (denoted as xx), although the ResShift model was originally trained in the latent space (denoted as zz). We also move our losses to the latent space, eliminating redundant latent encoding and decoding when computing losses. Specifically, we calculate the distillation loss (ℒθ\\mathcal{L}_{\\theta}) and GAN loss (ℒGAN\\mathcal{L}_{\\text{GAN}}) in the latent space, while the LPIPS loss (ℒLPIPS\\mathcal{L}_{\\text{LPIPS}}) remains in the image space, as the LPIPS network was originally trained there. Final Algorithm. The final loss function for each tnt_{n} is: A detailed description of the complete algorithm is provided in Appendix B, with a corresponding illustration in Fig. 3."
+    },
+    {
+      "heading": "4 Experiments",
+      "text": "In this section, we aim to achieve two main objectives: (1) to demonstrate that our proposed distillation method outperforms existing distillation methods under the same experimental setup. We chose the setup of ResShift [72] due to its computational effectiveness. We show our enhancements compared to the current best SOTA ResShift distillation method known as SinSR [58], and for comprehensive evaluation of our distillation method, we also implement OSEDiff VSD-based method applied to ResShift setup, called ResShift-VSD (see Appendix A); (2) to show that RSD achieves competitive perceptual performance to SOTA T2I-based SR methods such as OSEDiff [62] and SUPIR [70] while maintaining a smaller architecture and better fidelity quality. These objectives are supported by evaluations using the experimental setups employed in SinSR and OSEDiff. We present two types of models: RSD (Ours, distill only), where we used only distillation ℒθ\\mathcal{L}_{\\theta} loss during training, and RSD (Ours), where we use distillation combined with additional losses (\\wasyparagraph3.4). Appendix C provides all relevant experiment details. Methods NFE Datasets RealSR RealSet65 PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 24.38 0.698 0.331 0.5449 63.676 0.6133 66.460 OSEDiff [62] 1 25.25 0.737 0.299 0.6772 67.602 0.6836 68.853 ResShift [72] 15 26.49 0.754 0.360 0.5958 59.873 0.6537 61.330 SinSR (distill only) [58] 1 26.14 0.732 0.357 0.6119 57.118 0.6822 61.267 SinSR [58] 1 25.83 0.717 0.365 0.6887 61.582 0.7150 62.169 ResShift-VSD (Appendix A) 1 23.96 0.616 0.466 0.7479 63.298 0.7606 66.701 RSD (Ours, distill only) 1 24.92 0.696 0.355 0.7518 66.430 0.7534 68.383 RSD (Ours) 1 25.91 0.754 0.273 0.7060 65.860 0.7267 69.172 Methods NFE PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 22.56 0.574 0.302 0.786 60.487 OSEDiff [62] 1 23.02 0.619 0.253 0.677 60.755 ResShift [72] 15 25.01 0.677 0.231 0.592 53.660 SinSR (distill only) [58] 1 24.69 0.664 0.222 0.607 53.316 SinSR [58] 1 24.56 0.657 0.221 0.611 53.357 ResShift-VSD (Appendix A) 1 23.69 0.624 0.230 0.665 58.630 RSD (Ours, distill only) 1 23.97 0.643 0.217 0.660 57.831 RSD (Ours) 1 24.31 0.657 0.193 0.681 58.947"
+    },
+    {
+      "heading": "4.1 Experimental setup",
+      "text": "Methods NFE Datasets RealSR RealSet65 PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 24.38 0.698 0.331 0.5449 63.676 0.6133 66.460 OSEDiff [62] 1 25.25 0.737 0.299 0.6772 67.602 0.6836 68.853 ResShift [72] 15 26.49 0.754 0.360 0.5958 59.873 0.6537 61.330 SinSR (distill only) [58] 1 26.14 0.732 0.357 0.6119 57.118 0.6822 61.267 SinSR [58] 1 25.83 0.717 0.365 0.6887 61.582 0.7150 62.169 ResShift-VSD (Appendix A) 1 23.96 0.616 0.466 0.7479 63.298 0.7606 66.701 RSD (Ours, distill only) 1 24.92 0.696 0.355 0.7518 66.430 0.7534 68.383 RSD (Ours) 1 25.91 0.754 0.273 0.7060 65.860 0.7267 69.172 Methods NFE PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 22.56 0.574 0.302 0.786 60.487 OSEDiff [62] 1 23.02 0.619 0.253 0.677 60.755 ResShift [72] 15 25.01 0.677 0.231 0.592 53.660 SinSR (distill only) [58] 1 24.69 0.664 0.222 0.607 53.316 SinSR [58] 1 24.56 0.657 0.221 0.611 53.357 ResShift-VSD (Appendix A) 1 23.69 0.624 0.230 0.665 58.630 RSD (Ours, distill only) 1 23.97 0.643 0.217 0.660 57.831 RSD (Ours) 1 24.31 0.657 0.193 0.681 58.947 Datasets Methods NFE PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow DISTS↓\\downarrow NIQE↓\\downarrow MUSIQ↑\\uparrow MANIQA↑\\uparrow CLIPIQA↑\\uparrow DIV2K-Val SUPIR [70] 50 22.18 0.5303 0.3971 0.2338 5.6806 63.04 0.5861 0.7085 ResShift [72] 15 24.65 0.6181 0.3349 0.2213 6.8212 61.09 0.5454 0.6071 SinSR [58] 1 24.41 0.6018 0.3240 0.2066 6.0159 62.82 0.5386 0.6471 OSEDiff [62] 1 23.72 0.6108 0.2941 0.1976 4.7097 67.97 0.6148 0.6683 RSD (Ours) 1 23.91 0.6042 0.2857 0.1940 5.1987 68.05 0.5937 0.6967 DrealSR SUPIR [70] 50 24.93 0.6360 0.4263 0.2823 7.4336 59.39 0.5537 0.6799 ResShift [72] 15 28.46 0.7673 0.4006 0.2656 8.1249 50.60 0.4586 0.5342 SinSR [58] 1 28.36 0.7515 0.3665 0.2485 6.9907 55.33 0.4884 0.6383 OSEDiff [62] 1 27.92 0.7835 0.2968 0.2165 6.4902 64.65 0.5899 0.6963 RSD (Ours) 1 27.40 0.7559 0.3042 0.2343 6.2577 62.03 0.5625 0.7019 RealSR SUPIR [70] 50 23.61 0.6606 0.3589 0.2492 5.8877 63.21 0.5895 0.6709 ResShift [72] 15 26.31 0.7421 0.3421 0.2498 7.2365 58.43 0.5285 0.5442 SinSR [58] 1 26.28 0.7347 0.3188 0.2353 6.2872 60.80 0.5385 0.6122 OSEDiff [62] 1 25.15 0.7341 0.2921 0.2128 5.6476 69.09 0.6326 0.6693 RSD (Ours) 1 25.61 0.7420 0.2675 0.2205 5.7500 66.02 0.5930 0.6793"
+    },
+    {
+      "heading": "4.2 Experimental results",
+      "text": "Quantitative Comparisons. The key quantitative results are summarized in Tab. 1, Tab. 2, Tab. 3 and visualized in Fig. 2. We make the following observations based on them. (1) Our model outperforms the teacher ResShift model and our closest competitor, SinSR, by a large margin for all perceptual metrics (LPIPS, CLIPIQA, MUSIQ, DISTS, NIQE, MANIQA) and all test datasets while training on the same data. At the same time, it also has competitive fidelity metrics such as PSNR and SSIM. Furthermore, RSD demonstrates comparable or even better results than the implemented OSEDiff distillation method for the ResShift model, ResShift-VSD (Appendix A). (2) Compared to T2I-based OSEDiff and SUPIR models on real-world benchmarks, our model achieves the best value of the latest image-quality CLIPIQA and top-1 or top-2 results in terms of MUSIQ. Our model achieves worse CLIPIQA than SUPIR for synthetic datasets but better than OSEDiff. We hypothesize the gap with SUPIR is due to its multistep nature and rich SDXL prior [41], which leads to better details, poor consistency with the LR, and better preferences by no-reference metrics. We highlight that our model, even with slightly worse MUSIQ, achieves much better fidelity metrics than OSEDiff and SUPIR for most setups while utilizing a much smaller number of parameters and GPU memory, as shown in Tab. 4. (3) In Tab. 3, we show that our model achieves top-2 or top-1 perceptual reference (LPIPS, DISTS) and no-reference (NIQE, MUSIQ, MANIQA, CLIPIQA) metrics across all compared diffusion models. For some perceptual metrics, OSEDiff sometimes achieves better values. However, we highlight the different training HR resolution of RSD with OSEDiff - we used HR crops of the size 256×256256\\times 256 as ResShift, while OSEDiff used HR crops of the size 512×512512\\times 512 for training on LSDIR [30], which aligns with crop size in Tab. 3. This discrepancy in training resolutions indicates that the evaluation setup is more naturally suited to OSEDiff, introducing a potential bias in favor of OSEDiff that should be considered when interpreting the results. Additional quantitative results are presented in Appendix D. Qualitative Comparisons. We visually compare our method with SinSR, OSEDiff, ResShift, and SUPIR on several test images from RealSet65 in Fig. 4. As illustrated in the top two images - bicycle and vegetables - SUPIR tends to produce rich details that semantically don’t correspond to the LR image. Please zoom in for exces"
+    },
+    {
+      "heading": "4.3 Ablation study",
+      "text": "Multistep Training. We analyze the performance of our method under different timestep configurations in multistep training \\wasyparagraph3.3. As shown in Tab. 5, we compare various timestep NN ranging from 1 to 15 with the maximum number matching that of ResShift; timesteps are evenly placed. Selecting N=4N=4 provides the optimal choice for the compromise between perceptual quality and distortion, which is known as perceptual-distortion trade-off [2]. Supervised Losses. Tab. 6 examines the impact of incorporating supervised losses, as discussed in \\wasyparagraph3.4. Our results show that adding these losses significantly enhances quality in PSNR, SSIM and in LPIPS while introducing compromised yet acceptable changes in no-reference metrics (CLIPIQA, MUSIQ). In all evaluations, we use full-size images with real-world degradations from RealSR."
+    },
+    {
+      "heading": "5 Conclusion and future work",
+      "text": "In this work, we propose RSD, a novel approach to distill the ResShift model into a student network with a single inference step. Our model is computationally efficient thanks to its ResShift framework but remains constrained by its teacher model. A more advanced teacher, such as a T2I-based model, could improve performance and enable the application of our method at higher resolutions."
+    },
+    {
+      "heading": "Supplementary materials and its structure",
+      "text": "We organize the structure of supplementary materials as follows: Appendix A includes the derivation of variational score distillation for ResShift and its comparison with ℒθ\\mathcal{L}_{\\theta}. Appendix B details the correspondence between propositions and their implementation with the pseudocode of RSD. We also present the pseudocode for ResShift-VSD which introduced in Appendix A"
+    }
+  ],
+  "tables_count": 12,
+  "html_url": "https://arxiv.org/html/2503.13358v1",
+  "tables_text": [
+    "Methods NFE Datasets RealSR RealSet65 PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 24.38 0.698 0.331 0.5449 63.676 0.6133 66.460 OSEDiff [62] 1 25.25 0.737 0.299 0.6772 67.602 0.6836 68.853 ResShift [72] 15 26.49 0.754 0.360 0.5958 59.873 0.6537 61.330 SinSR (distill only) [58] 1 26.14 0.732 0.357 0.6119 57.118 0.6822 61.267 SinSR [58] 1 25.83 0.717 0.365 0.6887 61.582 0.7150 62.169 ResShift-VSD (Appendix A) 1 23.96 0.616 0.466 0.7479 63.298 0.7606 66.701 RSD (Ours, distill only) 1 24.92 0.696 0.355 0.7518 66.430 0.7534 68.383 RSD (Ours) 1 25.91 0.754 0.273 0.7060 65.860 0.7267 69.172 Table 1: Quantitative results of models on two real-world datasets. The best and second best results are highlighted in bold and underline.",
+    "Methods NFE PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow SUPIR [70] 50 22.56 0.574 0.302 0.786 60.487 OSEDiff [62] 1 23.02 0.619 0.253 0.677 60.755 ResShift [72] 15 25.01 0.677 0.231 0.592 53.660 SinSR (distill only) [58] 1 24.69 0.664 0.222 0.607 53.316 SinSR [58] 1 24.56 0.657 0.221 0.611 53.357 ResShift-VSD (Appendix A) 1 23.69 0.624 0.230 0.665 58.630 RSD (Ours, distill only) 1 23.97 0.643 0.217 0.660 57.831 RSD (Ours) 1 24.31 0.657 0.193 0.681 58.947 Table 2: Quantitative results of models on ImageNet-Test [72]. The best and second best results are highlighted in bold and underline.",
+    "Datasets Methods NFE PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow DISTS↓\\downarrow NIQE↓\\downarrow MUSIQ↑\\uparrow MANIQA↑\\uparrow CLIPIQA↑\\uparrow DIV2K-Val SUPIR [70] 50 22.18 0.5303 0.3971 0.2338 5.6806 63.04 0.5861 0.7085 ResShift [72] 15 24.65 0.6181 0.3349 0.2213 6.8212 61.09 0.5454 0.6071 SinSR [58] 1 24.41 0.6018 0.3240 0.2066 6.0159 62.82 0.5386 0.6471 OSEDiff [62] 1 23.72 0.6108 0.2941 0.1976 4.7097 67.97 0.6148 0.6683 RSD (Ours) 1 23.91 0.6042 0.2857 0.1940 5.1987 68.05 0.5937 0.6967 DrealSR SUPIR [70] 50 24.93 0.6360 0.4263 0.2823 7.4336 59.39 0.5537 0.6799 ResShift [72] 15 28.46 0.7673 0.4006 0.2656 8.1249 50.60 0.4586 0.5342 SinSR [58] 1 28.36 0.7515 0.3665 0.2485 6.9907 55.33 0.4884 0.6383 OSEDiff [62] 1 27.92 0.7835 0.2968 0.2165 6.4902 64.65 0.5899 0.6963 RSD (Ours) 1 27.40 0.7559 0.3042 0.2343 6.2577 62.03 0.5625 0.7019 RealSR SUPIR [70] 50 23.61 0.6606 0.3589 0.2492 5.8877 63.21 0.5895 0.6709 ResShift [72] 15 26.31 0.7421 0.3421 0.2498 7.2365 58.43 0.5285 0.5442 SinSR [58] 1 26.28 0.7347 0.3188 0.2353 6.2872 60.80 0.5385 0.6122 OSEDiff [62] 1 25.15 0.7341 0.2921 0.2128 5.6476 69.09 0.6326 0.6693 RSD (Ours) 1 25.61 0.7420 0.2675 0.2205 5.7500 66.02 0.5930 0.6793 Table 3: Quantitative results of models on crops 512×512512\\times 512 from [55]. The best and second best results are highlighted in bold and underline.",
+    "Methods ResShift [72] SinSR [58] SUPIR [70] OSEDiff [62] RSD (Ours) Inference Step 15 1 50 1 1 Inference Time (s) 0.643 0.060 17.704 0.075 0.059 # Total Param (M) 174 174 4801 1775 174 Maximum GPU memory (MB) 1167 570 52535 3651 539 Table 4: Complexity comparison among different methods. All methods are tested with an input LR image of size 64×6464\\times 64 for scale factor ×4\\times 4, and the inference time is measured on an NVIDIA A100 GPU. The best values are highlighted in bold.",
+    "Timesteps PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow 1 24.82 0.6730 0.4052 0.7444 64.290 2 24.77 0.6790 0.3772 0.7523 65.760 4 24.92 0.6956 0.3552 0.7518 66.430 8 25.63 0.7268 0.3199 0.7286 66.445 15 25.91 0.7435 0.2940 0.6857 65.689 Table 5: Impact of multistep training of our RSD on RealSR [3]. The best and second best results are highlighted in bold and underline",
+    "Method PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow RSD (distill only) 24.92 0.6956 0.3552 0.7518 66.430 w/ LPIPS 26.01 0.7531 0.2708 0.7089 65.178 w/ GAN 24.98 0.7241 0.3064 0.6970 67.615 RSD (Ours) 25.91 0.7538 0.2726 0.7060 65.860 Table 6: Effect of adding supervised losses on RealSR [3].The best and second best results are highlighted in bold and underline"
+  ]
+}

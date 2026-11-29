@@ -1,0 +1,100 @@
+\section{Physical Operators, Real-Camera Degradation, and Model Compression}
+\label{sec:sec1_physical}
+
+Work on deterministic pixel regression and compact models in 2026 did not stop at rearranging attention blocks. Instead, researchers tackled three underlying weaknesses: the restricted interactions of standard local attention, the periodic boundary assumption built into global Fourier operators, and the mismatch between synthetic blur pools and physical smartphone sensors. Across these studies, model compression also moved from isolated pruning or bit-width reductions toward a coupled five-axis design space.
+
+\subsection{Limitations of Window Attention, Fourier Bases, and Synthetic Degradations}
+Local-window transformers such as SwinIR~\cite{liang2021swinir} and HAT~\cite{chen2023hat} keep quadratic attention tractable by partitioning feature maps into small windows, which blocks long-range context unless global graph or dense layers are added at heavy runtime cost. Moreover, standard Softmax weights are strictly nonnegative, preventing tokens from directly inhibiting neighboring oscillations or ringing artifacts. Frequency-domain alternatives built on Fourier Neural Operators (FNOs) achieve global $O(HW \log HW)$ mixing, yet sinusoidal bases assume global periodicity and struggle to represent sharp, nonperiodic local edges. Finally, consumer smartphone zoom ($3\times$--$10\times$) and multi-frame RAW captures involve lens-specific color shifts, optical point-spread functions (PSFs), sensor noise, and nonlinear ISP tone curves that synthetic Real-ESRGAN~\cite{wang2021realesrgan} pipelines fail to match.
+
+\subsection{Physics-Driven Operators and Signed Attention}
+Several 2026 models embed explicit partial differential equations or statistical-physics rules directly into linear-complexity layers rather than using them merely as terminology. WaveSR (IEEE TMM 2026)~\cite{arxiv_2611_31984} discretizes the 2D damped wave equation $\partial_t^2 u + \alpha \partial_t u = v^2 \nabla^2 u$ in Fourier space, reducing spatial Laplacian coupling to independent second-order ODEs per frequency mode $\omega=(\omega_x,\omega_y)$:
+\begin{equation}
+\ddot{\hat{u}} + \alpha \dot{\hat{u}} + v^2 \|\omega\|^2 \hat{u} = 0.
+\end{equation}
+Evolving learnable wave speeds and damping across bands in closed form yields $O(HW \log HW)$ wave-evolution attention, paired with a frequency-adaptive feed-forward network. Ablating or shuffling frequency coordinates drops Urban100 ($\times 4$) PSNR from 25.32\,dB to 25.28\,dB and Manga109 from 29.30\,dB to 29.22\,dB, confirming that mode-specific wave propagation, rather than arbitrary spectral mixing, drives the gain. On RealSR-Canon, WaveSR-Real reaches 27.25\,dB / 0.280 LPIPS versus HAT's 26.68\,dB / 0.342 LPIPS.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{own_p1_pareto.pdf}
+\caption{Efficiency frontier on DF2K/DIV2K $\times 4$ (Table~\ref{tab:p1_df2k}): (a) operator reuse in Graphene~\cite{arxiv_2611_11139} stays on the latency-PSNR Pareto curve, whereas dynamic token indexing in IET~\cite{iet_2026} incurs a $4.6\times$ latency penalty; (b) peak memory jumps $12.4\times$ over SwinIR while B100 PSNR gains saturate within 0.2\,dB.}
+\label{fig:p1_pareto}
+\end{figure*}
+
+To overcome Fourier periodicity limits on sharp local artifacts, LaST-SR~\cite{arxiv_2609_02063} introduces a Laplace steady-transient decomposition using complex frequency $s = \sigma + j\omega$. A global Fourier branch handles steady-state periodic structure while a local windowed branch models nonperiodic transients. Its memory profile includes a clear warning for engineers: evaluating complex global Laplace intermediates on 720p ($\times 4$) maps requires $\ge 4,529.85$\,MB and overflows GPU memory, whereas restricting transients to local windows uses 66.79\,MB and 0.856\,ms while reaching 33.25\,dB on Urban100 ($\times 2$).
+
+Addressing Softmax nonnegativity directly, ETH Zurich's Graphene~\cite{arxiv_2611_11139} reuses pre-softmax logits from permuted self-attention at zero extra cost, turning them into a signed symmetric spin coupling matrix $J$ and running $K_{\text{mf}}=3$ unrolled mean-field Ising updates, $m_i^{(k+1)} = \tanh(h_i + \sum_j J_{ij} m_j^{(k)})$, alongside cross-stage feature reuse (HistAttn). Controlled ablations show Urban100 ($\times 2$) peaks at 30.93\,dB only when $J$ is both signed and symmetric (dropping to 30.86\,dB if asymmetric and 30.90\,dB if nonnegative). At $\times 4$, Graphene (13.0M parameters, 137.0G FLOPs, 49.6\,ms) beats ECCV 2026's IET~\cite{iet_2026} (19.8M, 248.1G FLOPs, 229.1\,ms) with 83.9\% lower latency and 63.7\% lower peak memory.
+
+Meanwhile, four compact designs refine linear mixing and sparse selection. UCAN~\cite{arxiv_2603_11680} diagnoses rank collapse in ReLU/ELU linear attention and switches to Hedgehog kernels paired with large-kernel distillation (31.63\,dB on Manga109 $\times 4$ at 48.4G MACs). SAT~\cite{arxiv_2604_07994} finds errors concentrate along edges and aggregates keys/values by 97\% while preserving full-resolution queries, beating PFT on Manga109 $\times 2$ (40.70 vs. 40.49\,dB) with 27.6\% fewer FLOPs. SFMformer~\cite{arxiv_2608_17966} shows that early spatial enhancement improves Top-$k$ token selection whereas later wavelet modulation improves aggregation, winning 28 of 30 benchmark metrics and running on a Raspberry Pi~5. Complementing these, SP-MoMamba~\cite{arxiv_2605_25892} orders Mamba tokens by superpixel clustering, CUST~\cite{arxiv_2607_11088} clusters similar local patches, EchoSR~\cite{arxiv_2605_17470} separates local/multiscale/global paths for a $2\times$ speedup, FreeTransformSR~\cite{arxiv_2609_05912} hits 27.00\,dB on Urban100 $\times 4$ with 653K parameters, and PMS-SR~\cite{arxiv_2611_03390} outputs $\times 2/\times 4/\times 8$ in one pass at 22\% of the parameters of three separate SwinIR-M models. Their controlled speed-accuracy frontier appears in Fig.~\ref{fig:p1_pareto}.
+
+\subsection{Orthogonal LoRA Decoupling, Training-Only Distillation, and Smartphone Optics}
+Beyond architectural blocks, 2026 saw practical advances in multi-objective interference, zero-overhead training, and device-specific camera physics (Fig.~\ref{fig:p1_unitele}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{p1_unitele_pipe.png}
+\caption{Representative real-device degradation pipeline (UniTele~\cite{arxiv_2610_39617}, Fig.~1): two-stage screen-photographed telephoto capture across Huawei, iPhone, and vivo smartphones models lens-dependent ringing and color shift.}
+\label{fig:p1_unitele}
+\end{figure*}
+
+In dual-branch LoRA fine-tuning (such as PiSA-SR~\cite{sun2025pisasr}), freezing a pixel LoRA before training a semantic LoRA still lets semantic updates intrude on pixel-fidelity directions. FreqOrtho-SR~\cite{arxiv_2606_28745} routes frequency mixture-of-experts LoRAs via nonparametric FFT features, takes the SVD of pixel weight updates $\Delta W_{\text{pix}}$ to extract principal directions $U_k$, and projects semantic gradients into the orthogonal null space:
+\begin{equation}
+g_{\text{sem}}^\perp = (I - U_k U_k^\top) g_{\text{sem}}.
+\end{equation}
+Single-step inference reaches 29.08\,dB PSNR / 0.7911 SSIM / 0.2799 LPIPS on DRealSR, comfortably ahead of PiSA-SR (28.31\,dB / 0.7804 / 0.2960).
+
+Two training-only methods raise quality without adding inference FLOPs. PhoenixSR~\cite{arxiv_2609_30988} transfers score-matching distributions from diffusion teachers into plain feed-forward models (SwinIR, HAT, Real-ESRGAN, SeeMoRe) and discards all diffusion components at deployment. ReDiC~\cite{arxiv_2611_23674} targets smart-glasses small text by lowering synthetic blur whenever a physical recoverability score becomes too low, stopping networks from memorizing unsolvable mappings and adding +2.5\,dB PSNR.
+
+For smartphone cameras, StepFun and SJTU's UniTele~\cite{arxiv_2610_39617} builds a two-distance screen-photography dataset across Huawei, iPhone, and vivo devices, boosting FLUX.2/Qwen-Image telephoto PSNR from 16.90 to 19.33\,dB (LPIPS 0.5288 to 0.3078). Notably, the authors also report that mixing synthetic screen-shot data drops FLUX.2's MUSIQ on blind wild iPhone shots from 65.60 to 58.27, exposing a remaining gap between studio screen capture and optical capture. Samsung AI Toronto's RAW-Domain~\cite{arxiv_2603_12493} calibrates per-device optical PSF kernels and sensor noise in Bayer RAW space, outperforming generic Real-ESRGAN pools on unseen Pixel~6 Main images (32.41\,dB / 1.19 MTF50 vs. 31.75\,dB / 0.38 MTF50). BurstGP~\cite{arxiv_2604_23508} brings sRGB video diffusion priors to 14-frame RAW bursts (raising BurstSR MUSIQ from 44.44 to 47.89), while DuSRFlow~\cite{arxiv_2610_14630} stabilizes wide-versus-telephoto alignment under heavy parallax.
+
+\subsection{Five-Axis Compression and Quantization Mechanisms}
+Comparing 2026 compression studies side by side reveals five orthogonal levers: low-bit quantization of weights/activations, hierarchical matrix rank decomposition, dynamic clipping across Mamba scan tokens, nonuniform lookup tables (LUTs), and spatial token skipping or depth pruning. Table~\ref{tab:compression_matrix} summarizes these mechanisms and hardware results.
+
+\begin{table*}[t]
+\centering
+\caption{Five-Dimensional Compression and Low-Bit Quantization Advances in 2026}
+\label{tab:compression_matrix}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.5cm} L{2.4cm} L{6.4cm} Y}
+\toprule
+\textbf{Method} & \textbf{Target \& Precision} & \textbf{Failure Diagnosed \& Core Mechanism} & \textbf{Measured Gains \& Hardware Validation} \\
+\midrule
+Q-DiT4SR~\cite{arxiv_2602_01273} (ICML 26) & Latent DiT, W4A6 / W4A4 PTQ & Standard W4A6 collapses high-frequency block energy; adds global + Rank-1 local H-SVD and variance-based spatiotemporal mixed precision. & $5.8\times$ smaller size, $6.14\times$ less compute at W4A4; W4A6 RealSR MUSIQ 70.36 (vs. 70.33 FP). \\
+\addlinespace[2pt]
+TGQ-MambaSR~\cite{arxiv_2610_16261} (NeurIPS 26) & MambaIRv2-Light, W4A4 / W2A2 & Selective scan causes activation spikes ($1.80\times$ average) in 18 of 20 blocks; predicts per-group clipping offline plus frequency alignment. & Training-free W4A4 hits 25.39\,dB on Urban100 $\times 4$ (vs. Quamba 25.01); $2.23\times$ faster on Jetson Orin Nano. \\
+\addlinespace[2pt]
+HarmoQ~\cite{arxiv_2511_05868} (AAAI 26) & SwinIR-light, W2/3/4 PTQ & Weight quantization mainly hurts SSIM while activation quantization hurts PSNR; minimizes joint error $W\delta_x + \delta_W x$. & 2-bit Set5 $\times 4$ reaches 30.23\,dB (vs. 29.53 2DQuant); high-pass matrix lifts Urban100 to 25.31\,dB. \\
+\addlinespace[2pt]
+CompSRT~\cite{arxiv_2601_21069} & Rotation quantization audit (W4/3/2) & Proves Hadamard rotation gain comes from range reduction and normalization (any orthogonal transform works; DCT-II within 0.07\,dB), not Gaussianizing activations. & Beats 2DQuant in 44/45 settings; notes Sylvester padding adds 0.267\,bits/param at 4-bit. \\
+\addlinespace[2pt]
+QuantSR+~\cite{arxiv_2605_22351} & CNN/Transformer, 2--4 bit QAT & Forward/backward distribution reshaping + slimmable quantization architecture + block-aware distillation prevent 2-bit collapse. & 2-bit SwinIR-S gains +0.29\,dB on Urban100 $\times 4$ with 87.9\% less compute and 89.4\% less memory. \\
+\addlinespace[2pt]
+IQ-LUT~\cite{arxiv_2604_07000} & Embedded LUT SR & Standard LUT storage explodes exponentially (1,516\,KB); uses single-input interpolation and nonuniform quantization discretization. & IQ-L8C8 takes 34\,KB ($44.6\times$ smaller) at 31.14\,dB Set5; IQ-L8C16 takes 124\,KB at 31.50\,dB. \\
+\addlinespace[2pt]
+SkipSR~\cite{arxiv_2510_08799} \& TinySR~\cite{arxiv_2508_17434} & DiT / TSD-SR, token skip \& depth prune & SkipSR skips 27.7\%--39.6\% flat-region tokens; TinySR prunes depth via inter-block activations and trims the VAE/text stack. & SkipSR runs $1.4\text{--}1.6\times$ faster on 720p; TinySR is $5.68\times$ faster (26\,ms, V100) with 83\% fewer parameters. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Classical Benchmark Limits and Hardware Realities}
+Table~\ref{tab:p1_df2k} compares representative classical regression and compression methods under one shared protocol (DF2K/DIV2K $\times 4$, Y-channel PSNR with 4-pixel border shaving, $64\times 64$ input runtime). Notice two practical lessons. First, while ECCV 2026's IET~\cite{iet_2026} pushes Urban100 up to 28.43\,dB, dynamic token reordering balloons inference latency to 229.1\,ms and memory to 1,732.4\,MiB, making it $8.3\times$ slower and $12.4\times$ heavier than SwinIR. By reusing logits that attention already computed, Graphene~\cite{arxiv_2611_11139} keeps latency near HAT (49.6\,ms) while matching top accuracy, showing that operator reuse beats dynamic indexing on GPUs.
+
+\begin{table*}[t]
+\centering
+\caption{Controlled DF2K/DIV2K $\times 4$ Comparison on Classical Regression Benchmarks (Y-Channel, Border-Shaved, $64\times 64$ Input)}
+\label{tab:p1_df2k}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.8cm} L{3.8cm} L{1.4cm} L{1.8cm} L{2.4cm} Y}
+\toprule
+\textbf{Model} & \textbf{Core Operator} & \textbf{Params} & \textbf{FLOPs / MACs} & \textbf{Latency / Memory} & \textbf{Set5 / B100 / Urban100 / Manga109 (dB)} \\
+\midrule
+SwinIR~\cite{liang2021swinir} & Shifted local-window attention & 11.9M & 107.7G FLOPs & 27.6\,ms / 139.6\,MiB & 32.92 / 27.92 / 27.45 / 32.03 \\
+HAT~\cite{chen2023hat} & Channel + overlapping cross-window & 20.8M & 208.4G FLOPs & 48.9\,ms / 274.2\,MiB & 33.04 / 28.00 / 27.97 / 32.48 \\
+IET~\cite{iet_2026} (ECCV 26) & Adaptive dynamic-candidate attention & 19.8M & 248.1G FLOPs & 229.1\,ms / 1732.4\,MiB & 33.22 / 28.06 / 28.43 / 32.81 \\
+Graphene~\cite{arxiv_2611_11139} & Ising signed mean field + HistAttn & \textbf{13.0M} & \textbf{137.0G FLOPs} & \textbf{49.6\,ms} / 415.2\,MiB & \textbf{33.27} / \textbf{28.12} / n/a / n/a \\
+UCAN-L~\cite{arxiv_2603_11680} (CVPR 26) & Hedgehog linear + large-kernel distill & Light & 48.4G MACs & Linear scaling & n/a / 27.79 / n/a / 31.63 \\
+IQ-L8C16~\cite{arxiv_2604_07000} & Nonuniformly quantized LUT & 124\,KB & Lookup only & On-device edge speed & 31.50 / 27.22 / 25.14 / 29.17 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+Second, clean bicubic benchmarks have hit diminishing returns. Across Set5 and B100, complex new feed-forward operators gain just 0.05--0.10\,dB over 2024--2025 baselines, suggesting single-pass deterministic models are nearing the information limit of bicubic downsampling under $\ell_1$ regression. Without real camera noise and blur calibration, adding heavier attention modules brings almost no benefit in practical photography.

@@ -1,0 +1,121 @@
+{
+  "id": "2609.15120",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2609.15120v1/compare_framework.png"
+      ],
+      "caption": "Figure 1: Different model architectures for one‑step SR. (a) Utilizing ControlNet [62] to inject LR into a text‑to‑image (T2I) model, enabling one‑step SR from noise directly to HR. (b) Directly using LR as input and fine‑tuning a T2I model to generate HR. (c) We adopt a dual-input method, feeding noisy LR and original LR into the image editing model to generate HR, and utilize a Negative-aware Feature Fine-Tuning method for post-training."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/framework.png"
+      ],
+      "caption": "Figure 2: Overview of the DNF-SR framework. (a) The model structure adopts a dual-input design: noisy LR latents (zm​i​xz_{mix}) and original LR latents (zL​Rz_{LR}) are concatenated with text tokens (encoded from image captions) and fed into fine-tuned DiT blocks of the Flux-Kontext pretrained model. We employed multiple loss functions to ensure the performance of the model. (b)The post-training process of Negative-aware Feature Fine-Tuning: multiple restored results are generated with different input noises, evaluated by combined full-reference (FR) and no-reference (NR) IQA metrics to obtain reward scores, and divided into positive and negative subsets. By constructing positive ℒθ+\\mathcal{L}_{\\theta}^{+} and negative ℒθ−\\mathcal{L}_{\\theta}^{-} optimization directions within both the image and the feature spaces, the quality of the restored images is improved."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/visual_all.png"
+      ],
+      "caption": "Figure 3: Visual comparisons of different Real-ISR methods. Please zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/ab_model.png"
+      ],
+      "caption": "Figure 4: Visualizing the ablation study of the model design."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/ab_nf2t.png"
+      ],
+      "caption": "Figure 5: Visualizing the ablation study of the N​F2​TNF^{2}T method."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/caption.png"
+      ],
+      "caption": "Figure 6: Visual comparisons between DNF-SR and DiT4SR when using different captions including no caption, a reasonable caption with “Nokia”, and an unreasonable caption where “Nokia” is replaced with “Nckia”. DiT4SR exhibits structural issues at the position indicated by the red arrow."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/gan_vis.png"
+      ],
+      "caption": "Figure 7: Vision comparisons between DNF-SR and GAN-based Real-ISR methods [44, 61, 23]. Zoom in for a better view."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/visual_supp_1.png"
+      ],
+      "caption": "Figure 8: Vision comparisons between DNF-SR and different diffusion-based Real-ISR methods [24, 50, 13, 12, 25, 53, 60, 45, 38]."
+    },
+    {
+      "imgs": [
+        "2609.15120v1/visual_supp_2.png"
+      ],
+      "caption": "Figure 9: Vision comparisons between DNF-SR and different diffusion-based Real-ISR methods [24, 50, 13, 12, 25, 53, 60, 45, 38]."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Image Super-Resolution (ISR) aims to reconstruct a clear high-resolution (HR) image from a degraded low-resolution (LR) image suffering from noise, blur, and other degradations. To better reconstruct low-quality real-world images that are affected by a wider range of degradations into more realistic images, many researchers have begun exploring the use of generative models [10, 35] for image super-resolution. Recently, as large-scale pretrained diffusion generative models [34, 32] have demonstrated impressive performance in image generation, an increasing number of studies [37, 24, 50, 13] have adopted techniques such as LoRA [18] or ControlNet [62] to transfer the powerful high-quality image generation priors of diffusion models to Real-ISR, yielding more realistic and clearer restored images. Meanwhile, optimization under data constraints has also been explored [9]. Due to the multi-step denoising process inherent to diffusion models, they suffer from slow inference. To better leverage diffusion models for efficient super-resolution, recent works [45, 49, 60, 12, 25, 39, 53] have explored one-step diffusion-based SR models. As shown in Fig. 1, the current mainstream frameworks for one-step diffusion-based SR methods can be broadly categorized into the following two types. (a) Distilling multi-step super-resolution diffusion networks that use ControlNet (e.g., resshift [59], seesr [50]) into a one-step mapping from noise to high-resolution images, as in SinSR [45] and AddSR-"
+    },
+    {
+      "heading": "2 Related Work",
+      "text": "Real-World Image Super-Resolution. Recently, large-scale pretrained diffusion generative models [34, 32] have achieved strong results in Real-ISR tasks [37, 24, 50, 13, 51, 43, 56, 36], yielding more realistic and clearer restored images. However, the multi-step denoising process results in high computational and time costs. Consequently, one-step Real-ISR models have become a primary research focus for faster inference. OSEDiff [49] introduces the VSD loss to distill the pre-trained SD model. Building upon this, TSD-SR [12] designs a Target Score Distillation for SR. SinSR [45] achieves one-step ISR from noise to HR by distilling a multi-step diffusion model into a student network through deterministic mapping. OMGSR [53] injects the LR image latent distribution at a pre-computed mid-timestep, achieving the state-of-the-art performance. Nevertheless, there is a gap between the LR latent and the diffusion model’s original input in terms of high-frequency information. To eliminate this gap, we design dual-input methods, inputting noisy LR and incorporating original LR as a condition. Furthermore, an image-editing model is employed to leverage this dual-path input better, thereby producing higher‑quality outputs. Preference Alignment for Diffusion Models. Since the proposal of GRPO [17], Reinforcement Learning from Human Feedback (RLHF) [30, 3] has emerged as one of the most prominent and widely studied research topics. Diffusion models and rectified flows can also benefit sign"
+    },
+    {
+      "heading": "3 Methodology",
+      "text": "Flow-matching Model in Flux. As a core generative model used by Flux [6], flow matching (FM) [26] aims to learn a continuous normalizing flow that maps a simple distribution (e.g., standard Gaussian distribution ϵ∈𝒩⁡(0,𝐈)\\epsilon\\in\\mathcal{N}(0,\\mathbf{I})) to the target data distribution x0∼π0=pd​a​t​ax_{0}\\sim\\pi_{0}=p_{data}. The specific training loss function is as follows: where vv denotes the velocity at any time t∈[0,1]t\\in[0,1] predicted by the model. Flux adopts the same method from Rectified Flow [28], which assumes a simple linear path xt=(1−t)​x0+t​ϵx_{t}=(1-t)x_{0}+t\\epsilon, thereby deriving the optimization target for velocity as v=ϵ−x0v=\\epsilon-x_{0}. DiffusionNFT for Preference Alignment. DiffusionNFT adopts a novel Preference Alignment Paradigm for diffusion models to achieve efficient alignment with human or task-specific preferences. The specific approach of DiffusionNFT involves computing the reward rr for multiple sampled data from the diffusion model, normalizing these rewards to the range [0,1][0,1], then leveraging positive and negative sample signals to implicitly model preference directions. The specific training objective is as follows:"
+    },
+    {
+      "heading": "3.1 Preliminaries",
+      "text": "Flow-matching Model in Flux. As a core generative model used by Flux [6], flow matching (FM) [26] aims to learn a continuous normalizing flow that maps a simple distribution (e.g., standard Gaussian distribution ϵ∈𝒩⁡(0,𝐈)\\epsilon\\in\\mathcal{N}(0,\\mathbf{I})) to the target data distribution x0∼π0=pd​a​t​ax_{0}\\sim\\pi_{0}=p_{data}. The specific training loss function is as follows: where vv denotes the velocity at any time t∈[0,1]t\\in[0,1] predicted by the model. Flux adopts the same method from Rectified Flow [28], which assumes a simple linear path xt=(1−t)​x0+t​ϵx_{t}=(1-t)x_{0}+t\\epsilon, thereby deriving the optimization target for velocity as v=ϵ−x0v=\\epsilon-x_{0}. DiffusionNFT for Preference Alignment. DiffusionNFT adopts a novel Preference Alignment Paradigm for diffusion models to achieve efficient alignment with human or task-specific preferences. The specific approach of DiffusionNFT involves computing the reward rr for multiple sampled data from the diffusion model, normalizing these rewards to the range [0,1][0,1], then leveraging positive and negative sample signals to implicitly model preference directions. The specific training objective is as follows:"
+    },
+    {
+      "heading": "3.2 Overview of DNF-SR",
+      "text": "As shown in Fig. 2, DNF-SR mainly consists of two parts. One part is the model structure of DNF-SR, where we use Flux-kontext as a pre-trained model and design a single-step super-resolution model with a dual-input at a mid-timestep tm​i​dt_{mid}. The other part is the post-training of DNF-SR, where we adopt a Negatively-aware Feature Fine-Tuning (NF2T) method, achieving preference optimization by dividing sampled data into positive and negative optimization direction in both image and feature spaces."
+    },
+    {
+      "heading": "3.3 Model Structure of DNF-SR",
+      "text": "The model structure of DNF-SR is shown in Fig. 2(a). The inputs to DNF-SR are the LR image xL​Rx_{LR}, its caption cc, and randomly initialized noise ϵ\\epsilon. First, xL​Rx_{LR} is fed into a fine-tuned Encoder EθE_{\\theta} to obtaion zL​Rz_{LR}. Then zL​Rz_{LR} and ϵ\\epsilon are weighted according to a fixed mid-timestep tm​i​dt_{mid} to get zm​i​x=(1−tm​i​d)​zL​R+tm​i​d​ϵz_{mix}=(1-t_{mid})z_{LR}+t_{mid}\\epsilon. Next, DNF-SR feeds the concatenated zm​i​xz_{mix} and zL​Rz_{LR} along with the text condition zt​e​x​tz_{text} (encoded using c) into fine-tuned DiT blocks, as employed in Flux-Kontext. Specifically, all tokens from zm​i​xz_{mix}, zL​Rz_{LR}, and zt​e​x​tz_{text} are concatenated after passing through multiple MM-DiT blocks. This combined sequence then goes through several Single-DiT blocks. Subsequently, the output at the position corresponding to zm​i​xz_{mix} is extracted as the model’s predicted velocity vθv_{\\theta}, which is then used to obtain z^H​R=zm​i​x−tm​i​d​vθ\\hat{z}_{HR}=z_{mix}-t_{mid}v_{\\theta}. Finally, z^H​R\\hat{z}_{HR} is passed through a fixed-parameter decoder DφD_{\\varphi} to obtain x^H​R\\hat{x}_{HR}. In comparison to other methods, our primary improvements involve employing a dual input for SR and performing a one-step denoising at mid-timestep. Dual-input for SR. Most current single-step SR methods directly feed the LR image xL​Rx_{LR} into a Diffusion model to obtain the HR image x^H​R\\hat{x}_{HR}. Compared to the original noise input of "
+    },
+    {
+      "heading": "3.4 Post-training of DNF-SR",
+      "text": "To further enhance the quality of the reconstructed images, we adopt DiffusionNFT, a preference optimization method based on Negative-aware Fine-Tuning (NFT), to improve model performance. When applying DiffusionNFT, according to Eq. (2), we set the guidance strength β=1\\beta=1 and use a fixed mid-timestep tm​i​dt_{mid}, resulting in the NFT optimization objective for single-step super-resolution as: where zm​i​x=tm​i​d​ϵ+(1−tm​i​d)​zL​Rz_{mix}=t_{mid}\\epsilon+(1-t_{mid})z_{LR}, v=(zm​i​x−z^H​R)/tm​i​dv=(z_{mix}-\\hat{z}_{HR})/t_{mid}, vθ+=vθv_{\\theta}^{+}=v_{\\theta}, vθ−=2​vo​l​d−vθv_{\\theta}^{-}=2v_{old}-v_{\\theta} and rr represents the reward of x^H​R\\hat{x}_{HR}. Simultaneously, we define ℒθ+\\mathcal{L}_{\\theta}^{+} to represent the positive optimization objective and ℒθ−\\mathcal{L}_{\\theta}^{-} to represent the negative optimization objective:"
+    },
+    {
+      "heading": "4 Experiments",
+      "text": "Training Datasets. Following DiT4SR [13], we adopt DIV2K [1], DIV8K [16], Flickr2K [40], NKUSR8K [13], and the first 10K face images from FFHQ [20] as our training dataset. Additionally, we utilize Real-ESRGAN’s [44] degradation pipeline to synthesize LR-HR paired data. Test Datasets. We evaluate our model using four datasets: RealSR [8], DrealSR [47], DIV2K-Val [1], and RealLQ250 [2]. Among these, DIV2K-Val is a synthetic dataset. RealSR and DrealSR are real-world datasets that include reference HR images, while RealLQ250 is a real-world dataset without reference HR images. Evaluation Metrics. We employ two reference-based evaluation metrics, PSNR and LPIPS [7], to assess image fidelity and perceptual quality, respectively. However, as claimed in previous studies [19, 58, 13], full-reference metrics, such as PSNR and SSIM [46], often struggle to accurately reflect the visual effects of restored results. Consequently, we employ several no-reference metrics, including MUSIQ[21], MANIQA [57], CLIPIQA [42], QALIGN [48] and VQ-R1 [52], to evaluate image quality."
+    },
+    {
+      "heading": "4.1 Experimental Settings.",
+      "text": "Training Datasets. Following DiT4SR [13], we adopt DIV2K [1], DIV8K [16], Flickr2K [40], NKUSR8K [13], and the first 10K face images from FFHQ [20] as our training dataset. Additionally, we utilize Real-ESRGAN’s [44] degradation pipeline to synthesize LR-HR paired data. Test Datasets. We evaluate our model using four datasets: RealSR [8], DrealSR [47], DIV2K-Val [1], and RealLQ250 [2]. Among these, DIV2K-Val is a synthetic dataset. RealSR and DrealSR are real-world datasets that include reference HR images, while RealLQ250 is a real-world dataset without reference HR images. Evaluation Metrics. We employ two reference-based evaluation metrics, PSNR and LPIPS [7], to assess image fidelity and perceptual quality, respectively. However, as claimed in previous studies [19, 58, 13], full-reference metrics, such as PSNR and SSIM [46], often struggle to accurately reflect the visual effects of restored results. Consequently, we employ several no-reference metrics, including MUSIQ[21], MANIQA [57], CLIPIQA [42], QALIGN [48] and VQ-R1 [52], to evaluate image quality."
+    },
+    {
+      "heading": "4.2 Comparison with Existing Methods",
+      "text": "Compared Methods. We compare our method with SOTA Diffusion-based Real-ISR methods, which include both single-step and multi-step super-resolution approaches. The multi-step methods comprise DiffBIR [24], SeeSR [50], and DiT4SR [13], while the single-step methods include S3Diff [60], PisaSR [38], SinSR-1s [45], OSEDiff [49], TSDSR [12], HYPIR [25], and OMGSR [53]. Quantitative Comparisons. Quantitative comparisons with state-of-the-art Real-ISR methods on four benchmarks are presented in Tab. 1. It shows that our DNF-SR achieves overwhelming performance across all no-reference metrics on all benchmarks. Even DNF-SR(sft), which only undergoes supervised fine-tuning without negative-aware feature fine-tuning, still obtains highly competitive performance. Notably, we only use no-reference metrics CLIPIQA, MANIQA, and MUSIQ to calculate the reward, and do not employ the multimodal large language model-based evaluation methods QALIGN and VQ-R1. The state-of-the-art evaluation scores of our method on QALIGN and VQ-R1 fully demonstrate its performance. Qualitative Comparisons. During inference, we feed the LR image into Qwen3-VL to generate captions, which are then applied to various super-resolution algorithms. The qualitative comparison with other methods is presented in Fig. 3. From the results in the first row, it can be observed that DNF-SR can accurately generate “NOKIA” even when the LR image content is severely corrupted. This is attributed to our improved utilization of the"
+    },
+    {
+      "heading": "4.3 Ablation Study",
+      "text": "To further demonstrate the effectiveness of DNF-SR, we conduct an ablation study on RealSR. Specifically, we perform ablation experiments on the model design and post-training algorithm NF2T used in DNF-SR, respectively. Model Design. In Tab. 2, we conduct ablation experiments on three aspects of the DNF-SR model structure: dual-path input, using the editing model, and denoising at intermediate timesteps. 1) dual-path input and using editing model. Tab. 2 shows that the dual-input in DNF-SR achieves better performance compared to using only LR latent zL​Rz_{LR}or only noisy LR latent zm​i​xz_{mix}. Additionally, using the image editing model FLUX-Kontext further enhances performance. As depicted in Fig. 5, DNF-SR effectively leverages the prior knowledge of the generative model under a given caption, producing more accurate content while maintaining fidelity. 2) denoising at intermediate timesteps. We also report the metrics for single-step denoising of DNF-SR at different timesteps tt. Compared to denoising from pure noise in a single step, denoising at any intermediate timestep yields better performance. To balance realism and fidelity, we chose t=0.5t=0.5. Negative-aware Feature Fine-Turing. In Tab. 3, we conduct ablation experiments on the post-training algorithm of our proposed NF2T. It can be observed that DNF-SR achieves significant improvements in all no-reference metrics, especially QALIGN (not involved in reward calculation). As shown in Fig. 5, DNF-SR with NF2T yie"
+    },
+    {
+      "heading": "5 Conclusion",
+      "text": "This paper presents DNF-SR, a novel framework for real-world image super-resolution (Real-ISR). DNF employs a dual-input architecture that concatenates noisy LR latents with original LR latents to narrow the distribution gap between LR inputs and diffusion models’ native inputs while preserving content fidelity. Additionally, the Flux-Kontext image-editing pretrained model is utilized to better leverage generative model priors. Furthermore, we propose Negative-aware Feature Fine-Tuning (NF²T), which shifts optimization from the latent space to image and feature spaces, using aggregated rewards to enhance realism and suppress artifacts. Experiments demonstrate that DNF-SR achieves state-of-the-art performance across multiple benchmarks and can generate superior results."
+    },
+    {
+      "heading": "6 Acknowledgments",
+      "text": "This work was supported in part by the National Natural Science Foundation of China (62306153, 62225604), Tianjin Natural Science Foundation Project (25ZXRGGX00290, 24JCJQJC00020, 25JCQNJC01390), the Young Elite Scientists Sponsorship Program by CAST (YESS20240686), the Fundamental Research Funds for the Central Universities (Nankai University, 63253223, 63253219), “Science and Technology Yongjiang 203” key technology breakthrough plan project (2024Z120), Chinese government-guided local science and technology development fund projects (scientific and technological achievement transfer and transformation projects)(254Z0102G) and Shenzhen Science and Technology Program (JCYJ20240813114237048). The computational devices is supported by the Supercomputing Center of Nankai University (NKSC)."
+    }
+  ],
+  "tables_text": [
+    "Table 1: Quantitative comparison of DNF-SR with SOTA Real-ISR methods on four datasets. DNF-SR(sft) representing DNF-SR only undergoing supervised fine-tuning (without N​F2​TNF^{2}T post-training) and DNF-SR denoting the full model with N​F2​TNF^{2}T. Datasets Metrics Multi-step Methods One-step Methods DiffBIR SeeSR DiT4SR SinSR-1s OSEDiff S3Diff PisaSR TSDSR HYPIR OMGSR DNF-SR(sft) DNF-SR RealSR PSNR↑ 24.835 25.147 23.479 26.166 25.141 25.183 25.503 23.404 22.785 25.882 25.628 24.970 LPIPS↓ 0.3650 0.3007 0.3154 0.3062 0.3209 0.2721 0.2672 0.2805 0.3107 0.2779 0.2925 0.3239 CLIPIQA↑ 0.7054 0.6706 0.6319 0.6243 0.6613 0.6732 0.6698 0.7196 0.6491 0.6682 0.6903 0.7257 MUSIQ↑ 69.279 69.822 68.197 61.370 67.263 67.828 70.149 70.766 66.559 69.527 70.672 72.040 MANIQA↑ 0.6502 0.6451 0.6594 0.5418 0.6317 0.6424 0.6551 0.6312 0.6558 0.6695 0.6856 0.6930 QALIGN↑ 3.7894 3.7187 3.3974 3.1774 3.6634 3.6632 3.6334 3.7754 3.6931 3.8507 3.9162 4.0718 VQ-R1↑ 3.9388 3.7811 3.7111 3.2470 3.9522 3.9541 3.8162 3.8224 3.9600 4.1285 4.1310 4.2646 DrealSR PSNR↑ 25.904 28.070 25.681 28.149 27.924 27.539 28.319 26.197 25.899 28.928 28.254 28.141 LPIPS↓ 0.4670 0.3174 0.3693 0.3479 0.2966 0.3109 0.2960 0.3115 0.3391 0.2952 0.3210 0.3531 CLIPIQA↑ 0.7065 0.6910 0.6658 0.6564 0.6963 0.7133 0.6971 0.7302 0.6429 0.6914 0.6914 0.7559 MUSIQ↑ 66.137 65.085 64.861 57.242 64.692 63.955 66.108 66.120 61.084 65.862 67.247 68.732 MANIQA↑ 0.6221 0.6052 0.6253 0.5027 0.5898 0.6124 0.6160 0.5820 0.6055 0.6315 0.6542 0",
+    "Table 2: Ablation of the DNF-SR model design. ∗ denotes the use of the text-to-image model Flux as the pre-trained model; all others use Flux-Kontext. Input Timestep LPIPS↓ MUSIQ↑ MANIQA↑ QALIGN↑ zmix∗\\displaystyle z_{\\text{mix}}^{*} t=0.5 0.3349 69.838 0.6729 3.9363 zLR∗\\displaystyle z_{\\text{LR}}^{*} t=0.5 0.3040 70.441 0.6808 3.8771 (zmix,zLR)∗\\displaystyle(z_{\\text{mix}},z_{\\text{LR}})^{*} t=0.5 0.2995 71.116 0.6718 3.9057 (zmix,zLR)\\displaystyle(z_{\\text{mix}},z_{\\text{LR}}) t=0.5 0.2925 70.672 0.6903 3.9162 (ϵ,zLR)\\displaystyle(\\epsilon,z_{\\text{LR}}) t=1 0.30250 70.333 0.6853 3.8574 (zmix,zLR)\\displaystyle(z_{\\text{mix}},z_{\\text{LR}}) t=0.25 0.2945 70.493 0.6870 3.8688 (zmix,zLR)\\displaystyle(z_{\\text{mix}},z_{\\text{LR}}) t=0.75 0.2960 70.526 0.6790 3.9304 (zmix,zLR)\\displaystyle(z_{\\text{mix}},z_{\\text{LR}}) t=0.5 0.2925 70.672 0.6903 3.9162",
+    "Table 3: Ablation study of the NF2T method. Setting Reward Model LPIPS↓ MUSIQ↑ MANIQA↑ QALIGN↑ - - 0.2925 70.6717 0.6903 3.9162 NFT NR+FR 0.3250 71.1682 0.6413 3.943 NF2T NR 0.3255 71.0911 0.6925 3.9979 NF2T NR+FR 0.3239 72.0396 0.693 4.0718",
+    "Table 4: A comprehensive evaluation against state-of-the-art GAN-based methods across synthetic and real-world datasets. The top-performing results under each metric are marked in red. Datasets Methods PSNR ↑\\uparrow LPIPS [7] ↓\\downarrow CLIPIQA [42] ↑\\uparrow MUSIQ [21] ↑\\uparrow MAINIQA [57] ↑\\uparrow QALIGN [48] ↑\\uparrow VQ-R1 [52] ↑\\uparrow DIV2k BSRGAN 24.583 0.3351 0.5246 61.193 0.5040 3.1703 3.3063 RealESRGAN 24.293 0.3112 0.5276 61.049 0.5484 3.2764 3.2623 LDL 23.828 0.3256 0.5179 60.040 0.5328 3.1798 3.1018 DNF-SR 23.631 0.3234 0.7723 71.546 0.6703 4.1563 4.3630 DrealSR BSRGAN 28.702 0.2858 0.5092 57.159 0.4844 2.9572 3.0559 RealESRGAN 28.618 0.2818 0.4517 54.275 0.4902 2.8638 2.7683 LDL 28.196 0.2790 0.4473 53.948 0.4894 2.8576 2.6129 DNF-SR 28.141 0.3531 0.7559 68.732 0.6515 3.7997 3.9152 RealSR BSRGAN 26.379 0.2656 0.5114 63.283 0.5419 3.1829 3.4907 RealESRGAN 25.687 0.2710 0.4489 60.364 0.5504 3.1081 3.1342 LDL 25.280 0.2750 0.4556 60.930 0.5495 3.0898 2.9897 DNF-SR 24.970 0.3239 0.7257 70.040 0.6930 4.0718 4.2646 RealLQ250 BSRGAN - - 0.5940 66.289 0.5963 3.4794 3.8124 RealESRGAN - - 0.6253 66.990 0.6148 3.6471 3.8088 LDL - - 0.6183 67.027 0.6147 3.6357 3.6940 DNF-SR - - 0.7997 73.700 0.7029 4.4752 4.6090"
+  ],
+  "html_url": "https://arxiv.org/html/2609.15120v1"
+}

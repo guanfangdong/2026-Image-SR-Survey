@@ -1,0 +1,823 @@
+{
+  "id": "2606.01157",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g1.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g1.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g2.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g2.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g3.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g3.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g4.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g4.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_gt.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_gt.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_0_LQ.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_0_LQ.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_3_OSEDiff.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_3_OSEDiff.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_4_VARSR.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_4_VARSR.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_2_ours.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_2_ours.jpg",
+        "2606.01157v1/assets/intro_comp_init/neurips_intro_refined.jpg"
+      ],
+      "caption": "(a) M=1M=1"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g1.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g1.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g2.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g2.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g3.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g3.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g4.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g4.jpg",
+        "2606.01157v1/assets/c2f/subfig_0001_gt.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_gt.jpg"
+      ],
+      "caption": "(a) M=1M=1"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g1.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g1.jpg"
+      ],
+      "caption": "(a) M=1M=1"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g2.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g2.jpg"
+      ],
+      "caption": "(b) M=2M=2"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g3.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g3.jpg"
+      ],
+      "caption": "(c) M=3M=3"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_c2f_g4.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_c2f_g4.jpg"
+      ],
+      "caption": "(d) M=4M=4"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/c2f/subfig_0001_gt.jpg",
+        "2606.01157v1/assets/c2f/subfig_0855_gt.jpg"
+      ],
+      "caption": "(e) GT"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_0_LQ.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_0_LQ.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_3_OSEDiff.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_3_OSEDiff.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_4_VARSR.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_4_VARSR.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_2_ours.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_2_ours.jpg"
+      ],
+      "caption": "(g) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_0_LQ.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_0_LQ.jpg"
+      ],
+      "caption": "(g) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_3_OSEDiff.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_3_OSEDiff.jpg"
+      ],
+      "caption": "(h) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_4_VARSR.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_4_VARSR.jpg"
+      ],
+      "caption": "(i) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_029_2_ours.jpg",
+        "2606.01157v1/assets/intro_comp_init/subfig_RealLQ250_221_2_ours.jpg"
+      ],
+      "caption": "(j) Ours"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/intro_comp_init/neurips_intro_refined.jpg"
+      ],
+      "caption": "(l) Efficiency vs. performance on RealSR."
+    },
+    {
+      "imgs": [
+        "2606.01157v1/figs/Main_Arch.jpg"
+      ],
+      "caption": "Figure 2: Overview of the proposed HiTokSR framework. For simplicity, the reconstruction loss in Phase 2, which requires passing tokens through the frozen decoder, is omitted from the diagram."
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_1_HR.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_1_HR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_15_ours.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_0_LQ.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_1_HR.jpg"
+      ],
+      "caption": "(b) HR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_2_StableSR-s200.jpg"
+      ],
+      "caption": "(c) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(d) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(e) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_14_VARSR.jpg"
+      ],
+      "caption": "(f) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_021/subfig_RealSR_Nikon_021_LR4_15_ours.jpg"
+      ],
+      "caption": "(g) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_0_LQ.jpg"
+      ],
+      "caption": "(h) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_1_HR.jpg"
+      ],
+      "caption": "(i) HR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_2_StableSR-s200.jpg"
+      ],
+      "caption": "(j) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(k) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(l) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_14_VARSR.jpg"
+      ],
+      "caption": "(m) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_158/subfig_DRealSR_panasonic_158_x1_15_ours.jpg"
+      ],
+      "caption": "(n) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_0_LQ.jpg"
+      ],
+      "caption": "(o) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(p) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_2_StableSR-s200.jpg"
+      ],
+      "caption": "(q) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(r) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(s) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_14_VARSR.jpg"
+      ],
+      "caption": "(t) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_055/subfig_RealLQ250_055_15_ours.jpg"
+      ],
+      "caption": "(u) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_1_HR.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_1_HR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_1_HR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_15_ours.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_0_LQ.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_1_HR.jpg"
+      ],
+      "caption": "(b) HR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_2_StableSR-s200.jpg"
+      ],
+      "caption": "(c) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(d) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(e) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(f) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_14_VARSR.jpg"
+      ],
+      "caption": "(g) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/realsr_nikon_027/subfig_RealSR_Nikon_027_LR4_15_ours.jpg"
+      ],
+      "caption": "(h) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_0_LQ.jpg"
+      ],
+      "caption": "(i) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_1_HR.jpg"
+      ],
+      "caption": "(j) HR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_2_StableSR-s200.jpg"
+      ],
+      "caption": "(k) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(l) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(m) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(n) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_14_VARSR.jpg"
+      ],
+      "caption": "(o) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_85/subfig_DRealSR_panasonic_85_x1_15_ours.jpg"
+      ],
+      "caption": "(p) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_0_LQ.jpg"
+      ],
+      "caption": "(q) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_1_HR.jpg"
+      ],
+      "caption": "(r) HR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_2_StableSR-s200.jpg"
+      ],
+      "caption": "(s) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(t) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(u) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(v) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_14_VARSR.jpg"
+      ],
+      "caption": "(w) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/drealsr_dsc_1245/subfig_DRealSR_DSC_1245_x1_15_ours.jpg"
+      ],
+      "caption": "(x) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_0_LQ.jpg"
+      ],
+      "caption": "(y) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(z) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_2_StableSR-s200.jpg"
+      ],
+      "caption": "(aa) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(ab) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(ac) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(ad) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_14_VARSR.jpg"
+      ],
+      "caption": "(ae) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_119/subfig_RealLQ250_119_15_ours.jpg"
+      ],
+      "caption": "(af) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_15_ours.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_0_LQ.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_9_TSD-SR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_2_StableSR-s200.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_7_OSEDiff-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_8_AdcSR-s1.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_13_TVQ-RAP.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_14_VARSR.jpg",
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_15_ours.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_0_LQ.jpg"
+      ],
+      "caption": "(a) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(b) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_2_StableSR-s200.jpg"
+      ],
+      "caption": "(c) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(d) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(e) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(f) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_14_VARSR.jpg"
+      ],
+      "caption": "(g) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_183/subfig_RealLQ250_183_15_ours.jpg"
+      ],
+      "caption": "(h) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_0_LQ.jpg"
+      ],
+      "caption": "(i) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(j) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_2_StableSR-s200.jpg"
+      ],
+      "caption": "(k) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(l) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(m) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(n) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_14_VARSR.jpg"
+      ],
+      "caption": "(o) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_192/subfig_RealLQ250_192_15_ours.jpg"
+      ],
+      "caption": "(p) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_0_LQ.jpg"
+      ],
+      "caption": "(q) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(r) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_2_StableSR-s200.jpg"
+      ],
+      "caption": "(s) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(t) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(u) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(v) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_14_VARSR.jpg"
+      ],
+      "caption": "(w) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_020/subfig_RealLQ250_020_15_ours.jpg"
+      ],
+      "caption": "(x) HiTokSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_0_LQ.jpg"
+      ],
+      "caption": "(y) LQ"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_9_TSD-SR-s1.jpg"
+      ],
+      "caption": "(z) TSD-SR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_2_StableSR-s200.jpg"
+      ],
+      "caption": "(aa) StableSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_7_OSEDiff-s1.jpg"
+      ],
+      "caption": "(ab) OSEDiff"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_8_AdcSR-s1.jpg"
+      ],
+      "caption": "(ac) AdcSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_13_TVQ-RAP.jpg"
+      ],
+      "caption": "(ad) TVQ-RAP"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_14_VARSR.jpg"
+      ],
+      "caption": "(ae) VARSR"
+    },
+    {
+      "imgs": [
+        "2606.01157v1/assets/vis_comp/reallq250_206/subfig_RealLQ250_206_15_ours.jpg"
+      ],
+      "caption": "(af) HiTokSR"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Real-world image super-resolution (SR) aims to reconstruct high-quality images from low-resolution inputs degraded by complex and unknown processes. Early generative approaches based on Generative Adversarial Networks (GANs) [35, 34, 44, 19] demonstrated the ability to synthesize sharp details through adversarial training, but they often suffer from training instability and produce unnatural artifacts or overly smooth textures in the face of complex real-world degradations. More recently, diffusion models [33, 20, 40, 43] have achieved strong perceptual quality through iterative denoising. However, their multi-step inference incurs substantial computational cost [39, 4, 8, 9], and the stochastic sampling process can introduce semantic drift [6, 27], where generated content deviates from the structural context of the low-resolution input. These drawbacks have spurred interest in efficient single-pass alternatives. Vector-quantized (VQ) [30, 10] methods offer such an alternative by predicting discrete tokens in one forward pass, but their reconstruction quality is limited by the design of the underlying codebook. Most existing VQ-based SR methods, including CodeFormer [46] and FeMaSR [5], adopt a monolithic latent space where a single codebook jointly encodes all spatial and spectral information. While straightforward, this design suffers from two fundamental limitations that compound each other. The first is an optimization difficulty: expanding the codebook size or latent dimension to increase representational capacity renders high-dimensional nearest-neighbor lookup increasingly unreliable due to the curse of dimensionality. As the dimension grows, the distance between any two points becomes noisy, leading to low codebook utilization and diminishing returns [47, 15, 28]. In practice, many codebook entries are left unused or updated infrequently, wasting capacity and destabilizing training. This makes it difficult to scale monolithic codebooks effectively. The second is a structural inefficiency: even at a manageable codebook size, entangling low-frequency structures and high-frequency textures within a single codeword forces the codebook to capture a combinatorially large set of structure-texture pairings. This is inherently wasteful, since a single structural pattern, such as an edge or a smooth region, typically corresponds to numerous possible textural variations in natural images. Memorizing all such pairings exhaustively is impractical. Together, the"
+    },
+    {
+      "heading": "2 Related Work",
+      "text": "Real-world image super-resolution aims to restore high-quality images from low-resolution inputs that are degraded by complex and unknown processes, including noise, blur, and compression artifacts. Early data-driven methods employed Generative Adversarial Networks (GANs) [14, 35, 34, 44, 19, 22, 21] to enhance perceptual quality. However, they often suffered from training instability and limited reconstruction fidelity. Diffusion models [33, 20, 40, 43, 1] have advanced the state of the art through iterative denoising, achieving strong perceptual quality but incurring substantial computational overhead and a risk of stochastic semantic drift [6, 27]. While one-step diffusion-based super-resolution methods [39, 4, 8, 9] reduce the number of sampling steps, they introduce a trade-off between efficiency and perceptual quality. Vector-quantized (VQ) approaches have emerged as an effective alternative by predicting discrete tokens in a single forward pass [46, 5, 16]. Despite offering considerable computational advantages over diffusion models, existing VQ-based methods remain constrained by the representational capacity of their codebook designs. The conflict between expanding codebook capacity and maintaining optimization stability continues to pose a fundamental challenge, highlighting the need for more effective codebook designs in this context. Vector quantization (VQ) [30, 10] maps continuous features to discrete tokens via nearest-neighbor lookup in a learned codebook. Standard VQ suffers from a fundamental trade-off between capacity and stability: increasing the codebook size or embedding dimension leads to low utilization and diminishing returns, as high-dimensional nearest-neighbor search becomes unreliable. Residual quantization (RQ) [15] and VQGAN-LC [47] mitigate this through multi-stage decomposition and improved initialization, respectively, while Visual AutoRegressive (VAR) [28, 24] reformulates autoregressive generation as coarse-to-fine next-scale prediction. Despite these advances, most methods still encode different frequency components into a single monolithic vector, forcing the codebook to memorize a large set of structure-texture pairings. The work closest to ours, TVQ-RAP [16], separates the latent into continuous structure and discrete texture branches. However, its structure extraction relies on a manually chosen downsampling scale which introduces aliasing and sub-pixel misalignment, causing topological inconsistencies and artifacts"
+    },
+    {
+      "heading": "2.1 Real-World Image Super-Resolution",
+      "text": "Real-world image super-resolution aims to restore high-quality images from low-resolution inputs that are degraded by complex and unknown processes, including noise, blur, and compression artifacts. Early data-driven methods employed Generative Adversarial Networks (GANs) [14, 35, 34, 44, 19, 22, 21] to enhance perceptual quality. However, they often suffered from training instability and limited reconstruction fidelity. Diffusion models [33, 20, 40, 43, 1] have advanced the state of the art through iterative denoising, achieving strong perceptual quality but incurring substantial computational overhead and a risk of stochastic semantic drift [6, 27]. While one-step diffusion-based super-resolution methods [39, 4, 8, 9] reduce the number of sampling steps, they introduce a trade-off between efficiency and perceptual quality. Vector-quantized (VQ) approaches have emerged as an effective alternative by predicting discrete tokens in a single forward pass [46, 5, 16]. Despite offering considerable computational advantages over diffusion models, existing VQ-based methods remain constrained by the representational capacity of their codebook designs. The conflict between expanding codebook capacity and maintaining optimization stability continues to pose a fundamental challenge, highlighting the need for more effective codebook designs in this context."
+    },
+    {
+      "heading": "2.2 Vector Quantization and Codebook Design",
+      "text": "Vector quantization (VQ) [30, 10] maps continuous features to discrete tokens via nearest-neighbor lookup in a learned codebook. Standard VQ suffers from a fundamental trade-off between capacity and stability: increasing the codebook size or embedding dimension leads to low utilization and diminishing returns, as high-dimensional nearest-neighbor search becomes unreliable. Residual quantization (RQ) [15] and VQGAN-LC [47] mitigate this through multi-stage decomposition and improved initialization, respectively, while Visual AutoRegressive (VAR) [28, 24] reformulates autoregressive generation as coarse-to-fine next-scale prediction. Despite these advances, most methods still encode different frequency components into a single monolithic vector, forcing the codebook to memorize a large set of structure-texture pairings. The work closest to ours, TVQ-RAP [16], separates the latent into continuous structure and discrete texture branches. However, its structure extraction relies on a manually chosen downsampling scale which introduces aliasing and sub-pixel misalignment, causing topological inconsistencies and artifacts. Moreover, its texture branch still uses a monolithic codebook with high channel dimensionality, leaving the core optimization challenges of nearest-neighbor lookup unresolved. In contrast, our tokenizer partitions the latent space along the channel dimension into frequency-aware groups, each quantized with an independent, lower-dimensional sub-codebook. This design aligns with the frequency-selective characteristics of human perception and achieves combinatorial expressiveness while avoiding the optimization challenges associated with large unified codebooks."
+    },
+    {
+      "heading": "3 Method",
+      "text": "HiTokSR follows a tokenize-then-generate paradigm. As illustrated in Figure 2, we first train a coarse-to-fine tokenizer (Section 3.1) that decomposes an image into hierarchical discrete tokens through multi-group vector quantization. We then train a bidirectional Transformer generator (Section 3.2) that predicts token indices from a degraded low-resolution input, conditioned on semantic priors from a vision foundation model. Finally, we fine-tune the decoder (Section 3.3) to bridge the distribution gap between ground-truth and predicted tokens. Standard vector quantization maps a continuous latent representation to a single discrete codebook via nearest-neighbor lookup. This monolithic design imposes two related burdens. First, scaling the codebook size or latent dimension makes high-dimensional nearest-neighbor lookup unreliable. Second, encoding all frequency components into a single codeword entangles low-frequency structures with high-frequency textures. We propose a hierarchical tokenization scheme that partitions the latent space into multiple frequency-aware groups, each quantized independently in a lower-dimensional subspace. Given a high-resolution image 𝐱∈ℝH×W×3\\mathbf{x}\\in\\mathbb{R}^{H\\times W\\times 3}, a ViT-based encoder ℰ\\mathcal{E} extracts continuous latent features 𝐳=ℰ⁡(𝐱)∈ℝh×w×C\\mathbf{z}=\\mathcal{E}(\\mathbf{x})\\in\\mathbb{R}^{h\\times w\\times C}. We partition 𝐳\\mathbf{z} uniformly along the channel dimension into NN non-overlapping groups:"
+    },
+    {
+      "heading": "3.1 Coarse-to-Fine Image Tokenization",
+      "text": "Standard vector quantization maps a continuous latent representation to a single discrete codebook via nearest-neighbor lookup. This monolithic design imposes two related burdens. First, scaling the codebook size or latent dimension makes high-dimensional nearest-neighbor lookup unreliable. Second, encoding all frequency components into a single codeword entangles low-frequency structures with high-frequency textures. We propose a hierarchical tokenization scheme that partitions the latent space into multiple frequency-aware groups, each quantized independently in a lower-dimensional subspace. Given a high-resolution image 𝐱∈ℝH×W×3\\mathbf{x}\\in\\mathbb{R}^{H\\times W\\times 3}, a ViT-based encoder ℰ\\mathcal{E} extracts continuous latent features 𝐳=ℰ⁡(𝐱)∈ℝh×w×C\\mathbf{z}=\\mathcal{E}(\\mathbf{x})\\in\\mathbb{R}^{h\\times w\\times C}. We partition 𝐳\\mathbf{z} uniformly along the channel dimension into NN non-overlapping groups: The channel dimension CC is chosen to be divisible by NN. Each group 𝐳i\\mathbf{z}_{i} is quantized with a dedicated sub-codebook 𝒞i∈ℝK×(C/N)\\mathcal{C}_{i}\\in\\mathbb{R}^{K\\times(C/N)}, where KK is the codebook size shared across groups:"
+    },
+    {
+      "heading": "3.2 Semantic-Guided Token Generation",
+      "text": "Once the tokenizer is trained, the super-resolution task reduces to predicting the token indices {𝐤i}i=1N\\{\\mathbf{k}_{i}\\}_{i=1}^{N} from a degraded low-resolution input. We train a generator with a hybrid CNN-Transformer architecture for this task: a convolutional patchifier first extracts spatial features and projects them into a sequence of latent tokens, which are then processed by a stack of Transformer blocks with RMSNorm, SwiGLU activation, and 2D rotary positional embeddings. To predict semantically plausible tokens, the generator must resolve not only local texture details but also high-level scene semantics that determine which textures are appropriate in a given context. The degraded input alone often lacks sufficient information to disambiguate such cases, for instance, distinguishing similar textures on semantically different surfaces. We therefore incorporate semantic priors from a vision foundation model (VFM). The VFM encoder produces features that are robust to common degradations, encoding stable information about object semantics, geometric layout, and material properties. We integrate VFM priors at two levels. First, we extract the final-layer patch tokens from the VFM encoder. These spatially dense features are used to predict channel-wise scale and shift parameters that modulate the features within each Transformer block through adaptive normalization. After RMSNorm, the features 𝐟\\mathbf{f} are modulated as"
+    },
+    {
+      "heading": "3.3 Decoder Fine-Tuning",
+      "text": "The generator described above is trained with the decoder frozen. This creates a train–test discrepancy: the decoder is trained exclusively on ground-truth tokens from the tokenizer, yet at inference it receives predicted tokens whose distribution inevitably differs due to generator errors. This discrepancy is compounded by the Straight-Through Estimator (STE) used for generator training. Since discrete token selection is non-differentiable, pixel-level losses must back-propagate through a quantization step approximated by STE. The resulting approximate gradients provide only coarse feedback about how token predictions affect reconstruction quality, which can contribute to a distribution gap between the tokens seen by the decoder during training and those produced at inference. To bridge this gap, we propose a decoder fine-tuning stage after generator training is finished. Both the generator and the tokenizer’s sub-codebooks remain frozen and only the decoder is updated. The core idea is to directly expose the decoder to the token prediction errors it will face at inference. Instead of using the single top-11 token, we stochastically sample the input token from the top-KK candidates of the generator’s softmax output at each spatial position. This perturbed token stream acts as an online augmentation, forcing the decoder to learn a mapping from a neighborhood of plausible tokens to the ground-truth image. Consequently, the decoder becomes robust to inaccuracies in the generator’s predictions. We supervise this stage with a combination of L1, LPIPS, and GAN losses. At inference, we revert to deterministic top-11 selection. The stochastic fine-tuning ensures that the decoder reliably tolerates the prediction errors encountered in practice."
+    },
+    {
+      "heading": "4 Experiments",
+      "text": "Following prior studies, we build the training set by merging the LSDIR [18] dataset with the first 10K face images from FFHQ [12]. To synthesize realistic low-resolution counterparts, we adopt the degradation pipeline of Real-ESRGAN. All training pairs are generated with a scaling factor of ×4\\times 4. For evaluation, we employ three real-world benchmarks RealSR [2], DRealSR [38] and RealLQ250 [1]. RealLQ250 lacks corresponding GT images. We evaluate performance from both fidelity and perceptual perspectives. Full-reference metrics include PSNR, SSIM [37], DISTS [7], LPIPS [45], and FID [11]. For no-reference quality evaluation, we adopt MUSIQ [13], MANIQA [42], CLIPIQA [32], NIQE [23], as well as the recently proposed Q-Insight [17], UniPercept-IQA [3] and VisualQuality-R1 [41], covering a wide range of blind perceptual assessment. We compare our method with a representative set of generative super-resolution frameworks, including both diffusion/flow-based models (StableSR [33], DiffBIR [20], SeeSR [40], SinSR [36], OSEDiff [39], AdcSR [4], TSD-SR [8], FaithDiff [6] and PiSA-SR [27]) and VQ-based approaches (FeMASR [5], TVQ-RAP [16] and VARSR [24]). Other implementation details are provided in the Appendix."
+    },
+    {
+      "heading": "4.1 Experimental Settings",
+      "text": "Following prior studies, we build the training set by merging the LSDIR [18] dataset with the first 10K face images from FFHQ [12]. To synthesize realistic low-resolution counterparts, we adopt the degradation pipeline of Real-ESRGAN. All training pairs are generated with a scaling factor of ×4\\times 4. For evaluation, we employ three real-world benchmarks RealSR [2], DRealSR [38] and RealLQ250 [1]. RealLQ250 lacks corresponding GT images. We evaluate performance from both fidelity and perceptual perspectives. Full-reference metrics include PSNR, SSIM [37], DISTS [7], LPIPS [45], and FID [11]. For no-reference quality evaluation, we adopt MUSIQ [13], MANIQA [42], CLIPIQA [32], NIQE [23], as well as the recently proposed Q-Insight [17], UniPercept-IQA [3] and VisualQuality-R1 [41], covering a wide range of blind perceptual assessment. We compare our method with a representative set of generative super-resolution frameworks, including both diffusion/flow-based models (StableSR [33], DiffBIR [20], SeeSR [40], SinSR [36], OSEDiff [39], AdcSR [4], TSD-SR [8], FaithDiff [6] and PiSA-SR [27]) and VQ-based approaches (FeMASR [5], TVQ-RAP [16] and VARSR [24]). Other implementation details are provided in the Appendix."
+    },
+    {
+      "heading": "4.2 Comparison with Other Methods",
+      "text": "Table 1 reports a comprehensive comparison on three real-world benchmarks: RealSR, DRealSR, and RealLQ250, covering multi-step diffusion models, one-step diffusion models, and VQ-based approaches. On RealSR and DRealSR, HiTokSR attains the best LPIPS, DISTS, FID, and PSNR among all compared methods, with particularly clear margins in LPIPS and FID. On RealLQ250, which evaluates no-reference perceptual metrics exclusively, HiTokSR achieves the best NIQE and ranks third in CLIPIQA behind VARSR and TSD-SR. While no single method dominates every metric, HiTokSR achieves more balanced performance across fidelity-oriented and perceptual quality metrics. Notably, this balanced profile is achieved with a fraction of the computational cost required by most diffusion-based alternatives, as discussed in the efficiency comparisons below. We compares restoration quality across representative examples in Figure 3. While existing methods typically trade off between over-smoothing and artifact introduction, HiTokSR produces more realistic outputs by disentangling structure and texture through its coarse-to-fine tokenizer. On structured high-frequency textures such as fabric stripes, diffusion-based methods either over-smooth details or introduce sharpening artifacts, while VARSR lacks textural fidelity. HiTokSR restores natural patterns that closely match the ground truth. On fine-grained natural textures such as leaf surfaces, leaf vein structures are easily lost or hallucinated. TSD-SR and StableSR blur these delicate patterns; VARSR produces sharp yet structurally implausible textures. HiTokSR recovers rich hierarchical detail with greater faithfulness and a more natural appearance. For complex multi-semantic scenes, competing methods often produce over-smoothed fur or hallucinated background details. In contrast, HiTokSR restores notably natural fur and eye details while limiting implausible background textures. We further compare the inference efficiency of HiTokSR against representative diffusion-based (OSEDiff, AdcSR) and VQ-based (TVQ-RAP, VARSR) methods. Table 2 reports runtime, MACs, parameter count, GPU memory, and perceptual quality metrics (LPIPS, FID, CLIPIQA) measured on the RealSR dataset with 128×128128\\times 128 inputs on a single NVIDIA 4090 GPU. HiTokSR achieves an inference time of 0.047 seconds, on par with the fastest method AdcSR, while attaining the best LPIPS and FID. Its CLIPIQA score approaches that of VARSR, despite the latter requiring over 2"
+    },
+    {
+      "heading": "4.3 Ablation Study",
+      "text": "Table 3 reports reconstruction and generation metrics on DIV2K and RealLR under different tokenizer designs. All variants are trained for 500k iterations, and the generator is subsequently trained for 300k iterations with cross-entropy loss only. Compared to vanilla VQ, multi-group quantization partitions the latent space into lower-dimensional subspaces, substantially improving both reconstruction and generation quality by mitigating the curse of dimensionality. Building on this, the group masking strategy implicitly encourages coarse-to-fine spectral decomposition: stochastically masking later groups forces early groups to capture coarse structures while later groups learn residual details, yielding consistent gains across all metrics. Finally, we enforce an explicit mapping between group indices and frequency bands by pairing the number of active groups with DWT decomposition levels, which achieves the best results across all metrics. These results confirm that the three components are complementary: grouping enables stable masking, masking creates the condition for frequency specialization, and explicit supervision provides the necessary guidance for a clean structure–texture separation. We investigate several design choices for incorporating semantic priors in Table 4. The comparison between Exps. (a), (b), and (c) confirms the effectiveness of semantic guidance. While cross-attention (Exp. (c)) yields higher CLIPIQA than SFT (Exp. (b)), it achieves similar LPIPS and incurs higher inference overhead, making SFT a more practical choice. Adding a single global CLS token on top of SFT (Exp. (d)) further improves CLIPIQA, as explicit scene-level context complements spatially dense modulation. Our full design (Exp. (e)) replaces the single CLS token with multi-scale CLS tokens, achieving the best LPIPS with a slight CLIPIQA drop, which suggests that multi-scale tokens achieve a better perception–fidelity balance."
+    },
+    {
+      "heading": "5 Conclusion",
+      "text": "In this paper, we present HiTokSR, a hierarchical token prediction framework that addresses the limitations of monolithic vector quantization in real-world image super-resolution. Conventional single-codebook methods struggle with the entanglement of low-frequency structures and high-frequency textures, creating a persistent trade-off between representational capacity and optimization stability. To resolve this, HiTokSR partitions the latent space into channel-wise groups with independent sub-codebooks, employing a group masking strategy for implicit spectral decomposition and frequency-matched DWT supervision for explicit structure–texture disentanglement. The full framework further integrates semantic priors from a vision foundation model and a decoder fine-tuning stage to bridge the train–test token discrepancy. Evaluations on real-world benchmarks demonstrate that HiTokSR achieves an effective balance among inference efficiency, perceptual quality, and reconstruction fidelity. We hope our frequency-aware tokenization design can provide practical insights and inspire future research in VQ-based image generation and restoration."
+    },
+    {
+      "heading": "B.1 Impact of the number of codebook",
+      "text": "We examine how the number of sub-codebooks affects reconstruction quality under a fixed total capacity. We keep the total codebook capacity (total codewords =4096=4096) and the overall latent dimension (C=32C=32) constant. Four configurations are compared, ranging from a single monolithic codebook (1×40961\\times 4096, dim 3232) to eight sub-codebooks (8×5128\\times 512, dim 44). The per-group dimension shrinks proportionally as the group count increases, while the sum of codewords across groups remains unchanged. As reported in Table 7, reconstruction quality improves consistently with more sub-codebooks, confirming that partitioning the latent space into lower-dimensional subspaces makes nearest-neighbor lookup more reliable."
+    },
+    {
+      "heading": "B.2 Impact of different visual foundation models",
+      "text": "We compare several vision foundation models (VFMs) as the semantic prior extractor, including CLIP-based backbones11 1 https://github.com/mlfoundations/open_clip. (ConvNext, ViT-B), SigLIPv2-B, and DINOv3. As shown in Table 8, stronger VFMs consistently improve perceptual quality, with ViT-B notably outperforming ConvNext under the same OpenCLIP pretraining objective. DINOv3-B delivers the best overall balance and is adopted as default, while DINOv3-L further pushes the upper bound at the cost of larger model size. These results confirm that the choice of VFM substantially impacts perceptual quality, and that the DINOv3 family provides the most robust semantic priors for our task."
+    },
+    {
+      "heading": "B.3 Limitations of HiTokSR",
+      "text": "While HiTokSR achieves strong performance across diverse real-world benchmarks, we identify two notable limitations. First, under severe degradation conditions such as extremely low-quality inputs with heavy degradations, the generator may occasionally produce structurally plausible but semantically inaccurate textures. This suggests that the current semantic guidance mechanism, while effective for moderate degradations, may benefit from stronger degradation-robust priors or iterative refinement in extreme cases. Second, HiTokSR exhibits degraded performance on small text and fine-grained details, where characters may become blurred or distorted during reconstruction. This is a known challenge in generative super-resolution. We leave the investigation of these challenges to future work."
+    },
+    {
+      "heading": "B.4 Broader Impacts",
+      "text": "Our method effectively improves the visual quality of real-world images, benefiting applications such as historical photo restoration and telephoto imaging. However, like other advanced generative models, it carries a potential risk of being misused to synthesize misleading high-fidelity content. We advocate for the responsible use of SR technologies and encourage the development of robust AI-generated image detection tools."
+    }
+  ],
+  "tables_count": 8,
+  "html_url": "https://arxiv.org/html/2606.01157v1",
+  "tables_text": [
+    "Table 1: Quantitative comparison on real-world benchmarks. The best and second-best values for each metric are highlighted in red and blue, respectively. Datasets Metrics StableSR DiffBIR SeeSR SinSR OSEDiff AdcSR TSD-SR FaithDiff PiSA-SR FeMASR TVQ-RAP VARSR HiTokSR Steps 200 50 50 1 1 1 1 1 1 1 1 10 1 RealSR PSNR↑\\uparrow 25.51 24.83 25.30 26.15 25.15 25.47 24.81 25.24 25.50 25.06 24.44 25.47 26.16 SSIM↑\\uparrow 0.7491 0.6501 0.7265 0.7370 0.7341 0.7301 0.7172 0.7049 0.7418 0.7356 0.7070 0.7213 0.7403 LPIPS↓\\downarrow 0.2604 0.3650 0.2988 0.3068 0.2921 0.2885 0.2743 0.2906 0.2672 0.2937 0.2937 0.3308 0.2477 DISTS↓\\downarrow 0.1990 0.2399 0.2227 0.2332 0.2127 0.2129 0.2105 0.2138 0.2044 0.2286 0.2176 0.2406 0.1975 FID↓\\downarrow 132.07 130.76 124.01 137.20 123.66 118.40 114.46 111.16 124.16 141.07 126.86 135.52 106.43 CLIPIQA↑\\uparrow 0.5424 0.7053 0.6721 0.6320 0.6679 0.6729 0.7159 0.6132 0.6700 0.5407 0.6827 0.7057 0.6924 NIQE↓\\downarrow 6.63 5.84 5.30 6.07 5.64 5.35 5.12 5.37 5.51 5.77 4.96 6.06 5.13 MUSIQ↑\\uparrow 61.81 69.28 70.04 61.36 69.08 69.90 71.18 68.56 70.14 59.06 66.38 71.46 65.90 MANIQA↑\\uparrow 0.5950 0.6502 0.6465 0.5414 0.6335 0.6353 0.6346 0.6719 0.6551 0.4862 0.5903 0.6571 0.6069 DRealSR PSNR↑\\uparrow 29.02 25.90 28.11 28.18 27.92 28.10 27.77 28.37 28.32 26.87 26.05 28.01 29.19 SSIM↑\\uparrow 0.8044 0.6245 0.7660 0.7529 0.7835 0.7726 0.7559 0.7335 0.7804 0.7570 0.7101 0.7585 0.7895 LPIPS↓\\downarrow 0.2698 0.4669 0.3193 0.3517 0.2967 0.3046 0.2966 0.3286 0.2960 0.3157 0.3656 0.3633 0.2691 DISTS↓\\downarrow 0.2066 0.2882 0.2327 0.2468 0.2163 0.2200 0.2136 0.2308 0.2169 0.2239 0.2474 0.2570 0.2050 FID↓\\downarrow 151.26 180.37 153.59 172.07 135.59 134.03 135.31 147.12 130.47 157.83 172.62 157.13 127.16 CLIPIQA↑\\uparrow 0.4907 0.7071 0.6889 0.6635 0.6960 0.7050 0.7348 0.6134 0.6969 0.5636 0.7108 0.7239 0.7012 NIQE↓\\downarrow 7.54 6.33 6.43 6.70 6.44 6.45 5.91 6.20 6.18 5.91 5.46 6.85 5.82 MUSIQ↑\\uparrow 51.36 66.14 65.14 57.27 64.70 66.26 66.60 62.86 6",
+    "Table 2: Comparison of inference efficiency and perceptual quality on the RealSR dataset. Efficiency metrics are benchmarked with 128×128128\\times 128 input images on a single NVIDIA 4090 GPU. Methods Runtime (s) MACs (G) Params. (M) Memory (GiB) LPIPS↓\\downarrow FID↓\\downarrow CLIPIQA↑\\uparrow OSEDiff 0.203 2339.8 1760.9 3.75 0.2921 123.66 0.6679 AdcSR 0.043 496.0 456.1 2.19 0.2885 118.40 0.6729 TVQ-RAP 0.051 1378.3 56.9 0.79 0.2937 126.86 0.6827 VARSR 0.267 12341.0 1101.9 8.73 0.3308 135.52 0.7057 Ours 0.047 572.1 339.0 1.88 0.2477 106.43 0.6924",
+    "Table 3: Ablation on tokenizer designs. Methods r-PSNR r-LPIPS r-FID g-PSNR g-LPIPS g-FID Vanilla VQ (baseline) 23.90 0.1986 34.74 24.43 0.3132 176.02 + Multi-Group Codebook 25.49 0.1114 18.27 25.01 0.2907 156.74 + Group-Masking 26.31 0.1068 15.81 25.31 0.2833 140.51 + Frequency-Matched Supervision 26.74 0.0677 12.05 25.63 0.2628 132.63",
+    "Table 4: Ablation on design choices for incorporating VFM semantic priors. All results are obtained under the same generator training setting, without decoder fine-tuning. Exp. SFT CA CLS MS-CLS LPIPS CLIPIQA (a) 0.2735 0.6327 (b) ✓ 0.2503 0.6564 (c) ✓ 0.2531 0.6651 (d) ✓ ✓ 0.2513 0.6801 (e) ✓ ✓ 0.2442 0.6747",
+    "Table 5: Ablation on decoder fine-tuning strategies. Methods PSNR LPIPS FID CLIPIQA Frozen 26.04 0.2442 110.97 0.6747 Top-1 26.48 0.2517 115.53 0.6586 Top-5 26.16 0.2477 106.43 0.6924 Top-20 26.18 0.2473 107.97 0.6892",
+    "Table 6: Training details of HiTokSR. Stage Tokenizer Generator Decoder Datasets LSDIR + FFHQ (first 10K) Train Device NVIDIA 4090 NVIDIA 4090 NVIDIA 4090 Patch Size 512 512 512 Batch Size 32 64 64 Train Iters 600k 600k 50k Patch Ratio 16 16 16 Latent Dim 32 32 32 Code Group 4 4 4 Code Size 4096 4096 4096 Code Capacity 10244=2401024^{4}=2^{40} 10244=2401024^{4}=2^{40} 10244=2401024^{4}=2^{40} Encoder Depth 12 - 12 Encoder Dim 768 - 768 Decoder Depth 12 12 12 Decoder Dim 768 768 768 Generator Depth - 12 12 Generator Dim - 768 768 Optimizer G AdamW AdamW AdamW Optimizer D AdamW AdamW AdamW Learning Rate G 1e-4 5e-5 5e-5 Learning Rate D 5e-5 1e-5 1e-5 L1 Loss Strength 1.0 1.0 1.0 Commitment Loss Strength 0.25 - - CrossEntropy Loss Strength - 1.0 - REPA Loss Strength - 1.0 - LPIPS Loss Strength 1.0 1.0 1.0 Adversarial Loss Type Hinge Vanilla Vanilla Adversarial Loss Strength 0.8 0.5 0.5"
+  ]
+}

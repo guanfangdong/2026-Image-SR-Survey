@@ -1,0 +1,7 @@
+Yun Yue Luming Liang Yiqi Zhong Affiliation: Microsoft Abstract In one-step super-resolution (SR), vision-only models extract semantic
+cues directly from the low-resolution (LR) image, keeping those cues
+spatially aligned with the structures they help restore.
+Recent models achieve high restoration quality with generators of up to
+1.4 billion parameters. Given how much structure the LR image already
+provides, could a much smaller generator achieve comparable quality?
+We introduce SPGSR, a vision-only framework that adds a learned RGB correction to t | emails: 

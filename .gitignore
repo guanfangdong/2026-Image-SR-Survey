@@ -1,0 +1,15 @@
+# Build artifacts & temporary files
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.log
+latex/*.out
+latex/*.toc
+latex/*.fls
+latex/*.fdb_latexmk
+latex/*.synctex.gz
+latex/survey_ieee.pdf
+scratch/
+*.tmp
+.DS_Store
+Thumbs.db

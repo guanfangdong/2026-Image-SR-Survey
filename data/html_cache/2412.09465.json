@@ -1,0 +1,168 @@
+{
+  "id": "2412.09465",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2412.09465v1/main_a.png"
+      ],
+      "caption": "Figure 1: (a) Our final model takes the concatenation of a low-resolution image with its noise-augmented version as input, and is able to generate high-resolution outputs with either high realism or high fidelity by adjusting the interpolation parameter tt. We indicate the PSNR and LPIPS value on the output images. (b) Comparison of different diffusion and flow based image super-resolution methods on the ImageNet 256 ×\\times 256 dataset. Bubble radius indicates the NFEs used by the methods."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/main_a.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2412.09465v1/distill_loss.png"
+      ],
+      "caption": "Figure 2: Illustration of the proposed distillation loss. Rather than directly distilling from the teacher, we leverage the teacher model to align the one-step pseudo outputs, 𝐱t\\mathbf{x}_{t} and 𝐱s\\mathbf{x}_{s}, along the same PF-ODE trajectory. For simplicity, LR conditioning is omitted in this figure."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/tradeoff.png"
+      ],
+      "caption": "Figure 4: OFTSR is capable to generate continuous transitions between image realism and fidelity."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/comparison_train_free.png"
+      ],
+      "caption": "Figure 5: Qualitative comparison with training-free methods. The first row shows noiseless SR on the FFHQ dataset, the second row presents noisy SR (σn=0.05\\sigma_{n}=0.05) on FFHQ, and the bottom row demonstrates noiseless SR on the ImageNet dataset. Numbers next to the method names represent the required NFEs."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/comparison_train2.png"
+      ],
+      "caption": "Figure 6: Qualitative comparison with training-based methods. The first two columns demonstrate 4×\\times SR results on the FFHQ dataset with noise level σn=0.05\\sigma_{n}=0.05. The remaining columns show noiseless 4×\\times SR results on the ImageNet dataset. Numbers next to the method names represent the required NFEs."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/figs/supp_0.png"
+      ],
+      "caption": "Figure 9: Random generated samples from unconditional model trained on FFHQ dataset."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/supp_1-1.png",
+        "2412.09465v1/supp_1-2.png"
+      ],
+      "caption": "Figure 10: Qualitative results of one-step model with different tunable tt."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/supp_2-1.png",
+        "2412.09465v1/supp_2-2.png"
+      ],
+      "caption": "Figure 11: Qualitative comparisons on FFHQ dataset for 4×\\times SR with σn=0\\sigma_{n}=0 (first four rows) and σn=0.05\\sigma_{n}=0.05 (last four rows)."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/supp_3-1.png",
+        "2412.09465v1/supp_3-2.png",
+        "2412.09465v1/supp_3-3.png"
+      ],
+      "caption": "Figure 12: Qualitative comparisons on ImageNet dataset for noiseless 4×\\times SR."
+    },
+    {
+      "imgs": [
+        "2412.09465v1/supp_4.png"
+      ],
+      "caption": "Figure 13: Qualitative results on real data and AI generated content using our 4×\\times SR model trained on DIV2K."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Recently, diffusion and flow-based generative models have demonstrated the ability to generate images with higher quality [43, 40, 13] than earlier generative models such as Generative Adversarial Networks (GANs) [16, 21], Normalizing Flows (NFs) [14] and Variational Autoencoders (VAEs) [25, 44]. Beyond visual generation, diffusion models have have shown remarkable success across a variety of tasks, including image editing [18, 5, 23], 3D content generation [42, 59, 33, 65, 58], and image restoration [22, 9, 62, 76, 11, 28], with particularly notable advancements in image super-resolution (SR) [47, 7, 74, 60]. The degradation model for image SR problems can be typically written as: where 𝐱\\mathbf{x} and 𝐲\\mathbf{y} correspond to High-Resolution (HR) and Low-Resolution (LR) images, respectively, and 𝐧\\mathbf{n} denotes i.i.d. Gaussian noise with standard deviation σn\\sigma_{n}. The downscaling operator and its transpose are represented by ℋ\\mathcal{H} and ℋT\\mathcal{H}^{T}, respectively. Given the ill-posed nature of SR, multiple plausible HR reconstructions from the conditional distribution p⁡(𝐱|𝐲)p(\\mathbf{x}|\\mathbf{y}) can correspond to a single LR input 𝐲\\mathbf{y}. This highlights the inherent uncertainty and ambiguity in recovering HR details from LR observations."
+    },
+    {
+      "heading": "2 Background",
+      "text": "Drawing inspiration from non-equilibrium thermodynamics, diffusion models operate through two core processes: a forward diffusion process that gradually adds Gaussian noise to data until it becomes pure noise, and a reverse denoising process that systematically reconstructs the original data by removing noise [51, 19, 55]. Let 𝐱t\\mathbf{x}_{t} represent the data 𝐱\\mathbf{x} at timestep tt. The forward process can be formally described by the Itô Stochastic Differential Equation (SDE) [55]: where 𝐰\\mathbf{w} is the standard Wiener process, ft:ℝ→ℝ{f}_{t}:\\mathbb{R}\\rightarrow\\mathbb{R} is the drift coefficient, and gt:ℝ→ℝ{g}_{t}:\\mathbb{R}\\rightarrow\\mathbb{R} is a scalar function called the diffusion coefficient. For every diffusion process described by Eq. 2, there exists a corresponding deterministic Probability Flow Ordinary Differential Equation (PF-ODE) that maintains the same marginal probability density:"
+    },
+    {
+      "heading": "2.1 Diffusion and Flow-Based Generative Models",
+      "text": "Drawing inspiration from non-equilibrium thermodynamics, diffusion models operate through two core processes: a forward diffusion process that gradually adds Gaussian noise to data until it becomes pure noise, and a reverse denoising process that systematically reconstructs the original data by removing noise [51, 19, 55]. Let 𝐱t\\mathbf{x}_{t} represent the data 𝐱\\mathbf{x} at timestep tt. The forward process can be formally described by the Itô Stochastic Differential Equation (SDE) [55]: where 𝐰\\mathbf{w} is the standard Wiener process, ft:ℝ→ℝ{f}_{t}:\\mathbb{R}\\rightarrow\\mathbb{R} is the drift coefficient, and gt:ℝ→ℝ{g}_{t}:\\mathbb{R}\\rightarrow\\mathbb{R} is a scalar function called the diffusion coefficient. For every diffusion process described by Eq. 2, there exists a corresponding deterministic Probability Flow Ordinary Differential Equation (PF-ODE) that maintains the same marginal probability density:"
+    },
+    {
+      "heading": "2.2 Perception-distortion Trade-off",
+      "text": "The perception-distortion (realism-fidelity) trade-off [4] is a fundamental concept in image restoration. It describes the inherent trade-off between perceptual realism and fidelity to the ground truth and mathmetically proves that it is generally not possible to achieve both good perceptual realism and high fidelity simultaneously. To address this challenge, researchers have explored various approaches to enable tunable trade-offs between these two desirable qualities. One common technique involves interpolating between the weights of two models with the same architecture and trained using GAN loss and mean squared error loss [61]. More recently, diffusion models have emerged as a promising approach for this task. The iterative sampling nature of diffusion models provides a flexible means of controlling the desired trade-offs. By adjusting the Number of Function Evaluations (NFEs), users can generate reconstructions that better match their specific requirements [10]. Specifically, lower NFEs values tend to result in reconstructions with reduced distortion, as the output regresses towards the mean [11]. Conversely, higher NFEs values prioritize perceptual quality, even if it comes at the expense of some distortion from the ground truth (similar to Fig. 3)."
+    },
+    {
+      "heading": "3 Method",
+      "text": "In this section, we introduce the OFTSR framework for one-step SR models that can restore HR images with either high realism or high fidelity. We achieve this goal through a two-stage process: first, we train a direct flow-based model for SR, and then we distill this learned model into a simplified one-step variant. In Sec. 3.1, we present a simple conditional flow training strategy that uses noise-augmented LR images as the initial distribution and LR images as conditions. In Sec. 3.2, we propose to distill the student model by restricting its predictions on the same ODE using teacher model from Sec. 3.1. Unlike diffusion models, flow-based models have the advantage that their initial distribution is not limited to Gaussian distributions. This flexibility suggests a natural approach for image restoration - directly learning a flow that maps the distribution of LR images (pLRp_{\\text{LR}}) to that of HR images (pHRp_{\\text{HR}}). However, our initial experiments (see Tab. 4) showed poor performance with this direct approach, aligning with findings from several recent works [11, 24, 26]. As suggested by [24] and further demonstrated in [37, 11], the solution lies in augmenting the input with Gaussian noise. This noise augmentation expands the support of the initial distribution and ensures the ODE mapping from p0p_{0} to p1=pHRp_{1}=p_{\\text{HR}} is well-defined [24]."
+    },
+    {
+      "heading": "3.1 Noise Augmented Conditional Flow",
+      "text": "Unlike diffusion models, flow-based models have the advantage that their initial distribution is not limited to Gaussian distributions. This flexibility suggests a natural approach for image restoration - directly learning a flow that maps the distribution of LR images (pLRp_{\\text{LR}}) to that of HR images (pHRp_{\\text{HR}}). However, our initial experiments (see Tab. 4) showed poor performance with this direct approach, aligning with findings from several recent works [11, 24, 26]. As suggested by [24] and further demonstrated in [37, 11], the solution lies in augmenting the input with Gaussian noise. This noise augmentation expands the support of the initial distribution and ensures the ODE mapping from p0p_{0} to p1=pHRp_{1}=p_{\\text{HR}} is well-defined [24]. Based on these insights, we adopt a noise-augmented approach to process LR images. For any input image 𝐱LR\\mathbf{x}_{\\text{LR}}, we construct our initial distribution p0​(𝐱)=pLRσpp_{0}(\\mathbf{x})=p^{\\sigma_{p}}_{\\text{LR}} by adding Gaussian noise with standard deviation σp\\sigma_{p}. Specifically, we use a Variance-Preserving (VP) noising process [19, 55]:"
+    },
+    {
+      "heading": "3.2 Distillation Loss",
+      "text": "Once our model is trained using the objective in Eq. 7, we can roughly estimate the final state 𝐱1t{\\mathbf{x}}_{1}^{t} from any intermediate state 𝐱t\\mathbf{x}_{t} with single step model evaluation. As demonstrated in Fig. 3, and presented in many previous works [11, 30], there exists a trade-off in these estimations: states closer to t=1t=1 exhibit richer details and lower LPIPS scores, while states closer to t=0t=0 produce more blurry results but achieve lower MMSE (higher PSNR) scores. Based on this observation, our aim is to distill our teacher flow 𝐯θ\\mathbf{v}_{\\theta} into a student model 𝐯ϕ\\mathbf{v}_{\\phi}. The student model should preserve the teacher’s capabilities while offering a key advantage: the ability to achieve any desired point along this quality trade-off curve in a single step, controlled by a single hyperparameter tt. Similar to the teacher model, our one-step student model 𝐯ϕ\\mathbf{v}_{\\phi} takes 𝐱0\\mathbf{x}_{0}, 𝐱LR\\mathbf{x}_{\\text{LR}}, and tt as input, and directly outputs the image 𝐱1t{\\mathbf{x}}_{1}^{t} according to:"
+    },
+    {
+      "heading": "3.3 Alignment and Boundary Loss",
+      "text": "In BOOT [17], a boundary condition is applied to enforce that the one-step student model and teacher model perform the same at the boundary t=0t=0. We aim to align the teacher and student outputs in our model. The student produces 𝐱0+𝐯ϕ​(𝐱0,LR,0)\\mathbf{x}_{0}+\\mathbf{v}_{\\phi}(\\mathbf{x}_{0,\\text{LR}},0), while the teacher generates 𝐱t+(1−t)​𝐯θ​(𝐱t,LR,t)\\mathbf{x}_{t}+(1-t)\\mathbf{v}_{\\theta}(\\mathbf{x}_{t,\\text{LR}},t) based on the student’s output using Eq. 9. By minimizing the difference between these outputs, we get the following alignment loss to align the teacher and student: If we consider this alignment loss only at t=0t=0, it becomes equivalent to the boundary loss used in BOOT: Since it is difficult to sample t=0t=0 for most training iterations, we can keep the boundary loss Eq. 14 in our final training objective."
+    },
+    {
+      "heading": "3.4 Comparison to Related Works",
+      "text": "In this section, we distinguish the proposed OFTSR from several closely related methods. BOOT [17]. Gu et al. proposed to make the prediction of the student model fulfill the Signal-ODE. In contrast, OFTSR directly constrains the student’s implicit prediction 𝐱t\\mathbf{x}_{t} using the PF-ODE of the teacher model. Moreover, while BOOT was originally designed for text-to-image generation using diffusion models, our method is built on rectified flow and demonstrates a smaller distillation gap compared to BOOT loss for SR task. DAVI [26]. Lee et al. introduced DAVI, which combines Variational Score Distillation (VSD) loss [64, 36, 70] with data consistency loss to train a one-step SR model and utilizes the perturbation trick to present robust restoration ability. However, DAVI needs to train a fake score to track the denoising score of the one-step generator, resulting in reduced training efficiency."
+    },
+    {
+      "heading": "4 Experiments",
+      "text": "In this section, we provide experimental details and empirical evaluation of OFTSR and compare it with prior works. Datasets. We perform extensive super resolution experiments on the FFHQ 256×\\times256 [21], DIV2K [1] and ImageNet 256×\\times256 [46] datasets to assess the performance of OFTSR on faces and natural images. For each dataset, we evaluate on 100 hold-out validation images without cheey-picking. Evaluation Metrics. The metrics we use for comparison are Peak Signal-to-Noise Ratio (PSNR), Fréchet Inception Distance (FID), and Learned Perceptual Image Patch Similarity (LPIPS) [75] distance. The FID evaluates the visual quality by calculating the feature distance between two image distributions. In our experiments, we calculate the FID using the HR images and the restored images from the 100 hold-out validation set with Clean-FID [41]. LPIPS measures the average perceptual similarity between the restored images and their corresponding HR images. PSNR measures the restoration faithfulness between two images. And LPIPS and PSNR are the two main metrics we use to measure the perceptual-fidelity trade-offs."
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "text": "Datasets. We perform extensive super resolution experiments on the FFHQ 256×\\times256 [21], DIV2K [1] and ImageNet 256×\\times256 [46] datasets to assess the performance of OFTSR on faces and natural images. For each dataset, we evaluate on 100 hold-out validation images without cheey-picking. Evaluation Metrics. The metrics we use for comparison are Peak Signal-to-Noise Ratio (PSNR), Fréchet Inception Distance (FID), and Learned Perceptual Image Patch Similarity (LPIPS) [75] distance. The FID evaluates the visual quality by calculating the feature distance between two image distributions. In our experiments, we calculate the FID using the HR images and the restored images from the 100 hold-out validation set with Clean-FID [41]. LPIPS measures the average perceptual similarity between the restored images and their corresponding HR images. PSNR measures the restoration faithfulness between two images. And LPIPS and PSNR are the two main metrics we use to measure the perceptual-fidelity trade-offs. Compared Methods. We conduct comprehensive comparisons against state-of-the-art diffusion-based image super-resolution methods, which can be categorized into two groups: (1) Training-free methods, including DPS [9], DDRM [22], DDNM [62], DiffPIR [76], CDDB [10], and SITCOM [2]; (2) Training-based methods: GOUB [72], ECDB [73], InDI [11], DAVI [26], I2SB [30], DDC [6], ResShift [74] and SinSR [63]. It is noteworthy that SITCOM requires K inner-iterations to evaluate and differentiate the score function at each sampling step."
+    },
+    {
+      "heading": "4.2 Results",
+      "text": "Quantitative Results. We present comprehensive quantitative evaluations on three benchmark datasets: DIV2K, FFHQ, and ImageNet (Tabs. 1, 2 and 3). Our analysis reveals several findings: (i) The first-stage OFTSR achieves superior performance in perceptual metrics (FID and LPIPS) while requiring fewer than 32 NFEs. (ii) Our distilled version of OFTSR demonstrates remarkable versatility, achieving either the highest PSNR scores or ranking among the top two methods for FID and LPIPS metrics in one step. This indicates minimal performance degradation between the teacher and student models. (iii) Our experiments suggest that FID serves as a more reliable indicator of perceptual quality and better captures the performance gap between teacher and student models during distillation. Visual Results. Our experimental results demonstrate that OFTSR achieves high-quality image reconstructions. We evaluate OFTSR against leading training-free methods for 4×\\times SR, as shown in Fig. 5. While DPS can produce sharp reconstructions, it requires 1000 NFEs and often introduces significant distortions. In contrast, OFTSR successfully preserves structural information from low-resolution inputs while reconstructing fine details. Notably, our distilled version of OFTSR requires only one NFE, as other training-free methods suffer from severe error accumulation when using less than 10 NFEs. As illustrated in Fig. 6, we also compare OFTSR against state-of-the-art SR methods that require training. The results show that our approach generates patterns with rich, natural details. Furthermore, our distilled model enables flexible control over the fidelity-realism trade-offs in the generated high-resolution images. Fig. 4 demonstrates this capability through examples of noisy 4×\\times SR with varying degrees of realism and fidelity."
+    },
+    {
+      "heading": "4.3 Ablations",
+      "text": "Perturbation Strength σp\\sigma_{p}. In Tab. 4, we evaluate the design choices in the simple conditional flow training stage. All experiments in this ablation study are conducted under identical training conditions, with performance metrics measured using the RK45 solver. The most critical hyper-parameter in this ablation is the strength of the perturbation σp\\sigma_{p}. Consistent with previous works, we confirm that perturbation is essential for generating perceptually compelling images from LR inputs. Notably, we discover that increasing perturbation strength does not necessarily improve perceptual quality but instead leads to more curved PF-ODE, requiring additional NFEs to solve (see Tab. 4). In Fig. 7, we validate this by also measuring the straightness of conditional flows. Furthermore, our experiments demonstrate that conditioning on 𝐱LR\\mathbf{x}_{\\text{LR}} is crucial to compensate for information loss during perturbation. We also find that ℓ1\\ell_{1} loss outperforms ℓ2\\ell_{2} loss for our specific task. While [24] previously highlighted the significance of Gaussian perturbation, our work is the first to systematically analyze the relationship between noise perturbation and the trade-off between generation quality and efficiency in flow-based models. Distillation Design Space. In Tab. 5, we evaluate several crucial design choices for the distillation stage, including the distillation loss type, solver type, d​t\\text{d}t value, and the weighting of alignment and boundary losses. Since learning 𝐯ϕ​(𝐱0,LR,0)\\mathbf{v}_{\\phi}(\\mathbf{x}_{0,\\text{LR}},0) is considerably easier than learning 𝐯ϕ​(𝐱0,LR,1)\\mathbf{v}_{\\phi}(\\mathbf{x}_{0,\\text{LR}},1), we utilize metrics from the latter to decide our distillation hyperparameters. Our analysis of the step size d​t\\text{d}t reveals that smaller values do not necessarily yield better results, leading us to select d​t=0.05\\text{d}t=0.05 for subsequent experiments. Our proposed loss function demonstrates substantial improvement over both the original BOOT [17] loss and PINN [57] distillation loss, achieving a significant LPIPS score improvement of more than 0.1. Further experimentation shows that both the alignment loss (Eq. 13) and boundary loss (Eq. 14) contribute to enhanced performance. By combining these losses with a midpoint 2-order solver, we achieve additional improvements in our one-step model’s performance at t=0t=0."
+    },
+    {
+      "heading": "5 Limitations and Future Works",
+      "text": "While our method advances efficient one-step image super-resolution, we acknowledge several limitations that present opportunities for future research. First, our current approach requires pre-training a conditional flow model as a teacher for the distillation stage. In future work, we plan to explore leveraging strong generative priors, such as Stable Diffusion (SD) [45] and Flux [3], to potentially eliminate this requirement. Second, the performance of our one-step model is inherently constrained by the capabilities of the teacher models. To address this limitation, we propose incorporating supervision from ground-truth high-quality images, either through explicit regression loss or implicit adversarial training. Third, our method currently shows limited robustness to the degradations in low-resolution inputs. Future work will focus on enhancing the model’s ability to handle more complex degradation patterns, thereby improving its practical applicability."
+    },
+    {
+      "heading": "6 Conclusion",
+      "text": "In this paper, we introduced OFTSR, a novel approach to developing efficient one-step image super-resolution models. Our extensive experiments on FFHQ, DIV2K, and ImageNet datasets demonstrate that our method significantly improves computational efficiency while maintaining high-quality image restoration capabilities. The proposed framework represents a promising direction in efficient image super-resolution, effectively addressing the perception-distortion trade-off."
+    },
+    {
+      "heading": "A Relevant Derivations to Our Distillation Loss",
+      "text": "We provide detailed derivation to our distillation loss used in the paper By substitute intermediate results 𝐱s\\mathbf{x}_{s} and 𝐱t\\mathbf{x}_{t} from student model Eq. 9 into the ODE induced by teacher model Eq. 11, we have: Start from this constraint that applies to the student model, we can construct distillation loss in different forms. (i) In the same spirit as BOOT [17], we make only 𝐯ϕ​(𝐱0,LR,s)\\mathbf{v}_{\\phi}(\\mathbf{x}_{0,\\text{LR}},s) and this will lead to loss Eq. 15. (ii) If we only detach the teacher output, we will end up with loss similar to PINN based distillation PID proposed in [57]: Both Eqs. 15 and 17 are loss variants from Eq. 11, and we did not try other variant given the already-good performance of Eq. 15."
+    },
+    {
+      "heading": "B Diffusion and Perception-Distortion Trade-off",
+      "text": "In practice, we found that our distilled model is slightly off the perception-distortion frontier of the teacher model, as displayed in Fig. 8. To be specific, the corresponding timestep tt shifts a bit but for the same MMSE value the first-stage model and distilled model have very close LPIPS value. This might caused by the error from large step size d​t\\text{d}t used in practice and we leave this for future investigation."
+    },
+    {
+      "heading": "C More Experimental Details",
+      "text": "The training of all networks across both stages is smoothed using Exponential Moving Average (EMA) with a ratio of 0.9999. For FFHQ and ImageNet datasets, images are resized to 256 pixels with center cropping, while DIV2K training employs random crops of 256×\\times256 patches. Data augmentation consists of horizontal flips with 50% probability and vertical flips with 6% probability throughout all experiments. For FFHQ noiseless experiment, we use default perturbation std σp=0.1\\sigma_{p}=0.1; for FFHQ noisy experiment, we use a higher perturbation std σp=0.5\\sigma_{p}=0.5 to cover the resized noise from LR images, as suggested in Tab. 6; for both DIV2K and ImageNet we use σp=0.2\\sigma_{p}=0.2. For training, we employed three widely-used datasets: the standard ImageNet training set (1.28M images), the DIV2K training set (800 2K resolution images), and a subset of FFHQ consisting of the first 60,000 images from the dataset. All models are trained until convergence or up to 300k training iterations and we select the model based on best metrics. We train the model with uniform loss weight on tt. In the distillation stage, we sample the timestep tt using t∼𝒰⁡[tmin,tmax]t\\sim\\mathcal{U}\\left[t_{\\text{min}},t_{\\text{max}}\\right] with tmin=0.01t_{\\text{min}}=0.01 and tmax=0.99t_{\\text{max}}=0.99 in practice. For DIV2K evaluation, we first segment the large 2K resolution images into 256×\\times256 patches for model inference, then reconstruct the final image by combining the restored patches. To ensure fair comparison, all generated SR images are stored in a dedicated separated folder with consistent file names across all evaluated methods, followed by metric calculation against the HR folder using our evaluation script. LPIPS scores are computed using the ‘alex’ model architecture. All experiments are conducted using 4 NVIDIA H800 GPUs. The straightness of the learned flow 𝐯\\mathbf{v} can be calculated with:"
+    },
+    {
+      "heading": "D Additional Experiments",
+      "text": "We evaluated our first-stage training on the FFHQ 256×256 dataset using σp=1\\sigma_{p}=1 without conditioning, effectively training an unconditional generative model for human faces. For this experiment, we do not use any data augmentation. Our evaluation consists of generating 1k images from random noise using the RK45 sampler (with a ODE tolerance of 1e-3) and comparing them against the full training dataset of 70k images (we train our unconditional generative flow with the whole dataset). Initial experiments with ℓ1\\ell_{1} loss yielded a FID score of 41.042 with an average of 56 NFEs, which falls short of the previous state-of-the-art P2 model’s score of 28.139 [8]. However, switching to ℓ2\\ell_{2} loss for standard rectified flow training significantly improved performance, achieving a FID of 24.577 with only 44 NFEs on average. The model architecture used in our experiment is the same as the one used in P2. We leave further investigation to this discrepancy between ℓ1\\ell_{1} and ℓ2\\ell_{2} for image generation and restoration as future works. To facilitate a direct comparison with P2’s best reported results (FID scores of 6.92 and 6.97 with 1,000 and 500 NFEs respectively [8]), we generated 50k samples using our ℓ2\\ell_{2} loss-trained model. Our approach achieved a superior FID score of 5.871 with substantially fewer NFEs (44), demonstrating the effectiveness of rectified flow. Representative non-cherry-picking samples from our model are presented in Fig. 9. As our distillation technique is designed for image restoration tasks, we skip the distillation of this unconditional generation flow."
+    },
+    {
+      "heading": "E Additional Visual Samples",
+      "text": "In this section, we present additional visual results that demonstrate our method’s capabilities. Fig. 10 showcases multiple examples illustrating the tunable fidelity-realism trade-offs achieved on the FFHQ dataset. Figs. 11 and 12 provide comprehensive comparisons between our method and existing approaches on FFHQ and ImageNet images, respectively. Additionally, in Fig. 13, we demonstrate our method’s performance on both real-world SR tasks and AI-generated content enhancement. Results from Figs. 11, 12 and 13 are generated with our distilled one-step model unless otherwise specified."
+    }
+  ],
+  "tables_count": 6,
+  "html_url": "https://arxiv.org/html/2412.09465v1",
+  "tables_text": [
+    "DIV2K Method NFEs (↓\\downarrow) PSNR (↑\\uparrow) LPIPS (↓\\downarrow) FID (↓\\downarrow) Training- free DPS [9] 1000 23.05 0.447 109.35 DDRM [22] 20 27.87 0.285 23.38 DDNM [62] 100 28.09 0.279 20.33 DiffPIR [76] 100 27.94 0.248 19.56 Training- based IRSDE [37] 100 26.83 0.144 14.69 GOUB [72] 100 26.92 0.218 21.56 ECDB [73] 100 27.39 0.212 18.88 InDI [11] 100 26.45 0.136 15.39 Ours 31 26.76 0.128 14.10 Ours distilled (t=1t=1) 1 26.87 0.127 14.58 Ours distilled (t=0.5t=0.5) 1 28.02 0.208 16.89 Ours distilled (t=0t=0) 1 28.99 0.271 18.07 Table 1: Noiseless quantitative results on DIV2K. We compute the average PSNR (dB), LPIPS and FID of different methods on 4×\\times SR. The best and second best results are highlighted in bold and underline.",
+    "FFHQ Method NFEs (↓\\downarrow) PSNR (↑\\uparrow) LPIPS (↓\\downarrow) FID (↓\\downarrow) σn=0\\sigma_{n}=0 Training- free DPS [9] 1000 24.08 0.180 79.71 DDRM [22] 20 28.81 0.118 89.12 DDNM [62] 100 29.45 0.091 60.99 DiffPIR [76] 100 29.13 0.073 44.49 SITCOM [2] 20 29.29 0.089 43.00 Training- based Ours 20 28.83 0.053 30.54 Ours distilled (t=1t=1) 1 28.98 0.055 36.02 Ours distilled (t=0.5t=0.5) 1 29.95 0.093 49.08 Ours distilled (t=0t=0) 1 31.25 0.150 66.76 σn=0.05\\sigma_{n}=0.05 Training- free DPS [9] 1000 23.61 0.186 81.25 DDRM [22] 20 26.71 0.191 113.25 DDNM [62] 100 27.66 0.174 113.26 DiffPIR [76] 100 26.99 0.123 61.66 SITCOM [2] 20 27.80 0.158 83.04 Training- based DAVI [26] 1 27.50 0.084 50.19 Ours 20 27.28 0.080 46.04 Ours distilled (t=1t=1) 1 27.71 0.081 49.81 Ours distilled (t=0.5t=0.5) 1 29.47 0.157 82.93 Ours distilled (t=0t=0) 1 29.75 0.172 85.89 Table 2: Noiseless (top) and noisy (bottom) quantitative results on FFHQ 256×\\times256. We compute the average PSNR (dB), LPIPS and FID of different methods on 4×\\times SR. The best and second best results are highlighted in bold and underline.",
+    "ImageNet Method NFEs (↓\\downarrow) PSNR (↑\\uparrow) LPIPS (↓\\downarrow) FID (↓\\downarrow) Training- free DPS [9] 1000 20.36 0.438 164.99 DDRM [22] 20 24.55 0.292 79.99 DDNM [62] 100 25.19 0.327 84.98 DiffPIR [76] 100 24.88 0.306 79.42 SITCOM [2] 20 24.79 0.277 61.88 CDDB [10] 100 23.64 0.191 58.25 Training- based I2SB [30] 1000 23.36 0.178 60.99 DDC [6] 5 24.67 0.156 62.06 ResShift [74] 4 23.68 0.207 60.75 SinSR [63] 1 22.25 0.204 94.90 Ours 26 23.35 0.132 46.88 Ours distilled (t=1t=1) 1 24.20 0.135 52.69 Ours distilled (t=0.5t=0.5) 1 24.85 0.176 60.69 Ours distilled (t=0t=0) 1 26.18 0.284 92.04 Table 3: Noiseless quantitative results on ImageNet 256×\\times256. We compute the average PSNR (dB), LPIPS and FID of different methods on 4×\\times SR. The best and second best results are highlighted in bold and underline.",
+    "Strength of Perturbation σp\\sigma_{p} NFEs (↓\\downarrow) PSNR (↑\\uparrow) LPIPS (↓\\downarrow) FID (↓\\downarrow) 0. 20 29.04 0.244 110.29 0.001 20 29.56 0.115 48.39 0.01 20 29.56 0.066 34.70 0.1 20 28.83 0.053 30.54 0.2 27 28.84 0.053 30.77 0.3 32 28.88 0.053 31.02 0.5 32 28.86 0.053 30.22 0.8 44 28.84 0.054 31.02 1. 44 28.82 0.053 30.75 0.1 (no cond) 20 28.09 0.073 42.47 0.1 (ℓ2\\ell_{2}) 20 28.60 0.055 31.86 Table 4: Ablation on noiseless FFHQ 256×\\times256 first stage. The default training setting is bs=32\\text{bs}=32; lr=0.0001\\text{lr}=0.0001; loss type =ℓ1=\\ell_{1}; with condition; all experiments are trained for 100k steps.",
+    "Distillation Loss Solver d​t\\mathrm{d}t λalign\\lambda_{\\text{align}} λBC\\lambda_{\\text{BC}} PSNR (↑\\uparrow) LPIPS (↓\\downarrow) Ours euler 0.001 0 0 28.77 0.160 Ours euler 0.01 0 0 29.35 0.076 Ours euler 0.02 0 0 29.48 0.068 Ours euler 0.05 0 0 29.73 0.065 Ours euler 0.1 0 0 30.05 0.073 BOOT [17] euler 0.05 0 0 23.81 0.483 PINN [57] euler 0.05 0 0 27.92 0.250 Ours euler 0.05 0.5 0 28.19 0.234 Ours euler 0.05 0.2 0 28.55 0.059 Ours euler 0.05 0.1 0 29.13 0.058 Ours euler 0.05 0.01 0 29.65 0.064 Ours euler 0.05 0 0.1 29.73 0.064 Ours euler 0.05 0.01 0.1 29.69 0.063 Ours heun 0.05 0.01 0.1 29.21 0.057 Ours ralston 0.05 0.01 0.1 29.15 0.056 Ours midpoint 0.05 0.01 0.1 29.14 0.056 Ours (bs=32) midpoint 0.05 0.01 0.1 29.07 0.055 Table 5: Ablation on noiseless FFHQ 256×\\times256 distillation stage. The default training setting is bs=8\\text{bs}=8; σp=0.1\\sigma_{p}=0.1, lr=0.0001\\text{lr}=0.0001; loss type =ℓ2=\\ell_{2}; with LR condition; all experiments are trained for 20k steps; And the one-step metrics are calculated with t=1t=1.",
+    "σp\\sigma_{p} NFEs (↓\\downarrow) PSNR (↑\\uparrow) LPIPS (↓\\downarrow) 0. 20 25.232386 0.318569 0.1 20 24.088917 0.158119 0.3 32 24.143854 0.154383 0.5 32 24.095301 0.154208 1. 44 24.216015 0.153059 Table 6: Ablation on FFHQ 256×\\times256 first stage with noisy SR; the default training setting is bs=32\\text{bs}=32; l​r=0.0001lr=0.0001; loss type=ℓ1=\\ell_{1}; with LR condition."
+  ]
+}

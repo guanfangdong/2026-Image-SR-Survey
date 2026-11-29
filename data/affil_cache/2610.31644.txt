@@ -1,0 +1,4 @@
+Matteo Fusconi Affiliation: CVLab, University of Bologna Alex Costanzino Affiliation: CVLab, University of Bologna Pierluigi Zama Ramirez Affiliation: Ca’ Foscari University of Venice Luigi Di Stefano Affiliation: CVLab, University of Bologna Abstract Learnable Representations (LRs) can fit parametric families of functions to diverse kinds of signals.
+These emergent neural-native data formats are gathering interest in the scientific community due to their compactness, resolution-agnosticism and amenability to direct neural processing.
+On the other hand, gigapixel images are becoming increasingly widespread across a variety of scientific, cultural, and industrial domains.
+In this paper, we present GigaBench , the first benchmark and e | emails: 

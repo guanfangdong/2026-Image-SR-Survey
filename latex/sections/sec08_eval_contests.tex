@@ -1,0 +1,112 @@
+\section{Datasets, Evaluation Breakdown, Protocol Audits, and Hardware Challenges}
+\label{sec:sec6_eval}
+
+Evaluating 2026 super-resolution methods requires examining not only metrics and protocols, but also the sharp shift in datasets between legacy benchmarks and newly released 2026 evaluation suites. Perhaps the most sobering contributions of 2026 came not from faster generators, but from three empirical audits demonstrating that standard evaluation metrics can rank generative SR models inversely relative to human judgment and miss hallucinations completely. Alongside dataset reform, protocol audits, and four mobile challenges, these papers force a reexamination of how progress is measured.
+
+\subsection{Training Datasets and Test Sets: Pre-2026 Foundations vs. 2026 Benchmarks}
+Most 2026 papers still train on pre-2026 natural-image pools and report baseline numbers on legacy test suites, yet those older datasets exhibit clear saturation and quality limits. Classical bicubic test sets (Set5, Set14, BSD100, Urban100, and Manga109) plus standard 2K training/evaluation sets (DIV2K~\cite{agustsson2017div2k}, Flickr2K, and LSDIR~\cite{li2023lsdir}) remain standard for deterministic regression and NTIRE $\times 4$/Efficient tracks, but modern transformers already saturate within 0.05 to 0.10\,dB on Set5 and BSD100. First-generation paired camera benchmarks (RealSR~\cite{cai2019realsr} and DRealSR~\cite{wei2020drealsr}) improved realism via DSLR focal-length changes, yet 2026 KonIQ++ quality checks~\cite{arxiv_2503_13074} revealed sensor blur and noise inside many ground-truth captures ($<60$ KonIQ++), which inverts full-reference metric rankings. Unpaired wild test sets (RealLR200~\cite{wu2024seesr}, RealLQ250~\cite{ai2024dreamclear}, and RealPhoto60~\cite{yu2024supir}) remove noisy references entirely, yet leave models reliant on no-reference scores that RL policies can easily game. Similarly, earlier domain benchmarks for faces (FFHQ, CelebA-HQ), scene text (TextZoom~\cite{wang2020textzoom}), and reference SR (CUFED5~\cite{zhang2019cufed5}, WR-SR) cannot separate local pattern matching from contextual reasoning or detect wrong-reference leakage.
+
+To close these gaps, \textbf{2026 datasets and benchmarks} separated cleanly along five specialized fronts (Table~\ref{tab:datasets_split}): (1) cleaner paired optical, screen-photographed, and multi-device telephoto captures (ScreenSR~\cite{arxiv_2604_03225}, UniTele~\cite{arxiv_2610_39617}, and ReDiC's real smart-glasses set~\cite{arxiv_2611_23674}); (2) large-scale and reasoning-graded text datasets (SA-Text~\cite{min2026terediff}, Real-Texts~\cite{arxiv_2601_17340}, SA-Text-HTD~\cite{arxiv_2610_14281}, and ReasonText~\cite{arxiv_2611_15449}); (3) mask-grounded and mismatch-audited reference sets (TexRefSR-141K~\cite{arxiv_2608_25334} and VeriRef~\cite{arxiv_2611_33455}); (4) extreme gigapixel and interactive game-rendering benchmarks (GigaBench~\cite{arxiv_2610_31644} and CIDER~\cite{arxiv_2611_26963}); and (5) human-preference and hallucination-diagnostic benchmarks (DISRQAD~\cite{arxiv_2610_09077}, VHA-bench~\cite{arxiv_2610_25770}, Bridging the Perception Gap~\cite{arxiv_2503_13074}, COMPASS-20K~\cite{arxiv_2603_12811}, NTIRE 2026~\cite{arxiv_2604_03198,arxiv_2604_14558,arxiv_2604_17306}, and Mobile AI 2026~\cite{arxiv_2611_00963}).
+
+\begin{table*}[t]
+\centering
+\caption{Separation of Pre-2026 Training/Evaluation Datasets (2012--2025) and Newly Introduced 2026 Benchmarks}
+\label{tab:datasets_split}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{3.0cm} L{2.1cm} L{3.1cm} L{3.5cm} Y}
+\toprule
+\textbf{Dataset / Benchmark} & \textbf{Origin / Role} & \textbf{Scale \& Modalities} & \textbf{Acquisition / Degradation} & \textbf{Key Utility or Limitation Exposed in 2026} \\
+\midrule
+\multicolumn{5}{l}{\textbf{Part I: Pre-2026 Datasets and Standard Test Sets (2012--2025)}} \\
+\midrule
+Set5 / Set14 / BSD100 / Urban100 / Manga109 & Classical test sets & 5 / 14 / 100 / 100 / 109 images & Clean RGB, bicubic downsampling & Standard regression check; Set5/B100 saturate within 0.05--0.10\,dB. \\
+DIV2K~\cite{agustsson2017div2k} \& Flickr2K (DF2K) & Train, val \& test & 800 / 100 / 100 (DIV2K) + 2,650 (Flickr2K) 2K images & Synthetic bicubic or BSRGAN/Real-ESRGAN pools & Backbone of DF2K training; cropping varies widely across papers (Table~\ref{tab:protocol_audit}). \\
+LSDIR~\cite{li2023lsdir} & Large train \& test & 84,991 train / 1,000 val / 1,000 test & Clean high-res photos + synthetic degradations & Jointly powers NTIRE 2026 Efficient SR (\texttt{DIV2K\_LSDIR}) splits. \\
+RealSR~\cite{cai2019realsr} \& DRealSR~\cite{wei2020drealsr} & Paired real camera & 559 scenes (100 test) / 769 scenes (93 $\times 4$ test) & Multi-focal DSLR pairs (Canon, Nikon, 5 cameras) & Real GT blur/noise (KonIQ++ $<60$) causes negative PSNR/SSIM SRCC~\cite{arxiv_2503_13074}. \\
+RealLR200~\cite{wu2024seesr} / RealLQ250~\cite{ai2024dreamclear} / RealPhoto60~\cite{yu2024supir} & Wild unpaired test & 200 / 250 / 60 wild LQ photos & Authentic unknown wild degradations (no GT) & Standard Real-ISR perceptual testbed; vulnerable to NR-IQA hacking. \\
+FFHQ / CelebA-HQ / TextZoom~\cite{wang2020textzoom} / CUFED5~\cite{zhang2019cufed5} & Domain-specific & 70K / 30K faces ($1024^2$); 21,740 text pairs; 126 RefSR pairs & Paired focal crops (TextZoom) \& web/photo refs & Lack difficulty separation for reasoning-only text and mismatched-reference traps. \\
+\midrule
+\multicolumn{5}{l}{\textbf{Part II: Newly Released 2026 Datasets and Diagnostic Benchmarks}} \\
+\midrule
+ScreenSR (\textit{VOSR}, CVPR 26)~\cite{arxiv_2604_03225} & Paired real screen-capture test & Diverse natural \& complex scenes & Camera-to-display re-photography pairs & Cleaner HR targets and broader scale variety than RealSR/DRealSR. \\
+UniTele Telephoto Benchmark~\cite{arxiv_2610_39617} & Cross-device phone zoom & 519 train / 60 held-out pairs (Huawei, Apple, vivo) & Max optical vs. native digital zoom on dual displays & Captures device-specific PSF and ISP ringing; reveals wild-shot domain shift. \\
+SA-Text~\cite{min2026terediff} / Real-Texts~\cite{arxiv_2601_17340} & Large-scale scene text & $\sim$100K polygon-annotated (SA-Text); 34,875 bilingual EN/ZH pairs & Real natural-scene text with full background context & Scales bilingual and dense text restoration without background erosion. \\
+ReasonText (\textit{Reading Unreadable}, NeurIPS 26)~\cite{arxiv_2611_15449} & Reasoning text benchmark & 513 human-curated image pairs (Level 1 vs. Level 2) & Isolates locally readable vs. context-only text & Exposes 9\%--24.5\% Level-2 collapse in standard SR; pairs with GTTCA. \\
+TexRefSR-141K~\cite{arxiv_2608_25334} \& VeriRef~\cite{arxiv_2611_33455} & RefSR train \& mismatch audit & 141,000 tuples w/ SAM-3 masks; VeriRef exact + distractor pairs & Unaligned instance refs, barcodes, QR codes, text & Measures exact symbol decoding and guards against wrong-reference leakage. \\
+GigaBench (WACV 27 / 2026)~\cite{arxiv_2610_31644} & Gigapixel INR/2DGS test & 10 lossless gigapixel images (1.00--1.19 GPx each) & Panorama, industrial, pathology, satellite, synthetic & Stress-tests learnable continuous representations on consumer GPUs. \\
+DISRQAD~\cite{arxiv_2610_09077} & Diffusion IQA benchmark & 14,000 MOS ratings across 14 models (10 diff., 4 non-diff.) & Four LR degradation settings at $\times 2$ and $\times 4$ & Proves median 51-metric correlation drops from 0.65 to 0.27 on diffusion SR. \\
+VHA-bench~\cite{arxiv_2610_25770} & Hallucination benchmark & 540 SR outputs from 90 RealSR refs (200 human raters) & Generative outputs vs. HR ground truth & Benchmarks bidirectional VQA detection of invented/erased details. \\
+Bridging Gap~\cite{arxiv_2503_13074} / COMPASS-20K~\cite{arxiv_2603_12811} / NTIRE~\cite{arxiv_2604_03198,arxiv_2604_14558,arxiv_2604_17306} / MAI~\cite{arxiv_2611_00963} & Human 2AFC, RL \& NPU suites & 2,496 3K dark-room pairs; 19,200 RL pairs; DIV2K\_LSDIR; $720\text{p}\to 4\text{K}$ DIV2K ($\times 3$) & Multi-model 2AFC, Qwen-VL process preferences, mobile NPUs & Replaces toy bicubic leaderboards with human preference and edge NPU constraints. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Why Traditional Metrics Break Down on Diffusion Super-Resolution}
+Three large human-subject studies expose complementary failure modes across full-reference (FR) and no-reference (NR) metrics (Table~\ref{tab:metric_audit} and Figs.~\ref{fig:p6_own_eval} and~\ref{fig:p6_disrqad_vis}). First, Bridging the Perception Gap (CVPR 2026)~\cite{arxiv_2503_13074} collected 2,496 pairwise human preferences under dark-room 3K viewing conditions across five datasets. On RealSR and DRealSR, PSNR correlates \emph{negatively} with human judgment (Spearman rank correlation $-0.116$ and $-0.355$), as does SSIM ($-0.220$ and $-0.354$); even LPIPS ($-0.141$) and DISTS ($-0.102$) turn negative on DRealSR. Measuring ground-truth quality with KonIQ++ explains why: many ``real'' ground-truth captures in RealSR and DRealSR score below 60 due to sensor blur and noise, so PSNR rewards outputs that stay close to flawed targets. Their proposed Relative Quality Index raises DRealSR correlation to 0.529.
+
+\begin{table*}[t]
+\centering
+\caption{Empirical Audit of SR Metrics Against Human Preference, Diffusion Outputs, and Hallucinations}
+\label{tab:metric_audit}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{3.1cm} L{2.8cm} L{2.8cm} L{2.7cm} Y}
+\toprule
+\textbf{Metric Family} & \textbf{Human Preference (DRealSR SRCC~\cite{arxiv_2503_13074})} & \textbf{Non-Diffusion $\to$ Diffusion Cliff (DISRQAD~\cite{arxiv_2610_09077})} & \textbf{Hallucination Detection (VHA-bench $\rho$~\cite{arxiv_2610_25770})} & \textbf{Root Failure Cause} \\
+\midrule
+Pixel-distortion FR (PSNR / SSIM) & $-0.355$ / $-0.354$ (negative correlation) & Stable on regression $\to$ fails on diffusion & $0.162$ / $0.010$ (blind to hallucinations) & Real-dataset GT contains blur/noise (KonIQ++ $<60$); pixel averaging penalizes crisp textures. \\
+\addlinespace[2pt]
+Deep perceptual FR (LPIPS / DISTS / TOPIQ-FR) & $-0.141$ / $-0.102$ (RQI reaches $0.529$) & $0.763\to 0.300$ (LPIPS); $0.811\to 0.397$ (TOPIQ) & $0.083$ / $0.066$ ($0.173$ A-FINE) & Local CNN/VGG statistics ignore semantic substitutions (e.g., garbled text or altered patterns). \\
+\addlinespace[2pt]
+No-reference \& VLM IQA (MUSIQ / MANIQA / Q-Align) & $0.268$ (CLIPIQA); $0.284$ (MANIQA) & Median of 51 metrics: $0.65\to 0.27$; Q-Align $0.81\to 0.42$ & $-0.008$ (MUSIQ); $0.168$ (CLIPIQA) & Evaluates standalone visual appeal without checking fidelity to the true scene. \\
+\addlinespace[2pt]
+2026 hallucination VQA (VHA / VHA+) & Targets content faithfulness directly & Task-specific replacement metrics & \textbf{0.618} (VHA); \textbf{0.659} (VHA+) & Cross-checks additions and omissions bidirectionally; still relies on GT reference. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+Second, DISRQAD~\cite{arxiv_2610_09077} gathered 14,000 subjective MOS ratings across 14 models (10 diffusion/flow and 4 non-diffusion). Testing 51 FR and NR metrics shows that median correlation with human scores plunges from 0.65 on non-diffusion outputs to 0.27 on diffusion outputs; even strong metrics such as TOPIQ-FR (0.811 to 0.397) and Q-Align (0.81 to 0.42) drop sharply, explaining less than half of perceptual variance. Third, SNU's VHA and VHA+~\cite{arxiv_2610_25770} audited semantic hallucinations across 540 images scored by 200 subjects: PSNR ($\rho=0.162$), SSIM ($\rho=0.010$), LPIPS ($\rho=0.083$), and MUSIQ ($\rho=-0.008$) show virtually zero correlation with human hallucination judgments. Using bidirectional VQA questions between GT and SR to detect both erased and invented evidence boosts correlation to $\rho=0.618$ (and $\rho=0.659$ with a distilled DINOv3 predictor, VHA+). Supporting audits by MSIQ~\cite{arxiv_2605_17588} and Interest Entanglement~\cite{arxiv_2606_22353} further warn against forced resizing during non-integer metric checks and frequency gradient cancellation inside shared backbones.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{own_p6_eval_collapse.pdf}
+\caption{Quantitative failure of conventional SR metrics across three 2026 empirical audits (Table~\ref{tab:metric_audit}): (a) PSNR, SSIM, LPIPS, and DISTS correlate negatively with human preference on DRealSR~\cite{arxiv_2503_13074}; (b) correlation across 51 metrics plunges on diffusion SR in DISRQAD~\cite{arxiv_2610_09077}; (c) MUSIQ, SSIM, LPIPS, and PSNR cannot detect generative hallucinations~\cite{arxiv_2610_25770}.}
+\label{fig:p6_own_eval}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{p6_disrqad_fig1.png}
+\caption{Representative subjective audit example (DISRQAD~\cite{arxiv_2610_09077}, Fig.~1): severe divergence between unreadable garbled text (MOS 1.00) and sharp natural textures (MOS 3.94).}
+\label{fig:p6_disrqad_vis}
+\end{figure}
+
+\subsection{Cross-Paper Protocol Audit}
+Auditing experimental tables across 2026 manuscripts uncovers a widespread comparability trap: identical baselines such as OSEDiff~\cite{wu2024osediff}, PiSA-SR~\cite{sun2025pisasr}, or StableSR~\cite{wang2024stablesr} fluctuate by 1--3\,dB PSNR and over 0.05 LPIPS on ostensibly identical datasets (DIV2K-Val or RealSR) across different papers. Table~\ref{tab:protocol_audit} documents five verified sources of discrepancy. Because these protocol shifts outweigh real architectural advances, this survey strictly forbids ranking scores copied across unaligned papers; numerical comparisons throughout the text stay bound to a shared table or verified harness.
+
+\begin{table*}[t]
+\centering
+\caption{Five Verified Experimental Protocol Discrepancies Distorting Cross-Paper Comparisons}
+\label{tab:protocol_audit}
+\scriptsize
+\begin{tabularx}{\textwidth}{L{2.8cm} L{6.4cm} Y}
+\toprule
+\textbf{Protocol Dimension} & \textbf{Variation Observed Across 2026 Papers} & \textbf{Impact on Reported Metrics} \\
+\midrule
+1. Cropping \& sample set & 3,000 $512^2$ DIV2K patches and $128\to 512$ center crops (OSEDiff/SPGSR) vs. 100 random crops (FoA-SR) vs. full $1792^2$ images (PGSR) vs. 250 full LSDIR images (VOSR). & OSEDiff's reported DIV2K-Val PSNR spans 18.86\,dB (OARS), 22.06\,dB (VARestorer), 23.16\,dB (PGSR), and 23.72\,dB (RSD). \\
+\addlinespace[2pt]
+2. Degradation seeds \& kernels & Nominal ``Real-ESRGAN 2nd-order'' scripts differ in noise variance, JPEG floor, and multi-level averaging (Fill2SR D1--D3 vs. RFMSR online sampling). & StableSR DIV2K-Val LPIPS ranges from 0.2272 to 0.4380 across papers using synthetic degradations. \\
+\addlinespace[2pt]
+3. Color space \& border shave & Classical SR evaluates YCbCr Y-channel shaved by scale 4; OSEDiff/PixelIR evaluate unshaved Y; others compute full-RGB PSNR. & Y-channel vs. RGB PSNR shifts by 1.0--1.8\,dB; shaving borders on $128^2$ crops adds 0.1--0.3\,dB variance. \\
+\addlinespace[2pt]
+4. Metric library & Mixing PyIQA, IQA-PyTorch, legacy MATLAB code, MANIQA weights (Pipal vs. KonIQ), and CLIPIQA vs. CLIPIQA+. & Identical models (e.g., OSEDiff/PiSA-SR) report MANIQA around 0.44 in OARS/WorldSR vs. 0.63 in HiFiPix/FiDeSR. \\
+\addlinespace[2pt]
+5. Hardware timing baseline & RTX PRO 6000 vs. H20 vs. RTX 4090/3090 vs. A100/V100 vs. Snapdragon/Dimensity NPUs; full pipeline vs. DiT-step-only timing. & Speeds vary $3\text{--}5\times$ across GPU generations; omitting VAE/text-encoder runtime obscures real latency. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Lessons from NTIRE 2026 and Mobile AI 2026 NPU Challenges}
+While academic tracks emphasize novel modules, the four official 2026 competition reports reveal what survives strict runtime and memory limits. In the 11th NTIRE 2026 Efficient SR Challenge~\cite{arxiv_2604_03198} (PSNR constrained around 26.90/26.99\,dB), winner XiaomiMM (\texttt{SPANV2}) hits 4.810\,ms test latency (0.139M parameters, 9.11G FLOPs) not by designing complex attention, but by writing a single fused CUDA kernel (\texttt{span\_attn\_op}) that merges $1\times 1$ convolution and elementwise ops to eliminate $3\times$ memory traffic. In the 4th NTIRE $\times 4$ Challenge~\cite{arxiv_2604_14558}, SamsungAICamera won both fidelity (33.73\,dB PSNR) and perceptual tracks (4.7853 score, 76.29 MUSIQ) using strong pretrained Transformer backbones (HAT/SwinIR/PFT), self-ensemble, overlapping tiles, and weight interpolation between pretrained and perceptually tuned checkpoints.
+
+On real mobile devices, the 1st NTIRE Mobile Real-World SR Challenge~\cite{arxiv_2604_17306} saw winner VIPSL reach a $113.85\times$ speedup over one-step diffusion baselines via adversarial distillation and a trimmed UNet/TAESD decoder. Pushing edge execution furthest, Mobile AI 2026~\cite{arxiv_2611_00963} benchmarked $720\text{p}\to 4\text{K}$ ($\times 3$) directly on flagship Snapdragon~8 Elite Gen~5 (QNN INT8) and Dimensity~9500 (Neuron FP16) NPUs. Champion AntYSP (\texttt{LiteRF}) packed an INT8 network into just 54.9\,KB and delivered 4.33\,ms real-time 4K inference ($78.1\times$ faster than 338\,ms CPU execution, dropping only 0.08\,dB from quantization to 29.96\,dB), while ZTE\_cv led the FP16 track at 30.91\,dB in 110\,ms. Several competing teams suffered latency spikes into tens of seconds whenever custom operators triggered NPU-to-GPU fallback, providing a blunt reminder that theoretical FLOP reductions mean nothing without hardware-native operators.
+\FloatBarrier

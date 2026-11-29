@@ -1,0 +1,6 @@
+Antiquus S. Hippocampus Natalia Cerebro & Amelie P. Amygdale † † thanks: Use footnote for providing further information
+about author (webpage, alternative address)— not for acknowledging
+funding agencies. Funding acknowledgements go at the end of the paper. Affiliation: Department of Computer Science Affiliation: Cranberry-Lemon University Affiliation: Pittsburgh, PA 15213, USA Email: {hippo,brain,jen}@cs.cranberry-lemon.edu Ji Q. Ren & Yevgeny LeNet Affiliation: Department of Computational Neuroscience Affiliation: University of the Witwatersrand Affiliation: Joburg, South Africa Email: {robot,net}@wits.ac.za Coauthor Affiliation: Affiliation Affiliation: Address Affiliation: email Abstract Latent diffusion models have recently achieved remarkable progress in Real-world Image Super-Resolution (Real-SR).
+However, existing methods consistently exhibit a persistent seesaw effect : enhancing perceptual realism compromises structural fidelity.
+This effect, we argue, is not intrinsic to diffusion models, but largely stems from the architectural constraints of prevailing two-stage frameworks.
+To address this challenge, we propose PixelSR , a novel single-stage Pixel Diffusion Tra | emails: 

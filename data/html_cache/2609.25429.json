@@ -1,0 +1,143 @@
+{
+  "id": "2609.25429",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2609.25429v1/fig1_pipeline.png"
+      ],
+      "caption": "Figure 1: Overall schematic of the Directional Total Variation-Regularized Implicit Neural Representation (DTV-INR) framework. The degraded observation 𝐲\\mathbf{y} is transformed into an anisotropic diffusion tensor field 𝐃⁡(𝐱)\\mathbf{D}(\\mathbf{x}) that guides the coordinate-based implicit network fθf_{\\theta} to preserve structural boundaries and fine edges."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/chart_bars.png"
+      ],
+      "caption": "Figure 2: Quantitative comparison of PSNR across benchmark methods on medical and microstructure test datasets, highlighting the performance margins attained by DTV-INR."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/chart_psnr_scale.png"
+      ],
+      "caption": "Figure 3: Continuous super-resolution scaling evaluation. Reconstruction quality (PSNR) as a continuous function of magnification factor from ×2\\times 2 to ×8\\times 8."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/chart_noise.png"
+      ],
+      "caption": "Figure 4: Robustness analysis against severe additive Gaussian and Rician noise profiles across varying signal-to-noise ratios (SNR)."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/fig5.png"
+      ],
+      "caption": "Figure 5: Quantitative computational profiling: (a) Variational objective convergence over training iterations kk, demonstrating accelerated, monotonic descent and lower terminal energy for DTV-INR; (b) Robustness trajectory under severe observational noise ση\\sigma_{\\eta} at ×4\\times 4 resolution; (c) Continuous scale generalization behavior across non-integer magnification factors s∈[2.0,8.0]s\\in[2.0,8.0]."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/fig6.png"
+      ],
+      "caption": "Figure 6: Qualitative super-resolution comparison (×4\\times 4 magnification with additive noise ση=0.05\\sigma_{\\eta}=0.05): (a) Ground Truth HR reference; (b) Degraded low-resolution observation; (c) Bicubic interpolation; (d) Vanilla unregularized SIREN; (e) Isotropic TV-INR showing characteristic blocky staircasing; (f) Proposed DTV-INR preserving sharp, smooth curvilinear edges without piecewise-constant segmentation artifacts."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/shepp_logan_benchmark.png"
+      ],
+      "caption": "Figure 7: Continuous super-resolution benchmark on the analytical Shepp–Logan phantom (4×4\\times degradation factor, generated via main2.py). Comparison highlights: (a) Bicubic baseline (17.52​dB17.52\\,\\mathrm{dB}, SSIM=0.584\\mathrm{SSIM}=0.584) exhibiting severe blur; (b) Vanilla SIREN (18.15​dB18.15\\,\\mathrm{dB}, SSIM=0.612\\mathrm{SSIM}=0.612) with high-frequency ringing; (c) SIREN + IsoTV (19.45​dB19.45\\,\\mathrm{dB}, SSIM=0.689\\mathrm{SSIM}=0.689) afflicted by staircasing faceting; and (d) Proposed DTV-INR (20.61​dB20.61\\,\\mathrm{dB}, SSIM=0.748\\mathrm{SSIM}=0.748) maintaining smooth curvilinear level sets and high geometric fidelity."
+    },
+    {
+      "imgs": [
+        "2609.25429v1/shepp_logan_magnified_insets.png"
+      ],
+      "caption": "Figure 8: Magnified inspection of curvilinear boundary interfaces from the Shepp–Logan phantom reconstructions. While standard isotropic Total Variation induces false piecewise-planar faceting (staircasing) across continuous curves, the directional diffusion tensor in DTV-INR channels smoothing tangentially, thereby recovering pristine elliptical contours with intact boundary contrast."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "The inverse problem of recovering continuous spatial signals from sparse, noise-polluted, and undersampled discrete measurements represents a foundational challenge in modern computational imaging, inverse problems, and physical field reconstruction [1, 2]. In mission-critical modalities spanning clinical magnetic resonance imaging (MRI), digital histopathology, and industrial non-destructive testing (NDT), physical acquisition hardware inherently imposes strict bandwidth limitations, geometric point-spread function (PSF) blur, and sensor noise. Recovering high-fidelity continuous visual structures across arbitrary continuous magnification factors is therefore an intrinsically ill-posed inverse problem requiring expressive functional representations paired with physically and mathematically sound regularization. Traditional single-image super-resolution (SISR) frameworks have historically relied on discrete variational formulations, most notably Total Variation (TV\\mathrm{TV}) regularization [1, 3, 4, 5] and variational/PDE-based restoration paradigms such as image inpainting [6]. While classical TV\\mathrm{TV} excels at edge preservation by penalizing the L1L^{1}-norm of image gradients, its isotropic formulation introduces well-documented geometric artifacts, most prominently staircase effects in smooth gradient regions and loss of fine directional coherence along curvilinear boundaries [7, 8]. Directional and anisotropic extensions, guided by localized structure tensors or Riemannian metric fields, have demonstrated substantial analytical improvements by steering diffusion along dominant edge orientations [9, 10, 11]. Related locally adaptive, non-uniform filtering schemes such as kernel regression [12] likewise exploit directional neighborhood structure, albeit within discrete stencil-based frameworks. Concurrently, the emergence of Implicit Neural Representations (INRs) and coordinate-based neural networks has revolutionized continuous signal modeling [13, 14, 15, 16]. Unlike classical discrete pixel-grid representations, an INR parameterizes a continuous signal u:Ω⊂ℝd→ℝu:\\Omega\\subset\\mathbb{R}^{d}\\to\\mathbb{R} as a parameter-dependent mapping uθ​(𝐱)u_{\\theta}(\\mathbf{x}), optimized directly over continuous spatial coordinates 𝐱∈Ω\\mathbf{x}\\in\\Omega. Networks employing periodic sinusoidal activation functions, such as Sinusoidal Representation Networks (SIREN) [14], exhibit exceptional capacity to represent fine, high-frequency details and support exa"
+    },
+    {
+      "heading": "1.1 Theoretical Foundations and Coordinate Representations",
+      "text": "Traditional single-image super-resolution (SISR) frameworks have historically relied on discrete variational formulations, most notably Total Variation (TV\\mathrm{TV}) regularization [1, 3, 4, 5] and variational/PDE-based restoration paradigms such as image inpainting [6]. While classical TV\\mathrm{TV} excels at edge preservation by penalizing the L1L^{1}-norm of image gradients, its isotropic formulation introduces well-documented geometric artifacts, most prominently staircase effects in smooth gradient regions and loss of fine directional coherence along curvilinear boundaries [7, 8]. Directional and anisotropic extensions, guided by localized structure tensors or Riemannian metric fields, have demonstrated substantial analytical improvements by steering diffusion along dominant edge orientations [9, 10, 11]. Related locally adaptive, non-uniform filtering schemes such as kernel regression [12] likewise exploit directional neighborhood structure, albeit within discrete stencil-based frameworks. Concurrently, the emergence of Implicit Neural Representations (INRs) and coordinate-based neural networks has revolutionized continuous signal modeling [13, 14, 15, 16]. Unlike classical discrete pixel-grid representations, an INR parameterizes a continuous signal u:Ω⊂ℝd→ℝu:\\Omega\\subset\\mathbb{R}^{d}\\to\\mathbb{R} as a parameter-dependent mapping uθ​(𝐱)u_{\\theta}(\\mathbf{x}), optimized directly over continuous spatial coordinates 𝐱∈Ω\\mathbf{x}\\in\\Omega. Networks employing periodic sinusoidal activation functions, such as Sinusoidal Representation Networks (SIREN) [14], exhibit exceptional capacity to represent fine, high-frequency details and support exact, closed-form computation of spatial derivatives via analytical backpropagation: This differential tractability enables the direct integration of continuous functional energy terms into coordinate optimization pipelines without resorting to discrete finite-difference approximations."
+    },
+    {
+      "heading": "1.2 Research Gaps and Motivations",
+      "text": "Despite their continuous representation capability, unconstrained coordinate networks remain highly susceptible to failure when applied to ill-posed continuous-to-discrete inverse problems under severe blur, non-invertible decimation, and measurement noise: Spectral Bias and High-Frequency Noise Overfitting: Standard INRs trained solely on empirical data fidelity terms tend to overfit high-frequency measurement noise, generating spurious spatial harmonics and oscillatory high-frequency artifacts (aliasing) in continuous space [17]. Geometric Incoherence across Continuous Scales: Data-driven continuous upsampling networks (e.g., LIIF [15]) often fail to preserve subtle anisotropic geometries (such as micro-vascular bifurcations or structural micro-cracks) when extrapolating far beyond training resolution grids."
+    },
+    {
+      "heading": "1.3 Applications in Degraded Imaging Modalities",
+      "text": "The necessity for continuous, geometry-preserving restoration is particularly acute in mission-critical degraded imaging modalities: Biomedical MRI and Histopathology: In thin-slice anisotropic clinical MRI and high-throughput whole-slide histopathological scanning, diagnostic accuracy hinges upon resolving sub-pixel morphological margins and continuous cellular boundaries without staircasing or artificial blur. Industrial Non-Destructive Testing (NDT): In ultrasonic, thermographic, and X-ray computed tomography inspection of aerospace components, detecting hairline structural fatigue cracks coordinate learning and rigorous variational regularizers continuity under high levels of measurement degradation."
+    },
+    {
+      "heading": "1.4 Key Contributions",
+      "text": "To bridge the gap between continuous coordinate learning and rigorous variational regularizers, this paper introduces Directional Total Variation-Regularized Implicit Neural Representations (DTV-INR). The primary contributions of this work are summarized as follows: Continuous-to-Discrete Variational Framework: We formulate continuous super-resolution as an analytical variational problem defined directly over a continuous spatial domain Ω\\Omega, unifying an explicit continuous forward degradation operator with coordinate-based functional optimization. Directional TV with Metric Tensor Guidance: We incorporate an adaptive, anisotropic directional metric tensor field 𝐃⁡(𝐱)\\mathbf{D}(\\mathbf{x}) into the INR variational objective. This steers spatial gradient penalization tangentially along structural contours, completely suppressing staircase artifacts while preserving sharp, high-frequency directional interfaces."
+    },
+    {
+      "heading": "2 Continuous Variational Formulation",
+      "text": "The continuous-to-discrete observation model is where u:Ω⊂ℝ2→ℝu:\\Omega\\subset\\mathbb{R}^{2}\\to\\mathbb{R} is the continuous image field, kσk_{\\sigma} a Gaussian point-spread function, 𝒮s\\mathcal{S}_{s} the subsampling operator at factor ss, and η∼𝒩⁡(0,ση2​IM)\\eta\\sim\\mathcal{N}(0,\\sigma_{\\eta}^{2}I_{M}). We reconstruct uu by minimizing"
+    },
+    {
+      "heading": "3 Algorithm",
+      "text": ""
+    },
+    {
+      "heading": "4 Experimental Evaluation and Discussion",
+      "text": "To substantiate the theoretical foundations established in Section 2 and validate the computational efficacy of the algorithmic framework developed in Section 3, this section presents a comprehensive experimental study. We evaluate the proposed Directional Total Variation-Regularized Implicit Neural Representation (DTV-INR) against both classical variational approaches and modern continuous coordinate-based architectures under diverse degradation regimes, non-integer continuous magnification scales, and noise distributions. Benchmark Collections. We conduct evaluations across two complementary imaging domains characterized by intricate curvilinear boundaries, directional fibers, and continuous intensity transitions: Biomedical Microscopic Imaging: High-resolution electron microscopy and histological scans possessing fine membrane structures, fibrous cytoskeleton networks, and non-Euclidean curvilinear boundaries."
+    },
+    {
+      "heading": "4.1 Experimental Setup and Benchmark Datasets",
+      "text": "Benchmark Collections. We conduct evaluations across two complementary imaging domains characterized by intricate curvilinear boundaries, directional fibers, and continuous intensity transitions: Biomedical Microscopic Imaging: High-resolution electron microscopy and histological scans possessing fine membrane structures, fibrous cytoskeleton networks, and non-Euclidean curvilinear boundaries. Clinical Neuroimaging (Brain MRI): T1- and T2-weighted magnetic resonance slices from the OASIS database [19], exhibiting smooth tissue transitions, white/gray matter interfaces, and directional vascular paths where preserving anisotropic edge geometry is critical for diagnostic fidelity."
+    },
+    {
+      "heading": "4.2 Quantitative Performance and Arbitrary-Scale Continuous Generalization",
+      "text": "Table 1 summarizes the quantitative benchmarking metrics across downsampling ratios ranging from ×2\\times 2 to ×8\\times 8. The numerical findings demonstrate three fundamental properties: Performance Gain Over Unregularized INR: The unregularized SIREN baseline degrades substantially as the downsampling ratio increases (e.g., dropping to 22.2522.25 dB at ×8\\times 8), primarily due to spectral leakage and unconstrained high-frequency oscillations. By incorporating the directional diffusion metric D⁡(x)D(x), DTV-INR outperforms Vanilla SIREN by +5.05+5.05 dB at ×8\\times 8, confirming that continuous implicit architectures strictly require functional regularization when operating in severely ill-posed inverse settings. Advantage Over Isotropic Regularization: Compared against isotropic TV-INR, the proposed anisotropic formulation yields an average gain of +1.71+1.71 to +2.85+2.85 dB across all scaling regimes. This substantial elevation in PSNR and SSIM stems directly from the directional projector formulation (2.4): by decomposing spatial conductivity into orthogonal directions (v1,v2)(v_{1},v_{2}), DTV-INR prevents the destructive cross-edge smoothing characteristic of scalar isotropic TV."
+    },
+    {
+      "heading": "4.3 Robustness Analysis to Measurement Degradation and Noise",
+      "text": "To validate Theorem 2 empirically, Table 2 and Fig. 5(b) characterize method stability against intensifying additive Gaussian perturbation ση∈[0.01,0.10]\\sigma_{\\eta}\\in[0.01,0.10]. Because unregularized neural coordinate representations possess infinite effective capacity, Vanilla SIREN exhibits dramatic overfitting to noise realizations: at ση=0.10\\sigma_{\\eta}=0.10, its PSNR plummets to 18.2018.20 dB with an elevated perceptual error (LPIPS =0.685=0.685). While Isotropic TV-INR stabilizes the inversion through total variation damping, it pays a significant penalty in edge sharpness and contrast. In sharp contrast, DTV-INR preserves structural integrity and edge coherence even in highly noisy regimes (ση=0.10\\sigma_{\\eta}=0.10), achieving 24.8024.80 dB (+3.30+3.30 dB over TV-INR and +6.60+6.60 dB over Vanilla SIREN). This remarkable stability empirically corroborates the continuous energy coercivity proven in Lemma 1 and the formal continuous-to-discrete stability bound of Theorem 2, which established that parameter perturbation remains strictly bounded by 𝒪(μ−1/2∥δy∥)\\mathcal{O}(\\mu^{-1/2}\\|\\delta y\\|)."
+    },
+    {
+      "heading": "4.4 Qualitative Analysis and Mitigation of Staircasing Artifacts",
+      "text": "Fig. 6 provides a visual and perceptual comparison of continuous reconstructions on representative biomedical tissue specimens characterized by curvilinear membranes and fibrous boundaries. The perceptual limitations of traditional formulations are vividly apparent in the magnified insets: Bicubic interpolation (c) suffers from pervasive spatial blurring, failing to discern high-curvature cellular junctions."
+    },
+    {
+      "heading": "4.5 Ablation Study and Sensitivity to Variational Hyperparameters",
+      "text": "To ascertain the individual contribution of each component within the functional variational energy (2.2), we conducted an extensive ablation study summarized in Table 3. The empirical ablation insights reveal: Necessity of Continuous L2L^{2} Damping (μ\\mu): Incorporating the continuous L2L^{2} penalty alone (Config. 2) improves stability by +1.15+1.15 dB over Vanilla INR, confirming that strict energy coercivity mathematically curbs unbounded parameter drift."
+    },
+    {
+      "heading": "4.6 Computational Convergence Profiling",
+      "text": "Fig. 5(a) plots the trajectory of the empirical objective energy ℒ⁡(θ(k))\\mathcal{L}(\\theta^{(k)}) across 3000 optimization steps. While the unregularized Vanilla INR exhibits noisy, non-monotonic fluctuations due to gradient instability in coordinate backpropagation, DTV-INR achieves rapid and monotonic objective decay. Owing to the smooth directional metric regularization, the energy curve settles into a stable, well-conditioned minimum within approximately 1200 iterations, demonstrating that the variational regularizer acts as an effective computational preconditioner during network optimization."
+    },
+    {
+      "heading": "5 Conclusion and Future Perspectives",
+      "text": "This work developed the Directional Total Variation-Regularized Implicit Neural Representation (DTV-INR) paradigm, demonstrating a mathematically unified synthesis of continuous functional calculus, anisotropic variational PDE analysis, and coordinate-based implicit architectures for continuous-scale super-resolution under severe acquisition degradations. By recasting the ill-posed continuous-to-discrete inverse reconstruction problem within an infinite-dimensional variational framework, DTV-INR bridges the theoretical and computational gap between classical functional regularization and modern continuous deep representations. The key methodological, theoretical, and empirical findings established throughout this work are synthesized as follows: Continuous Operator Formulation and Well-Posedness: Rather than formulating super-resolution on fixed, discrete pixel grids, we framed the observation model via a rigorous continuous-to-discrete operator 𝒜=𝒮s∘ℬk\\mathcal{A}=\\mathcal{S}_{s}\\circ\\mathcal{B}_{k}. By augmenting the coordinate network parameterization with a directionally weighted Riemannian metric tensor field D⁡(x)D(x) and an L2​(Ω)L^{2}(\\Omega) Tikhonov damping term, we proved the existence, uniqueness, and metric stability of the variational minimizer in the reflexive Sobolev space H1​(Ω)H^{1}(\\Omega) (Theorems 1 and 2), providing solid mathematical guarantees against ill-posed parameter drift."
+    },
+    {
+      "heading": "5.1 Summary of Core Theoretical and Algorithmic Contributions",
+      "text": "The key methodological, theoretical, and empirical findings established throughout this work are synthesized as follows: Continuous Operator Formulation and Well-Posedness: Rather than formulating super-resolution on fixed, discrete pixel grids, we framed the observation model via a rigorous continuous-to-discrete operator 𝒜=𝒮s∘ℬk\\mathcal{A}=\\mathcal{S}_{s}\\circ\\mathcal{B}_{k}. By augmenting the coordinate network parameterization with a directionally weighted Riemannian metric tensor field D⁡(x)D(x) and an L2​(Ω)L^{2}(\\Omega) Tikhonov damping term, we proved the existence, uniqueness, and metric stability of the variational minimizer in the reflexive Sobolev space H1​(Ω)H^{1}(\\Omega) (Theorems 1 and 2), providing solid mathematical guarantees against ill-posed parameter drift. Elimination of Staircasing via Anisotropic Diffusion Steering: Traditional scalar total variation regularizers induce unnatural piecewise-constant plateaus (staircasing artifacts) along smoothly curved biological boundaries. By decomposing the metric tensor into orthogonal projectors parallel to edge tangents and normal to gradient trajectories, DTV-INR confines variational smoothing strictly along boundary contours while arresting transverse flux."
+    },
+    {
+      "heading": "5.2 Broader Applicability and Clinical/Industrial Impact",
+      "text": "Beyond benchmark super-resolution, the mathematical generality of the DTV-INR formulation offers promising avenues across diverse high-stakes scientific imaging modalities: Clinical Magnetic Resonance Imaging (MRI): In multi-slice clinical MRI, thick-slice acquisitions frequently result in anisotropic spatial resolution with low through-plane fidelity. DTV-INR provides an exact mathematical engine to synthesize continuous isotropic 3D tissue volumes without slice-staircasing artifacts, facilitating downstream morphological volumetry, cortical thickness mapping, and reliable segmentation of sub-cortical structures. The stability guarantees also make the method attractive for accelerated (compressed-sensing) reconstructions, where the directional regularizer can be coupled directly with Fourier undersampling operators. Cryo-Electron Microscopy and Histopathology: High-resolution electron microscopy data suffer from low electron-dose constraints imposed to prevent specimen radiation damage, yielding severely noise-corrupted acquisitions. The proven noise stability bounds and continuous boundary coherence of DTV-INR allow faithful reconstruction of sub-cellular organelles and membrane topology; similarly, in whole-slide histopathology, the anisotropic prior aligns with glandular and fibrous tissue architecture, improving the visual fidelity of diagnostically relevant boundaries at negligible extra cost."
+    },
+    {
+      "heading": "5.3 Limitations",
+      "text": "A balanced reading of the results also warrants acknowledging current limitations. First, the structure-tensor parameters (ρ\\rho, τD\\tau_{D}) and the regularization weight are currently fixed empirically; suboptimal choices can either under-smooth in extremely noisy regimes or over-flatten fine textures. Second, the per-scene optimization cost of coordinate networks, although amortized by the observed preconditioning effect, still exceeds that of a single forward pass of a pre-trained discrete SR network, which may limit real-time deployment. Third, the present theory addresses H1H^{1}-coercive functionals in ℝ2\\mathbb{R}^{2}; the extension of the well-posedness analysis to 3D volumes and to higher-order (curvature-aware) regularizers remains open. Finally, like all TV-type methods, DTV-INR presupposes locally coherent directional structure and may be less advantageous for texture-dominated imagery lacking dominant orientations."
+    },
+    {
+      "heading": "5.4 Future Research Directions",
+      "text": "Several compelling theoretical and computational frontiers emerge naturally from this investigation: Extension to Non-Euclidean and Volumetric Manifolds: While formulated on Ω⊂ℝ2\\Omega\\subset\\mathbb{R}^{2}, extending the continuous functional formulation to spatio-temporal domains Ω×[0,T]\\Omega\\times[0,T] (e.g., dynamic cardiac cine-MRI) and to arbitrary 2D/3D Riemannian manifolds representing anatomical surfaces (cortical sheets, vessel centerlines) is a direct mathematical generalization, requiring only the replacement of the flat divergence by its manifold counterpart. Adaptive Multi-Scale Tensor Estimation: Investigating bilevel optimization schemes in which the spatial integration scale ρ\\rho and the threshold parameter τD\\tau_{D} of the structure tensor are learned jointly with the network parameters θ\\theta under meta-learning or hypernetwork paradigms, so that the directional prior adapts itself to each scene and noise level."
+    },
+    {
+      "heading": "Figures and Graphical Results",
+      "text": ""
+    }
+  ],
+  "tables_count": 3,
+  "html_url": "https://arxiv.org/html/2609.25429v1",
+  "tables_text": [
+    "Table 1: Quantitative reconstruction performance (PSNR [dB] / SSIM) across varying magnification factors ss on biomedical microscopic and neuroimaging test suites. Best results are highlighted in bold, and second-best are underlined. Method Type ×2\\times 2 ×3\\times 3 ×4\\times 4 ×6\\times 6 ×8\\times 8 Bicubic Interpolation Continuous 31.84 / 0.884 28.52 / 0.812 26.21 / 0.745 23.12 / 0.638 21.20 / 0.542 Discrete TV (CP) Discrete 33.40 / 0.902 29.80 / 0.835 27.42 / 0.778 24.15 / 0.672 22.08 / 0.579 EDSR Discrete 35.42 / 0.931 31.80 / 0.875 29.20 / 0.821 25.24 / 0.710† 22.80 / 0.612† LIIF (Continuous SR) Implicit 36.21 / 0.942 32.74 / 0.891 30.52 / 0.852 27.40 / 0.781 25.12 / 0.715 Vanilla SIREN INR Implicit 33.95 / 0.910 30.12 / 0.846 27.65 / 0.784 24.38 / 0.680 22.25 / 0.584 Isotropic TV-INR Implicit 35.80 / 0.935 32.15 / 0.880 30.70 / 0.856 26.85 / 0.765 24.45 / 0.692 Proposed DTV-INR Implicit 37.92 / 0.961 34.62 / 0.924 32.41 / 0.895 29.54 / 0.832 27.30 / 0.771 †Values for discrete CNNs at scales ×6\\times 6 and ×8\\times 8 require external bicubic resampling as fixed convolutional filters lack native arbitrary-scale projection.",
+    "Table 2: Reconstruction robustness under increasing measurement noise ση∈[0.01,0.10]\\sigma_{\\eta}\\in[0.01,0.10] under ×4\\times 4 super-resolution. Metrics reported: PSNR [dB] / SSIM / LPIPS (↓\\downarrow). Method ση=0.01\\sigma_{\\eta}{=}0.01 ση=0.03\\sigma_{\\eta}{=}0.03 ση=0.05\\sigma_{\\eta}{=}0.05 ση=0.07\\sigma_{\\eta}{=}0.07 ση=0.10\\sigma_{\\eta}{=}0.10 Bicubic 27.40/0.781/0.384 24.80/0.695/0.452 22.10/0.584/0.540 20.20/0.490/0.621 17.80/0.385/0.710 LIIF 31.85/0.882/0.220 28.60/0.804/0.295 25.40/0.712/0.385 22.90/0.605/0.480 19.80/0.485/0.602 Vanilla SIREN 30.50/0.865/0.252 27.00/0.762/0.334 23.40/0.640/0.442 20.90/0.528/0.560 18.20/0.412/0.685 Isotropic TV-INR 32.20/0.895/0.205 29.30/0.825/0.278 26.50/0.742/0.360 24.10/0.650/0.445 21.50/0.535/0.565 Proposed DTV-INR 34.60 / 0.938 / 0.142 32.10 / 0.886 / 0.198 29.40 / 0.820 / 0.270 27.20 / 0.755 / 0.345 24.80 / 0.670 / 0.440",
+    "Table 3: Ablation study evaluating the functional components of the proposed DTV-INR formulation (×4\\times 4 super-resolution, ση=0.03\\sigma_{\\eta}=0.03). Configuration SIREN Tikhonov Isotropic Anisotropic Dynamic PSNR [dB] Backbone L2L^{2} (μ\\mu) TV D⁡(x)D(x) Tensor / SSIM (1) Vanilla INR ✓ – – – – 27.00 / 0.762 (2) Tikhonov Only ✓ ✓ – – – 28.15 / 0.795 (3) Isotropic TV ✓ ✓ ✓ – – 29.30 / 0.825 (4) Static Anisotropic D⁡(x)D(x) ✓ ✓ – ✓ – 31.42 / 0.856 (5) Complete DTV-INR ✓ ✓ – ✓ ✓ 32.10 / 0.886"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "2605.26032",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2605.26032v1/concept.png"
+      ],
+      "caption": "Figure 1: Conceptual illustration of our SKILD on a self-similar fractal image. During the forward process: (a) effective signal resolution decreases; (b) the pixel-space correlation length of the injected noise increases; and (c) for a self-similar field, the process respects the same frequency-space power spectrum across stages. (d-e) A smaller early-time patch is statistically similar to a larger late-time patch. (f-g) Radial power spectrum at corresponding early and later stages. Gray slashed regions indicate modes below the signal-to-noise ratio (SNR) threshold, where resolution is effectively lost."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/ImageNet256_variance.png"
+      ],
+      "caption": "(a) Natural-image variances"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/ImageNet256_variance.png"
+      ],
+      "caption": "(a) Natural-image variances"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/ImageNet256_variance.png"
+      ],
+      "caption": "(b) ImageNet-256 variances"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/cifar_64.png"
+      ],
+      "caption": "Figure 3: Uncurated samples of generated images on CIFAR-10; more in Appendix G (Figure G.17)."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/sched_ablation.png"
+      ],
+      "caption": "Figure 4: (a) Linear schedule with best FID and IS on CIFAR-10 generation. Lower-frequency modes are attenuated later than higher-frequency ones. (b) Mode collapse with training steps. While IS continues to improve with training, FID converges early on and worsens at later times."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/256_64_2.png"
+      ],
+      "caption": "Figure 5: 4×4\\times super-resolution samples on ImageNet-256. The model is initialized from a 64×6464\\times 64 low-resolution forward state and reconstructs high-frequency details through the reverse process."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/8x_cont.png"
+      ],
+      "caption": "Figure 6: Continuous super-resolution on ImageNet-128. (a) Low-resolution inputs at effective resolutions 16×1616\\times 16 through 64×6464\\times 64, corresponding to 8×8\\times through 2×2\\times super-resolution factors. (b) High-resolution reconstructions produced by the same checkpoint from each effective-resolution starting state. A continuum of super-resolution factors is accessible from a single trained model."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/ising.png"
+      ],
+      "caption": "Figure 7: (a-b) Benchmark of four-point correlator accuracy. Our reconstruction closely tracks the ground truth, while SR3 shows a clear deviation. (c) SKILD-reconstructed critical Ising field sample compared to the ground truth."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/dog_forward.png"
+      ],
+      "caption": "Figure A.8: Forward trajectory of SKILD on a natural image. (a), (b), and (c) show the signal, noise, and full forward process, respectively. (d) shows the radial power spectrum evolution measured from the trajectory. High frequencies are suppressed first, while low-frequency content persists until late timesteps. Gray regions indicate modes below the SNR threshold, where resolution is effectively lost."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/CIFAR-10_variance.png",
+        "2605.26032v1/figures/ImageNet128_variance.png"
+      ],
+      "caption": "(a) CIFAR-10 variance"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/CIFAR-10_variance.png",
+        "2605.26032v1/figures/ImageNet128_variance.png"
+      ],
+      "caption": "(a) CIFAR-10 variance"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/CIFAR-10_variance.png"
+      ],
+      "caption": "(a) CIFAR-10 variance"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/ImageNet128_variance.png"
+      ],
+      "caption": "(b) ImageNet-128 variance"
+    },
+    {
+      "imgs": [
+        "2605.26032v1/sched.png"
+      ],
+      "caption": "Figure D.10: Best (a) log-linear and (b) linear schedules for CIFAR-10 generation. Different diagonal frequency modes are attenuated independently over time, with higher-frequency modes decaying before lower-frequency ones. The linear and cosine DDPM schedules are shown for reference; they are scalar in frequency space and attenuate all modes uniformly."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/256_64_6.png"
+      ],
+      "caption": "Figure G.13: Additional 4×4\\times super-resolution sample comparisons on ImageNet-256."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/256_64_samples.png"
+      ],
+      "caption": "Figure G.14: Additional 4×4\\times super-resolution samples on ImageNet-256."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/128_32_samples.png"
+      ],
+      "caption": "Figure G.15: Additional 4×4\\times super-resolution samples on ImageNet-128."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/128_16_samples.png"
+      ],
+      "caption": "Figure G.16: Additional 8×8\\times super-resolution samples on ImageNet-128."
+    },
+    {
+      "imgs": [
+        "2605.26032v1/figures/cifar_600.png"
+      ],
+      "caption": "Figure G.17: Uncurated samples of generated images on CIFAR-10."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "Scales in images have long been a subject of study in computer vision. Across different scales, images share recurring structure. A zoomed natural image still looks natural, and some natural objects are themselves self-similar, with textures, edges, and structures recurring at different scales. Statistically, this regularity is reflected in natural-image power spectra, which follow approximate power laws over wide frequency ranges [12, 43, 53, 48], a signature of approximate scale invariance. The same concept has been studied in parallel in physics, where critical systems display similar scale-invariant behavior, made formal by the renormalization group [59, 3]. This physics perspective also points to a natural way of organizing the transformation between an image and pure noise. Can we take advantage of this scale invariance in diffusion? Rather than corrupting all scales at once, one can erase them in order, one scale at a time. Diffusion, framed in this way, becomes a denoising process respecting self-similarity across scales. Such a denoising process across scales is, by construction, a progressive super-resolution. At each backward step, finer scales are added back, and running the full reverse process from pure noise produces an image scale by scale. This unifies generation and super-resolution into a single framework. Generation from noise is the extreme case of super-resolution in which the input contains no signal at all; super-resolution is the same reverse process initialized from an intermediate state in which coarser scales have survived. Both are reverse coarse-graining problems, distinguished only by where the reverse process begins. We realize this idea with SKILD (Scale-invariant K-Space Image Learning Diffusion), a diffusion model whose forward process corrupts images one scale at a time, from finest to coarsest. Two design choices make this concrete. First, the forward process attenuates high-frequency content before low-frequency content. Second, the noise added at each step carries the spectrum of the dataset itself rather than being white noise, so the model learns to remove noise that statistically resembles the data it learns to generate. Together, these two choices make every intermediate state a coarse-grained, noisy version of the original image in a self-similar manner."
+    },
+    {
+      "heading": "2 Related Works",
+      "text": "Scale invariance and self-similarity. Scale-space theory analyzes images through continuous smoothing and identifies Gaussian convolution as the canonical linear scale-space operator [60, 24, 29, 30, 32, 4]. Natural-image statistics show approximate power-law spectra across scales [12, 43, 53, 48, 38], while renormalization group theory describes how distributions transform under coarse-graining and rescaling [59]. These ideas motivate our forward process: attenuation from fine to coarse scales in frequency space, with noise covariance matching the dataset distribution. Diffusion models across scale and frequency. Diffusion models learn to reverse a noising process [49, 18, 50], with various samplers and schedules [36, 8, 21, 5]. Several lines of work connect diffusion to multi-scale structure: cascaded and relay models compose resolution-specific conditional stages [19, 51]; other work connects diffusion to renormalization-group flows, optimal transport, or inverse heat dissipation [6, 41, 34, 46]. A separate line uses Fourier or wavelet structures to improve controllability, efficiency, or inductive bias [16, 40, 37, 11, 62, 35, 15, 14]. Recent works have also explored image generation as progressive super-resolution in pixel space, replacing additive noise with structured degradations or multi-scale reconstruction processes [2, 52]. Unlike these approaches, SKILD explicitly utilizes self-similarity in frequency space, where the forward process continuously attenuates image statistics from fine to coarse modes. As a result, a single reverse process supports both unconditional generation and continuous super-resolution without conditioning or guidance. Super-resolution. Beyond classical priors and feed-forward neural methods [13, 9, 28, 56, 64, 27, 55], diffusion-based methods often rely on additional conditioning from low-resolution images [44, 26, 63, 57, 22, 33, 31]. SKILD requires no extra conditioning: the low-resolution input is an intermediate state of the model’s own forward process, and the same reverse process completes the missing fine scales."
+    },
+    {
+      "heading": "3 Preliminaries and Motivations",
+      "text": "Standard diffusion. Diffusion models [18, 50] generate samples by reversing a fixed forward noising process. The forward process gradually transforms a data sample 𝐱0\\mathbf{x}_{0} into isotropic Gaussian noise via where the schedule α¯t\\bar{\\alpha}_{t} decreases monotonically from 11 at t=0t=0 to nearly 00 at the end of diffusion. Because the marginals are jointly Gaussian, the reverse-time conditional q⁡(𝐱t−1∣𝐱t,𝐱0)q(\\mathbf{x}_{t-1}\\mid\\mathbf{x}_{t},\\mathbf{x}_{0}) is itself Gaussian and analytically tractable. A neural network ϵθ​(𝐱t,t){\\epsilon}_{\\theta}(\\mathbf{x}_{t},t) is trained to predict ϵ{\\epsilon} given 𝐱t\\mathbf{x}_{t} by minimizing 𝔼⁡[‖ϵ−ϵθ​(𝐱t,t)‖2]\\mathbb{E}\\big[\\|{\\epsilon}-{\\epsilon}_{\\theta}(\\mathbf{x}_{t},t)\\|^{2}\\big], and substituting this prediction into the reverse posterior gives a tractable sampling step. Iterative denoising starting from pure noise produces samples from the data distribution. Scale invariance in physics. Critical physical systems, exemplified by the two-dimensional Ising model at its critical temperature, exhibit scale invariance explicitly. Such systems have no characteristic length scale, so configurations look statistically the same after coordinates are coarse-grained and rescaled by any factor 𝐫→b​𝐫\\mathbf{r}\\to b\\mathbf{r}. As a consequence, statistical observables follow power laws of the form O⁡(k)∝k−αO(k)\\propto k^{-\\alpha} with universal exponents α\\alpha [39, 59, 3], since power laws are the only functions invariant under rescaling up to a multiplicative constant. The renormalization group formalizes this picture. Coarse-graining out fine-scale degrees of freedom and rescaling the result acts as a transformation on probability distributions, and the distribution of a critical system is a fixed point of that transformation."
+    },
+    {
+      "heading": "4 Scale-Invariant Diffusion in Frequency Space",
+      "text": "Forward process. Let 𝐗0​(𝐤)\\mathbf{X}_{0}(\\mathbf{k}) denote the DCT coefficients of an image and let 𝐒0​(𝐤)\\mathbf{S}_{0}(\\mathbf{k}) be the empirical variance spectrum estimated in Section 3. We define the continuous forward marginal where ⊙\\odot denotes Hadamard product. The schedule λ⁡(t)\\lambda(t) is a scalar function that monotonically increases in tt. As tt grows, e−𝐤2λ(t)/2e^{-\\mathbf{k}^{2}\\lambda(t)/2} narrows in frequency space, so high-frequency modes are attenuated before low-frequency ones. The noise prefactor is chosen so that the forward marginal preserves the per-mode covariance 𝐒0​(𝐤)\\mathbf{S}_{0}(\\mathbf{k}) in expectation at every tt, and converges to 𝒩​(0,𝐒0​(𝐤))\\mathcal{N}(0,\\mathbf{S}_{0}(\\mathbf{k})) as the signal term vanishes. In pixel space, the same process convolves the signal with a Gaussian kernel and adds spatially correlated noise whose correlation length grows with tt, reflecting the progressive removal of scale structures. Discretization. All experiments use a DDPM [18] discretization of Eq. (3). For 0=t0<⋯<tN=10=t_{0}<\\cdots<t_{N}=1, let 𝜶¯n​(𝐤)=e−𝐤2​λn\\bar{\\boldsymbol{\\alpha}}_{n}(\\mathbf{k})=e^{-\\mathbf{k}^{2}\\lambda_{n}}, 𝜶n=𝜶¯n/𝜶¯n−1\\boldsymbol{\\alpha}_{n}=\\bar{\\boldsymbol{\\alpha}}_{n}/\\bar{\\boldsymbol{\\alpha}}_{n-1}, and 𝜷n=1−𝜶n\\boldsymbol{\\beta}_{n}=1-\\boldsymbol{\\alpha}_{n}. Then"
+    },
+    {
+      "heading": "4.1 Formulation",
+      "text": "Forward process. Let 𝐗0​(𝐤)\\mathbf{X}_{0}(\\mathbf{k}) denote the DCT coefficients of an image and let 𝐒0​(𝐤)\\mathbf{S}_{0}(\\mathbf{k}) be the empirical variance spectrum estimated in Section 3. We define the continuous forward marginal where ⊙\\odot denotes Hadamard product. The schedule λ⁡(t)\\lambda(t) is a scalar function that monotonically increases in tt. As tt grows, e−𝐤2λ(t)/2e^{-\\mathbf{k}^{2}\\lambda(t)/2} narrows in frequency space, so high-frequency modes are attenuated before low-frequency ones. The noise prefactor is chosen so that the forward marginal preserves the per-mode covariance 𝐒0​(𝐤)\\mathbf{S}_{0}(\\mathbf{k}) in expectation at every tt, and converges to 𝒩​(0,𝐒0​(𝐤))\\mathcal{N}(0,\\mathbf{S}_{0}(\\mathbf{k})) as the signal term vanishes. In pixel space, the same process convolves the signal with a Gaussian kernel and adds spatially correlated noise whose correlation length grows with tt, reflecting the progressive removal of scale structures. Discretization. All experiments use a DDPM [18] discretization of Eq. (3). For 0=t0<⋯<tN=10=t_{0}<\\cdots<t_{N}=1, let 𝜶¯n​(𝐤)=e−𝐤2​λn\\bar{\\boldsymbol{\\alpha}}_{n}(\\mathbf{k})=e^{-\\mathbf{k}^{2}\\lambda_{n}}, 𝜶n=𝜶¯n/𝜶¯n−1\\boldsymbol{\\alpha}_{n}=\\bar{\\boldsymbol{\\alpha}}_{n}/\\bar{\\boldsymbol{\\alpha}}_{n-1}, and 𝜷n=1−𝜶n\\boldsymbol{\\beta}_{n}=1-\\boldsymbol{\\alpha}_{n}. Then"
+    },
+    {
+      "heading": "4.2 Training target and numerical cutoffs",
+      "text": "We train an ϵ\\epsilon-prediction network with the loss Two implementation details make the finite-resolution process stable. First, very small 𝜶n​(𝐤)\\boldsymbol{\\alpha}_{n}(\\mathbf{k}) values can cause large reverse updates for high-frequency modes, so we floor them at 10−610^{-6} in the ancestral sampler. Second, the zero mode would otherwise have no attenuation or noise because the Gaussian signal filter leaves it untouched. Therefore, we introduce a low-frequency cutoff kck_{c}, and use max⁡(∥𝐤∥,kc)\\max(\\lVert\\mathbf{k}\\rVert,k_{c}) as the schedule for modes with ∥𝐤∥≤kc\\lVert\\mathbf{k}\\rVert\\leq k_{c}. This preserves the algebra above while properly handles the low-frequency limit, where scale-invariance is affected by finite size effect."
+    },
+    {
+      "heading": "4.3 Schedules and effective resolution",
+      "text": "The schedule λ⁡(t)\\lambda(t) controls how frequencies are attenuated with time. We evaluate two schedules, named by how the damping cutoff in 𝐤\\mathbf{k} moves with time. The log-linear schedule λ⁡(t)=t⋅10λi+(λf−λi)​t\\lambda(t)=t\\cdot 10^{\\lambda_{i}+(\\lambda_{f}-\\lambda_{i})\\,t} moves it roughly uniformly on a log scale, and the linear schedule λ⁡(t)=θ​t/(λf​(1−t)+λi)2\\lambda(t)=\\theta\\,t/(\\lambda_{f}(1-t)+\\lambda_{i})^{2} moves it roughly uniformly on a linear scale. The multiplicative tt ensures λ⁡(0)=0\\lambda(0)=0. Among the parameters, λi\\lambda_{i} primarily sets the high-frequency, early-time behavior, while λf\\lambda_{f}, kck_{c}, and θ\\theta primarily set the low-frequency, late-time behavior; all four jointly shape the full schedule. The notion of time-evolving cutoff in 𝐤\\mathbf{k} gives super-resolution a direct interpretation. For a chosen SNR threshold, the modes above the threshold define an effective resolution. Starting the reverse process from a timestep where the effective resolution is zero gives image generation; starting from a timestep whose surviving signals correspond to a lower-resolution input gives super-resolution. Because λ⁡(t)\\lambda(t) is continuous before discretization and can be densely sampled in implementation, the effective resolution varies continuously along the schedule, yielding a continuum of super-resolution factors from a single trained model (Figure E.12)."
+    },
+    {
+      "heading": "4.4 Connection to scale-space theory and renormalization group",
+      "text": "Equation (3) extends the vanilla scale-space operation [24, 29] to frequency space with noise. In pixel space, multiplying DCT modes by exp[−𝐤2λ(t)/2]\\exp[-\\mathbf{k}^{2}\\lambda(t)/2] amounts to Gaussian smoothing at scale λ⁡(t)\\lambda(t), the same operator that appears in linear scale-space theory. Crucially, our additional noise term turns the deterministic smoothing into a stochastic coarse-graining process whose final covariance matches the dataset variance spectrum. The same equation also conceptually resembles a renormalization group (RG) coarse-graining step, where short-distance degrees of freedom are discarded before long-distance structures. We do not claim that our method is an exact RG transformation; rather, we use the RG as analogy: if a dataset exhibits approximate scale invariance, a reverse model trained on the scale-ordered forward process should learn how fine scales are distributed conditioned on coarse scales. The critical-Ising experiment in Section 5.5 tests this idea in a setting with known scale-invariant structure."
+    },
+    {
+      "heading": "5 Experiments",
+      "text": "We evaluate whether the same frequency-space diffusion process can serve as an unconditional image generator and a continuous super-resolution model. We test SKILD in three settings: unconditional image generation on CIFAR-10, 2×2\\times–8×8\\times continuous super-resolution on ImageNet-128128 and 256256, and a scientific benchmark on the critical two-dimensional Ising model, probing scale invariance directly through four-point correlations. SKILD is competitive with or outperforms strong baselines in each setting. Architecture. All reported models use a score U-Net backbone from the NCSN++ family [50]. Exact channel counts, depths, and attention configurations are in Appendices D and E. Data. We use CIFAR-10 [25] and ImageNet [7] as released. Critical-Ising configurations are sampled on a 128×128128\\times 128 square lattice using the Wolff cluster algorithm [61]; data-generation details are in Appendix F."
+    },
+    {
+      "heading": "5.1 Setup",
+      "text": "Architecture. All reported models use a score U-Net backbone from the NCSN++ family [50]. Exact channel counts, depths, and attention configurations are in Appendices D and E. Data. We use CIFAR-10 [25] and ImageNet [7] as released. Critical-Ising configurations are sampled on a 128×128128\\times 128 square lattice using the Wolff cluster algorithm [61]; data-generation details are in Appendix F. Noise schedule. We test both the log-linear and linear schedules on CIFAR-10 and the linear schedule on ImageNet and Ising experiments. All experiments use N=1000N=1000 timesteps; exact schedule parameters are in Appendices D, E, and F."
+    },
+    {
+      "heading": "5.2 Effective resolution protocol",
+      "text": "For super-resolution, we choose the reverse starting timestep by the SNR defined in Section 4. We use threshold 0.10.1 in all ImageNet and Ising super-resolution experiments. This corresponds to applying an effective low-pass filter in the frequency domain, where modes below the effective-resolution cutoff retain signal while higher-frequency modes are attenuated and dominated by noise. At sampling time, the model starts from the exact forward marginal of the paired high-resolution (HR) image at the chosen timestep, then reverses to t0t_{0}. This protocol turns super-resolution into a partial reverse diffusion problem rather than a conditional generation problem. We validate the effective-resolution interpretation by comparing the surviving signal at the chosen timestep with standard bicubic down-up sampling. The MSE and PSNR values in Table E.5 show that SNR of 0.10.1 produces low-resolution (LR) inputs close to conventional 4×4\\times or 8×8\\times degradations while preserving consistency with the forward diffusion process."
+    },
+    {
+      "heading": "5.3 Unconditional CIFAR-10 generation",
+      "text": "The [2] results are generated from highly-degraded images which still contains some signal, instead from scratch. Table 1 compares unconditional CIFAR-10 generation. Figure 3 shows uncurated samples that SKILD generates on CIFAR-10. SKILD is competitive with the state-of-the-art models and achieves the best FID and IS among the frequency or scale-informed models listed, using the linear schedule shown in Figure 4(a). Ablation studies. We conduct several sets of ablation studies and discuss two of them briefly here. Figure 4(b) shows the model over training. A mode collapse appears with training course: FID reaches its best value before the final checkpoint, while IS continues to improve. We interpret this as evidence that low-frequency reconstruction remains the bottleneck for generation on object-centric datasets like CIFAR-10. The limitation section discusses this point directly."
+    },
+    {
+      "heading": "5.4 ImageNet super-resolution",
+      "text": "Table 2 reports 4×4\\times super-resolution quality on ImageNet. All conditional baselines receive the low-resolution input through an explicit conditioning path, most of which additionally use class labels or classifier-free guidance. SKILD uses no conditioning of any kind: it starts from the corresponding forward marginal and runs the same reverse process used for unconditional generation. Despite this simplicity in design, the 256256-resolution model achieves the best LPIPS, CLIPIQA, and MUSIQ among the compared methods and the second-best SSIM. PSNR favors methods with higher raw pixel accuracy, while metrics that emphasize human perception favor our method. Two super-resolution samples are shown in Figure 5, with more in Appendix G. A single trained ImageNet model accommodates a continuum of super-resolution factors by varying only the starting timestep. Figure 6 shows reconstructions at factors from 2×2\\times to 8×8\\times produced by the same checkpoint, and Figure E.12 plots how the effective resolution decreases continuously with tt."
+    },
+    {
+      "heading": "5.5 Scientific benchmark",
+      "text": "Natural images are approximately scale-invariant only after averaging over many scenes. Critical physical systems let us ask a stricter question: can a model reconstruct missing fine scales while preserving observables that define the scale-invariant law? We test this on the prototypical two-dimensional Ising model at criticality. Despite its simplicity–placing a spin si∈{−1,+1}s_{i}\\in\\{-1,+1\\} on each lattice site, with nearest neighbors preferring to align–the Ising model serves a foundational role in areas across statistical mechanics, combinatorics, and computational complexity theory. At its critical temperature, the correlation length diverges, the distribution becomes statistically self-similar under RG coarse-graining, and the continuum limit is described by a conformal field theory [39, 59, 3]. Previous works also have applied neural networks to Ising super-resolution and inverse RG [10, 47]. This setting provides a more precise benchmark of scale-invariance than perceptual realism. A visually plausible spin configuration can still have the wrong connected correlations, the wrong response functions, or the wrong universality-class signatures. Evaluation: connected four-point correlator. We evaluate a connected four-point correlator, equivalently a fourth-order joint cumulant, over the four corner spins of square patches at multiple side lengths. The join cumulant subtracts all pairwise contributions, isolating non-Gaussian dependence that cannot be inferred from the mean, variance, or two-point correlation alone. Higher-order correlations are central observables in critical systems, so matching them across scales is a stronger test than matching visual texture or pixel-level distortion. Data generation, paired evaluation, and the correlator estimation are detailed in Appendix F."
+    },
+    {
+      "heading": "6 Conclusions",
+      "text": "We introduce SKILD, a scale-invariant frequency-space diffusion model whose forward process is a stochastic coarse-graining operator: fine modes are damped before coarse ones, and the injected noise carries the dataset spectrum. Aligning diffusion with the scale structure of data makes scale an explicit coordinate of the generative process. Unconditional generation and super-resolution then become different starting points of the same reverse trajectory, eliminating task-specific conditioning and guidance. Empirically, SKILD reaches FID 2.652.65 and IS 9.639.63 on unconditional CIFAR-10, supports continuous 2×2\\times–8×8\\times super-resolution from a single ImageNet checkpoint, and reconstructs critical-Ising fields whose connected four-point correlations closes tracks the ground truth. Discussion. Our method shifts the modeling burden from conditional mappings to the design of a scale-invariant diffusion process. Rather than learning a separate low-to-high-resolution mapping, the model learns a single reverse trajectory over scales, with low-resolution inputs as intermediate forward states. This removes task-specific conditioning or guidance. In the mean time, low-frequency generation becomes a central bottleneck: errors in coarse structure early in the reverse chain propagate and constrain later high-frequency generation. Our results reflect this trade-off: super-resolution benefits from accurate coarse initialization, while unconditional generation remains sensitive to low-frequency modeling. The framework also suggests an evaluation criterion for self-similarity beyond perceptual quality, namely whether fine-scale details remain statistically similar with coarse-scale structure, which is particularly relevant for scientific applications. We provide such an instance through super-resolution experiments on critical-Ising fields. Limitations and future work. The current model opens a vast range of directions for future work. (i) Currently, sampling requires 10001000 ancestral steps; faster samplers or tailored solvers for mode-dependent schedules are a natural next step. (ii) Unconditional generation remains sensitive to low-frequency structure generation, and improvements there should stabilize global structure without sacrificing fine detail. (iii) Our super-resolution protocol uses exact forward marginals as low-resolution inputs; extending to real-world degradations such as unknown camera and compression pipelines is an important direction. (iv) The I"
+    },
+    {
+      "heading": "Acknowledgment",
+      "text": "The authors acknowledge support from the National Science Foundation under Cooperative Agreement PHY-2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions) and the MIT Generative AI Impact Consortium. This work is supported by the Toyota Research Institute University 3.0 Program, and the Department of the Air Force Artificial Intelligence Accelerator under Cooperative Agreement No. FA8750-19-2-1000. ZJC is in part supported by the Kurt Forrest Foundation Fellowship and the Henry Kendall Fellowship. ZC is in part supported by the MathWorks Fellowship and the Henry Kendall Fellowship. AW is in part supported by the National Science Foundation Graduate Research Fellowship. CD is in part supported by the Tayebati Postdoctoral Fellowship. The authors also acknowledge the National Artificial Intelligence Research Resource (NAIRR) Pilot Program, the DeltaAI advanced computing and data resource at the National Center for Supercomputing Applications (supported by NSF Award OAC-2320345 and the State of Illinois), and Lambda Inc. for providing compute resources."
+    },
+    {
+      "heading": "A.I Posterior derivation",
+      "text": "The forward marginal in main text Eq. (4) can also be written as a one-step Markov transition, with 𝜶¯n=e−𝐤2​λn\\bar{\\boldsymbol{\\alpha}}_{n}=e^{-\\mathbf{k}^{2}\\lambda_{n}}, 𝜶n=𝜶¯n/𝜶¯n−1\\boldsymbol{\\alpha}_{n}=\\bar{\\boldsymbol{\\alpha}}_{n}/\\bar{\\boldsymbol{\\alpha}}_{n-1}, 𝜷n=1−𝜶n\\boldsymbol{\\beta}_{n}=1-\\boldsymbol{\\alpha}_{n}, and 𝜶¯0=𝟏\\bar{\\boldsymbol{\\alpha}}_{0}=\\mathbf{1}. Note that 𝜶¯n=∏i=1n𝜶i\\bar{\\boldsymbol{\\alpha}}_{n}=\\prod_{i=1}^{n}\\boldsymbol{\\alpha}_{i}. When 𝐗0\\mathbf{X}_{0} is known, the reverse posterior q⁡(𝐗n−1∣𝐗n,𝐗0)q(\\mathbf{X}_{n-1}\\mid\\mathbf{X}_{n},\\mathbf{X}_{0}) is exact. By Bayes’ theorem,"
+    },
+    {
+      "heading": "A.II Training targets",
+      "text": "At sampling time, 𝐗0\\mathbf{X}_{0} is unknown and is replaced by a network estimate 𝐗0,θ\\mathbf{X}_{0,\\theta} inserted into Eq. (A.13). Our implementation supports four prediction targets: noise ϵ\\epsilon, data 𝐗0\\mathbf{X}_{0}, an unwhitened frequency-space velocity 𝐰\\mathbf{w}, and a whitened velocity 𝐯\\mathbf{v}. The main results use ϵ\\epsilon-prediction; the other targets follow the same posterior algebra and are reported as diagnostic ablations. Minimizing the MSE against the noise variable, inverts main text Eq. (4) to obtain"
+    },
+    {
+      "heading": "B.I Forward and reverse SDEs",
+      "text": "Following the score-matching formulation of [50], we write a forward stochastic differential equation (SDE) and its time-reverse counterpart as The whole process is computed in frequency space. We use the main text notation: 𝐗\\mathbf{X} for DCT coefficients, 𝐒0\\mathbf{S}_{0} for the empirical spectrum, and ϵ∼𝒩⁡(0,𝐈)\\epsilon\\sim\\mathcal{N}(0,\\mathbf{I}) for normalized Gaussian noise. We suppress explicit 𝐤\\mathbf{k} arguments where no ambiguity arises. The continuous-time SDE can be obtained either by differentiating Eq. (3) or, more compactly, by starting from a linear SDE ansatz, integrating it exactly, and matching the resulting mean and variance to the desired forward marginal. We follow the second route, which determines 𝐟⁡(𝐗,t)\\mathbf{f}(\\mathbf{X},t) and 𝐠⁡(t)\\mathbf{g}(t) mode by mode."
+    },
+    {
+      "heading": "B.II Score function and training objectives",
+      "text": "To determine the training target for a score network, we compute the marginal score. Let 𝐀t=e−𝐤2λ(t)/2\\mathbf{A}_{t}=e^{-\\mathbf{k}^{2}\\lambda(t)/2} and 𝐃t=𝐒0​(1−e−𝐤2​λ​(t))\\mathbf{D}_{t}=\\sqrt{\\mathbf{S}_{0}(1-e^{-\\mathbf{k}^{2}\\lambda(t)})} denote the signal and noise prefactors. The forward conditional is 𝒩⁡(𝐗,𝐀t⊙𝐗0,𝐃t2)\\mathcal{N}(\\mathbf{X};\\,\\mathbf{A}_{t}\\odot\\mathbf{X}_{0},\\,\\mathbf{D}_{t}^{2}), and the marginal is Differentiating under the integral and dividing by pt​(𝐗)p_{t}(\\mathbf{X}) gives the score which gives the Tweedie identity"
+    },
+    {
+      "heading": "B.III Samplers",
+      "text": "The standard score-matching samplers [50] include the Euler-Maruyama (EM) sampler, the Ordinary Differential Equation (ODE) sampler from probability flows, and the predictor-corrector (PC) sampler. Our experiments use ancestral DDPM sampling (Eq. (A.14)); the SDE samplers below are reference forms. On a decreasing time grid 1=tN>tN−1>⋯>t0=01=t_{N}>t_{N-1}>\\cdots>t_{0}=0 with Δ​tn=tn−1−tn<0\\Delta t_{n}=t_{n-1}-t_{n}<0, discretizing Eq. (B.32b) gives For any SDE of the form Eq. (B.24a), the probability flow ODE"
+    },
+    {
+      "heading": "C.I Dictionary between physics and natural images",
+      "text": "We provide a brief analogy between field theory and natural images that motivates treating them in the same framework. A Monte Carlo sample of a scalar field theory can be encoded directly as an image: each pixel at lattice site 𝐫\\mathbf{r} stores the value of the field variable at that site. The full distribution over field configurations is then represented by the dataset of all such images. Conversely, a natural image can be viewed as a single sample from a three-channel scalar field theory, with each pixel storing a field value, the resolution playing the role of the inverse lattice spacing, and the image size playing the role of the physical system size. The infinite-resolution limit corresponds to the continuum limit of the field, and the infinite-size limit corresponds to the thermodynamic limit. The basic dictionary is pixel value ↔\\leftrightarrow field variable;"
+    },
+    {
+      "heading": "C.II Power-law benchmark in frequency space",
+      "text": "We specify the DCT, IDCT, and frequency normalization used throughout the paper, then summarize the per-dataset variance fits. The forward transform is the type-II DCT and the inverse is the type-III IDCT. For an image x∈ℝH×Wx\\in\\mathbb{R}^{H\\times W}, with inverse"
+    },
+    {
+      "heading": "D.I Architecture and training",
+      "text": "CIFAR-10 generation uses a score U-Net backbone from the NCSN++ family [50] with discrete DDPM positional embeddings and 88 residual blocks. We scan the base channel count from 128128 to 256256 and report the best configuration. Models are trained with AdamW for 400400K steps with batch size 128128, learning rate 2×10−42\\times 10^{-4}, weight decay 00, and EMA rate 0.9990.999. Checkpoints are saved every 2020K steps. Each CIFAR-10 model is trained on a single H100 or GH200 GPU."
+    },
+    {
+      "heading": "D.II Noise schedules",
+      "text": "We describe the two schedule families tested on CIFAR-10 and motivate their forms. The schedule λ⁡(t)\\lambda(t) controls how the damping cutoff in 𝐤\\mathbf{k} moves with time: a frequency mode is effectively suppressed when 𝐤2​λ​(t)≈θ\\mathbf{k}^{2}\\lambda(t)\\approx\\theta for some threshold θ\\theta, so the damping front is 𝐤d​(t)=θ/λ⁡(t)\\mathbf{k}_{d}(t)=\\sqrt{\\theta/\\lambda(t)}. In the continuum limit (Δ​𝐤→0\\Delta\\mathbf{k}\\to 0), a damping that is uniform on a logarithmic frequency scale respects scale invariance: equal time intervals remove equal logarithmic ranges of modes. The corresponding schedule is which gives 𝐤d(t)∝10−(λf−λi)t/2\\mathbf{k}_{d}(t)\\propto 10^{-(\\lambda_{f}-\\lambda_{i})t/2}, log-linear in tt."
+    },
+    {
+      "heading": "D.III Ablation studies",
+      "text": "In every CIFAR-10 run we observe a characteristic mode collapse: FID reaches an early minimum and then rises while IS continues to improve. For the linear schedule of Figure D.10(b), FID converges to 2.652.65 at step 160160K with IS 9.639.63, then degrades to 2.822.82 at 200200K (IS 9.779.77), 2.982.98 at 250250K (IS 9.799.79), 3.263.26 at 300300K (IS 9.989.98), and 3.873.87 at 400400K (IS 10.0310.03). Main text Figure 4(b) plots these trajectories. We attribute this to instability in the low-frequency portion of the diffusion. Late in the forward process, small changes in the surviving low-frequency modes produce large overall color shifts in the noised image, visible in Figures 1 and A.8. This makes it harder for the model to fix the global color tone and class-level structure of an image, and the consequence is most pronounced on object-centric datasets such as CIFAR-10. The pattern is consistent with image fidelity continuing to improve (IS rising) while the marginal class distribution drifts away from the dataset (FID degrading). The effect is strongest at large kck_{c}, where many low-frequency modes are bundled together at late times. The low-frequency limit is not strictly scale-invariant, so we expect this regime to need a different treatment. Plausible remedies include chaining the SKILD reverse process with a small VAE or with a standard pixel-space diffusion model that handles the very-low-frequency modes. The effect should also weaken on higher-resolution and less object-centric natural-image datasets."
+    },
+    {
+      "heading": "F.I Data",
+      "text": "We use the ferromagnetic two-dimensional Ising model on a square lattice, at the exact critical inverse temperature Configurations are sampled with the Wolff cluster algorithm [61], a Markov chain Monte Carlo method for spin systems that avoids the critical slowing down of local spin-flip dynamics. We use 128×128128\\times 128 binary spin fields with values in {−1,+1}\\{-1,+1\\} and periodic boundary conditions."
+    },
+    {
+      "heading": "F.II Ground-truth forward initialization",
+      "text": "We initialize the reverse process from the exact forward marginal of a high-resolution spin field. Given σ0​(𝐫)\\sigma_{0}(\\mathbf{r}), we take its DCT to obtain σ^0​(𝐤)\\widehat{\\sigma}_{0}(\\mathbf{k}). For a chosen timestep n0n_{0}, the initialization is which matches the forward marginal of the frequency-space DDPM used during training. The schedule is chosen so that at n0=1000n_{0}=1000 the low-frequency modes corresponding to roughly a 32×3232\\times 32 effective resolution remain largely intact, while higher modes are dominated by the noise term. Reverse sampling from this initialization produces a reconstruction conditioned on the low-frequency content of the paired held-out sample. The diffusion uses N=1000N=1000 steps with a linear schedule, θ=9.0\\theta=9.0, and kc=0k_{c}=0. The variance spectrum 𝐒0\\mathbf{S}_{0} is fit by a power law,"
+    },
+    {
+      "heading": "F.III Training hyperparameters",
+      "text": "SKILD uses the same NCSN++ backbone as in the ImageNet SR experiments, with one input and output channel, base width 128128, channel multipliers (1,1,2,2,2,2)(1,1,2,2,2,2), six residual blocks per resolution, and attention at resolutions 3232, 1616, and 88. We train with ϵ\\epsilon-prediction using AdamW with learning rate 10−410^{-4}, β1=0.9\\beta_{1}=0.9, weight decay 10−510^{-5}, 1,0001{,}000 warmup steps, gradient clipping at 1.01.0, batch size 256256, microbatch size 128128, and EMA rate 0.99990.9999. Training uses mixed precision and a uniform timestep sampler. We train for 100,000100{,}000 optimization steps and use the EMA checkpoint at this final step for all reported results. The Ising model is trained on a single H100 or GH200 GPU."
+    },
+    {
+      "heading": "F.IV Connected four-point correlation",
+      "text": "For a fixed side length, each correlation estimate is the empirical mean over all square patches in each image, including all translations and symmetry-equivalent orientations, and is then averaged across images. Let s00,s01,s10,s11s_{00},s_{01},s_{10},s_{11} denote the four corner spins of a patch. The full four-corner statistic is G4=𝔼⁡[s00​s01​s10​s11]G_{4}=\\mathbb{E}[\\,s_{00}\\,s_{01}\\,s_{10}\\,s_{11}\\,], the edge two-point correlation is Ca=𝔼⁡[s00​s01]C_{a}=\\mathbb{E}[\\,s_{00}\\,s_{01}\\,], and the diagonal two-point correlation is Cb=𝔼⁡[s00​s11]C_{b}=\\mathbb{E}[\\,s_{00}\\,s_{11}\\,]. The connected four-point correlation reported in the main text is the fourth-order joint cumulant of the four corner spins. It removes the contribution that pairwise correlations alone explain and tests whether the model reproduces the non-Gaussian critical structure of the field. We compute κ4\\kappa_{4} at side lengths {1,2,4,8,16,32,64}\\{1,2,4,8,16,32,64\\}."
+    },
+    {
+      "heading": "F.V Paired evaluation",
+      "text": "Each generated sample is paired with the held-out spin field that produced its low-frequency initialization. The left panel of Figure 7 shows paired ground-truth and reconstruction examples; the right panel reports the paired correlation comparison. The baseline is SR3 [44], a conditional diffusion model trained to upsample 32×3232\\times 32 low-resolution Ising fields to their 128×128128\\times 128 ground truth. For uncertainty estimates we use a paired bootstrap over the 1,0001{,}000 held-out samples: a single bootstrap index matrix is sampled and applied to all compared methods at every side length, preserving the sample-wise dependence induced by conditioning on the same low-frequency input. We use 1,0001{,}000 bootstrap resamples and report 99%99\\% percentile confidence intervals for the curves in Figure 7."
+    }
+  ],
+  "tables_count": 5,
+  "html_url": "https://arxiv.org/html/2605.26032v1",
+  "tables_text": [
+    "Table 1: Unconditional CIFAR-10 sample quality. Best results within each model group are in bold. Model Frequency-agnostic model Frequency/scale-informed model DDPM [18] DDPM++ [50] NCSN++ [50] EDM [21] Cold diff.* (deblur) [2] Cold diff.* (sr) [2] EqualSNR [11] WaveDiff [16] IHDM [41] DCTdiff [37] SKILD (ours) FID ↓\\downarrow 3.17 2.78 2.20 1.97 80.08 152.76 13.63 4.01 18.96 5.02 2.65 IS ↑\\uparrow – 9.46 9.64 9.89 – – – – – 7.70 9.63* * The [2] results are generated from highly-degraded images which still contains some signal, instead from scratch.",
+    "Table 2: 4×4\\times super-resolution quality on the ImageNet-Test [63, 57]. Best and second-best results among quality metrics are highlighted in bold and underline. Model PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow CLIPIQA↑\\uparrow MUSIQ↑\\uparrow # Param. (M) GAN-based BSRGAN [64] 24.42 0.659 0.259 0.581 54.697 16.70 SwinIR [27] 23.99 0.667 0.238 0.564 53.790 16.70 RealESRGAN [55] 24.04 0.665 0.254 0.523 52.538 28.01 Conditional diffusion-based LDM-30 [42] 24.49 0.651 0.248 0.572 50.895 113.60 LDM-15 [42] 24.89 0.670 0.269 0.512 46.419 113.60 ResShift [63] 25.01 0.677 0.231 0.592 53.660 118.59 SinSR [57] 24.56 0.657 0.221 0.611 53.357 118.59 IRSDE [33] 24.48 0.602 0.304 0.513 45.382 137.20 DDRM [22] 25.56 0.674 0.471 0.372 24.746 552.80 I2SB [31] 26.76 0.730 0.206 0.489 53.936 552.80 Unconditional diffusion SKILD (Ours) 24.10 0.683 0.186 0.612 59.226 121.12",
+    "Table C.3: Power-law fits of variance power spectra for the natural-image datasets. Dataset CC 𝐤02\\mathbf{k}_{0}^{2} aa CIFAR-10 0.9100±0.01820.9100\\pm 0.0182 1.9406±0.04811.9406\\pm 0.0481 1.0513±0.00211.0513\\pm 0.0021 ImageNet-128 0.9281±0.00160.9281\\pm 0.0016 1.5708±0.00301.5708\\pm 0.0030 1.0590±0.00021.0590\\pm 0.0002 ImageNet-256 0.9322±0.00040.9322\\pm 0.0004 1.5708±0.00081.5708\\pm 0.0008 1.0598±0.00001.0598\\pm 0.0000",
+    "Table D.4: Schedule robustness on CIFAR-10. Each row reports one frequency-space diffusion schedule. Metrics are shown for 200200K and 400400K training steps. Across the completed 400400K evaluations, most schedules reach FID below or near 55, and all reach Inception Score near or above 99, indicating that SKILD is not tuned to a single fragile schedule. Convergence speed varies by schedule. A dash denotes an unused parameter or an unavailable run. Schedule parameters FID ↓\\downarrow IS ↑\\uparrow kck_{c} λi\\lambda_{i} λf\\lambda_{f} θ\\theta 200K 400K 200K 400K Log-linear schedule 3.03.0 −4.25-4.25 0.00.0 – 6.77 5.53 8.72 8.98 3.03.0 −4.25-4.25 0.40.4 – 6.80 5.63 8.63 8.84 3.03.0 −4.25-4.25 0.80.8 – 7.24 5.66 8.56 8.85 3.03.0 −3.75-3.75 0.00.0 – 5.65 4.47 8.77 9.07 3.03.0 −3.75-3.75 0.40.4 – 6.10 4.83 8.74 9.04 3.03.0 −3.75-3.75 0.80.8 – 6.56 5.17 8.73 8.99 3.03.0 −3.25-3.25 0.00.0 – 5.72 4.84 8.78 9.07 3.03.0 −3.25-3.25 0.40.4 – 6.02 4.77 8.77 9.06 3.03.0 −3.25-3.25 0.80.8 – 6.30 4.77 8.66 8.98 13.413.4 −4.25-4.25 −1.4-1.4 – 5.71 4.62 8.81 9.15 13.413.4 −4.25-4.25 −1.0-1.0 – 5.97 4.88 8.80 9.06 13.413.4 −4.25-4.25 −0.6-0.6 – 6.40 5.35 8.75 8.95 13.413.4 −3.75-3.75 −1.4-1.4 – 4.90 4.40 8.95 9.22 13.413.4 −3.75-3.75 −1.0-1.0 – 5.08 4.55 8.83 9.10 13.413.4 −3.75-3.75 −0.6-0.6 – 5.57 4.62 8.76 8.99 13.413.4 −3.25-3.25 −1.4-1.4 – 4.62 5.29 8.97 9.16 13.413.4 −3.25-3.25 −1.0-1.0 – 5.21 4.84 8.87 9.13 13.413.4 −3.25-3.25 −0.6-0.6 – 5.45 4.71 8.73 9.05 31.231.2 −4.25-4.25 −2.2-2.2 – 5.40 4.63 8.86 9.14 31.231.2 −4.25-4.25 −2.0-2.0 – 5.76 4.74 8.82 9.05 31.231.2 −4.25-4.25 −1.6-1.6 – 6.00 4.93 8.78 8.97 31.231.2 −3.75-3.75 −2.2-2.2 – 4.53 4.74 9.15 9.30 31.231.2 −3.75-3.75 −1.6-1.6 – 5.39 4.64 8.91 9.05 31.231.2 −3.25-3.25 −2.2-2.2 – 4.58 5.74 9.07 9.17 31.231.2 −3.25-3.25 −2.0-2.0 – 4.76 5.41 8.97 9.15 31.231.2 −3.25-3.25 −1.6-1.6 – 5.30 4.65 8.81 9.08 Linear schedule 3.03.0 137.7294137.7294 1.571.57 3.03.0 5.42 4.41 9.06 9.39 3.03.0 137.7294137.7294 1.571.57 5.05.0 4.89 4.2",
+    "Table E.5: Agreement between forward-diffusion effective-resolution signals and bicubic down-up images across SNR thresholds. MSE is reported in units of 10−410^{-4} and PSNR in dB. At SNR=0.1\\text{SNR}=0.1, the MSE for all degradation pipelines is within O⁡(10−4)O(10^{-4}) and the PSNR exceeds 3030. SNR=1 SNR=0.5 SNR=0.1 SNR=0.05 SNR=0.01 SNR=0.005 Dataset MSE PSNR MSE PSNR MSE PSNR MSE PSNR MSE PSNR MSE PSNR 4×4\\times ImageNet-256 15.9 27.99 10.5 29.79 4.48 33.49 3.84 34.15 4.53 33.44 5.33 32.73 4×4\\times ImageNet-128 21.5 26.67 14.0 28.53 4.87 33.12 3.55 34.50 3.51 34.55 4.23 33.74 8×8\\times ImageNet-128 29.8 25.26 19.7 27.05 7.09 31.49 5.15 32.88 4.87 33.12 5.78 32.38"
+  ]
+}

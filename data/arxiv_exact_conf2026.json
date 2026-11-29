@@ -1,0 +1,2010 @@
+[
+  {
+    "id": "2604.03198v1",
+    "base_id": "2604.03198",
+    "title": "The Eleventh NTIRE 2026 Efficient Super-Resolution Challenge Report",
+    "abstract": "This paper reviews the NTIRE 2026 challenge on efficient single-image super-resolution with a focus on the proposed solutions and results. The aim of this challenge is to devise a network that reduces one or several aspects, such as runtime, parameters, and FLOPs, while maintaining PSNR of around 26.90 dB on the DIV2K_LSDIR_valid dataset, and 26.99 dB on the DIV2K_LSDIR_test dataset. The challenge had 95 registered participants, and 15 teams made valid submissions. They gauge the state-of-the-art results for efficient single-image super-resolution.",
+    "published": "2026-04-03T17:17:26Z",
+    "updated": "2026-04-03T17:17:26Z",
+    "authors": [
+      "Bin Ren",
+      "Hang Guo",
+      "Yan Shu",
+      "Jiaqi Ma",
+      "Ziteng Cui",
+      "Shuhong Liu",
+      "Guofeng Mei",
+      "Lei Sun",
+      "Zongwei Wu",
+      "Fahad Shahbaz Khan",
+      "Salman Khan",
+      "Radu Timofte",
+      "Yawei Li",
+      "Hongyuan Yu",
+      "Pufan Xu",
+      "Chen Wu",
+      "Long Peng",
+      "Jiaojiao Yi",
+      "Siyang Yi",
+      "Yuning Cui",
+      "Jingyuan Xia",
+      "Xing Mou",
+      "Keji He",
+      "Jinlin Wu",
+      "Zongang Gao",
+      "Sen Yang",
+      "Rui Zheng",
+      "Fengguo Li",
+      "Yecheng Lei",
+      "Wenkai Min",
+      "Jie Liu",
+      "Keye Cao",
+      "Shubham Sharma",
+      "Manish Prasad",
+      "Haobo Li",
+      "Matin Fazel",
+      "Abdelhak Bentaleb",
+      "Rui Chen",
+      "Shurui Shi",
+      "Zitao Dai",
+      "Qingliang Liu",
+      "Yang Cheng",
+      "Jing Hu",
+      "Xuan Zhang",
+      "Rui Ding",
+      "Tingyi Zhang",
+      "Hui Deng",
+      "Mengyang Wang",
+      "Fulin Liu",
+      "Jing Wei",
+      "Qian Wang",
+      "Hongying Liu",
+      "Mingyang Li",
+      "Guanglu Dong",
+      "Zheng Yang",
+      "Chao Ren",
+      "Hongbo Fang",
+      "Lingxuan Li",
+      "Lin Si",
+      "Pan Gao",
+      "Moncef Gabbouj",
+      "Watchara Ruangsang",
+      "Supavadee Aramvith"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "CVPR 2026 NTIRE Workshop Paper, Efficient Super Resolution Technical Report",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2604.03198"
+  },
+  {
+    "id": "2606.19901v1",
+    "base_id": "2606.19901",
+    "title": "Linear Recurrent Unit with Semantic Modulation for Image Super-Resolution",
+    "abstract": "Linear recurrent unit (LRU), designed with a principled formulation for stable linear recurrence, has demonstrated promising accuracy and robustness on long-range dependency tasks. However, its static parameterization and single-scan method limits its applicability to 2D vision tasks. In this study, we propose a LRU-based restoration network with a semantic modulating unit (SMU) to achieve a harmonious balance between performance and efficiency in single-image super-resolution. The SMU plays three key roles: LRU modulation, spatial categorization, and feature enhancement through learned prototype. Extensive experiments demonstrate that our method quantitatively and qualitatively surpasses recent state-of-the-art methods. Notably, our approach achieves superior performance with computational complexity on par with existing methods. The source code and models are available at https://github.com/MingyuChoi-run/LSM",
+    "published": "2026-06-18T07:56:28Z",
+    "updated": "2026-06-18T07:56:28Z",
+    "authors": [
+      "Mingyu Choi",
+      "Woo Kyoung Han",
+      "Sunghoon Im",
+      "Kyong Hwan Jin"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to CVPR 2026 Findings",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2606.19901"
+  },
+  {
+    "id": "2603.02692v1",
+    "base_id": "2603.02692",
+    "title": "FiDeSR: High-Fidelity and Detail-Preserving One-Step Diffusion Super-Resolution",
+    "abstract": "Diffusion-based approaches have recently driven remarkable progress in real-world image super-resolution (SR). However, existing methods still struggle to simultaneously preserve fine details and ensure high-fidelity reconstruction, often resulting in suboptimal visual quality. In this paper, we propose FiDeSR, a high-fidelity and detail-preserving one-step diffusion super-resolution framework. During training, we introduce a detail-aware weighting strategy that adaptively emphasizes regions where the model exhibits higher prediction errors. During inference, low- and high-frequency adaptive enhancers further refine the reconstruction without requiring model retraining, enabling flexible enhancement control. To further improve the reconstruction accuracy, FiDeSR incorporates a residual-in-residual noise refinement, which corrects prediction errors in the diffusion noise and enhances fine detail recovery. FiDeSR achieves superior real-world SR performance compared to existing diffusion-based methods, producing outputs with both high perceptual quality and faithful content restoration. The source code will be released at: https://github.com/Ar0Kim/FiDeSR.",
+    "published": "2026-03-03T07:34:49Z",
+    "updated": "2026-03-03T07:34:49Z",
+    "authors": [
+      "Aro Kim",
+      "Myeongjin Jang",
+      "Chaewon Moon",
+      "Youngjin Shin",
+      "Jinwoo Jeong",
+      "Sang-hyo Park"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.02692"
+  },
+  {
+    "id": "2603.07430v1",
+    "base_id": "2603.07430",
+    "title": "Disentangled Textual Priors for Diffusion-based Image Super-Resolution",
+    "abstract": "Image Super-Resolution (SR) aims to reconstruct high-resolution images from degraded low-resolution inputs. While diffusion-based SR methods offer powerful generative capabilities, their performance heavily depends on how semantic priors are structured and integrated into the generation process. Existing approaches often rely on entangled or coarse-grained priors that mix global layout with local details, or conflate structural and textural cues, thereby limiting semantic controllability and interpretability. In this work, we propose DTPSR, a novel diffusion-based SR framework that introduces disentangled textual priors along two complementary dimensions: spatial hierarchy (global vs. local) and frequency semantics (low- vs. high-frequency). By explicitly separating these priors, DTPSR enables the model to simultaneously capture scene-level structure and object-specific details with frequency-aware semantic guidance. The corresponding embeddings are injected via specialized cross-attention modules, forming a progressive generation pipeline that reflects the semantic granularity of visual content, from global layout to fine-grained textures. To support this paradigm, we construct DisText-SR, a large-scale dataset containing approximately 95,000 image-text pairs with carefully disentangled global, low-frequency, and high-frequency descriptions. To further enhance controllability and consistency, we adopt a multi-branch classifier-free guidance strategy with frequency-aware negative prompts to suppress hallucinations and semantic drift. Extensive experiments on synthetic and real-world benchmarks show that DTPSR achieves high perceptual quality, competitive fidelity, and strong generalization across diverse degradation scenarios.",
+    "published": "2026-03-08T03:02:55Z",
+    "updated": "2026-03-08T03:02:55Z",
+    "authors": [
+      "Lei Jiang",
+      "Xin Liu",
+      "Xinze Tong",
+      "Zhiliang Li",
+      "Jie Liu",
+      "Jie Tang",
+      "Gangshan Wu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted by CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.07430"
+  },
+  {
+    "id": "2603.00589v2",
+    "base_id": "2603.00589",
+    "title": "AlignVAR: Towards Globally Consistent Visual Autoregression for Image Super-Resolution",
+    "abstract": "Visual autoregressive (VAR) models have recently emerged as a promising alternative for image generation, offering stable training, non-iterative inference, and high-fidelity synthesis through next-scale prediction. This encourages the exploration of VAR for image super-resolution (ISR), yet its application remains underexplored and faces two critical challenges: locality-biased attention, which fragments spatial structures, and residual-only supervision, which accumulates errors across scales, severely compromises global consistency of reconstructed images. To address these issues, we propose AlignVAR, a globally consistent visual autoregressive framework tailored for ISR, featuring two key components: (1) Spatial Consistency Autoregression (SCA), which applies an adaptive mask to reweight attention toward structurally correlated regions, thereby mitigating excessive locality and enhancing long-range dependencies; and (2) Hierarchical Consistency Constraint (HCC), which augments residual learning with full reconstruction supervision at each scale, exposing accumulated deviations early and stabilizing the coarse-to-fine refinement process. Extensive experiments demonstrate that AlignVAR consistently enhances structural coherence and perceptual fidelity over existing generative methods, while delivering over 10x faster inference with nearly 50% fewer parameters than leading diffusion-based approaches, establishing a new paradigm for efficient ISR.",
+    "published": "2026-02-28T10:39:06Z",
+    "updated": "2026-03-05T05:53:46Z",
+    "authors": [
+      "Cencen Liu",
+      "Dongyang Zhang",
+      "Wen Yin",
+      "Jielei Wang",
+      "Tianyu Li",
+      "Ji Guo",
+      "Wenbo Jiang",
+      "Guoqing Wang",
+      "Guoming Lu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted to CVPR 2026 Findings",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.00589"
+  },
+  {
+    "id": "2603.11680v2",
+    "base_id": "2603.11680",
+    "title": "UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in Lightweight Super-Resolution",
+    "abstract": "Hybrid CNN-Transformer architectures achieve strong results in image super-resolution, but scaling attention windows or convolution kernels significantly increases computational cost, limiting deployment on resource-constrained devices. We present UCAN, a lightweight network that unifies convolution and attention to expand the effective receptive field efficiently. UCAN combines window-based spatial attention with a Hedgehog Attention mechanism to model both local texture and long-range dependencies, and introduces a distillation-based large-kernel module to preserve high-frequency structure without heavy computation. In addition, we employ cross-layer parameter sharing to further reduce complexity. On Manga109 ($4\\times$), UCAN-L achieves 31.63 dB PSNR with only 48.4G MACs, surpassing recent lightweight models. On BSDS100, UCAN attains 27.79 dB, outperforming methods with significantly larger models. Extensive experiments show that UCAN achieves a superior trade-off between accuracy, efficiency, and scalability, making it well-suited for practical high-resolution image restoration.",
+    "published": "2026-03-12T08:46:19Z",
+    "updated": "2026-04-07T03:32:25Z",
+    "authors": [
+      "Cao Thien Tan",
+      "Phan Thi Thu Trang",
+      "Do Nghiem Duc",
+      "Ho Ngoc Anh",
+      "Hanyang Zhuang",
+      "Nguyen Duc Dung"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.11680"
+  },
+  {
+    "id": "2604.20291v1",
+    "base_id": "2604.20291",
+    "title": "Efficient INT8 Single-Image Super-Resolution via Deployment-Aware Quantization and Teacher-Guided Training",
+    "abstract": "Efficient single-image super-resolution (SISR) requires balancing reconstruction fidelity, model compactness, and robustness under low-bit deployment, which is especially challenging for x3 SR. We present a deployment-oriented quantized SISR framework based on an extract-refine-upsample design. The student performs most computation in the low-resolution space and uses a lightweight re-parameterizable backbone with PixelShuffle reconstruction, yielding a compact inference graph. To improve quality without significantly increasing complexity, we adopt a three-stage training pipeline: Stage 1 learns a basic reconstruction mapping with spatial supervision; Stage 2 refines fidelity using Charbonnier loss, DCT-domain supervision, and confidence-weighted output-level distillation from a Mamba-based teacher; and Stage 3 applies quantization-aware training directly on the fused deploy graph. We further use weight clipping and BatchNorm recalibration to improve quantization stability. On the MAI 2026 Quantized 4K Image Super-Resolution Challenge test set, our final AIO MAI submission achieves 29.79 dB PSNR and 0.8634 SSIM, obtaining a final score of 1.8 under the target mobile INT8 deployment setting. Ablation on Stage 3 optimization shows that teacher-guided supervision improves the dynamic INT8 TFLite reconstruction from 29.91 dB/0.853 to 30.0003 dB/0.856, while the fixed-shape deployable INT8 TFLite artifact attains 30.006 dB/0.857.",
+    "published": "2026-04-22T07:39:32Z",
+    "updated": "2026-04-22T07:39:32Z",
+    "authors": [
+      "Pham Phuong Nam Nguyen",
+      "Nam Tien Le",
+      "Thi Kim Trang Vo",
+      "Nhu Tinh Anh Nguyen"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "10 pages, 4 figures. Accepted at the Mobile AI (MAI) 2026 Workshop at CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2604.20291"
+  },
+  {
+    "id": "2603.04745v1",
+    "base_id": "2603.04745",
+    "title": "Toward Real-world Infrared Image Super-Resolution: A Unified Autoregressive Framework and Benchmark Dataset",
+    "abstract": "Infrared image super-resolution (IISR) under real-world conditions is a practically significant yet rarely addressed task. Pioneering works are often trained and evaluated on simulated datasets or neglect the intrinsic differences between infrared and visible imaging. In practice, however, real infrared images are affected by coupled optical and sensing degradations that jointly deteriorate both structural sharpness and thermal fidelity. To address these challenges, we propose Real-IISR, a unified autoregressive framework for real-world IISR that progressively reconstructs fine-grained thermal structures and clear backgrounds in a scale-by-scale manner via thermal-structural guided visual autoregression. Specifically, a Thermal-Structural Guidance module encodes thermal priors to mitigate the mismatch between thermal radiation and structural edges. Since non-uniform degradations typically induce quantization bias, Real-IISR adopts a Condition-Adaptive Codebook that dynamically modulates discrete representations based on degradation-aware thermal priors. Also, a Thermal Order Consistency Loss enforces a monotonic relation between temperature and pixel intensity, ensuring relative brightness order rather than absolute values to maintain physical consistency under spatial misalignment and thermal drift. We build FLIR-IISR, a real-world IISR dataset with paired LR-HR infrared images acquired via automated focus variation and motion-induced blur. Extensive experiments demonstrate the promising performance of Real-IISR, providing a unified foundation for real-world IISR and benchmarking. The dataset and code are available at: https://github.com/JZD151/Real-IISR.",
+    "published": "2026-03-05T02:38:29Z",
+    "updated": "2026-03-05T02:38:29Z",
+    "authors": [
+      "Yang Zou",
+      "Jun Ma",
+      "Zhidong Jiao",
+      "Xingyuan Li",
+      "Zhiying Jiang",
+      "Jinyuan Liu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "This paper was accepted by CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.04745"
+  },
+  {
+    "id": "2609.15120v1",
+    "base_id": "2609.15120",
+    "title": "DNF-SR: Dual-Input and Negative-Aware Feature Fine-Tuning for Real-World Image Super-Resolution",
+    "abstract": "Benefiting from the powerful generative priors of diffusion models, diffusion-based real-world image super-resolution (Real-ISR) methods have demonstrated impressive performance.To achieve efficient Real-ISR, several recent works have designed one-step diffusion-based models.Howerver, unmediatedly feeding LR into a diffusion model creates a distributional gap with the model's original input.A straightforward approach to reduce the distribution gap is to introduce noise to the LR latents. However, directly adding noise inevitably corrupts the content of the LR images.In this study, we propose DNF-SR, a Dual-input and Negative-aware Feature fine-tuning method for Real-ISR.Specifically, we use a dual-input strategy that concatenates the original LR image with the noisy LR input and feeds them into a diffusion-based image editing model, ensuring both high-fidelity one-step super-resolution and improved perceptual and content consistency.Additionally, the noise present in the noisy LR input introduces randomness and diversity into the outputs. We exploit this property and propose a post-training optimization method, Negative-aware Feature Fine-Tuning (NF2T), which guides the model toward producing higher-quality results.NF^2T classifies multiple outputs into positive and negative subsets and then defines implicit policy improvement directions in both the image and feature spaces, thereby further enhancing the stability of the optimization.Extensive experiments show that DNF-SR outperforms other methods.Code will be released.",
+    "published": "2026-09-14T06:53:22Z",
+    "updated": "2026-09-14T06:53:22Z",
+    "authors": [
+      "Shuhao Han",
+      "Wenjie Liao",
+      "Hayden Vance",
+      "Hang Dong",
+      "Rui Zhang",
+      "Chun-Le Guo",
+      "Chongyi Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted by CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2609.15120"
+  },
+  {
+    "id": "2603.07694v1",
+    "base_id": "2603.07694",
+    "title": "Compressed-Domain-Aware Online Video Super-Resolution",
+    "abstract": "In bandwidth-limited online video streaming, videos are usually downsampled and compressed. Although recent online video super-resolution (online VSR) approaches achieve promising results, they are still compute-intensive and fall short of real-time processing at higher resolutions, due to complex motion estimation for alignment and redundant processing of consecutive frames. To address these issues, we propose a compressed-domain-aware network (CDA-VSR) for online VSR, which utilizes compressed-domain information, including motion vectors, residual maps, and frame types to balance quality and efficiency. Specifically, we propose a motion-vector-guided deformable alignment module that uses motion vectors for coarse warping and learns only local residual offsets for fine-tuned adjustments, thereby maintaining accuracy while reducing computation. Then, we utilize a residual map gated fusion module to derive spatial weights from residual maps, suppressing mismatched regions and emphasizing reliable details. Further, we design a frame-type-aware reconstruction module for adaptive compute allocation across frame types, balancing accuracy and efficiency. On the REDS4 dataset, our CDA-VSR surpasses the state-of-the-art method TMP, with a maximum PSNR improvement of 0.13 dB while delivering more than double the inference speed. The code will be released at https://github.com/sspBIT/CDA-VSR.",
+    "published": "2026-03-08T15:52:48Z",
+    "updated": "2026-03-08T15:52:48Z",
+    "authors": [
+      "Yuhang Wang",
+      "Hai Li",
+      "Shujuan Hou",
+      "Zhetao Dong",
+      "Xiaoyao Yang"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.07694"
+  },
+  {
+    "id": "2503.13074v3",
+    "base_id": "2503.13074",
+    "title": "Bridging the Perception Gap in Image Super-Resolution Evaluation",
+    "abstract": "As super-resolution (SR) techniques advance, we observe a growing distrust of evaluation metrics in recent SR research. An inconsistency often emerges between certain evaluation criteria and human perceptual preference. Although current SR research employs varying metrics to evaluate SR performance, it remains underexplored how robust and reliable these metrics actually are. To bridge this gap, we conduct a comprehensive analysis of widely used image quality metrics, examining their consistency with human perception when evaluating state-of-the-art SR models. We show that some metrics exhibit only limited-or even negative-correlation with human preferences. We further identify several intrinsic challenges in SR evaluation that compromise the effectiveness of both full-reference (FR) and no-reference (NR) image quality assessment (IQA) frameworks. To address these issues, we propose a simple yet effective Relative Quality Index (RQI) framework, which assesses the relative quality discrepancy between image pairs. Our framework enables easy integration and notable improvements for existing IQA metrics in SR evaluation. Moreover, it can be utilized as a valuable training guide for SR models, enabling the generation of images with more realistic details while maintaining structural fidelity.",
+    "published": "2025-03-17T11:25:48Z",
+    "updated": "2026-03-23T16:30:15Z",
+    "authors": [
+      "Shaolin Su",
+      "Josep M. Rocafort",
+      "Danna Xue",
+      "David Serrano-Lozano",
+      "Lei Sun",
+      "Javier Vazquez-Corral"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2503.13074"
+  },
+  {
+    "id": "2512.01390v3",
+    "base_id": "2512.01390",
+    "title": "FRAMER: Frequency-Aligned Self-Distillation with Adaptive Modulation Leveraging Diffusion Priors for Real-World Image Super-Resolution",
+    "abstract": "Real-image super-resolution (Real-ISR) seeks to recover HR images from LR inputs with mixed, unknown degradations. While diffusion models surpass GANs in perceptual quality, they under-reconstruct high-frequency (HF) details due to a low-frequency (LF) bias and a depth-wise \"low-first, high-later\" hierarchy. We introduce FRAMER, a plug-and-play training scheme that exploits diffusion priors without changing the backbone or inference. At each denoising step, the final-layer feature map teaches all intermediate layers. Teacher and student feature maps are decomposed into LF/HF bands via FFT masks to align supervision with the model's internal frequency hierarchy. For LF, an Intra Contrastive Loss (IntraCL) stabilizes globally shared structure. For HF, an Inter Contrastive Loss (InterCL) sharpens instance-specific details using random-layer and in-batch negatives. Two adaptive modulators, Frequency-based Adaptive Weight (FAW) and Frequency-based Alignment Modulation (FAM), reweight per-layer LF/HF signals and gate distillation by current similarity. Across U-Net and DiT backbones (e.g., Stable Diffusion 2, 3), FRAMER consistently improves PSNR/SSIM and perceptual metrics (LPIPS, NIQE, MANIQA, MUSIQ). Ablations validate the final-layer teacher and random-layer negatives.",
+    "published": "2025-12-01T08:09:05Z",
+    "updated": "2026-04-13T09:19:17Z",
+    "authors": [
+      "Seungho Choi",
+      "Jeahun Sung",
+      "Jihyong Oh"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "CVPR 2026 (camera ready ver.). Please visit our project page at https://cmlab-korea.github.io/FRAMER/",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2512.01390"
+  },
+  {
+    "id": "2602.24020v1",
+    "base_id": "2602.24020",
+    "title": "SR3R: Rethinking Super-Resolution 3D Reconstruction With Feed-Forward Gaussian Splatting",
+    "abstract": "3D super-resolution (3DSR) aims to reconstruct high-resolution (HR) 3D scenes from low-resolution (LR) multi-view images. Existing methods rely on dense LR inputs and per-scene optimization, which restricts the high-frequency priors for constructing HR 3D Gaussian Splatting (3DGS) to those inherited from pretrained 2D super-resolution (2DSR) models. This severely limits reconstruction fidelity, cross-scene generalization, and real-time usability. We propose to reformulate 3DSR as a direct feed-forward mapping from sparse LR views to HR 3DGS representations, enabling the model to autonomously learn 3D-specific high-frequency geometry and appearance from large-scale, multi-scene data. This fundamentally changes how 3DSR acquires high-frequency knowledge and enables robust generalization to unseen scenes. Specifically, we introduce SR3R, a feed-forward framework that directly predicts HR 3DGS representations from sparse LR views via the learned mapping network. To further enhance reconstruction fidelity, we introduce Gaussian offset learning and feature refinement, which stabilize reconstruction and sharpen high-frequency details. SR3R is plug-and-play and can be paired with any feed-forward 3DGS reconstruction backbone: the backbone provides an LR 3DGS scaffold, and SR3R upscales it to an HR 3DGS. Extensive experiments across three 3D benchmarks demonstrate that SR3R surpasses state-of-the-art (SOTA) 3DSR methods and achieves strong zero-shot generalization, even outperforming SOTA per-scene optimization methods on unseen scenes.",
+    "published": "2026-02-27T13:45:22Z",
+    "updated": "2026-02-27T13:45:22Z",
+    "authors": [
+      "Xiang Feng",
+      "Xiangbo Wang",
+      "Tieshi Zhong",
+      "Chengkai Wang",
+      "Yiting Zhao",
+      "Tianxiang Xu",
+      "Zhenzhong Kuang",
+      "Feiwei Qin",
+      "Xuefei Yin",
+      "Yanming Zhu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2602.24020"
+  },
+  {
+    "id": "2603.22271v1",
+    "base_id": "2603.22271",
+    "title": "DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution",
+    "abstract": "Diffusion-based video super-resolution (VSR) has recently achieved remarkable fidelity but still suffers from prohibitive sampling costs. While distribution matching distillation (DMD) can accelerate diffusion models toward one-step generation, directly applying it to VSR often results in training instability alongside degraded and insufficient supervision. To address these issues, we propose DUO-VSR, a three-stage framework built upon a Dual-Stream Distillation strategy that unifies distribution matching and adversarial supervision for one-step VSR. Firstly, a Progressive Guided Distillation Initialization is employed to stabilize subsequent training through trajectory-preserving distillation. Next, the Dual-Stream Distillation jointly optimizes the DMD and Real-Fake Score Feature GAN (RFS-GAN) streams, with the latter providing complementary adversarial supervision leveraging discriminative features from both real and fake score models. Finally, a Preference-Guided Refinement stage further aligns the student with perceptual quality preferences. Extensive experiments demonstrate that DUO-VSR achieves superior visual quality and efficiency over previous one-step VSR approaches.",
+    "published": "2026-03-23T17:56:17Z",
+    "updated": "2026-03-23T17:56:17Z",
+    "authors": [
+      "Zhengyao Lv",
+      "Menghan Xia",
+      "Xintao Wang",
+      "Kwan-Yee K. Wong"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.22271"
+  },
+  {
+    "id": "2603.12493v1",
+    "base_id": "2603.12493",
+    "title": "RAW-Domain Degradation Models for Realistic Smartphone Super-Resolution",
+    "abstract": "Digital zoom on smartphones relies on learning-based super-resolution (SR) models that operate on RAW sensor images, but obtaining sensor-specific training data is challenging due to the lack of ground-truth images. Synthetic data generation via ``unprocessing'' pipelines offers a potential solution by simulating the degradations that transform high-resolution (HR) images into their low-resolution (LR) counterparts. However, these pipelines can introduce domain gaps due to incomplete or unrealistic degradation modeling. In this paper, we demonstrate that principled and carefully designed degradation modeling can enhance SR performance in real-world conditions. Instead of relying on generic priors for camera blur and noise, we model device-specific degradations through calibration and unprocess publicly available rendered images into the RAW domain of different smartphones. Using these image pairs, we train a single-image RAW-to-RGB SR model and evaluate it on real data from a held-out device. Our experiments show that accurate degradation modeling leads to noticeable improvements, with our SR model outperforming baselines trained on large pools of arbitrarily chosen degradations.",
+    "published": "2026-03-12T22:22:55Z",
+    "updated": "2026-03-12T22:22:55Z",
+    "authors": [
+      "Ali Mosleh",
+      "Faraz Ali",
+      "Fengjia Zhang",
+      "Stavros Tsogkas",
+      "Junyong Lee",
+      "Alex Levinshtein",
+      "Michael S. Brown"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "This paper has been accepted to The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.12493"
+  },
+  {
+    "id": "2603.00149v1",
+    "base_id": "2603.00149",
+    "title": "Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction",
+    "abstract": "Existing image SR and generic diffusion models transfer poorly to fluid SR: they are sampling-intensive, ignore physical constraints, and often yield spectral mismatch and spurious divergence. We address fluid super-resolution (SR) with \\textbf{ReMD} (\\underline{Re}sidual-\\underline{M}ultigrid \\underline{D}iffusion), a physics-consistent diffusion framework. At each reverse step, ReMD performs a \\emph{multigrid residual correction}: the update direction is obtained by coupling data consistency with lightweight physics cues and then correcting the residual across scales; the multiscale hierarchy is instantiated with a \\emph{multi-wavelet} basis to capture both large structures and fine vortical details. This coarse-to-fine design accelerates convergence and preserves fine structures while remaining equation-free. Across atmospheric and oceanic benchmarks, ReMD improves accuracy and spectral fidelity, reduces divergence, and reaches comparable quality with markedly fewer sampling steps than diffusion baselines. Our results show that enforcing physics consistency \\emph{inside} the diffusion process via multigrid residual correction and multi-wavelet multiscale modeling is an effective route to efficient fluid SR. Our code are available on https://github.com/lizhihao2022/ReMD.",
+    "published": "2026-02-25T03:56:34Z",
+    "updated": "2026-02-25T03:56:34Z",
+    "authors": [
+      "Zhihao Li",
+      "Shengwei Dong",
+      "Chuang Yi",
+      "Junxuan Gao",
+      "Zhilu Lai",
+      "Zhiqiang Liu",
+      "Wei Wang",
+      "Guangtao Zhang"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.00149"
+  },
+  {
+    "id": "2603.00920v1",
+    "base_id": "2603.00920",
+    "title": "Spectral Super-Resolution via Adversarial Unfolding and Data-Driven Spectrum Regularization: From Multispectral Satellite Data to NASA Hyperspectral Image",
+    "abstract": "The European Space Agency's Sentinel-2 satellite provides global multispectral coverage for remote sensing (RS) applications. However, limited spectral resolution (12 bands) and non-unified spatial resolution (60/20/10 m) restrict their practicality. In contrast, the high spectral-spatial resolution sensor (e.g., NASA's AVIRIS-NG) covers only the American region due to practical considerations. This raises a fundamental question: ``Can a global hyperspectral coverage be achieved by reconstructing Sentinel-2 data to NASA hyperspectral images?'' This study aims to achieve spectral super-resolution from 12-to-186 and unify the spatial resolution of Sentinel-2 data to 5 m. To enable a reliable and efficient reconstruction, we formulate a novel deep unfolding framework regularized by a data-driven spectrum prior from PriorNet, instead of relying on implicit deep priors as conventional deep unfolding does. Moreover, an adversarial term is integrated into the unfolded architecture, enabling the discriminator to guide the reconstruction in both the training and testing phases; we term this novel concept unfolding adversarial learning (UAL). Experiments show that our UALNet outperforms the next-best Transformer in PSNR, SSIM, and SAM, while requiring only 15% MACs and 20 times fewer parameters. The associated code will be publicly available at https://sites.google.com/view/chiahsianglin/software.",
+    "published": "2026-03-01T04:44:53Z",
+    "updated": "2026-03-01T04:44:53Z",
+    "authors": [
+      "Si-Sheng Young",
+      "Chia-Hsiang Lin"
+    ],
+    "categories": [
+      "eess.IV"
+    ],
+    "comment": "Accepted by CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2603.00920"
+  },
+  {
+    "id": "2601.09823v2",
+    "base_id": "2601.09823",
+    "title": "NanoSD: Edge Efficient Foundation Model for Real Time Image Restoration",
+    "abstract": "Latent diffusion models such as Stable Diffusion 1.5 offer strong generative priors that are highly valuable for image restoration, yet their full pipelines remain too computationally heavy for deployment on edge devices. Existing lightweight variants predominantly compress the denoising U-Net or reduce the diffusion trajectory, which disrupts the underlying latent manifold and limits generalization beyond a single task. We introduce NanoSD, a family of Pareto-optimal diffusion foundation models distilled from Stable Diffusion 1.5 through network surgery, feature-wise generative distillation, and structured architectural scaling jointly applied to the U-Net and the VAE encoder-decoder. This full-pipeline co-design preserves the generative prior while producing models that occupy distinct operating points along the accuracy-latency-size frontier (e.g., 130M-315M parameters, achieving real-time inference down to 20ms on mobile-class NPUs). We show that parameter reduction alone does not correlate with hardware efficiency, and we provide an analysis revealing how architectural balance, feature routing, and latent-space preservation jointly shape true on-device latency. When used as a drop-in backbone, NanoSD enables state-of-the-art performance across image super-resolution, image deblurring, face restoration, and monocular depth estimation, outperforming prior lightweight diffusion models in both perceptual quality and practical deployability. NanoSD establishes a general-purpose diffusion foundation model family suitable for real-time visual generation and restoration on edge devices.",
+    "published": "2026-01-14T19:30:53Z",
+    "updated": "2026-01-16T07:49:33Z",
+    "authors": [
+      "Subhajit Sanyal",
+      "Srinivas Soumitri Miriyala",
+      "Akshay Janardan Bankar",
+      "Manjunath Arveti",
+      "Sowmya Vajrala",
+      "Shreyas Pandith",
+      "Sravanth Kodavanti",
+      "Abhishek Ameta",
+      " Harshit",
+      "Amit Satish Unde"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Submitted to CVPR 2026",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2601.09823"
+  },
+  {
+    "id": "2602.20328v2",
+    "base_id": "2602.20328",
+    "title": "GSNR: Graph Smooth Null-Space Representation for Inverse Problems",
+    "abstract": "Inverse problems in imaging are ill-posed, leading to infinitely many solutions consistent with the measurements due to the non-trivial null-space of the sensing matrix. Common image priors promote solutions on the general image manifold, such as sparsity, smoothness, or score function. However, as these priors do not constrain the null-space component, they can bias the reconstruction. Thus, we aim to incorporate meaningful null-space information in the reconstruction framework. Inspired by smooth image representation on graphs, we propose Graph-Smooth Null-Space Representation (GSNR), a mechanism that imposes structure only into the invisible component. Particularly, given a graph Laplacian, we construct a null-restricted Laplacian that encodes similarity between neighboring pixels in the null-space signal, and we design a low-dimensional projection matrix from the $p$-smoothest spectral graph modes (lowest graph frequencies). This approach has strong theoretical and practical implications: i) improved convergence via a null-only graph regularizer, ii) better coverage, how much null-space variance is captured by $p$ modes, and iii) high predictability, how well these modes can be inferred from the measurements. GSNR is incorporated into well-known inverse problem solvers, e.g., PnP, DIP, and diffusion solvers, in four scenarios: image deblurring, compressed sensing, demosaicing, and image super-resolution, providing consistent improvement of up to 4.3 dB over baseline formulations and up to 1 dB compared with end-to-end learned models in terms of PSNR.",
+    "published": "2026-02-23T20:24:00Z",
+    "updated": "2026-04-15T22:18:57Z",
+    "authors": [
+      "Romario Gualdrón-Hurtado",
+      "Roman Jacome",
+      "Rafael S. Suarez",
+      "Henry Arguello"
+    ],
+    "categories": [
+      "cs.CV",
+      "eess.IV",
+      "math.OC"
+    ],
+    "comment": "Accepted to The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (CVPR 2026)",
+    "source_query": "co:\"CVPR 2026\"",
+    "url": "https://arxiv.org/abs/2602.20328"
+  },
+  {
+    "id": "2412.09465v3",
+    "base_id": "2412.09465",
+    "title": "OFTSR: One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Trade-offs",
+    "abstract": "Recent advances in diffusion and flow-based generative models have demonstrated remarkable success in image restoration tasks, achieving superior perceptual quality compared to traditional deep learning approaches. However, these methods either require numerous sampling steps to generate high-quality images, resulting in significant computational overhead, or rely on common model distillation, which usually imposes a fixed fidelity-realism trade-off and thus lacks flexibility. In this paper, we introduce OFTSR, a novel flow-based framework for one-step image super-resolution that can produce outputs with tunable levels of fidelity and realism. Our approach first trains a conditional flow-based super-resolution model to serve as a teacher model. We then distill this teacher model by applying a specialized constraint. Specifically, we force the predictions from our one-step student model for same input to lie on the same sampling ODE trajectory of the teacher model. This alignment ensures that the student model's single-step predictions from initial states match the teacher's predictions from a closer intermediate state. Through extensive experiments on datasets including FFHQ (256$\\times$256), DIV2K, and ImageNet (256$\\times$256), we demonstrate that OFTSR achieves state-of-the-art performance for one-step image super-resolution, while having the ability to flexibly tune the fidelity-realism trade-off. Codes: \\href{https://github.com/yuanzhi-zhu/OFTSR}{https://github.com/yuanzhi-zhu/OFTSR}.",
+    "published": "2024-12-12T17:14:58Z",
+    "updated": "2026-03-19T12:57:45Z",
+    "authors": [
+      "Yuanzhi Zhu",
+      "Ruiqing Wang",
+      "Shilin Lu",
+      "Junnan Li",
+      "Hanshu Yan",
+      "Kai Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ICLR 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2412.09465"
+  },
+  {
+    "id": "2512.09115v2",
+    "base_id": "2512.09115",
+    "title": "SuperF: Neural Implicit Fields for Multi-Image Super-Resolution",
+    "abstract": "High-resolution imagery is often hindered by limitations in sensor technology, atmospheric conditions, and costs. Such challenges occur in satellite remote sensing, but also with handheld cameras, such as our smartphones. Hence, super-resolution aims to enhance the image resolution algorithmically. Since single-image super-resolution requires solving an inverse problem, such methods must exploit strong priors, e.g. learned from high-resolution training data, or be constrained by auxiliary data, e.g. by a high-resolution guide from another modality. While qualitatively pleasing, such approaches often lead to \"hallucinated\" structures that do not match reality. In contrast, multi-image super-resolution (MISR) aims to improve the (optical) resolution by constraining the super-resolution process with multiple views taken with sub-pixel shifts. Here, we propose SuperF, a test-time optimization approach for MISR that leverages coordinate-based neural networks, also called neural fields. Their ability to represent continuous signals with an implicit neural representation (INR) makes them an ideal fit for the MISR task. The key characteristic of our approach is to share an INR for multiple shifted low-resolution frames and to jointly optimize the frame alignment with the INR. Our approach advances related INR baselines, adopted from burst fusion for layer separation, by directly parameterizing the sub-pixel alignment as optimizable affine transformation parameters and by optimizing via a super-sampled coordinate grid that corresponds to the output resolution. Our experiments yield compelling results on simulated bursts of satellite imagery and ground-level images from handheld cameras, with upsampling factors of up to 8. A key advantage of SuperF is that this approach does not rely on any high-resolution training data.",
+    "published": "2025-12-09T20:57:25Z",
+    "updated": "2026-05-13T18:18:33Z",
+    "authors": [
+      "Sander Riisøen Jyhne",
+      "Christian Igel",
+      "Morten Goodwin",
+      "Per-Arne Andersen",
+      "Serge Belongie",
+      "Nico Lang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Published at ICLR 2026, Project website: https://sjyhne.github.io/superf/, 23 pages, 13 figures, 8 table",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2512.09115"
+  },
+  {
+    "id": "2606.07605v2",
+    "base_id": "2606.07605",
+    "title": "SRT: Super-Resolution for Time Series via Disentangled Rectified Flow",
+    "abstract": "Fine-grained time series data with high temporal resolution is critical for accurate analytics across a wide range of applications. However, the acquisition of such data is often limited by cost and feasibility. This problem can be tackled by reconstructing high-resolution signals from low-resolution inputs based on specific priors, known as super-resolution. While extensively studied in computer vision, directly transferring image super-resolution techniques to time series is not trivial. To address this challenge at a fundamental level, we propose Super-Resolution for Time series (SRT), a novel framework that reconstructs temporal patterns lost in low-resolution inputs via disentangled rectified flow. SRT decomposes the input into trend and seasonal components, aligns them to the target resolution using an implicit neural representation, and leverages a novel cross-resolution attention mechanism to guide the generation of high-resolution details. We further introduce SRT-large, a scaled-up version with extensive pre-training, which enables strong zero-shot super-resolution capability. Extensive experiments on nine public datasets demonstrate that SRT and SRT-large consistently outperform existing methods across multiple scale factors, showing both robust performance and the effectiveness of each component in our architecture.",
+    "published": "2026-05-29T10:12:45Z",
+    "updated": "2026-06-09T12:25:24Z",
+    "authors": [
+      "Jufang Duan",
+      "Shenglong Xiao",
+      "Yuren Zhang"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "comment": "Accepted to the International Conference on Learning Representations (ICLR) 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2606.07605"
+  },
+  {
+    "id": "2604.21450v1",
+    "base_id": "2604.21450",
+    "title": "VARestorer: One-Step VAR Distillation for Real-World Image Super-Resolution",
+    "abstract": "Recent advancements in visual autoregressive models (VAR) have demonstrated their effectiveness in image generation, highlighting their potential for real-world image super-resolution (Real-ISR). However, adapting VAR for ISR presents critical challenges. The next-scale prediction mechanism, constrained by causal attention, fails to fully exploit global low-quality (LQ) context, resulting in blurry and inconsistent high-quality (HQ) outputs. Additionally, error accumulation in the iterative prediction severely degrades coherence in ISR task. To address these issues, we propose VARestorer, a simple yet effective distillation framework that transforms a pre-trained text-to-image VAR model into a one-step ISR model. By leveraging distribution matching, our method eliminates the need for iterative refinement, significantly reducing error propagation and inference time. Furthermore, we introduce pyramid image conditioning with cross-scale attention, which enables bidirectional scale-wise interactions and fully utilizes the input image information while adapting to the autoregressive mechanism. This prevents later LQ tokens from being overlooked in the transformer. By fine-tuning only 1.2\\% of the model parameters through parameter-efficient adapters, our method maintains the expressive power of the original VAR model while significantly enhancing efficiency. Extensive experiments show that VARestorer achieves state-of-the-art performance with 72.32 MUSIQ and 0.7669 CLIPIQA on DIV2K dataset, while accelerating inference by 10 times compared to conventional VAR inference.",
+    "published": "2026-04-23T09:09:36Z",
+    "updated": "2026-04-23T09:09:36Z",
+    "authors": [
+      "Yixuan Zhu",
+      "Shilin Ma",
+      "Haolin Wang",
+      "Ao Li",
+      "Yanzhe Jing",
+      "Yansong Tang",
+      "Lei Chen",
+      "Jiwen Lu",
+      "Jie Zhou"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": "Accepted in ICLR 2026. Code is available at https://github.com/EternalEvan/VARestorer",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2604.21450"
+  },
+  {
+    "id": "2509.23774v3",
+    "base_id": "2509.23774",
+    "title": "Texture Vector-Quantization and Reconstruction Aware Prediction for Generative Super-Resolution",
+    "abstract": "Vector-quantized based models have recently demonstrated strong potential for visual prior modeling. However, existing VQ-based methods simply encode visual features with nearest codebook items and train index predictor with code-level supervision. Due to the richness of visual signal, VQ encoding often leads to large quantization error. Furthermore, training predictor with code-level supervision can not take the final reconstruction errors into consideration, result in sub-optimal prior modeling accuracy. In this paper we address the above two issues and propose a Texture Vector-Quantization and a Reconstruction Aware Prediction strategy. The texture vector-quantization strategy leverages the task character of super-resolution and only introduce codebook to model the prior of missing textures. While the reconstruction aware prediction strategy makes use of the straight-through estimator to directly train index predictor with image-level supervision. Our proposed generative SR model (TVQ&RAP) is able to deliver photo-realistic SR results with small computational cost.",
+    "published": "2025-09-28T09:40:38Z",
+    "updated": "2026-03-22T07:04:24Z",
+    "authors": [
+      "Qifan Li",
+      "Jiale Zou",
+      "Jinhua Zhang",
+      "Wei Long",
+      "Xingyu Zhou",
+      "Shuhang Gu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ICLR 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2509.23774"
+  },
+  {
+    "id": "2510.19166v2",
+    "base_id": "2510.19166",
+    "title": "Step-Aware Residual-Guided Diffusion for EEG Spatial Super-Resolution",
+    "abstract": "For real-world BCI applications, lightweight Electroencephalography (EEG) systems offer the best cost-deployment balance. However, such spatial sparsity of EEG limits spatial fidelity, hurting learning and introducing bias. EEG spatial super-resolution methods aim to recover high-density EEG signals from sparse measurements, yet is often hindered by distribution shift and signal distortion and thus reducing fidelity and usability for EEG analysis and visualization. To overcome these challenges, we introduce SRGDiff, a step-aware residual-guided diffusion model that formulates EEG spatial super-resolution as dynamic conditional generation. Our key idea is to learn a dynamic residual condition from the low-density input that predicts the step-wise temporal and spatial details to add and uses the evolving cue to steer the denoising process toward high density reconstructions. At each denoising step, the proposed residual condition is additively fused with the previous denoiser feature maps, then a step-dependent affine modulation scales and shifts the activation to produce the current features. This iterative procedure dynamically extracts step-wise temporal rhythms and spatial-topographic cues to steer high-density recovery and maintain a fidelity-consistency balance. We adopt a comprehensive evaluation protocol spanning signal-, feature-, and downstream-level metrics across SEED, SEED-IV, and Localize-MI and multiple upsampling scales. SRGDiff achieves consistent gains of up to 40% over strong baselines, proving its superiority in the task of EEG spatial super-resolution. Moreover, topographic visualizations comparison and substantial EEG-FID gains jointly indicate that our SR EEG mitigates the spatial-spectral shift between low- and high-density recordings. Our code is available at https://github.com/DhrLhj/ICLR2026SRGDiff.",
+    "published": "2025-10-22T01:55:26Z",
+    "updated": "2026-02-22T13:56:52Z",
+    "authors": [
+      "Hongjun Liu",
+      "Leyu Zhou",
+      "Zijianghao Yang",
+      "Chao Yao"
+    ],
+    "categories": [
+      "cs.MM"
+    ],
+    "comment": "ICLR 2026 Conference Paper",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2510.19166"
+  },
+  {
+    "id": "2510.26339v1",
+    "base_id": "2510.26339",
+    "title": "GLYPH-SR: Can We Achieve Both High-Quality Image Super-Resolution and High-Fidelity Text Recovery via VLM-guided Latent Diffusion Model?",
+    "abstract": "Image super-resolution(SR) is fundamental to many vision system-from surveillance and autonomy to document analysis and retail analytics-because recovering high-frequency details, especially scene-text, enables reliable downstream perception. Scene-text, i.e., text embedded in natural images such as signs, product labels, and storefronts, often carries the most actionable information; when characters are blurred or hallucinated, optical character recognition(OCR) and subsequent decisions fail even if the rest of the image appears sharp. Yet previous SR research has often been tuned to distortion (PSNR/SSIM) or learned perceptual metrics (LIPIS, MANIQA, CLIP-IQA, MUSIQ) that are largely insensitive to character-level errors. Furthermore, studies that do address text SR often focus on simplified benchmarks with isolated characters, overlooking the challenges of text within complex natural scenes. As a result, scene-text is effectively treated as generic texture. For SR to be effective in practical deployments, it is therefore essential to explicitly optimize for both text legibility and perceptual quality. We present GLYPH-SR, a vision-language-guided diffusion framework that aims to achieve both objectives jointly. GLYPH-SR utilizes a Text-SR Fusion ControlNet(TS-ControlNet) guided by OCR data, and a ping-pong scheduler that alternates between text- and scene-centric guidance. To enable targeted text restoration, we train these components on a synthetic corpus while keeping the main SR branch frozen. Across SVT, SCUT-CTW1500, and CUTE80 at x4, and x8, GLYPH-SR improves OCR F1 by up to +15.18 percentage points over diffusion/GAN baseline (SVT x8, OpenOCR) while maintaining competitive MANIQA, CLIP-IQA, and MUSIQ. GLYPH-SR is designed to satisfy both objectives simultaneously-high readability and high visual realism-delivering SR that looks right and reds right.",
+    "published": "2025-10-30T10:46:28Z",
+    "updated": "2025-10-30T10:46:28Z",
+    "authors": [
+      "Mingyu Sung",
+      "Seungjae Ham",
+      "Kangwoo Kim",
+      "Yeokyoung Yoon",
+      "Sangseok Yun",
+      "Il-Min Kim",
+      "Jae-Mo Kang"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "11 pages, 6 figures. Includes supplementary material. Under review as a conference paper at ICLR 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2510.26339"
+  },
+  {
+    "id": "2510.06646v2",
+    "base_id": "2510.06646",
+    "title": "The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators",
+    "abstract": "A core challenge in scientific machine learning, and scientific computing more generally, is modeling continuous phenomena which (in practice) are represented discretely. Machine-learned operators (MLOs) have been introduced as a means to achieve this modeling goal, as this class of architecture can perform inference at arbitrary resolution. In this work, we evaluate whether this architectural innovation is sufficient to perform \"zero-shot super-resolution,\" namely to enable a model to serve inference on higher-resolution data than that on which it was originally trained. We comprehensively evaluate both zero-shot sub-resolution and super-resolution (i.e., multi-resolution) inference in MLOs. We decouple multi-resolution inference into two key behaviors: 1) extrapolation to varying frequency information; and 2) interpolating across varying resolutions. We empirically demonstrate that MLOs fail to do both of these tasks in a zero-shot manner. Consequently, we find MLOs are not able to perform accurate inference at resolutions different from those on which they were trained, and instead they are brittle and susceptible to aliasing. To address these failure modes, we propose a simple, computationally-efficient, and data-driven multi-resolution training protocol that overcomes aliasing and that provides robust multi-resolution generalization.",
+    "published": "2025-10-08T04:59:56Z",
+    "updated": "2026-02-26T23:02:30Z",
+    "authors": [
+      "Mansi Sakarvadia",
+      "Kareem Hegazy",
+      "Amin Totounferoush",
+      "Kyle Chard",
+      "Yaoqing Yang",
+      "Ian Foster",
+      "Michael W. Mahoney"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "comment": "Published in the Proceedings of the International Conference on Learning Representations (ICLR), 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2510.06646"
+  },
+  {
+    "id": "2602.01864v1",
+    "base_id": "2602.01864",
+    "title": "Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution via Implicit Reference Correlation Modeling",
+    "abstract": "Recent works have explored reference-based super-resolution (RefSR) to mitigate hallucinations in diffusion-based image restoration. A key challenge is that real-world degradations make correspondences between low-quality (LQ) inputs and reference (Ref) images unreliable, requiring adaptive control of reference usage. Existing methods either ignore LQ-Ref correlations or rely on brittle explicit matching, leading to over-reliance on misleading references or under-utilization of valuable cues. To address this, we propose Ada-RefSR, a single-step diffusion framework guided by a \"Trust but Verify\" principle: reference information is leveraged when reliable and suppressed otherwise. Its core component, Adaptive Implicit Correlation Gating (AICG), employs learnable summary tokens to distill dominant reference patterns and capture implicit correlations with LQ features. Integrated into the attention backbone, AICG provides lightweight, adaptive regulation of reference guidance, serving as a built-in safeguard against erroneous fusion. Experiments on multiple datasets demonstrate that Ada-RefSR achieves a strong balance of fidelity, naturalness, and efficiency, while remaining robust under varying reference alignment.",
+    "published": "2026-02-02T09:34:57Z",
+    "updated": "2026-02-02T09:34:57Z",
+    "authors": [
+      "Yuan Wang",
+      "Yuhao Wan",
+      "Siming Zheng",
+      "Bo Li",
+      "Qibin Hou",
+      "Peng-Tao Jiang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "26 pages, 19 figures. Accepted to ICLR 2026",
+    "source_query": "co:\"ICLR 2026\"",
+    "url": "https://arxiv.org/abs/2602.01864"
+  },
+  {
+    "id": "2605.23264v2",
+    "base_id": "2605.23264",
+    "title": "Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution",
+    "abstract": "Generative priors in Image Super-Resolution (SR) often compromise faithful restoration, we attribute this limitation to a fundamental spectral misalignment between isotropic objectives and the intrinsic natural image manifold. While Direct Preference Optimization offers a path to alignment, its reliance on spectrally flat Gaussian noise fails to distinguish authentic high-frequency details from hallucinations. To bridge this geometric gap, we propose ASASR, a theoretically grounded framework that recasts the generative flow into a Sobolev-induced Riemannian geometry by explicitly coloring the noise transition kernel to mirror natural spectral decay. Driving this geometric alignment, we integrate a parametric adversary grounded in the Riesz Representation Theorem, which synthesizes targeted negative samples equivalent to worst-case Sobolev gradients to direct optimization along the tangent space of plausible structural failures. Extensive evaluations demonstrate that ASASR outperforms leading generative baselines, particularly in preserving spectral consistency and structural fidelity, offering a robust solution that effectively mitigates artifacts.",
+    "published": "2026-05-22T06:06:51Z",
+    "updated": "2026-06-26T06:11:29Z",
+    "authors": [
+      "Hongbo Wang",
+      "Huaibo Huang",
+      "Pin Wang",
+      "Jinhua Hao",
+      "Chao Zhou",
+      "Ran He"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted to ICML 2026",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2605.23264"
+  },
+  {
+    "id": "2607.15711v1",
+    "base_id": "2607.15711",
+    "title": "Efficient Difficulty-Aware Dynamic Routing for Diffusion-Based Real-World Image Super-Resolution",
+    "abstract": "Diffusion-based methods have achieved impressive performance in real-world image super-resolution (Real-ISR) by leveraging large pre-trained stable diffusion (SD) models as powerful generative priors. However, these methods still face two key limitations. First, existing SD-based one-step and multi-step Real-ISR approaches adopt a unified processing paradigm for all input samples, ignoring the varying restoration difficulty across images. Second, the aggressive resolution reduction of the VAE in SD models (e.g., 8x downsampling) leads to irreversible loss of fine-scale details, which cannot be recovered by the subsequent diffusion process. To address these limitations, we propose a Difficulty-aware Dynamic Routing (DDR) strategy that overcomes the rigid, one-size-fits-all processing paradigm. Specifically, we first design a difficulty estimator to predict the restoration cost of each input image, enabling automatic assignment to a network of appropriate capacity. Then, we construct a set of Real-ISR networks with varying model capacities by modulating the spatial downsampling ratio of the VAE in the SD backbone, thereby preserving more high-frequency information for challenging cases while maintaining efficiency for simpler inputs. Extensive experiments have demonstrated the superior efficiency and effectiveness of the proposed model compared to recent state-of-the-art methods.",
+    "published": "2026-07-17T07:49:05Z",
+    "updated": "2026-07-17T07:49:05Z",
+    "authors": [
+      "Xue Wu",
+      "Kang Zhao",
+      "Kafeng Wang",
+      "Jianfei Chen",
+      "Jingwei Xin",
+      "Nannan Wang",
+      "Xinbo Gao"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "ICML 2026 under review",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2607.15711"
+  },
+  {
+    "id": "2605.14891v1",
+    "base_id": "2605.14891",
+    "title": "Hierarchical Image Tokenization for Multi-Scale Image Super Resolution",
+    "abstract": "We introduce a multi-scale Image Super Resolution (ISR) method building on recent advances in Visual Auto-Regressive (VAR) modeling. VAR models break image tokenization into additive, gradually increasing scales, using Residual Quantization (RQ), an approach that aligns perfectly with our target ISR task. Previous works taking advantage of this synergy suffer from two main shortcomings. First, due to the limitations in RQ, they only generate images at a predefined fixed scale, failing to map intermediate outputs to the corresponding image scales. They also rely on large backbones or a large corpus of annotated data to achieve better performance. To address both shortcomings, we introduce two novel components to the VAR training for ISR, aiming at increasing its flexibility and reducing its complexity. In particular, we introduce a) a \\textbf{Hierarchical Image Tokenization (HIT)} approach that progressively represents images at different scales while enforcing token overlap across scales, and b) a \\textbf{Direct Preference Optimization (DPO) regularization term} that, relying solely on the (LR,HR) pair, encourages the transformer to produce the latter over the former. Our proposed HIT acts as a strong inductive bias for the VAR training, resulting in a small model (300M params vs 1B params of VARSR), that achieves state-of-the-art results without external training data, and that delivers multi-scale outputs with a single forward pass.",
+    "published": "2026-05-14T14:35:51Z",
+    "updated": "2026-05-14T14:35:51Z",
+    "authors": [
+      "Isma Hadji",
+      "Enrique Sanchez",
+      "Adrian Bulat",
+      "Brais Martinez",
+      "Georgios Tzimiropoulos"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted for publication at ICML 2026. *Joint first authorship (alphabetical order). arXiv admin note: substantial text overlap with arXiv:2506.04990",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2605.14891"
+  },
+  {
+    "id": "2602.01273v4",
+    "base_id": "2602.01273",
+    "title": "Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution",
+    "abstract": "Recently, Diffusion Transformers (DiTs) have emerged in Real-World Image Super-Resolution (Real-ISR) to generate high-quality textures, yet their heavy inference burden hinders real-world deployment. While Post-Training Quantization (PTQ) is a promising solution for acceleration, existing methods in super-resolution mostly focus on U-Net architectures, whereas generic DiT quantization is typically designed for text-to-image tasks. Directly applying these methods to DiT-based super-resolution models leads to severe degradation of local textures. Therefore, we propose Q-DiT4SR, the first PTQ framework specifically tailored for DiT-based Real-ISR. We propose H-SVD, a hierarchical SVD that integrates a global low-rank branch with a local block-wise rank-1 branch under a matched parameter budget. We further propose Variance-aware Spatio-Temporal Mixed Precision: VaSMP allocates cross-layer weight bit-widths in a data-free manner based on rate-distortion theory, while VaTMP schedules intra-layer activation precision across diffusion timesteps via dynamic programming (DP) with minimal calibration. Experiments on multiple real-world datasets demonstrate that our Q-DiT4SR achieves SOTA performance under both W4A6 and W4A4 settings. Notably, the W4A4 quantization configuration reduces model size by 5.8$\\times$ and computational operations by 6.14$\\times$. Our code and models will be available at https://github.com/xunzhang1128/Q-DiT4SR.",
+    "published": "2026-02-01T15:07:59Z",
+    "updated": "2026-05-20T08:47:30Z",
+    "authors": [
+      "Xun Zhang",
+      "Kaicheng Yang",
+      "Hongliang Lu",
+      "Haotong Qin",
+      "Yong Guo",
+      "Yulun Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ICML 2026. Our code and models will be available at https://github.com/xunzhang1128/Q-DiT4SR",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2602.01273"
+  },
+  {
+    "id": "2503.13358v5",
+    "base_id": "2503.13358",
+    "title": "One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation",
+    "abstract": "Diffusion models for super-resolution (SR) produce high-quality visual results but require expensive computational costs. Despite the development of several methods to accelerate diffusion-based SR models, some (e.g., SinSR) fail to produce realistic perceptual details, while others (e.g., OSEDiff) may hallucinate non-existent structures. To overcome these issues, we present RSD, a new distillation method for ResShift. Our method is based on training the student network to produce images such that a new fake ResShift model trained on them will coincide with the teacher model. RSD achieves single-step restoration and outperforms the teacher by a noticeable margin in various perceptual metrics (LPIPS, CLIPIQA, MUSIQ). We show that our distillation method can surpass SinSR, the other distillation-based method for ResShift, making it on par with state-of-the-art diffusion SR distillation methods with limited computational costs in terms of perceptual quality. Compared to SR methods based on pre-trained text-to-image models, RSD produces competitive perceptual quality and requires fewer parameters, GPU memory, and training cost. We provide experimental results on various real-world and synthetic datasets, including RealSR, RealSet65, DRealSR, ImageNet, and DIV2K. We provide the code at https://github.com/Daniil-Selikhanovych/RSD.",
+    "published": "2025-03-17T16:44:08Z",
+    "updated": "2026-06-09T12:19:25Z",
+    "authors": [
+      "Daniil Selikhanovych",
+      "David Li",
+      "Aleksei Leonov",
+      "Nikita Gushchin",
+      "Sergei Kushneriuk",
+      "Alexander Filippov",
+      "Evgeny Burnaev",
+      "Iaroslav Koshelev",
+      "Alexander Korotin"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ICML-2026",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2503.13358"
+  },
+  {
+    "id": "2605.03399v1",
+    "base_id": "2605.03399",
+    "title": "PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution",
+    "abstract": "Probabilistic super-resolution of high-dimensional spatial fields using diffusion models is often computationally prohibitive due to the cost of operating directly in pixel space. We propose PODiff, a structured conditional generative framework that performs diffusion in a fixed, variance-ordered Proper Orthogonal Decomposition (POD) coefficient space, exploiting the orthogonality of POD modes to impose an interpretable, variance-ordered latent geometry. This design enables efficient ensemble generation, preserves dominant spatial structure, and yields spatially interpretable, well-calibrated uncertainty at substantially lower computational cost. We evaluate PODiff on sea surface temperature downscaling over the West Australian coast and on a controlled advection-diffusion benchmark. PODiff achieves reconstruction accuracy comparable to pixel-space diffusion while requiring significantly less memory and producing more reliable uncertainty estimates than deterministic and Monte Carlo Dropout baselines.",
+    "published": "2026-05-05T06:21:04Z",
+    "updated": "2026-05-05T06:21:04Z",
+    "authors": [
+      "Onkar Jadhav",
+      "Tim French",
+      "Matthew Rayson",
+      "Nicole L. Jones"
+    ],
+    "categories": [
+      "cs.LG",
+      "physics.ao-ph"
+    ],
+    "comment": "Accepted at ICML 2026",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2605.03399"
+  },
+  {
+    "id": "2605.09284v1",
+    "base_id": "2605.09284",
+    "title": "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations",
+    "abstract": "Mesh-based simulations provide high-fidelity solutions to partial differential equations (PDEs), but achieving such accuracy typically requires fine meshes, leading to substantial computational overhead. Super-resolution techniques aim to mitigate this cost by reconstructing high-resolution (HR), high-fidelity solutions from low-cost, low-resolution (LR) counterparts. However, training neural networks for super-resolution often demands large amounts of expensive HR supervision data. To address this challenge, we propose SuperMeshNet, an HR data-efficient super-resolution framework for mesh-based simulations aided by message passing neural networks (MPNNs). At its core, SuperMeshNet introduces complementary learning, a semi-supervised approach that effectively leverages both 1) a small amount of paired LR-HR data and 2) abundant unpaired LR data via two jointly trained, complementary MPNN-based models. Additionally, our model is enriched by inductive biases, which are empirically shown to further improve super-resolution performance. Extensive experiments demonstrate that SuperMeshNet requires 90% less HR data to achieve even lower root mean square error (RMSE) than that of the fully supervised benchmark without the inductive biases. The source code and datasets are available at https://github.com/jykim-git/SuperMeshNet.git.",
+    "published": "2026-05-10T03:17:17Z",
+    "updated": "2026-05-10T03:17:17Z",
+    "authors": [
+      "Jiyeon Kim",
+      "Youngjoon Hong",
+      "Won-Yong Shin"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CE",
+      "physics.app-ph",
+      "physics.comp-ph"
+    ],
+    "comment": "International Conference on Machine Learning (ICML 2026) (to appear) (Please cite our conference version.)",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2605.09284"
+  },
+  {
+    "id": "2605.13583v1",
+    "base_id": "2605.13583",
+    "title": "Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging",
+    "abstract": "Recent advances have demonstrated that coded aperture snapshot spectral imaging (CASSI) systems show great potential for capturing 3D hyperspectral images (HSIs) from a single 2D measurement. Despite the inherent spectral continuity of scenes captured by CASSI, most existing reconstruction methods are restricted to fixed, discrete spectral outputs, thereby precluding continuous spectral reconstruction or spectral super-resolution. To address this challenge, we propose Phy-CoSF, which synergizes deep unfolding networks with implicit neural representations, establishing a new paradigm for continuous spectral reconstruction and super-resolution in CASSI. Specifically, we propose a two-phase architecture that bridges discrete-wavelength training with continuous spectral rendering, enabling the synthesis of high-fidelity HSIs at arbitrary target wavelengths. At the core of our framework lies the continuous spectral fields (CoSF) module, embedded within each unfolding stage as a dynamic prior, which comprises a triple-branch cross-domain feature mixer for comprehensive spatial-frequency-channel feature fusion, alongside a spectral synthesis head that generates spectral intensities by querying continuous wavelength coordinates. Extensive experimental results demonstrate that Phy-CoSF not only achieves continuous modeling at arbitrary spectral resolutions but also outperforms many state-of-the-art methods in both reconstruction fidelity and spectral detail preservation. Our code and more results are available at: https://github.com/PaiDii/Phy-CoSF.git.",
+    "published": "2026-05-13T14:17:02Z",
+    "updated": "2026-05-13T14:17:02Z",
+    "authors": [
+      "Wudi Chen",
+      "Zhiyuan Zha",
+      "Xin Yuan",
+      "Shigang Wang",
+      "Bihan Wen",
+      "Jiantao Zhou",
+      "Gang Yan",
+      "Zipei Fan",
+      "Ce Zhu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "15 pages, 10 figures, accepted by ICML 2026!",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2605.13583"
+  },
+  {
+    "id": "2602.03182v2",
+    "base_id": "2602.03182",
+    "title": "LSGQuant: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution",
+    "abstract": "One-Step Diffusion Models have demonstrated promising capability and fast inference in video super-resolution (VSR) for real-world. Nevertheless, the substantial model size and high computational cost of Diffusion Transformers (DiTs) limit downstream applications. While low-bit quantization is a common approach for model compression, the effectiveness of quantized models is challenged by the high dynamic range of input latent and diverse layer behaviors. To deal with these challenges, we introduce LSGQuant, a layer-sensitivity guided quantizing approach for one-step diffusion-based real-world VSR. Our method incorporates a Dynamic Range Adaptive Quantizer (DRAQ) to fit video token activations. Furthermore, we estimate layer sensitivity and implement a Variance-Oriented Layer Training Strategy (VOLTS) by analyzing layer-wise statistics in calibration. We also introduce Quantization-Aware Optimization (QAO) to jointly refine the quantized branch and a retained high-precision branch. Extensive experiments demonstrate that our method has nearly performance to origin model with full-precision and significantly exceeds existing quantization techniques. Code is available at: https://github.com/zhengchen1999/LSGQuant.",
+    "published": "2026-02-03T06:53:19Z",
+    "updated": "2026-10-20T06:36:02Z",
+    "authors": [
+      "Tianxing Wu",
+      "Zheng Chen",
+      "Cirou Xu",
+      "Bowen Chai",
+      "Yong Guo",
+      "Yutong Liu",
+      "Linghe Kong",
+      "Yulun Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted at ICML 2026. Code is available at: https://github.com/zhengchen1999/LSGQuant",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2602.03182"
+  },
+  {
+    "id": "2509.25507v2",
+    "base_id": "2509.25507",
+    "title": "One-shot Conditional Sampling: MMD meets Nearest Neighbors",
+    "abstract": "How can we generate samples from a conditional distribution that we never fully observe? This question arises across a broad range of applications in both modern machine learning and classical statistics, including image post-processing in computer vision, approximate posterior sampling in simulation-based inference, and conditional distribution modeling in complex data settings. In such settings, compared with unconditional sampling, additional feature information can be leveraged to enable more adaptive and efficient sampling. Building on this, we introduce Conditional Generator using MMD (CGMMD), a novel framework for conditional sampling. Unlike many contemporary approaches, our method frames the training objective as a simple, adversary-free direct minimization problem. A key feature of CGMMD is its ability to produce conditional samples in a single forward pass of the generator, enabling practical one-shot sampling with low test-time complexity. We establish rigorous theoretical bounds on the loss incurred when sampling from the CGMMD sampler, and prove convergence of the estimated distribution to the true conditional distribution. In the process, we also develop a uniform concentration result for nearest-neighbor based functionals, which may be of independent interest. Finally, we show that CGMMD performs competitively on synthetic tasks involving complex conditional densities, as well as on practical applications such as image denoising and image super-resolution.",
+    "published": "2025-09-29T21:04:50Z",
+    "updated": "2026-05-24T17:48:33Z",
+    "authors": [
+      "Anirban Chatterjee",
+      "Sayantan Choudhury",
+      "Rohan Hore"
+    ],
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.ST",
+      "stat.ME"
+    ],
+    "comment": "Accepted at the 43rd International Conference on Machine Learning (ICML 2026)",
+    "source_query": "co:\"ICML 2026\"",
+    "url": "https://arxiv.org/abs/2509.25507"
+  },
+  {
+    "id": "2603.06275v2",
+    "base_id": "2603.06275",
+    "title": "Spectral and Trajectory Regularization for Diffusion Transformer Super-Resolution",
+    "abstract": "Diffusion transformer (DiT) architectures show great potential for real-world image super-resolution (Real-ISR). However, their computationally expensive iterative sampling necessitates one-step distillation. Existing one-step distillation methods struggle with Real-ISR on DiT. They suffer from fundamental trajectory mismatch and generate severe grid-like periodic artifacts. To tackle these challenges, we propose StrSR, a novel one-step adversarial distillation framework featuring spectral and trajectory regularization. Specifically, we propose an asymmetric discriminative distillation architecture to bridge the trajectory gap. Additionally, we design a frequency distribution matching strategy to effectively suppress DiT-specific periodic artifacts caused by high-frequency spectral leakage. Extensive experiments demonstrate that StrSR achieves state-of-the-art performance in Real-ISR, across both quantitative metrics and visual perception. The code and models will be released at https://github.com/jkwang28/StrSR .",
+    "published": "2026-03-06T13:33:40Z",
+    "updated": "2026-07-01T09:15:25Z",
+    "authors": [
+      "Jingkai Wang",
+      "Yixin Tang",
+      "Jue Gong",
+      "Jiatong Li",
+      "Shu Li",
+      "Libo Liu",
+      "Jianliang Lan",
+      "Yutong Liu",
+      "Yulun Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "15 pages, appears at ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2603.06275"
+  },
+  {
+    "id": "2606.21910v1",
+    "base_id": "2606.21910",
+    "title": "Fidelity- and Perception-Aware Local Implicit Attention for Arbitrary-Scale Image Super-Resolution",
+    "abstract": "Arbitrary-scale image super-resolution (ASISR) aims to reconstruct high-resolution images from low-resolution inputs over a continuous range of upscaling factors. While traditional pixel-regression approaches often produce overly smooth results that lack realistic details, recent diffusion methods can produce sharper and more realistic textures. However, these diffusion techniques frequently introduce the risk of structural hallucinations. To address these issues, we propose Fidelity- and Perception-Aware Local Implicit Attention (FPLIA), a framework that effectively integrates fidelity-oriented features into a diffusion pipeline to produce realistic and faithful reconstructions for ASISR. We introduce a Fidelity and Perception Attention Module (FPAM), which applies both self-attention and cross-attention to fidelity-oriented and perceptual features to enhance representational capacity. To further exploit their complements, we design a Fidelity and Perception Select Module (FPSM) that adaptively selects the most representative features for RGB values prediction. We conduct extensive experiments to validate the effectiveness of these components. Both qualitative and quantitative results show that FPLIA delivers superior perceptual realism while maintaining reconstruction accuracy on standard ASISR benchmarks. The source code is accessible at the following repository: https://github.com/XUSean0118/FPLIA.",
+    "published": "2026-06-20T07:12:59Z",
+    "updated": "2026-06-20T07:12:59Z",
+    "authors": [
+      "Yu-Syuan Xu",
+      "Hao-Lun Sun",
+      "Hao-Wei Chen",
+      "Hsien-Kai Kuo",
+      "Chun-Yi Lee"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2606.21910"
+  },
+  {
+    "id": "2609.02377v1",
+    "base_id": "2609.02377",
+    "title": "ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution",
+    "abstract": "High-resolution Synthetic Aperture Radar (SAR) imagery is critical for precision analysis such as automatic target recognition, yet its acquisition is costly. Although generative image super-resolution (ISR) models offer a promising alternative, current smooth-approximation based diffusion frameworks often struggle to preserve the coherent scattering statistics, causing stochastic structural distortions that are less consistent with real SAR physics. To address this, we propose Semantic Prototype-Guided Super-Resolution (ProSR), reformulating SAR ISR as a semantically-guided discrete token prediction task within a quantized latent space. By mapping signal features to discrete scattering primitives, ProSR preserves the impulsive nature of SAR without over-smoothing. Furthermore, we integrate a Self-Supervised Learning backbone into SAR ISR to extract label-free semantic priors, overcoming label scarcity. Guided by these priors, we introduce Semantic-Aligned Detail Encoding to decouple high-frequency signals into discrete scattering primitives. In parallel, the Semantic Prototype Map Generator explicitly constructs semantic prototype maps, allowing Prototype-Map-Guided Attention to route the information flows within identical categories and mitigate inter-class interference. To validate our approach, we present a large-scale 0.25m resolution benchmark from the Umbra Open Dataset. Experimental results show ProSR achieves superior visual quality while preserving essential scattering characteristics required for practical SAR applications.",
+    "published": "2026-09-02T09:50:06Z",
+    "updated": "2026-09-02T09:50:06Z",
+    "authors": [
+      "Byoungwoo Kim",
+      "Munchurl Kim"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2609.02377"
+  },
+  {
+    "id": "2606.28745v1",
+    "base_id": "2606.28745",
+    "title": "FreqOrtho-SR: Frequency-Guided Orthogonal Expert Learning for Real-World Image Super-Resolution",
+    "abstract": "Diffusion prior-based methods have shown impressive results in real-world image super-resolution (ISR), yet two key challenges persist: balancing pixel-level fidelity with semantic quality, and adapting to diverse degradations. Existing dual-branch approaches freeze the pixel module during semantic training, but the semantic branch can still expand capacity within the pixel subspace, precluding genuine perceptual improvement. Moreover, using a single static adapter cannot generalize across heterogeneous real-world corruptions. To address both issues, we propose FreqOrtho-SR, which comprises: $\\textbf{Freq}$uency-guided Mixture of LoRA Experts (FreqMoE), it routes inputs to specialized experts via a non-parametric FFT-based degradation-feature extractor that encodes frequency-domain signatures, enabling stable and interpretable specialization across corruption types; and $\\textbf{Ortho}$gonal Gradient Projection (OGP), which reframes the dual-objective optimization as a subspace-constrained problem: by extracting the pixel-fidelity subspace via SVD on combined expert weight deltas and projecting semantic gradients onto its null space, OGP guarantees orthogonality between the two objectives, enabling genuinely complementary learning without mutual interference. Experiments show that FreqOrtho-SR achieves competitive overall performance and a strong fidelity-perception trade-off across multiple benchmarks with efficient single-step inference. The source code of our method can be found at $\\href{https://github.com/sonhm3029/FreqOrtho-SR}{\\texttt{sonhm3029/FreqOrtho-SR}}$.",
+    "published": "2026-06-27T05:51:23Z",
+    "updated": "2026-06-27T05:51:23Z",
+    "authors": [
+      "Minh Son Hoang",
+      "Dinh Phu Tran",
+      "Quyen Nguyen Duc",
+      "Dam Hoang Phuong",
+      "Daeyoung Kim"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted at ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2606.28745"
+  },
+  {
+    "id": "2604.19238v2",
+    "base_id": "2604.19238",
+    "title": "Allo{SR}$^2$: Rectifying One-Step Super-Resolution to Stay Real via Allomorphic Generative Flows",
+    "abstract": "Real-world image super-resolution (Real-SR) has been revolutionized by leveraging the powerful generative priors from Diffusion Models (DMs) and Flow Matching (FM). However, existing one-step methods typically replace Gaussian noise with degraded low-resolution (LR) latents at initialization, introducing a substantial distribution shift that further leads to trajectory deviation and prior collapse under extreme acceleration. To overcome these limitations, we propose Allo{SR}$^2$, a novel FM-based framework that rectifies one-step SR flows via allomorphic generative flows to maintain high-fidelity generative realism. Specifically, we utilize SNR-Guided Trajectory Initialization to identify a statistically aligned intermediate state along the pre-trained path to integrate LR representations into the generative flow. To ensure a stable, low-curvature path for one-step inference, we propose Flow-Anchored Trajectory Consistency (FATC), which explicitly regularizes the velocity field of the underlying probability flow. Furthermore, we develop Allomorphic Trajectory Matching (ATM), a self-adversarial distillation strategy that jointly models the SR flow and the generative flow within a unified velocity field, enabling one-step Real-SR while preserving the generative prior. Extensive experiments on both synthetic and real-world benchmarks demonstrate that Allo{SR}$^2$ achieves state-of-the-art performance in one-step Real-SR, offering a superior balance between fidelity and realism while maintaining extreme efficiency.",
+    "published": "2026-04-21T08:44:40Z",
+    "updated": "2026-07-08T17:25:05Z",
+    "authors": [
+      "Zihan Wang",
+      "Xudong Huang",
+      "Junbo Qiao",
+      "Wei Li",
+      "Jie Hu",
+      "Xinghao Chen",
+      "Shaohui Lin"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2604.19238"
+  },
+  {
+    "id": "2609.33582v1",
+    "base_id": "2609.33582",
+    "title": "Fill2SR: Repurposing Inpainting Diffusion Transformers for Real-World Super-Resolution",
+    "abstract": "Recent real-world image super-resolution (SR) methods often adapt text-to-image (T2I) backbones with ControlNet-style branches or spatial conditioning tokens, which increases memory and computes with resolution and often constrains training to a fixed scale. We propose Fill2SR, which repurposes a masked-inpainting Diffusion Transformer for SR without extra spatial branches. Our Inpainting-Interface Evidence Adapter (IIEA) writes the low-quality (LQ) observation into the native masked-image slot under a full-image mask, turning inpainting into a reverse-degradation conditional rectified flow trained with LoRA-only tuning. We further introduce RCDT, an offline pipeline that distills degradation descriptors from unpaired real images and transfers them onto clean targets using frozen open-source models. Fill2SR supports mixed-resolution training up to QHD and yields stable performance across $512/1024/2048$ outputs. On synthetic benchmarks, our base model with IIEA achieves the best LPIPS on DIV2K and LSDIR; adding RCDT trades a small LPIPS drop for consistently stronger no-reference quality on RealLQ250 and RealPhoto60. Fill2SR remains memory-predictable, running $1536^2$ inference on a single 32GB GPU and extending to multi-megapixel outputs via tiled restoration.",
+    "published": "2026-09-27T13:55:22Z",
+    "updated": "2026-09-27T13:55:22Z",
+    "authors": [
+      "Xingfu Yi",
+      "Xiaoxue Yu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ECCV 2026. 26 pages, 12 figures, including an 8-page appendix with additional visual results",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2609.33582"
+  },
+  {
+    "id": "2606.29198v1",
+    "base_id": "2606.29198",
+    "title": "DTI: Dynamic Trajectory Initialization for Generative Face Video Super-Resolution",
+    "abstract": "As the most perceptually powerful Face Video Super-Resolution (FVSR) method, existing works in Generative FVSR (GFVSR) mainly exploit the generative prior of pretrained diffusion models. However, viewed as full generation, they suffer from fixed sampling and expensive inference costs if without large-scale auxiliary training. Furthermore, an excessive pursuit of generic perceptual metrics often results in low fidelity. To address these issues, we present Dynamic Trajectory Initialization (DTI) paradigm for GFVSR, which reformulates GFVSR as an input-driven directional restoration. With a novel enhancement-and-injection conditioning mechanism for pretrained DiT backbone, fidelity of our model has been significantly improved without compromising perceptual quality. To dynamically set the starting sampling point, we propose a Discriminative Guide (DG) trained via objective Signal-to-Noise Ratio (SNR) alignment. With only minor model adaptation and fine-tuning, our method achieves a SOTA overall performance across diverse metrics and benchmarks. An analysis of relationship between actual comprehensive quality and common metrics is also conducted, which demonstrates the perception-distortion trade-off and that the LPIPS is the most convincing metric in our case.",
+    "published": "2026-06-28T04:55:10Z",
+    "updated": "2026-06-28T04:55:10Z",
+    "authors": [
+      "Yingwei Tang",
+      "Chen Yan",
+      "Wendi Liu",
+      "Qiang Hu",
+      "Xiaoyun Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "This paper is accepted by ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2606.29198"
+  },
+  {
+    "id": "2607.10495v3",
+    "base_id": "2607.10495",
+    "title": "NanoVSR: Towards Real-Time Video Super-Resolution on Edge Devices",
+    "abstract": "Recent Video Super-Resolution (VSR) methods rely heavily on transformers and explicit optical flow, creating computational overhead and custom operations that hinder deployment on hardware accelerators like TensorRT. To address this, we introduce NanoVSR, a scalable, fully convolutional architecture designed for resource-constrained edge devices. Using structural reparameterization, NanoVSR collapses into standard convolutions during inference, ensuring seamless hardware compatibility and negligible runtime overhead. Furthermore, despite lacking explicit motion compensation, it maintains competitive restoration quality by implicitly learning spatio-temporal alignments through progressive training. Evaluated on the REDS4 benchmark, NanoVSR demonstrates an exceptional balance between accuracy and computational efficiency, significantly improving the trade-off for compact architectures. Our NanoVSR-644k baseline yields 28.64 dB PSNR while delivering 27.2 FPS on the NVIDIA Jetson Orin NX 16GB (25W), offering massive speed gains over heavier models. The scaled NanoVSR-1.7M variant reaches 29.15 dB with a throughput of 19.58 FPS, providing superior, edge-optimized upscaling. Code is available at https://github.com/filippawlicki/nanovsr.",
+    "published": "2026-07-11T22:01:26Z",
+    "updated": "2026-10-30T09:09:41Z",
+    "authors": [
+      "Filip Pawlicki",
+      "Marcel Kańduła",
+      "Marcin Pucek",
+      "Kamil Dobies"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Final version published at ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2607.10495"
+  },
+  {
+    "id": "2609.06874v1",
+    "base_id": "2609.06874",
+    "title": "MedGSSR: Generalizable Medical Image Super-Resolution 3D Reconstruction via Hierarchical Feed-forward Gaussian Splatting",
+    "abstract": "High-resolution volumetric medical imaging is critical for clinical diagnosis, yet acquisition is often limited by scanner hardware, scan time, and for CT, radiation dose. Medical 3D Super-Resolution (Med3DSR) offers a computational alternative, but existing methods commonly rely on per-subject optimization, pretrained priors, or coordinate-based implicit representations, which compromise anatomical fidelity and limit efficiency. To address these limitations, we present MedGSSR, a fully end-to-end feed-forward framework that represents volumes as an explicit 3D Gaussian field for Med3DSR. Unlike coordinate-based implicit functions, our explicit 3D Gaussian representation naturally enhances signal continuity and local high-frequency fidelity. Specifically, MedGSSR explicitly decouples the reconstruction process into coarse-grained structural preservation and fine-grained textural refinement through the proposed Pyramid Anatomical Encoder and a Hierarchical Gaussian Projector. To support arbitrary-scale super-resolution, we introduce sub-voxel Gaussian decomposition and a Differentiable Gaussian Voxelizer that directly queries the continuous 3D intensity field, reducing discretization artifacts. Extensive experiments on MRI and CT benchmarks demonstrate that MedGSSR significantly outperforms state-of-the-art methods. Notably, our framework exhibits robust generalizability across unseen datasets without requiring per-subject optimization, enabling fast inference and high-fidelity volumetric super-resolution in practical clinical settings. Our project webpage, including code, is at https://william2ai.github.io/medgssr",
+    "published": "2026-09-06T23:33:02Z",
+    "updated": "2026-09-06T23:33:02Z",
+    "authors": [
+      "Chengkai Wang",
+      "Luoyu Hong",
+      "Yiting Zhao",
+      "Jiamin Wang",
+      "Xiang Feng",
+      "Feiwei Qin",
+      "Zhenzhong Kuang",
+      "Xuefei Yin",
+      "Ali Bashashati",
+      "Yanming Zhu"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CE",
+      "cs.CV",
+      "q-bio.QM"
+    ],
+    "comment": "ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2609.06874"
+  },
+  {
+    "id": "2606.30012v1",
+    "base_id": "2606.30012",
+    "title": "SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy",
+    "abstract": "Volume microscopy, including electron and light microscopy, suffers from severe anisotropic resolution due to physical axial sectioning. Existing self-supervised axial super-resolution (ASR) methods face a trilemma bounded by overly smoothed regression textures, structural hallucinations of pure diffusion models, and prohibitive inference latency. In this paper, we propose Skeleton-refinE Microscopy (SkelEM), a self-supervised framework that decouples ASR at the training-signal level: a frozen topological network and a diffusion refiner are optimized by disjoint objectives, separating low-frequency topology formulation from high-frequency detail enhancement. Building on this deterministic skeleton, we exploit a unified cycle-consistent mechanism on input sparse slices to simultaneously extract a real-domain residual prior and bidirectionally align the diffusion refiner, washing away cross-plane artifacts without synthetic bias. By truncating the reverse diffusion process with this physical prior, SkelEM achieves high-fidelity detail restoration in merely $\\le 5$ steps. To rigorously assess cross-instrument generalization, we further introduce BRAVE-ASR, a new benchmark of co-aligned anisotropic and isotropic volumes acquired on a Plasma-FIB instrument. Across public benchmarks, SkelEM achieves the most favorable balance across the fidelity-perception trade-off among self-supervised methods, with state-of-the-art downstream membrane segmentation performance and robust zero-shot generalization across distinct modalities.",
+    "published": "2026-06-29T09:19:04Z",
+    "updated": "2026-06-29T09:19:04Z",
+    "authors": [
+      "Bohao Chen",
+      "Yanchao Zhang",
+      "Yanan Lv",
+      "Chenxun Deng",
+      "Hua Han",
+      "Xi Chen"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2606.30012"
+  },
+  {
+    "id": "2512.04390v2",
+    "base_id": "2512.04390",
+    "title": "FMA-Net++: Motion- and Exposure-Aware Joint Video Super-Resolution and Deblurring",
+    "abstract": "Joint video super-resolution and deblurring (VSRDB) requires both efficient long-range temporal modeling and robustness to frame-wise exposure-duration variation, which changes the extent of motion blur across video frames. We propose FMA-Net++, a non-recurrent, sequence-level framework built from Hierarchical Refinement with Bidirectional Aggregation (HRBA) blocks. By stacking HRBA blocks, FMA-Net++ processes video frames in parallel while hierarchically expanding the temporal receptive field, avoiding the limited temporal receptive field of sliding-window designs and the sequential bottleneck of recurrent ones. To handle exposure-duration-dependent blur, we introduce an Exposure Time-aware Modulation (ETM) layer that conditions HRBA features on exposure embeddings from an Exposure Time-aware Feature Extractor (ETE). The conditioned features guide an exposure-aware flow-guided dynamic filtering module to predict motion- and exposure-aware degradation kernels. FMA-Net++ decouples degradation learning from restoration: the former predicts degradation priors and the latter exploits them for efficient high-resolution restoration. To evaluate VSRDB under controlled exposure-duration variation, we introduce the REDS-ME (multi-exposure) and REDS-RE (random-exposure) benchmarks. Trained solely on synthetic data, FMA-Net++ achieves state-of-the-art accuracy and temporal consistency on these benchmarks. It further shows strong out-of-distribution performance on GoPro and challenging real-world videos, while outperforming recent methods in both restoration quality and inference speed.",
+    "published": "2025-12-04T02:23:52Z",
+    "updated": "2026-06-30T10:40:37Z",
+    "authors": [
+      "Geunhyuk Youk",
+      "Jihyong Oh",
+      "Munchurl Kim"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted to ECCV 2026. Project Page: https://kaist-viclab.github.io/fmanetpp_site/",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2512.04390"
+  },
+  {
+    "id": "2602.18822v3",
+    "base_id": "2602.18822",
+    "title": "Robust Self-Supervised Cross-Modal Super-Resolution against Real-World Misaligned Observations",
+    "abstract": "Cross-modal super-resolution (SR) on real-world misaligned data is challenging, as only unlabeled low-resolution (LR) source and high-resolution (HR) guide images with complex spatial misalignment are available. Previous methods either rely on simulated training data or adopt suboptimal alignment strategies that overlook cross-modal dependencies, limiting their practical performance. To address these issues, we propose RobSelf, a self-supervised model that jointly optimizes a misalignment-aware feature translator and a content-aware reference filter online. The translator resolves unsupervised cross-modal and cross-resolution alignment via weakly-supervised, misalignment-aware translation, yielding an aligned guide feature. Guided by this feature, the filter performs reference-based discriminative self-enhancement on the source, enabling SR prediction with high resolution and high fidelity. Experiments on synthesized data and collected real-world data demonstrate that RobSelf achieves state-of-the-art performance, outperforming existing self-supervised and supervised methods. Moreover, it achieves superior efficiency, being up to 15.3$\\times$ faster than prior self-supervised methods.",
+    "published": "2026-02-21T12:44:36Z",
+    "updated": "2026-07-10T09:39:03Z",
+    "authors": [
+      "Xiaoyu Dong",
+      "Jiahuan Li",
+      "Ziteng Cui",
+      "Naoto Yokoya"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ECCV 2026. Supp: https://drive.google.com/file/d/1fqTYuSY7Qp7PFHiHViZs7y6lz6Bws7ws/view?usp=sharing",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2602.18822"
+  },
+  {
+    "id": "2512.23709v3",
+    "base_id": "2512.23709",
+    "title": "Stream-DiffVSR: Low-Latency Streamable Video Super-Resolution via Auto-Regressive Diffusion",
+    "abstract": "Diffusion-based video super-resolution (VSR) methods deliver strong perceptual quality but are often unsuitable for latency-sensitive scenarios due to reliance on future frames and expensive multi-step denoising. We propose Stream-DiffVSR, a causally conditioned diffusion framework for efficient online VSR. Operating strictly on past frames, Stream-DiffVSR integrates a four-step distilled denoiser for fast inference, an Auto-regressive Temporal Guidance (ARTG) module that injects motion-aligned cues during latent denoising, and a lightweight temporal-aware decoder with a Temporal Processor Module (TPM) to enhance detail and temporal coherence. Unlike chunk-wise streaming inference, our strictly frame-by-frame causal design avoids sequence-level waiting, substantially reducing time-to-first-frame and end-to-end latency. Stream-DiffVSR processes 720p frames in 0.328 seconds on an RTX 4090 and consistently outperforms prior diffusion-based baselines. Compared with the online state-of-the-art TMP, it improves perceptual quality (LPIPS +0.095). Compared with prior diffusion-based VSR methods such as MGLD-VSR, it reduces per-frame runtime by over 130x. Moreover, Stream-DiffVSR substantially lowers time-to-first-frame for diffusion-based VSR, reducing initial delay from over 4600 seconds to 0.328 seconds, making diffusion-based VSR markedly more practical for low-latency online and streaming deployment. Project page: https://jamichss.github.io/stream-diffvsr-project-page/",
+    "published": "2025-12-29T18:59:57Z",
+    "updated": "2026-08-31T17:40:52Z",
+    "authors": [
+      "Hau-Shiang Shiu",
+      "Chin-Yang Lin",
+      "Zhixiang Wang",
+      "Chi-Wei Hsiao",
+      "Po-Fan Yu",
+      "Yu-Chih Chen",
+      "Yu-Lun Liu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "ECCV 2026 Spotlight. Project page: https://jamichss.github.io/stream-diffvsr-project-page/",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2512.23709"
+  },
+  {
+    "id": "2607.00987v1",
+    "base_id": "2607.00987",
+    "title": "AVSR-Diff: Scale-Agnostic Diffusion Priors for Temporally Consistent Arbitrary-Scale Video Super-Resolution",
+    "abstract": "Diffusion models have significantly advanced video super-resolution (VSR) but remain largely constrained to fixed upsampling scales. Conversely, while coordinate-based arbitrary-scale VSR methods offer scale flexibility, they inherently suffer from severe over-smoothing at large scaling factors. Integrating generative priors with continuous decoding is promising but currently hindered by severe temporal flickering caused by the stochasticity of diffusion sampling. To address this, we propose AVSR-Diff (Arbitrary-scale Video Super-Resolution with Diffusion), a novel decoupled framework that separates scale-agnostic latent denoising from continuous coordinate rendering, effectively avoiding computationally heavy resolution-specific sampling. Our approach introduces a Temporally-Gated Feature Recurrence (TGFR) module to extract strictly aligned, temporally consistent latent priors. Furthermore, we design a continuous video VAE decoder incorporating a Scale-Aware Fourier Refinement (SAFR) module to dynamically adapt frequency components to any target scale. Extensive experiments demonstrate that AVSR-Diff consistently preserves high-frequency details and strong temporal stability across various scales, surpassing state-of-the-art arbitrary-scale baselines. Remarkably, our framework outperforms recent fixed-scale generative models even on their native resolution.",
+    "published": "2026-07-01T14:22:22Z",
+    "updated": "2026-07-01T14:22:22Z",
+    "authors": [
+      "Geunhyuk Youk",
+      "Jeonghyeok Do",
+      "Dayeon Kim",
+      "Jihyong Oh",
+      "Munchurl Kim"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to ECCV 2026. Project page: https://kaist-viclab.github.io/AVSR-Diff/",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2607.00987"
+  },
+  {
+    "id": "2609.06436v2",
+    "base_id": "2609.06436",
+    "title": "PLSR: Progressive and Localized Super-Resolution of 3D Objects via Localized Latent Voxel Diffusion",
+    "abstract": "High-resolution 3D asset generation is vital in various 3D applications. Existing state-of-the-art diffusion-based models remain constrained by fixed resolutions, limiting their ability to produce details. In this paper, we tackle the challenge of generating more detailed, higher-resolution 3D objects by introducing a 3D super-resolution (SR) framework built on existing 3D generative foundation models. To this end, we design PLSR, a progressive and localized super-resolution solution to achieve this goal effectively and memory efficiently. Technically, given a coarse geometry from a pretrained 3D generator, we decompose the global SR task into localized sub-tasks via an associative input decomposition scheme, adapt a flow-based 3D generator into a localized super-resolution model through low-cost finetuning, and unify them in an iterative patch-wise denoising pipeline for seamless high-resolution output. Experiments on challenging objects show that our approach is able to generate 3D details with new strong fine-detail fidelity while significantly reducing the computational cost, offering a new and practical solution for high-resolution 3D asset generation.",
+    "published": "2026-09-06T07:21:36Z",
+    "updated": "2026-09-25T10:53:50Z",
+    "authors": [
+      "Yuxin Liu",
+      "Minshan Xie",
+      "Jiawen Liang",
+      "Runsong Zhu",
+      "Chi-Wing Fu",
+      "Tien-Tsin Wong"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "comment": "34 pages, 15 figures, including supplementary material. ECCV 2026. Additional evaluation data are provided as ancillary files",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2609.06436"
+  },
+  {
+    "id": "2606.26716v2",
+    "base_id": "2606.26716",
+    "title": "Dual-Prior Guided Null-Space Learning with Mixture-of-Splines for Arbitrary Medical Slice Super-Resolution",
+    "abstract": "Arbitrary slice super-resolution reconstructs isotropic volumes from anisotropic clinical acquisitions by synthesizing intermediate slices at arbitrary scales. However, treating this ill-posed inverse problem as unconstrained residual-based regression risks hallucinating anatomically implausible structures or altering the originally observed data. To address both concerns, this paper presents the Dual-Prior Null-space Learning (DP-NSL) framework, which reformulates the task as a constrained recovery process guided by two complementary priors. A Measurement-Consistent Projection (MCP) enforces a Deterministic Observation Prior: the reconstruction undergoes an exact orthogonal projection that reproduces every acquired slice with zero error, confining all learned details to the unobservable null space. Within this null space, a Mixture-of-Splines (MoS) module imposes a Geometric Continuity Prior by dynamically mixing B-spline experts of different analytic orders, allowing each anatomical region to be modeled with a content-aware level of continuity. To promote spatial coherence, a Local Spatial Consistency Decoder (LSCD) further injects local inductive bias. Experiments on three CT and one MRI benchmark show that DP-NSL outperforms existing approaches while strictly preserving measurement consistency. Code is available at https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction.",
+    "published": "2026-06-25T07:53:36Z",
+    "updated": "2026-06-26T15:03:16Z",
+    "authors": [
+      "Haofei Song",
+      "Siyuan Xu",
+      "Xintian Mao",
+      "Shaojie Guo",
+      "Qingli Li",
+      "Yan Wang"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ],
+    "comment": "Accepted to ECCV 2026! Project page: https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2606.26716"
+  },
+  {
+    "id": "2607.03899v1",
+    "base_id": "2607.03899",
+    "title": "DICT: Data Injection and Contrastive Trajectory Refinement for Conditional Image Generation with Diffusion Models",
+    "abstract": "Diffusion models have become a dominant paradigm for conditional image generation, yet existing approaches generally follow two directions: task-specific designs that can improve performance but limit generalization, and training-free loss guidance that compresses rich conditions into scalar objectives and applies stepwise guidance, leading to information bottlenecks and error accumulation along the sampling trajectory. Given the urgent need for an effective unified framework across diverse conditional image generation tasks, we propose Data Injection and Contrastive Trajectory Refinement (DICT), a training-free inference method that enhances conditional image generation without introducing task-dependent architectures. DICT introduces Data Injection, where noise-perturbed conditional signals are integrated into early denoising stages; by performing guided denoising on these injected signals, DICT adaptively selects and distills task-salient information from the raw condition, effectively preserving spatial richness and ensuring precise condition-to-generation alignment. Furthermore, DICT applies Contrastive Trajectory Refinement across adjacent denoising states, enabling pairwise comparisons that progressively improve sample quality. These designs keep inference simple while improving cross-task transfer under a unified diffusion formulation. Extensive experiments on conditional image generation tasks (e.g., style transfer, image super-resolution, and image deblurring) show consistent gains in fidelity and perceptual quality over representative task-specific and loss-guided baselines.",
+    "published": "2026-07-04T14:44:06Z",
+    "updated": "2026-07-04T14:44:06Z",
+    "authors": [
+      "Chunnan Shang",
+      "Xin Zhang",
+      "Zhizhong Wang",
+      "Hongwei Wang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted by ECCV 2026",
+    "source_query": "co:\"ECCV 2026\"",
+    "url": "https://arxiv.org/abs/2607.03899"
+  },
+  {
+    "id": "2611.15449v1",
+    "base_id": "2611.15449",
+    "title": "Reading the Unreadable: Text-Aware Image Super-Resolution Needs Reasoning",
+    "abstract": "Text-aware image super-resolution (TAISR) aims to recover high-resolution images from low-resolution inputs while preserving textual content. Existing methods treat this as a visual restoration problem, yet severely degraded text often cannot be read from local visual evidence alone. Humans instead read it by reasoning over image context, logical patterns, and prior knowledge. This raises a fundamental question: Does TAISR need reasoning? To answer this, we introduce two diagnostic tools. The first, ReasonText, is a human-curated benchmark that separates reasoning-required text from locally recoverable text. The second, Ground-Truth Text-Crop Accuracy (GTTCA), is a recognition-based metric that measures text restoration quality without text detection errors. Evaluating twelve recent super-resolution (SR) models, we find a consistent and substantial performance drop on reasoning-required text, revealing a systematic blind spot. Two observations point to a remedy. One is that text-conditioned SR models restore text substantially better when given ground-truth text. The other is that multimodal large language models (MLLMs) can read degraded text in low-resolution images through reasoning. We therefore propose Reasoning Transfer via Captioning (RTC), a training-free plug-in that uses an external MLLM to infer the degraded text and feeds the resulting caption to a text-conditioned SR model. RTC consistently improves all six text-conditioned SR models we evaluate, especially on reasoning-required text. Surprisingly, a real-world SR model with RTC can even outperform the TAISR model with RTC, suggesting that reasoning should be a core design axis for future TAISR.",
+    "published": "2026-11-11T13:19:01Z",
+    "updated": "2026-11-11T13:19:01Z",
+    "authors": [
+      "Jaeseong Lee",
+      "Jinwoo Kim",
+      "Jinho Jeong",
+      "Seon Joo Kim"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted at NeurIPS 2026",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2611.15449"
+  },
+  {
+    "id": "2608.09133v2",
+    "base_id": "2608.09133",
+    "title": "When Latents Forget Pixels: Restoring Fidelity in Diffusion Transformer Super-Resolution",
+    "abstract": "Image super-resolution (SR) with large generative models has recently achieved remarkable perceptual quality, yet maintaining fidelity to the LR observation remains challenging. In particular, we observe that diffusion transformers (DiTs) built on latent representations suffer from a critical limitation: the compression bottleneck of the VAE weakens fine-grained spatial information, leading to hallucinated details that are weakly grounded in the input image. In this work, we revisit generative SR from a representation perspective and propose a pixel-grounded super-resolution (PGSR) framework that preserves LR-observed pixel evidence before VAE compression and reuses it throughout restoration. Instead of relying solely on the compressed latent condition, PGSR extracts pre-VAE pixel evidence from the upsampled LR image and reuses it at two stages. First, Condition-Side Trajectory Guidance fuses LR-derived pixel evidence with the latent LR condition to guide the latent restoration trajectory. Second, Decoder-Side Pixel Grounding injects multi-scale pixel features into the frozen VAE decoder to ground the final rendering with LR-observed cues. To efficiently adapt large pretrained DiT models, we keep the latent autoencoder and main flow-matching backbone frozen, and train only lightweight restoration modules. We further study an efficient local-window attention variant for improved high-resolution efficiency and scalability. Extensive experiments demonstrate that PGSR improves the realism--fidelity trade-off and produces more faithful, visually convincing results than existing latent generative SR approaches.",
+    "published": "2026-08-10T05:24:39Z",
+    "updated": "2026-11-08T20:35:54Z",
+    "authors": [
+      "Yu Shi",
+      "Yuyao Zhang",
+      "Yu-Wing Tai"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "The paper is accepted at NeurIPS 2026",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2608.09133"
+  },
+  {
+    "id": "2605.14847v2",
+    "base_id": "2605.14847",
+    "title": "SR-Prominence: A Crowdsourced Protocol and Dataset Suite for Perceptually-Weighted Super-Resolution Artifact Evaluation",
+    "abstract": "Modern image super-resolution methods generate detailed, visually appealing results, but they often introduce visual artifacts: unnatural patterns and texture distortions that degrade perceived quality. These defects vary widely in perceptual impact--some are barely noticeable, while others are highly disturbing--yet existing detection methods treat them equally. We propose artifact prominence as an evaluative target, defined as the fraction of viewers who judge a highlighted region to contain a noticeable artifact. We design a crowdsourced annotation protocol and construct SR-Prominence, a dataset suite containing 3,935 artifact masks from DeSRA, Open Images, Urban100, and a realistic no-ground-truth Urban100-HR setting, annotated with prominence. Re-annotating DeSRA reveals that 48.2% of its in-lab binary artifacts are not noticed by a majority of viewers. Across the suite, we audit SR artifact detectors, image-quality metrics, and SR methods. We find that classical full-reference metrics, especially SSIM and DISTS, provide surprisingly strong localized prominence signals, whereas no-reference IQA methods and specialized artifact detectors often fail to generalize across datasets and reference settings. SR-Prominence is released with an objective scoring protocol that allows new metrics to be benchmarked on our suite without further crowdsourcing. Together, the data and protocols enable SR artifact evaluation to move from binary defect presence toward perceptual impact. SR-Prominence is available at https://huggingface.co/datasets/imolodetskikh/sr-artifact-prominence.",
+    "published": "2026-05-14T13:56:08Z",
+    "updated": "2026-10-15T11:54:08Z",
+    "authors": [
+      "Ivan Molodetskikh",
+      "Kirill Malyshev",
+      "Mark Mirgaleev",
+      "Nikita Zagainov",
+      "Evgeney Bogatyrev",
+      "Dmitriy Vatolin"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "accepted to NeurIPS 2026 Evaluations and Datasets track",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2605.14847"
+  },
+  {
+    "id": "2611.10485v2",
+    "base_id": "2611.10485",
+    "title": "Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Resolution in the Dark",
+    "abstract": "Image super-resolution in the dark is fundamentally challenged by extreme spatial heterogeneity: severely underexposed and noisy regions demand aggressive generative enhancement to reconstruct missing details, while relatively well-exposed areas require conservative updates to prevent hallucinated textures. Standard diffusion and flow-matching models, however, rely on globally uniform integration trajectories, making them sub-optimal for such spatially varying degradations. In this paper, we propose DeLang-SR (Degradation-Language steered Super-Resolution), a one-step flow-matching framework that explicitly decouples the restoration direction and magnitude. Rather than treating low-light corruption as arbitrary latent features, DeLang-SR translates measurable physical statistics into structured degradation language, harnessing the semantic prior of pretrained text-to-image models. The degradation-language intent, complemented by image-specific visual tokens, steers the velocity field (direction) toward restoration-relevant manifolds. Simultaneously, a continuous spatial update-strength field acts as a locally varying Euler step-size field (magnitude), applying stronger integration steps in heavily degraded shadows while enforcing conservative updates in reliable regions. Experiments on paired and real dark images, together with ablations and diagnostic analyses, show that DeLang-SR provides an effective and interpretable one-step route to super-resolution in the dark. Code and pretrained models are available at https://github.com/moriyaya/DeLang-SR.",
+    "published": "2026-11-07T05:23:43Z",
+    "updated": "2026-11-13T06:30:37Z",
+    "authors": [
+      "Jiaxin Gao",
+      "Ziyu Yue",
+      "Yaohua Liu",
+      "Danchen Cui",
+      "Zhihui Zhao",
+      "Zhixun Su"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted at NeurIPS 2026 (poster). 25 pages, 12 figures, and 13 tables. Corrected PDF layout; technical content unchanged. Code and pretrained models: https://github.com/moriyaya/DeLang-SR",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2611.10485"
+  },
+  {
+    "id": "2610.28423v1",
+    "base_id": "2610.28423",
+    "title": "WorldSR: Harnessing World Knowledge Search for Grounded Image Super-Resolution",
+    "abstract": "Generative-prior-based super-resolution (SR) methods leverage implicit knowledge learned from large-scale models to enhance low-resolution inputs. However, such priors are inherently stochastic and optimized for diverse generation, conflicting with the deterministic, high-fidelity reconstruction required for SR. It is also tied to the base model, costly to update, and prone to hallucinations as real-world data evolves. To address these limitations, we introduce WorldSR, a novel framework that augments SR with explicit, entity-aligned visual world knowledge. WorldSR automatically decomposes the input into semantic entities and performs entity-wise retrieval of structurally and semantically aligned images from a large-scale external corpus. For efficiency and reliability, we incorporate a memory mechanism to reuse previously retrieved results and a multi-step filtering process to refine candidate references. The selected references as world knowledge are then integrated through a novel multi-reference super-resolution model, which provides fine-grained constraints for detail synthesis and structural recovery. Experiments on real-world SR benchmarks show that WorldSR consistently improves structural fidelity and visual quality, outperforming existing generative super-resolution methods. Our results suggest that entity-level grounding in external visual world knowledge provides a simple and effective complement to model-bound generative priors.",
+    "published": "2026-10-20T15:54:25Z",
+    "updated": "2026-10-20T15:54:25Z",
+    "authors": [
+      "Junyuan Deng",
+      "Xinyi Wu",
+      "Zhenyao Wu",
+      "Song Wang",
+      "Yu Wang",
+      "Congchao Zhu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Accepted at NeurIPS 2026. Project Page: https://gwanjyun.github.io/worldsr.github.io/",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2610.28423"
+  },
+  {
+    "id": "2605.26032v2",
+    "base_id": "2605.26032",
+    "title": "Everything at Every Scale: Scale-Invariant Diffusion with Continuous Super-Resolution",
+    "abstract": "Creating images from noise is image generation; reconstructing fine details from coarse inputs is super-resolution. Despite their practical differences, both can be understood as reversing information loss across scales. We introduce $\\textbf{SKILD}$, a $\\textbf{S}$cale-invariant $\\textbf{K}$-Space $\\textbf{I}$mage $\\textbf{L}$earning $\\textbf{D}$iffusion model that unifies generation and continuous super-resolution within a single unconditional framework. Both natural images and critical physical systems exhibit scale invariance, and we leverage it to design a forward process that attenuates image content from fine to coarse scales while injecting spectrum-matched Gaussian noise, making scale an explicit coordinate of the diffusion dynamics. The same trained reverse process performs generation and continuous super-resolution by varying only the starting timestep: $\\textit{no task-specific architecture, no conditioning branch, no classifier-free guidance, no retraining per scale factor}$. Empirically, SKILD reaches FID $2.61$ and Inception Score $9.65$ on unconditional CIFAR-10, performs $2\\times$--$8\\times$ super-resolution on ImageNet from a single unconditional checkpoint while outperforming conditional models across perceptual metrics, and reconstructs critical Ising models whose connected four-point correlations closely track the ground truth.",
+    "published": "2026-05-25T17:01:21Z",
+    "updated": "2026-11-05T18:49:37Z",
+    "authors": [
+      "Zixin Jessie Chen",
+      "Zhuo Chen",
+      "Archer Wang",
+      "Jeff Gore",
+      "William T. Freeman",
+      "Congyue Deng",
+      "Marin Soljačić"
+    ],
+    "categories": [
+      "cs.CV",
+      "cond-mat.stat-mech",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": "39 pages, 18 figures, NeurIPS 2026",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2605.26032"
+  },
+  {
+    "id": "2605.03749v4",
+    "base_id": "2605.03749",
+    "title": "FluxFlow: Conservative Flow-Matching for Astronomical Image Super-Resolution",
+    "abstract": "Ground-to-space astronomical super-resolution requires recovering space-quality images from ground-based observations that are simultaneously limited by pixel sampling resolution and atmospheric seeing, which imposes a stochastic, spatially varying PSF that cannot be resolved through upsampling alone. Existing methods rely on synthetic training pairs that fail to capture real atmospheric statistics and are prone to either over-smoothed reconstructions or hallucination sources with no physical counterpart in the observed sky. We propose FluxFlow, a conservative pixel-space flow-matching framework that incorporates observation uncertainty and source-region importance weights during training, and a training-free Wiener-regularized test-time correction to suppress hallucination sources while preserving recovered detail. We further construct the DESI--HST Dataset, the large-scale real-world benchmark comprising 19,500 real co-registered ground-to-space image pairs with real atmospheric PSF variation. Experiments demonstrate that FluxFlow consistently outperforms existing baseline methods in both photometric and scientific accuracy. Project webpage: https://i2wm.github.io/fluxflow/.",
+    "published": "2026-05-05T13:32:12Z",
+    "updated": "2026-11-07T09:46:26Z",
+    "authors": [
+      "Shuhong Liu",
+      "Xining Ge",
+      "Quanfeng Xu",
+      "Ziteng Cui",
+      "Liuzhuozheng Li",
+      "Gengjia Chang",
+      "Jun Liu",
+      "Ziying Gu",
+      "Dong Li",
+      "Xuangeng Chu",
+      "Lin Gu",
+      "Tatsuya Harada"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026); to appear in Advances in Neural Information Processing Systems 39",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2605.03749"
+  },
+  {
+    "id": "2610.16261v1",
+    "base_id": "2610.16261",
+    "title": "Hardware-Friendly Token-Group Activation Quantization for Low-Bit Mamba Super-Resolution",
+    "abstract": "Mamba-based super-resolution models are efficient alternatives to Transformer-based restoration backbones, but their low-bit post-training quantization remains challenging because selective scan, Mamba's input-dependent state-space operator, induces different activation ranges across spatial tokens. Thus, a single layer-wise clipping range poorly matches all tokens. We propose Token-Group Quantization, a hardware-friendly activation PTQ framework that statically approximates a hardware-unfriendly post-scan grouping oracle, where tokens with similar preferred clipping ranges are assigned to the same group. To avoid runtime post-scan grouping in static low-bit inference, a lightweight predictor infers the groups from pre-scan features available before the quantized scan path. During calibration, we form pseudo-labels by clustering post-scan activation descriptors that capture similar rounding--clipping behavior. At inference, the frozen predictor maps pre-scan features to groups and selects entries from offline-calibrated group-wise clipping-bound tables, without runtime statistics collection, dynamic clipping updates, or post-scan group assignment. To address low-bit restoration degradation, we further introduce a Frequency-Preserving Refinement (FPR) objective for clipping-bound calibration. FPR aligns Fourier amplitude and phase between full-precision teacher and quantized student outputs to preserve high-frequency structures. Across PTQ protocols, bit-widths, backbones, and tasks, our method consistently outperforms prior Mamba and SR PTQ baselines, transfers to Transformer SR and Vision Mamba classification, composes with rotation-based quantization, and achieves 2.23x speedup on Jetson Orin Nano over FP16. Code is available here.",
+    "published": "2026-10-12T06:43:58Z",
+    "updated": "2026-10-12T06:43:58Z",
+    "authors": [
+      "Jinwoo Chung",
+      "Jangho Kim"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "comment": "Accepted to NeurIPS 2026. 32 pages, 6 figures. Code: https://github.com/imaboybut/TGQ-MambaSR",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2610.16261"
+  },
+  {
+    "id": "2605.23451v2",
+    "base_id": "2605.23451",
+    "title": "Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention",
+    "abstract": "Real-world image super-resolution aims to recover high-quality images from complex and unknown real-world degradations. However, existing generative Real-ISR methods largely inherit the dense latent representations and quadratic-cost global modeling paradigm developed for high-resolution image synthesis, causing computation, memory usage, and inference latency to scale unfavorably with resolution and thus limiting practical deployment. We argue that the key bottleneck lies not in insufficient restoration priors, but in excessive token redundancy and costly token interactions during high-resolution restoration. Motivated by this observation, we revisit Real-ISR from the perspectives of compact latent representation and linear-complexity modeling, and propose SANA-SR, an efficient one-step restoration framework. Specifically, SANA-SR employs a deep compression autoencoder with a 32x compression ratio to drastically reduce latent tokens while preserving restoration-relevant structures and textures. On top of this compact latent space, we introduce a linear-attention DiT with LoRA fine-tuning, enabling efficient high-resolution restoration with linear-complexity token mixing. Extensive experiments on all benchmark datasets demonstrate that SANA-SR achieves highly competitive and often superior quantitative performance against existing methods, while restoring clearer and more realistic textures. Moreover, after pruning, the deployed model runs in 0.019s with 407.95G MACs and 344M parameters, highlighting its strong potential for practical mobile deployment.",
+    "published": "2026-05-22T10:07:02Z",
+    "updated": "2026-10-20T07:41:07Z",
+    "authors": [
+      "Bingtian Qiao",
+      "Yue Shi",
+      "Yingjie Zhou",
+      "Yong Guo",
+      "Guangtao Zhai",
+      "Jiezhang Cao"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "NeurIPS 2026; code: https://github.com/Seiun-Sky-debug/SANASR",
+    "source_query": "co:\"NeurIPS 2026\"",
+    "url": "https://arxiv.org/abs/2605.23451"
+  },
+  {
+    "id": "2511.16024v3",
+    "base_id": "2511.16024",
+    "title": "Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution",
+    "abstract": "The demonstrated success of sparsely-gated Mixture-of-Experts (MoE) architectures, exemplified by models such as DeepSeek and Grok, has motivated researchers to investigate their adaptation to diverse domains. In real-world image super-resolution (Real-ISR), existing approaches mainly rely on fine-tuning pre-trained diffusion models through Low-Rank Adaptation (LoRA) module to reconstruct high-resolution (HR) images. However, these dense Real-ISR models are limited in their ability to adaptively capture the heterogeneous characteristics of complex real-world degraded samples or enable knowledge sharing between inputs under equivalent computational budgets. To address this, we investigate the integration of sparse MoE into Real-ISR and propose a Mixture-of-Ranks (MoR) architecture for single-step image super-resolution. We introduce a fine-grained expert partitioning strategy that treats each rank in LoRA as an independent expert. This design enables flexible knowledge recombination while isolating fixed-position ranks as shared experts to preserve common-sense features and minimize routing redundancy. Furthermore, we develop a degradation estimation module leveraging CLIP embeddings and predefined positive-negative text pairs to compute relative degradation scores, dynamically guiding expert activation. To better accommodate varying sample complexities, we incorporate zero-expert slots and propose a degradation-aware load-balancing loss, which dynamically adjusts the number of active experts based on degradation severity, ensuring optimal computational resource allocation. Comprehensive experiments validate our framework's effectiveness and state-of-the-art performance.",
+    "published": "2025-11-20T04:11:44Z",
+    "updated": "2025-12-02T02:51:17Z",
+    "authors": [
+      "Xiao He",
+      "Zhijun Tu",
+      "Kun Cheng",
+      "Mingrui Zhu",
+      "Jie Hu",
+      "Nannan Wang",
+      "Xinbo Gao"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "16 pages, Accepted by AAAI 2026, v2: corrected typos",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2511.16024"
+  },
+  {
+    "id": "2508.16467v2",
+    "base_id": "2508.16467",
+    "title": "Arbitrary-Scale 3D Gaussian Super-Resolution",
+    "abstract": "Existing 3D Gaussian Splatting (3DGS) super-resolution methods typically perform high-resolution (HR) rendering of fixed scale factors, making them impractical for resource-limited scenarios. Directly rendering arbitrary-scale HR views with vanilla 3DGS introduces aliasing artifacts due to the lack of scale-aware rendering ability, while adding a post-processing upsampler for 3DGS complicates the framework and reduces rendering efficiency. To tackle these issues, we build an integrated framework that incorporates scale-aware rendering, generative prior-guided optimization, and progressive super-resolving to enable 3D Gaussian super-resolution of arbitrary scale factors with a single 3D model. Notably, our approach supports both integer and non-integer scale rendering to provide more flexibility. Extensive experiments demonstrate the effectiveness of our model in rendering high-quality arbitrary-scale HR views (6.59 dB PSNR gain over 3DGS) with a single model. It preserves structural consistency with LR views and across different scales, while maintaining real-time rendering speed (85 FPS at 1080p).",
+    "published": "2025-08-22T15:33:48Z",
+    "updated": "2025-11-19T03:57:23Z",
+    "authors": [
+      "Huimin Zeng",
+      "Yue Bai",
+      "Yun Fu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to AAAI 2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2508.16467"
+  },
+  {
+    "id": "2508.01259v2",
+    "base_id": "2508.01259",
+    "title": "SpatioTemporal Difference Network for Video Depth Super-Resolution",
+    "abstract": "Depth super-resolution has achieved impressive performance, and the incorporation of multi-frame information further enhances reconstruction quality. Nevertheless, statistical analyses reveal that video depth super-resolution remains affected by pronounced long-tailed distributions, with the long-tailed effects primarily manifesting in spatial non-smooth regions and temporal variation zones. To address these challenges, we propose a novel SpatioTemporal Difference Network (STDNet) comprising two core branches: a spatial difference branch and a temporal difference branch. In the spatial difference branch, we introduce a spatial difference mechanism to mitigate the long-tailed issues in spatial non-smooth regions. This mechanism dynamically aligns RGB features with learned spatial difference representations, enabling intra-frame RGB-D aggregation for depth calibration. In the temporal difference branch, we further design a temporal difference strategy that preferentially propagates temporal variation information from adjacent RGB and depth frames to the current depth frame, leveraging temporal difference representations to achieve precise motion compensation in temporal long-tailed areas. Extensive experimental results across multiple datasets demonstrate the effectiveness of our STDNet, outperforming existing approaches.",
+    "published": "2025-08-02T08:18:38Z",
+    "updated": "2025-11-11T10:57:40Z",
+    "authors": [
+      "Zhengxue Wang",
+      "Yuan Wu",
+      "Xiang Li",
+      "Zhiqiang Yan",
+      "Jian Yang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "accepted by AAAI 2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2508.01259"
+  },
+  {
+    "id": "2509.10122v2",
+    "base_id": "2509.10122",
+    "title": "Realism Control One-step Diffusion for Real-World Image Super-Resolution",
+    "abstract": "Pre-trained diffusion models have shown great potential in real-world image super-resolution (Real-ISR) tasks by enabling high-resolution reconstructions. While one-step diffusion (OSD) methods significantly improve efficiency compared to traditional multi-step approaches, they still have limitations in balancing fidelity and realism across diverse scenarios. Since the OSDs for SR are usually trained or distilled by a single timestep, they lack flexible control mechanisms to adaptively prioritize these competing objectives, which are inherently manageable in multi-step methods through adjusting sampling steps. To address this challenge, we propose a Realism Controlled One-step Diffusion (RCOD) framework for Real-ISR. RCOD provides a latent domain grouping strategy that enables explicit control over fidelity-realism trade-offs during the noise prediction phase with minimal training paradigm modifications and original training data. A degradation-aware sampling strategy is also introduced to align distillation regularization with the grouping strategy and enhance the controlling of trade-offs. Moreover, a visual prompt injection module is used to replace conventional text prompts with degradation-aware visual tokens, enhancing both restoration accuracy and semantic consistency. Our method achieves superior fidelity and perceptual quality while maintaining computational efficiency. Extensive experiments demonstrate that RCOD outperforms state-of-the-art OSD methods in both quantitative metrics and visual qualities, with flexible realism control capabilities in the inference stage.",
+    "published": "2025-09-12T10:32:04Z",
+    "updated": "2025-11-15T16:53:40Z",
+    "authors": [
+      "Zongliang Wu",
+      "Siming Zheng",
+      "Peng-Tao Jiang",
+      "Xin Yuan"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "Supplementary materials is included. The paper is accepted by AAAI 2026 (Oral). Code and models: https://zongliang-wu.github.io/RCOD-SR/",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2509.10122"
+  },
+  {
+    "id": "2602.04193v1",
+    "base_id": "2602.04193",
+    "title": "Continuous Degradation Modeling via Latent Flow Matching for Real-World Super-Resolution",
+    "abstract": "While deep learning-based super-resolution (SR) methods have shown impressive outcomes with synthetic degradation scenarios such as bicubic downsampling, they frequently struggle to perform well on real-world images that feature complex, nonlinear degradations like noise, blur, and compression artifacts. Recent efforts to address this issue have involved the painstaking compilation of real low-resolution (LR) and high-resolution (HR) image pairs, usually limited to several specific downscaling factors. To address these challenges, our work introduces a novel framework capable of synthesizing authentic LR images from a single HR image by leveraging the latent degradation space with flow matching. Our approach generates LR images with realistic artifacts at unseen degradation levels, which facilitates the creation of large-scale, real-world SR training datasets. Comprehensive quantitative and qualitative assessments verify that our synthetic LR images accurately replicate real-world degradations. Furthermore, both traditional and arbitrary-scale SR models trained using our datasets consistently yield much better HR outcomes.",
+    "published": "2026-02-04T04:16:38Z",
+    "updated": "2026-02-04T04:16:38Z",
+    "authors": [
+      "Hyeonjae Kim",
+      "Dongjin Kim",
+      "Eugene Jin",
+      "Tae Hyun Kim"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "AAAI 2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2602.04193"
+  },
+  {
+    "id": "2511.22233v1",
+    "base_id": "2511.22233",
+    "title": "IE-SRGS: An Internal-External Knowledge Fusion Framework for High-Fidelity 3D Gaussian Splatting Super-Resolution",
+    "abstract": "Reconstructing high-resolution (HR) 3D Gaussian Splatting (3DGS) models from low-resolution (LR) inputs remains challenging due to the lack of fine-grained textures and geometry. Existing methods typically rely on pre-trained 2D super-resolution (2DSR) models to enhance textures, but suffer from 3D Gaussian ambiguity arising from cross-view inconsistencies and domain gaps inherent in 2DSR models. We propose IE-SRGS, a novel 3DGS SR paradigm that addresses this issue by jointly leveraging the complementary strengths of external 2DSR priors and internal 3DGS features. Specifically, we use 2DSR and depth estimation models to generate HR images and depth maps as external knowledge, and employ multi-scale 3DGS models to produce cross-view consistent, domain-adaptive counterparts as internal knowledge. A mask-guided fusion strategy is introduced to integrate these two sources and synergistically exploit their complementary strengths, effectively guiding the 3D Gaussian optimization toward high-fidelity reconstruction. Extensive experiments on both synthetic and real-world benchmarks show that IE-SRGS consistently outperforms state-of-the-art methods in both quantitative accuracy and visual fidelity.",
+    "published": "2025-11-27T08:57:42Z",
+    "updated": "2025-11-27T08:57:42Z",
+    "authors": [
+      "Xiang Feng",
+      "Tieshi Zhong",
+      "Shuo Chang",
+      "Weiliu Wang",
+      "Chengkai Wang",
+      "Yifei Chen",
+      "Yuhe Wang",
+      "Zhenzhong Kuang",
+      "Xuefei Yin",
+      "Yanming Zhu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "AAAI 2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2511.22233"
+  },
+  {
+    "id": "2511.07103v1",
+    "base_id": "2511.07103",
+    "title": "GEWDiff: Geometric Enhanced Wavelet-based Diffusion Model for Hyperspectral Image Super-resolution",
+    "abstract": "Improving the quality of hyperspectral images (HSIs), such as through super-resolution, is a crucial research area. However, generative modeling for HSIs presents several challenges. Due to their high spectral dimensionality, HSIs are too memory-intensive for direct input into conventional diffusion models. Furthermore, general generative models lack an understanding of the topological and geometric structures of ground objects in remote sensing imagery. In addition, most diffusion models optimize loss functions at the noise level, leading to a non-intuitive convergence behavior and suboptimal generation quality for complex data. To address these challenges, we propose a Geometric Enhanced Wavelet-based Diffusion Model (GEWDiff), a novel framework for reconstructing hyperspectral images at 4-times super-resolution. A wavelet-based encoder-decoder is introduced that efficiently compresses HSIs into a latent space while preserving spectral-spatial information. To avoid distortion during generation, we incorporate a geometry-enhanced diffusion process that preserves the geometric features. Furthermore, a multi-level loss function was designed to guide the diffusion process, promoting stable convergence and improved reconstruction fidelity. Our model demonstrated state-of-the-art results across multiple dimensions, including fidelity, spectral accuracy, visual realism, and clarity.",
+    "published": "2025-11-10T13:44:16Z",
+    "updated": "2025-11-10T13:44:16Z",
+    "authors": [
+      "Sirui Wang",
+      "Jiang He",
+      "Natàlia Blasco Andreo",
+      "Xiao Xiang Zhu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": "This manuscript has been accepted for publication in AAAI 2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2511.07103"
+  },
+  {
+    "id": "2511.14014v3",
+    "base_id": "2511.14014",
+    "title": "CD-DPE: Dual-Prompt Expert Network Based on Convolutional Dictionary Feature Decoupling for Multi-Contrast MRI Super-Resolution",
+    "abstract": "Multi-contrast magnetic resonance imaging (MRI) super-resolution intends to reconstruct high-resolution (HR) images from low-resolution (LR) scans by leveraging structural information present in HR reference images acquired with different contrasts. This technique enhances anatomical detail and soft tissue differentiation, which is vital for early diagnosis and clinical decision-making. However, inherent contrasts disparities between modalities pose fundamental challenges in effectively utilizing reference image textures to guide target image reconstruction, often resulting in suboptimal feature integration. To address this issue, we propose a dual-prompt expert network based on a convolutional dictionary feature decoupling (CD-DPE) strategy for multi-contrast MRI super-resolution. Specifically, we introduce an iterative convolutional dictionary feature decoupling module (CD-FDM) to separate features into cross-contrast and intra-contrast components, thereby reducing redundancy and interference. To fully integrate these features, a novel dual-prompt feature fusion expert module (DP-FFEM) is proposed. This module uses a frequency prompt to guide the selection of relevant reference features for incorporation into the target image, while an adaptive routing prompt determines the optimal method for fusing reference and target features to enhance reconstruction quality. Extensive experiments on public multi-contrast MRI datasets demonstrate that CD-DPE outperforms state-of-the-art methods in reconstructing fine details. Additionally, experiments on unseen datasets demonstrated that CD-DPE exhibits strong generalization capabilities.",
+    "published": "2025-11-18T00:42:41Z",
+    "updated": "2025-12-19T02:55:25Z",
+    "authors": [
+      "Xianming Gu",
+      "Lihui Wang",
+      "Ying Cao",
+      "Zeyu Deng",
+      "Yingfeng Ou",
+      "Guodong Hu",
+      "Yi Chen"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to AAAI-2026",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2511.14014"
+  },
+  {
+    "id": "2508.04485v2",
+    "base_id": "2508.04485",
+    "title": "QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution",
+    "abstract": "Diffusion models have shown superior performance in real-world video super-resolution (VSR). However, the slow processing speeds and heavy resource consumption of diffusion models hinder their practical application and deployment. Quantization offers a potential solution for compressing the VSR model. Nevertheless, quantizing VSR models is challenging due to their temporal characteristics and high fidelity requirements. To address these issues, we propose QuantVSR, a low-bit quantization model for real-world VSR. We propose a spatio-temporal complexity aware (STCA) mechanism, where we first utilize the calibration dataset to measure both spatial and temporal complexities for each layer. Based on these statistics, we allocate layer-specific ranks to the low-rank full-precision (FP) auxiliary branch. Subsequently, we jointly refine the FP and low-bit branches to achieve simultaneous optimization. In addition, we propose a learnable bias alignment (LBA) module to reduce the biased quantization errors. Extensive experiments on synthetic and real-world datasets demonstrate that our method obtains comparable performance with the FP model and significantly outperforms recent leading low-bit quantization methods. Code is available at: https://github.com/bowenchai/QuantVSR.",
+    "published": "2025-08-06T14:35:59Z",
+    "updated": "2026-02-04T14:34:40Z",
+    "authors": [
+      "Bowen Chai",
+      "Zheng Chen",
+      "Libo Zhu",
+      "Wenbo Li",
+      "Yong Guo",
+      "Yulun Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to AAAI 2026. Code is available at: https://github.com/bowenchai/QuantVSR",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2508.04485"
+  },
+  {
+    "id": "2511.11048v2",
+    "base_id": "2511.11048",
+    "title": "PINGS-X: Physics-Informed Normalized Gaussian Splatting with Axes Alignment for Efficient Super-Resolution of 4D Flow MRI",
+    "abstract": "4D flow magnetic resonance imaging (MRI) is a reliable, non-invasive approach for estimating blood flow velocities, vital for cardiovascular diagnostics. Unlike conventional MRI focused on anatomical structures, 4D flow MRI requires high spatiotemporal resolution for early detection of critical conditions such as stenosis or aneurysms. However, achieving such resolution typically results in prolonged scan times, creating a trade-off between acquisition speed and prediction accuracy. Recent studies have leveraged physics-informed neural networks (PINNs) for super-resolution of MRI data, but their practical applicability is limited as the prohibitively slow training process must be performed for each patient. To overcome this limitation, we propose PINGS-X, a novel framework modeling high-resolution flow velocities using axes-aligned spatiotemporal Gaussian representations. Inspired by the effectiveness of 3D Gaussian splatting (3DGS) in novel view synthesis, PINGS-X extends this concept through several non-trivial novel innovations: (i) normalized Gaussian splatting with a formal convergence guarantee, (ii) axes-aligned Gaussians that simplify training for high-dimensional data while preserving accuracy and the convergence guarantee, and (iii) a Gaussian merging procedure to prevent degenerate solutions and boost computational efficiency. Experimental results on computational fluid dynamics (CFD) and real 4D flow MRI datasets demonstrate that PINGS-X substantially reduces training time while achieving superior super-resolution accuracy. Our code and datasets are available at https://github.com/SpatialAILab/PINGS-X.",
+    "published": "2025-11-14T08:01:24Z",
+    "updated": "2026-01-13T07:54:23Z",
+    "authors": [
+      "Sun Jo",
+      "Seok Young Hong",
+      "JinHyun Kim",
+      "Seungmin Kang",
+      "Ahjin Choi",
+      "Don-Gwan An",
+      "Simon Song",
+      "Je Hyeong Hong"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": "Accepted at AAAI 2026. Supplementary material included after references. 27 pages, 21 figures, 11 tables",
+    "source_query": "co:\"AAAI 2026\"",
+    "url": "https://arxiv.org/abs/2511.11048"
+  },
+  {
+    "id": "2604.14558v1",
+    "base_id": "2604.14558",
+    "title": "The Fourth Challenge on Image Super-Resolution ($\\times$4) at NTIRE 2026: Benchmark Results and Method Overview",
+    "abstract": "This paper presents the NTIRE 2026 image super-resolution ($\\times$4) challenge, one of the associated competitions of the NTIRE 2026 Workshop at CVPR 2026. The challenge aims to reconstruct high-resolution (HR) images from low-resolution (LR) inputs generated through bicubic downsampling with a $\\times$4 scaling factor. The objective is to develop effective super-resolution solutions and analyze recent advances in the field. To reflect the evolving objectives of image super-resolution, the challenge includes two tracks: (1) a restoration track, which emphasizes pixel-wise fidelity and ranks submissions based on PSNR; and (2) a perceptual track, which focuses on visual realism and evaluates results using a perceptual score. A total of 194 participants registered for the challenge, with 31 teams submitting valid entries. This report summarizes the challenge design, datasets, evaluation protocol, main results, and methods of participating teams. The challenge provides a unified benchmark and offers insights into current progress and future directions in image super-resolution.",
+    "published": "2026-04-16T02:41:53Z",
+    "updated": "2026-04-16T02:41:53Z",
+    "authors": [
+      "Zheng Chen",
+      "Kai Liu",
+      "Jingkai Wang",
+      "Xianglong Yan",
+      "Jianze Li",
+      "Ziqing Zhang",
+      "Jue Gong",
+      "Jiatong Li",
+      "Lei Sun",
+      "Xiaoyang Liu",
+      "Radu Timofte",
+      "Yulun Zhang",
+      "Jihye Park",
+      "Yoonjin Im",
+      "Hyungju Chun",
+      "Hyunhee Park",
+      "MinKyu Park",
+      "Zheng Xie",
+      "Xiangyu Kong",
+      "Weijun Yuan",
+      "Zhan Li",
+      "Qiurong Song",
+      "Luen Zhu",
+      "Fengkai Zhang",
+      "Xinzhe Zhu",
+      "Junyang Chen",
+      "Congyu Wang",
+      "Yixin Yang",
+      "Zhaorun Zhou",
+      "Jiangxin Dong",
+      "Jinshan Pan",
+      "Shengwei Wang",
+      "Jiajie Ou",
+      "Baiang Li",
+      "Sizhuo Ma",
+      "Qiang Gao",
+      "Jusheng Zhang",
+      "Jian Wang",
+      "Keze Wang",
+      "Yijiao Liu",
+      "Yingsi Chen",
+      "Hui Li",
+      "Yu Wang",
+      "Congchao Zhu",
+      "Saeed Ahmad",
+      "Ik Hyun Lee",
+      "Jun Young Park",
+      "Ji Hwan Yoon",
+      "Kainan Yan",
+      "Zian Wang",
+      "Weibo Wang",
+      "Shihao Zou",
+      "Chao Dong",
+      "Wei Zhou",
+      "Linfeng Li",
+      "Jaeseong Lee",
+      "Jaeho Chae",
+      "Jinwoo Kim",
+      "Seonjoo Kim",
+      "Yucong Hong",
+      "Zhenming Yan",
+      "Junye Chen",
+      "Ruize Han",
+      "Song Wang",
+      "Yuxuan Jiang",
+      "Chengxi Zeng",
+      "Tianhao Peng",
+      "Fan Zhang",
+      "David Bull",
+      "Tongyao Mu",
+      "Qiong Cao",
+      "Yifan Wang",
+      "Youwei Pan",
+      "Leilei Cao",
+      "Xiaoping Peng",
+      "Wei Deng",
+      "Yifei Chen",
+      "Wenbo Xiong",
+      "Xian Hu",
+      "Yuxin Zhang",
+      "Xiaoyun Cheng",
+      "Yang Ji",
+      "Zonghao Chen",
+      "Zhihao Xue",
+      "Junqin Hu",
+      "Nihal Kumar",
+      "Snehal Singh Tomar",
+      "Klaus Mueller",
+      "Surya Vashisth",
+      "Prateek Shaily",
+      "Jayant Kumar",
+      "Hardik Sharma",
+      "Ashish Negi",
+      "Sachin Chaudhary",
+      "Akshay Dudhane",
+      "Praful Hambarde",
+      "Amit Shukla",
+      "Shijun Shi",
+      "Jiangning Zhang",
+      "Yong Liu",
+      "Kai Hu",
+      "Jing Xu",
+      "Xianfang Zeng",
+      "Amitesh M",
+      "Hariharan S",
+      "Chia-Ming Lee",
+      "Yu-Fan Lin",
+      "Chih-Chung Hsu",
+      "Nishalini K",
+      "Sreenath K A",
+      "Bilel Benjdira",
+      "Anas M. Ali",
+      "Wadii Boulila",
+      "Shuling Zheng",
+      "Zhiheng Fu",
+      "Feng Zhang",
+      "Zhanglu Chen",
+      "Boyang Yao",
+      "Nikhil Pathak",
+      "Aagam Jain",
+      "Milan Kumar",
+      "Kishor Upla",
+      "Vivek Chavda",
+      "Sarang N S",
+      "Raghavendra Ramachandra",
+      "Zhipeng Zhang",
+      "Qi Wang",
+      "Shiyu Wang",
+      "Jiachen Tu",
+      "Guoyi Xu",
+      "Yaoxin Jiang",
+      "Jiajia Liu",
+      "Yaokun Shi",
+      "Yuqi Li",
+      "Chuanguang Yang",
+      "Weilun Feng",
+      "Zhuzhi Hong",
+      "Hao Wu",
+      "Junming Liu",
+      "Yingli Tian",
+      "Amish Bhushan Kulkarni",
+      "Tejas R R Shet",
+      "Saakshi M Vernekar",
+      "Nikhil Akalwadi",
+      "Kaushik Mallibhat",
+      "Ramesh Ashok Tabib",
+      "Uma Mudenagudi",
+      "Yuwen Pan",
+      "Tianrun Chen",
+      "Deyi Ji",
+      "Qi Zhu",
+      "Lanyun Zhu",
+      "Heyan Zhangyi"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "NTIRE 2026 webpage: https://cvlai.net/ntire/2026. Code: https://github.com/zhengchen1999/NTIRE2026_ImageSR_x4",
+    "source_query": "co:\"NTIRE 2026\"",
+    "url": "https://arxiv.org/abs/2604.14558"
+  },
+  {
+    "id": "2604.17306v1",
+    "base_id": "2604.17306",
+    "title": "The First Challenge on Mobile Real-World Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview",
+    "abstract": "This paper provides a review of the NTIRE 2026 challenge on mobile real-world image super-resolution, highlighting the proposed solutions and the resulting outcomes. The challenge aims to recover high-resolution (HR) images from low-resolution (LR) counterparts generated through unknown degradations with a x4 scaling factor while ensuring the models remain executable on mobile devices. The objective is to develop effective and efficient network designs or solutions that achieve state-of-the-art real-world image super-resolution performance. The track of the challenge evaluates performance using a weighted combination of image quality assessment (IQA) score and speedup ratios. The competition attracted 108 registrants, with 16 teams achieving a valid score in the final ranking. This collaborative effort advances the performance of mobile real-world image super-resolution while offering an in-depth overview of the latest trends in the field.",
+    "published": "2026-04-19T07:48:17Z",
+    "updated": "2026-04-19T07:48:17Z",
+    "authors": [
+      "Jiatong Li",
+      "Zheng Chen",
+      "Kai Liu",
+      "Jingkai Wang",
+      "Zihan Zhou",
+      "Xiaoyang Liu",
+      "Libo Zhu",
+      "Jue Gong",
+      "Radu Timofte",
+      "Yulun Zhang",
+      "Congyu Wang",
+      "Zihao Wang",
+      "Ke Wu",
+      "Xinzhe Zhu",
+      "Fengkai Zhang",
+      "Zhongbao Yang",
+      "Long Sun",
+      "Jiangxin Dong",
+      "Jinshan Pan",
+      "Jiachen Tu",
+      "Yaokun Shi",
+      "Guoyi Xu",
+      "Yaoxin Jiang",
+      "Jiajia Liu",
+      "Renyuan Situ",
+      "Yixin Yang",
+      "Zhaorun Zhou",
+      "Junyang Chen",
+      "Yuqi Li",
+      "Chuanguang Yang",
+      "Weilun Feng",
+      "Chuanyue Yan",
+      "Yuedong Tan",
+      "Yingli Tian",
+      "Zhenzhong Chen",
+      "Tongqi Guo",
+      "Ruhan Liu",
+      "Sangzi Shi",
+      "Huazhang Deng",
+      "Jie Yang",
+      "Wenzhuo Ma",
+      "Yuantong Zhang",
+      "Daiqin Yang",
+      "Tianrun Chen",
+      "Deyi Ji",
+      "Yuxiao Jiang",
+      "Qi Zhu",
+      "Lanyun Zhu",
+      "Yuwen Pan",
+      "Runze Tian",
+      "Mingyu Shi",
+      "Zhanfeng Feng",
+      "Yuanfei Bao",
+      "Jiaming Guo",
+      "Renjing Pei",
+      "Xin Di",
+      "Long Peng",
+      "Linfeng Jiang",
+      "Xueyang Fu",
+      "Yang Cao",
+      "Zhengjun Zha",
+      "Choulhyouc Lee",
+      "Shyang-En Weng",
+      "Yi-Cheng Liao",
+      "Jorge Tyrakowski",
+      "Yu-Syuan Xu",
+      "Wei-Chen Chiu",
+      "Ching-Chun Huang",
+      "Yoonjin Im",
+      "Jihye Park",
+      "Hyungju Chun",
+      "Hyunhee Park",
+      "MinKyu Park",
+      "Xiaoxuan Yu",
+      "Jianxing Zhang",
+      "Yuxuan Jiang",
+      "Chengxi Zeng",
+      "Tianhao Peng",
+      "Fan Zhang",
+      "David Bull",
+      "Watchara Ruangsang",
+      "Supavadee Aramvith",
+      "JiaHao Deng",
+      "Wei Zhou",
+      "Hongyu Huang",
+      "Shaohui Lin",
+      "Zihan Wang",
+      "Yilin Chen",
+      "Yunchen Li",
+      "Junbo Qiao",
+      "Wei Li",
+      "Jiao Xie",
+      "Gaoqi He",
+      "Wenxi Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "NTIRE 2026 webpage: https://cvlai.net/ntire/2026/. Code: https://github.com/jiatongli2024/NTIRE2026_Mobile_RealWorld_ImageSR",
+    "source_query": "co:\"NTIRE 2026\"",
+    "url": "https://arxiv.org/abs/2604.17306"
+  },
+  {
+    "id": "2605.04581v1",
+    "base_id": "2605.04581",
+    "title": "GTF: Omnidirectional EPI Transformer for Light Field Super-Resolution",
+    "abstract": "Light field (LF) image super-resolution benefits from Epipolar Plane Images (EPIs), whose line slopes explicitly encode disparity. However, existing Transformer-based LF SR methods mainly attend to horizontal and vertical EPIs, leaving diagonal epipolar geometry underexplored. We present GTF, an omnidirectional EPI Transformer that explicitly models horizontal, vertical, 45-degree, and 135-degree EPIs within a unified reconstruction framework. GTF combines directional EPI processing, MacPI-based prior injection, adaptive directional fusion, and a topology-preserving feed-forward network to better exploit LF geometry. For the NTIRE 2026 fidelity tracks, we use GTF as the main model, while a lightweight GTF-Tiny variant targets the efficiency track. On five standard LF SR benchmarks covering both real-captured and synthetic scenes, GTF reaches 32.78 dB without inference-time enhancement, and stronger inference settings with EPSW and test-time augmentation further improve performance. Under the NTIRE 2026 efficiency constraint, GTF-Tiny attains 32.57 dB with only 0.915M parameters and 19.81 GFLOPs. In the NTIRE 2026 Light Field Image Super-Resolution Challenge, our submissions rank 3rd on Track 1 and Track 3 and 4th on Track 2. Architecture-evolution, channel-width, and inference analyses further support the effectiveness of diagonal EPI modeling, directional fusion, and the lightweight design.",
+    "published": "2026-05-06T07:31:05Z",
+    "updated": "2026-05-06T07:31:05Z",
+    "authors": [
+      "Kunyu Li",
+      "Fei Wang",
+      "Lichao Zhang",
+      "Junjie Liu",
+      "Bihong Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "Accepted to NTIRE 2026. 9 pages, 2 figures",
+    "source_query": "co:\"NTIRE 2026\"",
+    "url": "https://arxiv.org/abs/2605.04581"
+  }
+]

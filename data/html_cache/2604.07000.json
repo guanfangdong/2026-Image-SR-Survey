@@ -1,0 +1,95 @@
+{
+  "id": "2604.07000",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2604.07000v1/com1.png"
+      ],
+      "caption": "Figure 1: Qualitative and quantitative comparison on Set5 for x4 SR. As can be seen from the left figure, our model IQ-L8C16 performs well on the boundary. As can be seen from the right figure, our three IQ-LUT models all achieve small LUT-Size and high PSNR."
+    },
+    {
+      "imgs": [
+        "2604.07000v1/com1.png"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2604.07000v1/overview.png"
+      ],
+      "caption": "Figure 2: The overview of our model.(a) represents the overall structure of IQ-LUT, (b) is the internal structure of IQ-Block, which is the core of our model. It consists of two parts: NUQD and DPFI. (c) is the internal structure of NUQD. The lower part is the distillation training process, the snowflakes on the left represent freezing, and the flames on the right represent trainable."
+    },
+    {
+      "imgs": [
+        "2604.07000v1/comp.png"
+      ],
+      "caption": "Figure 3: Qualitative comparison of super-resolution results on Set14 and B100 using different LUT-based models and our IQ-LUT method."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1 Introduction",
+      "text": "With the growing demand for real-time high-quality image restoration on mobile devices and embedded platforms, lightweight, low-latency single image super-resolution (SISR) methods have become a research hotspot. Lookup table (LUT)-based acceleration is an effective method for resource-constrained devices because it pre-computes the mapping from low-resolution to high-resolution image patches and replaces online inference with efficient table indexing. LUT-based SR methods, such as SR-LUT[5], usually improve quality by enlarging the receptive field, which leads to an increase in the LUT index range and an exponential growth in LUT size. Subsequent studies[13, 14, 12, 17, 3, 9, 8], such as MuLUT[7], adopted strategies such as interpolation, rotation, and compact encoding to replace storage with additional computation, thereby achieving a balance between accuracy and efficiency. However, these methods still suffer from the problems of large overall model size and low quality. Compared with the aforementioned multi-input LUT method, ECNN[15] introduces a novel expanded convolution that maps a single pixel to multiple output values, thus achieving a better balance between size and quality. However, the LUT size still grows exponentially with increasing index bit-depth. To address this, we propose IQ-LUT, an expanded convolution-based model that makes a hardware-efficient trade-off: it introduces minimal computation to circumvent the prohibitive cost of exponential storage growth, a strategy that benefits dedicated hardware where memory dominates. First, in order to reduce the size, we adopt bilinear interpolation to establish a low-frequency foundation and solely train the residual component, so that the network focuses on high frequencies and the output distribution is more concentrated. Learnable residual connections are incorporated within each IQ-Block to facilitate stable gradient propagation, enable the training of deeper and wider network architectures, and enhance overall SR performance. Secondly, simply reducing the bit-depth also leads to severe quality degradation. Therefore, in each IQ-Block, we propose an interpolation scheme, called Dual-Path Fused Interpolation (DPFI), which adopts low index bit-depth and interpolates intermediate values instead of explicitly storing them. This strategy enables significant model compression with minimal loss in visual quality. Finally, training only the residuals yields a more concentrated output distribution. T"
+    },
+    {
+      "heading": "2 PROPOSED METHOD",
+      "text": "Our model is built on the expanded convolutional (EC) neural network (ECNN) with LL stacked EC layers, followed by an upsample module, which is implemented as a specialized EC layer integrated with a PixelShuffle operation. Each EC layer is designed as a lightweight subnetwork comprising three 1×11\\times 1 convolutional layers and two ReLU activations, as illustrated in the Convertible LUT module in Fig. 2. During the training phase, this subnetwork generates intermediate features for each input pixel. At inference time, it is converted into a LUT to enhance computational efficiency: where FinF_{\\text{in}} is the input and Φθ\\Phi_{\\theta} denotes the subnetwork. The final output Fn,c,h,wF_{n,c,h,w} is obtained by the \"Reshape and Inplace add\" windows: where XpatchX_{\\text{patch}} is obtained by rearranging X⁡(i,j,c)X(i,j,c)."
+    },
+    {
+      "heading": "A.Preliminary",
+      "text": "Our model is built on the expanded convolutional (EC) neural network (ECNN) with LL stacked EC layers, followed by an upsample module, which is implemented as a specialized EC layer integrated with a PixelShuffle operation. Each EC layer is designed as a lightweight subnetwork comprising three 1×11\\times 1 convolutional layers and two ReLU activations, as illustrated in the Convertible LUT module in Fig. 2. During the training phase, this subnetwork generates intermediate features for each input pixel. At inference time, it is converted into a LUT to enhance computational efficiency: where FinF_{\\text{in}} is the input and Φθ\\Phi_{\\theta} denotes the subnetwork. The final output Fn,c,h,wF_{n,c,h,w} is obtained by the \"Reshape and Inplace add\" windows: where XpatchX_{\\text{patch}} is obtained by rearranging X⁡(i,j,c)X(i,j,c)."
+    },
+    {
+      "heading": "B.The whole structure of IQ-LUT",
+      "text": "As illustrated in Fig. 2 (a), Our IQ-LUT consists of L layers of IQ-Blocks. Each IQ-Block, as shown in part (b) of the Fig. 2, sequentially undergoes non-uniform quantization (NUQD), dual-path fuse interpolation (DPFI), and a learnable residual connection. Finally, after L layers of IQ-Blocks, the output undergoes upsample, then summed with the bilinear interpolation of the low-resolution image to produce a high-resolution image. It mitigates the network’s reliance on high bit-depth. Furthermore, each IQ-Block incorporates a learnable scalar parameter α\\alpha to connect the input residual to the output, facilitating adaptive information flow and enabling the training of deeper, wider networks: where σ⁡(⋅)\\sigma(\\cdot) denotes the sigmoid function. F⁡(x)F(x) is the result of xx after NUQD and DPFI module."
+    },
+    {
+      "heading": "C.NUDQ:Non-uniform quantization with distillation",
+      "text": "To address the trade-off between LUT size and reconstruction quality, we adopt non-uniform quantization to enhance bit-depth efficiency. Unlike standard uniform quantization within a fixed range, non-uniform quantization allows for finer discretization in more important regions, thereby reducing memory requirements while preserving key feature information. Specifically, within each IQ-Block, the input is processed by a Non-uniform Quantization with Distillation (NUDQ) module. We introduce a symmetric piecewise-linear mapping Ta,bT_{a,b} for its computational efficiency and hardware-friendly implementation: and sm=ba,so=1−b1−a,0<a,b<1.s_{m}=\\dfrac{b}{a},\\ s_{o}=\\dfrac{1-b}{1-a},0<a,b<1. The hyperparameters aa and bb are optimized via a greedy search to obtain different slopes, which in turn facilitate distinct quantization effects. Then We uniformly quantize and nonlinearly inverse transform Ta,b​(x)T_{a,b}(x). To further stabilize the training and enhance the intermediate feature representation, as shown in Fig. 2 (c), we also fine-tune the low bit-depth pre-trained student network with the high bit-depth pre-trained teacher network to complete knowledge distillation."
+    },
+    {
+      "heading": "D.DPFI:Dual-Path Fused Interpolation",
+      "text": "A major challenge in LUT-based methods is that improving performance comes at the cost of an exponential increase in storage size with higher bit-depth. However, A naive reduction of the bit-depth inevitably leads to a significant degradation in quality. To address this issue, we employ an interpolation scheme to approximate intermediate LUT values, thereby enhancing fidelity while preserving a low bit-depth. As shown in Fig. 2 (c), NUQD quantizes an input by performing bidirectional rounding (both upward and downward), producing two outputs: XfloorX_{\\text{floor}} and XceilX_{\\text{ceil}}, which correspond to the nearest lower and upper LUT indices, respectively. The interpolation weights TT are computed by: where bb denotes the target bit-depth and xtransx_{\\mathrm{trans}} represents the output of nonlinear transformation in NUQD. The fused feature, which is the output of DPFI, is then obtained by a weighted combination:"
+    },
+    {
+      "heading": "3 EXPERIMENTS",
+      "text": "Datasets and Metrics We employ the DIV2K dataset[1] for training and evaluate on five standard benchmarks: Set5[2], Set14[16], B100[10], Urban100[4], and Manga109[11]. Quantitative performance is assessed using PSNR and SSIM computed on the Y channel in YCbCr space. Training Details The model is trained for 1×1061\\times 10^{6} iterations using the Adam optimizer [6] (β1=0.9\\beta_{1}=0.9, β2=0.999\\beta_{2}=0.999), with an initial learning rate of 1×10−41\\times 10^{-4} that is halved at 200K, 400K, 600K, and 800K iterations. The loss combines MSE (weight 1.0) and distillation loss (weight 3.0). Training consists of two stages: initial optimization with MSE for convergence, followed by fine-tuning with non-uniform quantization and distillation to reduce quantization effects. All experiments are implemented in PyTorch on an NVIDIA GeForce RTX 3090 GPU. As presented in Table 1, our model configurations, denoted IQ-LXCY, where X and Y correspond to the number of layers of IQ-Block and the number of channels of intermediate features, respectively, consistently surpass previous work across all benchmarks. IQ-L8C16 achieves the best PSNR and SSIM results on every dataset with only 124 KB. Even the compact IQ-L8C8 (34 KB) outperforms most LUT-based methods and larger models, demonstrating an excellent balance between efficiency and reconstruction quality and validating our design’s effectiveness."
+    },
+    {
+      "heading": "A.Implementation Details",
+      "text": "Datasets and Metrics We employ the DIV2K dataset[1] for training and evaluate on five standard benchmarks: Set5[2], Set14[16], B100[10], Urban100[4], and Manga109[11]. Quantitative performance is assessed using PSNR and SSIM computed on the Y channel in YCbCr space. Training Details The model is trained for 1×1061\\times 10^{6} iterations using the Adam optimizer [6] (β1=0.9\\beta_{1}=0.9, β2=0.999\\beta_{2}=0.999), with an initial learning rate of 1×10−41\\times 10^{-4} that is halved at 200K, 400K, 600K, and 800K iterations. The loss combines MSE (weight 1.0) and distillation loss (weight 3.0). Training consists of two stages: initial optimization with MSE for convergence, followed by fine-tuning with non-uniform quantization and distillation to reduce quantization effects. All experiments are implemented in PyTorch on an NVIDIA GeForce RTX 3090 GPU."
+    },
+    {
+      "heading": "B.Quantitative Comparison",
+      "text": "As presented in Table 1, our model configurations, denoted IQ-LXCY, where X and Y correspond to the number of layers of IQ-Block and the number of channels of intermediate features, respectively, consistently surpass previous work across all benchmarks. IQ-L8C16 achieves the best PSNR and SSIM results on every dataset with only 124 KB. Even the compact IQ-L8C8 (34 KB) outperforms most LUT-based methods and larger models, demonstrating an excellent balance between efficiency and reconstruction quality and validating our design’s effectiveness."
+    },
+    {
+      "heading": "C.Qualitative Comparison",
+      "text": "Beyond quantitative metrics, we qualitatively evaluated the recovery of fine textures. As shown in Fig. 3, our IQ-LUT recovers sharper and more accurate textures than prior LUT-based methods. It better preserves complex structures and edges that are typically blurred or over-smoothed by previous methods. This demonstrates the efficacy of our DPFI and residual learning modules in reconstructing high-frequency details."
+    },
+    {
+      "heading": "D.Complexity Analysis",
+      "text": "As anticipated, the introduced interpolation incurs a modest latency overhead. Notably, our model delivers this performance at merely twice the latency of ECNN on GPU while requiring only 1/501/50 of its parameters. This represents a highly favorable trade-off, exchanging minimal computation for a drastic reduction in storage footprint. Crucially, our primary objective is optimization for custom hardware (ASIC) deployment, where storage—not logic—dominates area and power costs. Consequently, our radical storage compression provides a decisive efficiency advantage that is not reflected in generic processor benchmarks."
+    },
+    {
+      "heading": "E.Ablation Study",
+      "text": "a) The Effectiveness of DPFI and Residual Learning To evaluate the contributions of the proposed components, we conduct ablation studies on five benchmark datasets using the IQ-L8C8 model. As summarized in Table 2, the DPFI module consistently improves PSNR, and further incorporating residual learning brings additional gains, confirming that both components are critical to enhancing reconstruction quality. b) The Impact of NUDQ We also analyze the impact of NUQD using the IQ-L8C8 model. Results in Table 3 show that introducing NUQD consistently improves performance across all datasets. The results validate its effectiveness in improving reconstruction quality."
+    },
+    {
+      "heading": "4 CONCLUSIONS",
+      "text": "Our IQ-LUT address the challenges of LUT-based super-resolution by introducing Residual Learning, Dual-Path Fused Interpolation and Non-Uniform Quantization with Distillation. The proposed IQ-LUT achieves state-of-the-art performance across all benchmark datasets, notably attaining a PSNR of 31.50 dB on Set5 with its optimal configuration (IQ-L8C16), while maintaining a compact model size of only 124 KB. These strategies effectively alleviate the LUT size explosion problem and improve super-resolution quality."
+    },
+    {
+      "heading": "5 ACKNOWLEDGEMENTS",
+      "text": "This work was partly supported by the NSFC(62431015, 62571317, 62501387), Science and Technology Commission of Shanghai Municipality No.25511106700, the Fundamental Research Funds for the Central Universities, Shanghai Key Laboratory of Digital Media Processing and Transmission under Grant 22DZ2229005, 111 project BP0719010."
+    }
+  ],
+  "tables_count": 3,
+  "html_url": "https://arxiv.org/html/2604.07000v1",
+  "tables_text": [
+    "Table 1: Quantitative results of ×4\\times 4 super-resolution on five benchmark datasets. The best results are highlighted in bold, while the second best are marked with underline. Size denotes the LUT storage size. Model Size(KB) Set5 Set14 BSD100 Urban100 Manga109 (PSNR↑\\uparrow SSIM↑\\uparrow) (PSNR↑\\uparrow SSIM↑\\uparrow) (PSNR↑\\uparrow SSIM↑\\uparrow) (PSNR↑\\uparrow SSIM↑\\uparrow) (PSNR↑\\uparrow SSIM↑\\uparrow) Nearest - 26.25 0.7372 24.65 0.6529 25.03 0.6293 22.17 0.6154 23.45 0.7414 Bilinear - 27.55 0.7884 25.42 0.6792 25.54 0.6460 22.69 0.6346 24.21 0.7666 Bicubic - 28.42 0.8101 26.00 0.7023 25.96 0.6672 23.14 0.6574 24.91 0.7871 SR-LUT 1274 29.82 0.8478 27.01 0.7355 26.53 0.6953 24.02 0.6990 26.80 0.8380 SP-LUT 5500 30.01 0.8516 27.21 0.7427 26.67 0.7019 24.12 0.7058 27.00 0.8430 MuLUT 4062 30.60 0.8653 27.60 0.7541 26.86 0.7110 24.46 0.7194 27.90 0.8633 TinyLUT-F 171 31.18 0.8771 28.01 0.7630 27.13 0.7184 24.92 0.7397 28.83 0.8798 TinyLUT-S 37 30.22 0.8535 27.33 0.7450 26.71 0.7042 24.19 0.7066 27.21 0.8458 ECNN-L8C8 1516 31.06 0.8753 27.91 0.7631 27.08 0.7180 24.82 0.7364 28.59 0.8762 IQ-L8C8 34 31.14 0.8761 27.93 0.7634 27.09 0.7183 24.84 0.7373 28.64 0.8767 IQ-L12C8 50 31.26 0.8794 28.00 0.7660 27.14 0.7204 24.96 0.7427 28.86 0.8817 IQ-L8C16 124 31.50 0.8838 28.12 0.7697 27.22 0.7238 25.14 0.7500 29.17 0.8878",
+    "Table 2: Effect of DPFI and Residual Learning (Res) Modules on PSNR Across Benchmark Datasets for ×4\\times 4 SR. The input quantization bit of every IQ-Block is 4. DPFI Res Set5 Set14 B100 Urban100 Manga109 30.63 27.59 26.90 24.50 27.69 ✓ 31.04 27.89 27.06 24.75 28.44 ✓ ✓ 31.20 27.99 27.13 24.91 28.74",
+    "Table 3: Effect of NUQD on PSNR Across Benchmark Datasets for ×4\\times 4 SR. the first IQ-Block uses 4-bit input. All subsequent blocks operate use 3-bit input. NUQD Set5 Set14 B100 Urban100 Manga109 31.12 27.91 27.09 24.82 28.52 ✓ 31.17 27.95 27.10 24.85 28.65"
+  ]
+}

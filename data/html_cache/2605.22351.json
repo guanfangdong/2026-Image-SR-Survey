@@ -1,0 +1,171 @@
+{
+  "id": "2605.22351",
+  "html_ok": true,
+  "figures": [
+    {
+      "imgs": [
+        "2605.22351v1/figure-2-bit.png"
+      ],
+      "caption": "Fig. 1: Visualization for quantized SR models in Urban100 ×\\times4 scale, and SRResNet [28] is used as the full-precision SR model. QuantSR+ outperforms recent quantization methods consistently, including DoReFa [65], PAMS [31], CADyQ [16], and QuantSR [43]."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/overview-v7.png"
+      ],
+      "caption": "Fig. 2: Overview of the proposed QuantSR+ for image SR. The QuantSR+ improves the quantized SR network at the operator (RBD), structure (QSA), and optimization (SFD) levels comprehensively."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method2-plus-v3.png"
+      ],
+      "caption": "Fig. 4: The illustration of QSA. A dual-stage approach is applied to progressively slim and optimize the quantized SR model."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method3-plus-v2.png"
+      ],
+      "caption": "Fig. 5: SFD integrates different layers to form local functional blocks corresponding to full-precision and quantized SR models to accelerate the convergence of quantized SR models."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/method/sfd_loss_curve.png"
+      ],
+      "caption": "Fig. 7: W2A2 ablation curves of training loss on SRResNet ×4\\times 4. The translucent curves denote the original per-iteration losses, and the solid/dashed curves denote the smoothed trends. Lower and smoother trajectories indicate more stable optimization."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figure-4-bit.png"
+      ],
+      "caption": "Fig. 8: Visualization (×\\times4) for quantized SR models in terms of 4-bit setting."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method1-a-v2.png",
+        "2605.22351v1/method1-b-v2.png",
+        "2605.22351v1/method1-c-v3.png"
+      ],
+      "caption": "(a) v^b\\hat{v}_{b} for weight quantizer."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method1-a-v2.png"
+      ],
+      "caption": "(a) v^b\\hat{v}_{b} for weight quantizer."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method1-b-v2.png"
+      ],
+      "caption": "(b) τ^\\hat{\\tau} for activation quantizer."
+    },
+    {
+      "imgs": [
+        "2605.22351v1/method1-c-v3.png"
+      ],
+      "caption": "(c) Gradient effect of ϕ⁡(⋅)\\phi(\\cdot)"
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/haotongqin.jpeg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/xudongma.jpg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/jieluo.jpg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/xianglongliu.jpeg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/jinyang.jpg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/michelemagno.jpeg"
+      ],
+      "caption": ""
+    },
+    {
+      "imgs": [
+        "2605.22351v1/figs/biography/yulunzhang.jpeg"
+      ],
+      "caption": ""
+    }
+  ],
+  "sections": [
+    {
+      "heading": "I Introduction",
+      "text": "With the rapid development of deep neural networks, the demand for image super-resolution (SR) applications is widespread across various scenarios [26, 34]. The SR task aims to reconstruct a high-resolution (HR) version from a low-resolution (LR) input by inferring high-frequency details, but it is inherently ill-posed because an LR image may correspond to multiple possible HR candidates [46, 36, 12, 44, 63]. Existing efforts typically focus on convolution-based or transformer-based network designs to achieve high reconstruction fidelity [60, 35, 58], and recent diffusion-based SR further improves the perceptual quality of SR reconstruction [52, 56]. Due to the large volume of parameters and high computational complexity, current image SR models often demand costly hardware resources for real-time deployment, posing challenges in resource-constrained scenarios such as mobile or edge devices. Therefore, model compression approaches are urgently needed to achieve lightweight models and efficient inference. Among various compression approaches, low-bit quantization effectively compresses and accelerates models by reducing parameter bit-width: by quantizing computation-intensive units such as convolutions, matrix multiplications, and linear layers [7, 22, 49, 20, 45], quantized models can use efficient integer operations instead of floating-point computations, which is particularly important for deploying advanced artificial intelligence applications on edge devices; moreover, qu"
+    },
+    {
+      "heading": "II Related Work",
+      "text": "Convolutional neural networks have consistently exhibited remarkable performance in image SR. EDSR [34] and SRResNet [28] already outperformed traditional methods and have since served as a pivotal CNN-based reference. Vision Transformers (ViT) [10] have catalyzed the emergence of Transformer-driven approaches, exemplified by SwinIR [33], which surpass many CNN models. Meanwhile, efficiency-oriented strategies such as Neural Architecture Search (NAS) [4], Knowledge Distillation (KD) [15], and pruning [13] have been broadly investigated to address resource constraints. Efforts include multi-distillation networks to mitigate redundancy [23], cascading residual networks for enhanced efficiency [1], and NAS-based approaches like FALSR [8]. KD has been adopted to train lightweight SR models [14, 30], while pruning, as in the ASSL framework [64], systematically removes surplus parameters. Although these methods are effective, they can overlook subtle redundancies of computation and storage caused by the expensive floating-point parameters in networks. Consequently, low-bit quantization stands out as a promising compression approach for shrinking bit-width and computational costs while sustaining performance in real-world SR applications. Among the various quantization techniques, Quantization-Aware Training (QAT) [65, 47, 19, 53] and Post-Training Quantization (PTQ) [22, 49, 50] have emerged as the primary approaches for reducing computational and memory overhead in deep neural net"
+    },
+    {
+      "heading": "III Method",
+      "text": "This section introduces the proposed QuantSR+ for accurate and efficient image SR tasks. Firstly, we present the existing baselines for quantizing SR models, including the architecture definition of SR models as well as the quantization and computation processes. Subsequently, we detail the novel techniques in QuantSR+ to address various limitations of the existing baselines, including Redistribution-driven Bit Determination (RBD), Quantized Slimmable Architecture (QSA), and Slimming-guided Function-localized Distillation (SFD). Finally, we present how to apply QuantSR+ to image SR tasks and discuss the training pipeline and specific implementation details for quantized SR models. The architecture of quantized SR models is initiated by discussing its principal components. These models are designed to accept a low-resolution image, referred to as ILRI_{\\text{LR}}, and output a high-resolution counterpart, designated as ISRI_{\\text{SR}}. This transformation is mathematically encapsulated by: where ℳ⁡(⋅)\\mathcal{M}(\\cdot) symbolizes the quantized SR model. The model ℳ⁡(⋅)\\mathcal{M}(\\cdot) typically integrates three key elements: a low-level feature extractor ℰL​(⋅)\\mathcal{E}_{\\text{L}}(\\cdot), a high-level feature extractor ℰH​(⋅)\\mathcal{E}_{\\text{H}}(\\cdot), and a reconstruction module ℛ⁡(⋅)\\mathcal{R}(\\cdot). The high-level feature extractor, which is the primary target for quantization [31], is the most computationally intensive component of the network. The operational fr"
+    },
+    {
+      "heading": "III-A Preliminaries",
+      "text": "The architecture of quantized SR models is initiated by discussing its principal components. These models are designed to accept a low-resolution image, referred to as ILRI_{\\text{LR}}, and output a high-resolution counterpart, designated as ISRI_{\\text{SR}}. This transformation is mathematically encapsulated by: where ℳ⁡(⋅)\\mathcal{M}(\\cdot) symbolizes the quantized SR model. The model ℳ⁡(⋅)\\mathcal{M}(\\cdot) typically integrates three key elements: a low-level feature extractor ℰL​(⋅)\\mathcal{E}_{\\text{L}}(\\cdot), a high-level feature extractor ℰH​(⋅)\\mathcal{E}_{\\text{H}}(\\cdot), and a reconstruction module ℛ⁡(⋅)\\mathcal{R}(\\cdot). The high-level feature extractor, which is the primary target for quantization [31], is the most computationally intensive component of the network. The operational framework of the SR process, as previously defined, can be restructured as: where ℰH\\mathcal{E}_{\\text{H}} denotes the high-level feature extractor, and ∘\\circ indicates the sequential composition of model parts."
+    },
+    {
+      "heading": "III-B QuantSR+: Redistribution-driven Bit Determination",
+      "text": "The quantization approach compresses weights and activations of models to low-bit representations for compact storage and accelerated computation, thus benefiting efficiency. However, quantization also results in a significant drop in accuracy in image SR tasks, especially when reducing model precision to ultra-low bit-widths (2-4 bits). Specifically, the primary cause of this phenomenon is the high level of discretization introduced by the quantization function, which affects both the forward and backward propagation. During forward propagation, quantization makes feature representations much more discrete and less diverse, which can limit how precisely an SR network encodes fine-grained image details. For instance, moving from 32-bit floating-point to 2-bit quantization reduces the per-element value space from 2322^{32} to 222^{2}, creating an enormous representational gap of about 2302^{30} (roughly one billion) times. During backward propagation, quantizers are non-differentiable because they contain rounding and clipping operations. Therefore, training uses the straight-through estimator (STE) [2], which replaces the true derivative of the quantizer with an identity or clipped identity function. This surrogate gradient ignores quantization bin boundaries and assigns non-zero gradients even where the forward mapping is piecewise constant and has zero true derivative almost everywhere. As a result, the backward gradient is biased with respect to the true sensitivity of the"
+    },
+    {
+      "heading": "III-C QuantSR+: Quantized Slimmable Architecture",
+      "text": "As a model compression method utilizing low-bit parameters and computations, quantization enables efficient inference of SR models on resource-constrained hardware. Specifically, one of the main advantages of quantization is its universality regarding the bit-width of parameters in the model. This means it is adaptable to diverse architectures, thus enabling the compression of various SR models without altering their fundamental structures. However, the architectural universality of quantization also introduces two key limitations for quantized SR models. First, the performance ceiling is often bounded by the full-precision counterpart with the same fixed structure and parameter budget, inevitably leaving an accuracy gap. Second, quantization alone does not remove structural redundancy, implying that more compact structures may exist under the same accuracy target. Our conference version, QuantSR [43], has explored slimming, but it adopts a one-shot slimming at a specific point during training. This abrupt change in network topology can perturb optimization, and it may also invalidate part of the optimization progress accumulated before slimming, since the pre-slim parameters/representations cannot be consistently aligned with the post-slim architecture. To address these issues, QuantSR+ introduces a Quantized Slimmable Architecture (QSA) that evolves progressively during training, rather than shrinking the model in a single step. By warm-starting from an over-parameterized q"
+    },
+    {
+      "heading": "III-D QuantSR+: Slimming-guided Function-localized Distillation",
+      "text": "The high discreteness introduced by quantization interferes with the optimization of gradient-based SR models, not only due to the limited representation caused by compression in the forward propagation but also due to the inevitable errors brought by the gradient approximation. Due to the availability of a full-precision counterpart, distillation is considered an intuitive method to improve the performance of quantized models and has been widely used to optimize SR models. Specifically, quantization-aware distillation compares the outputs of a quantized SR student model and a full-precision teacher SR model to optimize the performance of the former. Moreover, when the student network is the full-precision counterpart of the teacher network, distillation can be performed at a finer granularity, such as layer-wise or block-wise (multi-layer) distillation. However, the proposed QSA has an architecture that dynamically evolves during the optimization process, making it challenging to utilize existing quantization-aware distillation frameworks for SR models. After architectural changes, distillation can only be performed at the output positions of the SR model, or the full-precision counterpart of the evolved architecture needs to be retrained. This means that the training and optimization efficiency under these frameworks is severely limited. Therefore, we propose that QuantSR+ with QSA requires a new quantization-aware distillation method to enable universal and efficient optim"
+    },
+    {
+      "heading": "IV Experiment Results",
+      "text": "We follow the standard procedure for image SR by training on the DIV2K dataset [48] and evaluating on commonly used benchmark datasets, including Set5 [3], Set14 [59], B100 [40], Urban100 [21], and Manga109 [41]. We report the reconstruction accuracy of the comparison methods and our proposed QuantSR+ in terms of PSNR and SSIM [54] on the Y channel of the YCbCr color space. Additionally, we present both the savings of the storage usage and the computational complexity of the quantized SR models compared to their full-precision counterparts. We apply our proposed quantization method to image SR models, including convolution-based and transformer-based SR architectures. For convolution-based models, we follow the approaches in DoReFa [65], PAMS [31], CADyQ [16], QuantSR [43], AdaBM [19], Granular-DQ [53], CABM [47], I2NQ [45], RefQSR [29], PTQ4SR [49], DAQ [18], and ODM [20], and we use the SRResNet backbone to construct the model. For transformer-based SR models, we quantize the lightweight version of SwinIR [33], comparing our QuantSR+ with QuantSR [43], ODM [20], and 2DQuant [38]. We also apply our method to diffusion-based SR backbones [52]. The implementation of these methods follows their papers [65, 45] and released codes [17, 32, 42], or follows results reported in their original papers directly [53, 47, 20]. All implemented models are trained under identical settings and pipelines to ensure consistency. We quantize the weights and activations in the body part of each m"
+    },
+    {
+      "heading": "IV-A Main Results",
+      "text": "For our studies, we adopt two distinct architectures as the backbone models: SRResNet [28], a convolutional neural network (CNN) with 1,367K parameters for ×\\times2 upscaling and 1,515K parameters for ×\\times4, and SwinIR_S [33], a compact transformer-based model featuring 910K and 930K parameters for ×\\times2 and ×\\times4 scales, respectively. The quantized versions of our QuantSR+ are evaluated alongside established quantization approaches, including DoReFa [65], PAMS [31], CADyQ [16], QuantSR [43], AdaBM [19], Granular-DQ [53], CABM [47], I2NQ [45], ODM [20], RefQSR [29], PTQ4SR [49], DAQ [18], and 2DQuant [38]. For the convolution-based SRResNet, Table I reports quantitative results at ×2\\times 2 and ×4\\times 4 under 2-bit and 4-bit quantization, with additional 8-bit references available at ×2\\times 2. In the ultra-low 2-bit setting, QuantSR+ consistently improves over the strongest prior fixed-precision baselines on all five benchmarks. On Set5, it improves PSNR/SSIM from 31.81/0.8880 (ODM) to 31.89/0.8908 at ×4\\times 4, corresponding to gains of 0.08dB/0.0028. Similar gains are also observed on Set14, B100, Urban100, and Manga109, demonstrating the robustness of QuantSR+ across different image contents and scaling factors. In the 4-bit setting, QuantSR+ remains highly competitive, while its enhanced variant QuantSR+∗, obtained by incorporating the activation shifting and partition strategy from I2NQ [45], achieves the best overall performance. For example, QuantSR+∗ re"
+    },
+    {
+      "heading": "IV-B Ablation Results",
+      "text": "To demonstrate the effectiveness of the techniques in QuantSR+, we perform detailed ablation studies on RBD, QSA, and SFD. Our study is based on the SRResNet [28] backbone network, and uses the DoReFa quantization method as the vanilla quantized SR baseline model [65]. We then construct ablation studies for each technique based on the vanilla method. The experimental results are shown in TABLE V, where we report the PSNR/SSIM values on five benchmark datasets. As shown in TABLE V, the effectiveness of RBD, QSA, and SFD is evaluated separately under the 2-bit W2A2 setting. Compared with the vanilla DoReFa model, RBD improves PSNR on all five benchmarks by 0.09-1.15 dB; for SSIM, it brings clear gains on Set5, Urban100, and Manga109, while the Set14 and B100 SSIM values are slightly lower than the vanilla baseline by 0.0024 and 0.0064, respectively. QSA also yields stable PSNR gains of 0.21-1.49 dB, while its SSIM improves by 0.0035-0.0288 across four benchmarks and shows only a marginal 0.0003 drop on B100, demonstrating that the slimmer architecture largely preserves reconstruction quality while reducing computational and memory costs. We further investigate the impact of different block configurations under QSA (Fig. 6): our 4/4-bit quantized models maintain consistent performance even as we gradually reduce the block count from 32 to 24, then to 16, and finally to 8. Specifically, on Set5, the PSNR only slightly drops from 38.01 dB (32→\\rightarrow32) to 37.67 dB (32→\\righta"
+    },
+    {
+      "heading": "IV-C Visualization Results",
+      "text": "Fig. 8 presents more qualitative results of different methods at a ×\\times4 scale, focusing on 4-bit quantization. Our method, QuantSR+, is evaluated against existing quantization approaches, including DoReFa [65], PAMS [31], CADyQ [16], and QuantSR [43]. Both SRResNet- and SwinIR-based quantized variants of QuantSR and QuantSR+ are included in the comparison. Our results demonstrate that QuantSR+ is more effective in preserving structural details and minimizing blurring artifacts compared to other quantization techniques. Notably, the visual gap between our quantized model and the full-precision version is minimal, reinforcing the quantitative findings in TABLE I and TABLE II and further validating the effectiveness of QuantSR+. Fig. 9 provides a statistical analysis of the learnable parameters and functional behavior of our RBD throughout the training process, recorded at every 100 iterations. We analyze key variables in our quantization functions, including v^b\\hat{v}_{b} from the activation quantizer, τ^\\hat{\\tau} from the weight quantizer, and the gradient effect of the activation transformation function ϕ⁡(⋅)\\phi(\\cdot). Fig. 9 (a) and (b) reveal that these learnable parameters start with similar values but gradually diverge over training, indicating that the QuantSR+ quantizer becomes more adaptive and effectively compensates for information loss due to discretization. In Fig. 9 (c), we examine the gradient behavior induced by the transformation function ϕ⁡(⋅)\\phi(\\cdo"
+    },
+    {
+      "heading": "V Conclusion",
+      "text": "This paper introduces QuantSR+, a novel quantized image SR network designed to address the accuracy and efficiency challenges in low-bit SR models. Our proposed network features three key innovations: Redistribution-driven Bit Determination (RBD), which enhances the representational capability of quantization operators; Quantized Slimmable Architecture (QSA), which enables progressive structural evolution to push accuracy beyond full-precision limits; and Slimming-guided Function-localized Distillation (SFD), which mitigates quantization-induced errors and accelerates convergence. We demonstrate that QuantSR+ surpasses existing quantized SR networks and general quantization methods with SOTA results across various bit widths and evaluation benchmarks, and achieves up to 88% computation and storage savings at 2-bit highlighting its computational efficiency. Finally, QuantSR+ shows comprehensive accuracy and efficiency gains across both convolutional and transformer-based architectures, demonstrating its versatility and broad applicability. The QuantSR+ framework opens up new possibilities for the integration of advanced image SR networks via low-bit quantization in real-time scenarios, such as resource-constrained mobile and embedded devices."
+    },
+    {
+      "heading": "Acknowledgments",
+      "text": "This work is supported by the National Natural Science Foundation of China (62501386), CCF-Tencent Rhino-Bird Open Research Fund, CAAI-Tencent Rhino-Bird Open Research Fund, and the Swiss National Science Foundation (SNSF) project 200021E_219943 Neuromorphic Attention Models for Event Data (NAMED). This work is supported by the fundamental research funds for the central universities, sponsored by the AI Hundred Schools Program, and carried out using the Ascend AI technology stack."
+    }
+  ],
+  "tables_text": [
+    "Method Scale #Bit Set5 Set14 B100 Urban100 Manga109 (w/aw/a) PSNR SSIM PSNR SSIM PSNR SSIM PSNR SSIM PSNR SSIM Bicubic ×\\times2 -/- 33.66 0.9299 30.24 0.8688 29.56 0.8431 26.88 0.8403 30.80 0.9339 SRResNet [28] ×\\times2 32/32 38.00 0.9605 33.59 0.9171 32.19 0.8997 32.11 0.9282 38.56 0.9770 DoReFa [65] ×\\times2 8/8 37.32 0.9520 32.90 0.8680 31.69 0.8504 30.32 0.8800 37.01 0.9450 CADyQ [16] ×\\times2 8/8 37.79 0.9590 33.37 0.9150 32.02 0.8980 31.53 0.9230 38.06 0.9760 AdaBM [19] ×\\times2 4/4MP 37.10 0.9550 32.85 0.9100 31.63 0.8910 30.48 0.9120 - - CABM [47] ×\\times2 4/4MP - - - - - - 31.54 0.9230 - - Granular-DQ [53] ×\\times2 4/4MP - - - - - - 31.94 0.9270 - - DoReFa [65] ×\\times2 4/4 37.31 0.9510 32.48 0.9091 31.64 0.8901 30.18 0.8780 36.95 0.9440 PAMS [31] ×\\times2 4/4 37.67 0.9588 33.19 0.9146 31.90 0.8966 31.10 0.9194 37.62 0.9740 CADyQ [16] ×\\times2 4/4 37.58 0.9580 33.14 0.9140 31.87 0.8960 30.94 0.9170 37.31 0.9740 QuantSR [43] ×\\times2 4/4 37.80 0.9597 33.35 0.9158 32.04 0.8979 31.46 0.9221 38.25 0.9762 PTQ4SR [49] ×\\times2 4/4 36.49 0.9510 32.40 0.9040 31.36 0.8850 29.90 0.9040 - - I2NQ [45] ∗ ×\\times2 4/4 37.94 0.9603 33.54 0.9168 32.10 0.8988 31.74 0.9250 38.48 0.9768 QuantSR+ ×\\times2 4/4 37.91 0.9602 33.52 0.9165 32.09 0.8986 31.75 0.9250 38.46 0.9767 QuantSR+∗ ×\\times2 4/4 37.96 0.9605 33.60 0.9172 32.15 0.8990 31.79 0.9254 38.55 0.9770 DoReFa [65] ×\\times2 2/2 36.91 0.9470 32.55 0.9071 31.41 0.8868 29.60 0.8740 36.13 0.9410 PAMS [31] ×\\times2 2/2 34.04 0.8270 30.",
+    "Method Scale #Bit Set5 Set14 B100 Urban100 Manga109 (w/aw/a) PSNR SSIM PSNR SSIM PSNR SSIM PSNR SSIM PSNR SSIM Bicubic ×\\times2 -/- 33.66 0.9299 30.24 0.8688 29.56 0.8431 26.88 0.8403 30.80 0.9339 SwinIR_S [33] ×\\times2 32/32 38.14 0.9611 33.86 0.9206 32.31 0.9012 32.76 0.9340 39.12 0.9783 2DQuant [38] ×\\times2 4/4 37.87 0.9594 33.41 0.9161 32.02 0.8971 31.84 0.9251 38.31 0.9761 QuantSR [43] ×\\times2 4/4 38.10 0.9604 33.65 0.9186 32.21 0.8998 32.20 0.9295 38.85 0.9774 QuantSR+ ×\\times2 4/4 38.08 0.9608 33.86 0.9207 32.20 0.8999 32.31 0.9302 38.89 0.9776 2DQuant [38] ×\\times2 2/2 36.00 0.9497 31.98 0.9012 30.91 0.8810 28.62 0.8819 34.40 0.9602 QuantSR [43] ×\\times2 2/2 37.55 0.9587 33.12 0.9143 31.89 0.8958 30.96 0.9172 37.61 0.9745 QuantSR+ ×\\times2 2/2 37.67 0.9591 33.25 0.9145 31.91 0.8960 31.06 0.9178 37.85 0.9750 Bicubic ×\\times4 -/- 28.42 0.8104 26.00 0.7027 25.96 0.6675 23.14 0.6577 24.89 0.7866 SwinIR_S [33] ×\\times4 32/32 32.44 0.8976 28.77 0.7858 27.69 0.7406 26.47 0.7980 30.92 0.9151 2DQuant [38] ×\\times4 4/4 31.77 0.8867 28.30 0.7733 27.37 0.7278 25.71 0.7712 29.71 0.8972 ODM [20] ×\\times4 4/4 32.17 0.8920 28.59 0.7810 27.56 0.7360 26.06 0.7850 - - QuantSR [43] ×\\times4 4/4 32.18 0.8941 28.63 0.7822 27.59 0.7367 26.11 0.7871 30.49 0.9087 QuantSR+ ×\\times4 4/4 32.25 0.8944 28.65 0.7830 27.60 0.7376 26.18 0.7892 30.58 0.9096 2DQuant [38] ×\\times4 2/2 29.53 0.8372 26.86 0.7322 26.46 0.6927 23.84 0.6912 26.07 0.8163 QuantSR [43] ×\\times4 2/2 31.53 0.8845 28.16 0.7715 2",
+    "Method Scale #Bit (w/aw/a) PSNR↑\\uparrow SSIM↑\\uparrow LPIPS↓\\downarrow DISTS↓\\downarrow FID↓\\downarrow NIQE↓\\downarrow MUSIQ↑\\uparrow MANIQA↑\\uparrow CLIPIQA↑\\uparrow StableSR [52] ×\\times4 32/32 23.28 0.5733 0.3115 0.2049 24.55 4.7825 65.70 0.6171 0.6767 PAMS [31] ×\\times4 4/4 23.11 0.5379 0.4225 0.2886 89.99 3.7643 60.02 0.5083 0.7213 QuantSR [43] ×\\times4 4/4 23.37 0.5464 0.4203 0.2872 88.24 3.9060 58.27 0.4972 0.7176 QuantSR+ ×\\times4 4/4 23.43 0.5612 0.3965 0.2754 78.62 3.9905 57.52 0.4911 0.6942 PAMS [31] ×\\times4 2/2 17.88 0.3080 0.8730 0.4106 198.69 8.6302 39.66 0.3552 0.1861 QuantSR [43] ×\\times4 2/2 17.99 0.3127 0.8593 0.4102 193.29 8.2745 40.08 0.3536 0.1861 QuantSR+ ×\\times4 2/2 18.12 0.3155 0.8362 0.3965 176.50 8.1393 40.81 0.3669 0.1719 TABLE III: Quantitative comparison on diffusion-based SR backbones under quantization on DIV2K-Val.",
+    "Method Body H/T Factor Params (K) Ops (G) Set5 (PSNR) Hardware path Latency Bandwidth Throughput SRResNet 32/32 32/32 - 1,515 (0%) 90.1 (0%) 32.16 ZCU104 PS, ARM Cortex-A53 4.54 s 23 MB/s 0.22 FPS ODM [20] 4/4 32/32 ll 303 (↓\\downarrow 80.0%) 20.2 (↓\\downarrow 77.5%) 32.00 2.15 s 21 MB/s 0.47 FPS QuantSR [43] 4/4 32/32 cc 303 (↓\\downarrow 80.0%) 20.2 (↓\\downarrow 77.5%) 32.00 Body on PL + Head/Tail on PS 2.15 s 21 MB/s 0.47 FPS QuantSR+ 4/4 32/32 cc 303 (↓\\downarrow 80.0%) 20.2 (↓\\downarrow 77.5%) 32.13 2.15 s 21 MB/s 0.47 FPS QuantSR+ 4/4 8/8 cc 248 (↓\\downarrow 83.6%) 15.0 (↓\\downarrow 83.4%) 32.02 Body on PL + Head/Tail on PL 33 ms 6.2 MB/s 30.3 FPS ODM [20] 2/2 32/32 ll 161 (↓\\downarrow 89.4%) 10.9 (↓\\downarrow 87.9%) 31.81 2.13 s 21 MB/s 0.47 FPS QuantSR [43] 2/2 32/32 cc 161 (↓\\downarrow 89.4%) 10.9 (↓\\downarrow 87.9%) 31.30 Body on PL + Head/Tail on PS 2.13 s 21 MB/s 0.47 FPS QuantSR+ 2/2 32/32 cc 161 (↓\\downarrow 89.4%) 10.9 (↓\\downarrow 87.9%) 31.89 2.13 s 21 MB/s 0.47 FPS QuantSR+ 2/2 8/8 cc 108 (↓\\downarrow 92.9%) 5.8 (↓\\downarrow 93.7%) 31.76 Body on PL + Head/Tail on PL 24 ms 8.5 MB/s 41.7 FPS TABLE IV: Efficiency comparison on SRResNet (×\\times4, 16 residual blocks). The input size for calculating theoretical Ops is 3×256×2563\\times 256\\times 256. “Factor” denotes the scaling-factor granularity, where cc and ll indicate channel-wise and layer-wise scaling, respectively. Hardware metrics are evaluated on the AMD/Xilinx ZCU104 board with a ZU7EV FPGA using an LR i"
+  ],
+  "html_url": "https://arxiv.org/html/2605.22351v1"
+}
