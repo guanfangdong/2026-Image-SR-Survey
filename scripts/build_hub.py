@@ -355,7 +355,7 @@ def build_open_source(papers: list) -> str:
         paper, artifact = fmt_paper_and_artifact(r)
         all_rows.append(
             f"| {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | {esc(r['organization'])} | "
-            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {esc(r.get('license', 'TBD'))} | {paper} | {artifact} |"
+            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
         )
 
     cat_blocks = []
@@ -382,14 +382,14 @@ def build_open_source(papers: list) -> str:
 
     return f"""# Open-Source & Code-Listed Methods (`OPEN_SOURCE.md`)
 
-All **{len(released)}** methods from the 169-paper corpus with verified public code repositories, model weights, or benchmark datasets, alongside publication venue, repository license, and merged `Code / Weights` links. Unverified fields remain `TBD`.
+All **{len(released)}** methods from the 169-paper corpus with verified public code repositories, model weights, or benchmark datasets, alongside publication venue and merged `Code / Weights` links. Unverified fields remain `TBD`.
 
 [← Back to README](README.md) · [Paper-Only Tracker](PAPER_ONLY.md)
 
 ## Verified Code & Weights Directory ({len(released)} Entries)
 
-| Method | Venue | Category | Organization | Params | NFE | Status | License | Paper | Code / Weights |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| Method | Venue | Category | Organization | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {chr(10).join(all_rows)}
 
 ---
