@@ -4,10 +4,51 @@ from the single source of truth: data/papers.json.
 
 import json
 import os
+import re
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAPERS_JSON = os.path.join(ROOT, "data", "papers.json")
+
+INDUSTRY_GROUPS = [
+    ("Huawei (incl. Noah's Ark Lab)", "huawei", "One-step DriftSR/SMFSR, FLUX Rectification (AlloSR^2), Quantization (Q-DiT4SR), 2DGS & DuSRFlow", [r"\bhuawei\b"]),
+    ("Samsung (AIC-Toronto, SAIC-Cambridge, Research)", "samsung", "Multi-frame RAW/Burst (LatentBurst, GenMFSR, RAW-Domain, BurstGP), Text-Grounded SR, HIT-SR", [r"\bsamsung\b"]),
+    ("vivo (incl. BlueImage Lab)", "vivo", "Pixel-space HiFiPix, TinySR diffusion pruning, RCOD-SR realism control, Ada-RefSR", [r"\bvivo\b"]),
+    ("Alibaba Group (incl. ModelScope)", "alibaba", "Frozen DINOv3 RAESR, DetailScale-SR sliders, GraftSR/TexRefSR-141K, TEXTS-Diff", [r"\balibaba\b", r"\bmodelscope\b"]),
+    ("ByteDance", "bytedance", "Ultra-high-res DreamSR, OARS process-aware alignment, SkipSR token skipping", [r"\bbytedance\b"]),
+    ("Xiaomi / XiaomiEV", "xiaomi", "FSP-Diff dual-pathway one-step SR, Efficient-PBAN frequency/channel adaptation", [r"\bxiaomi"]),
+    ("MediaTek", "mediatek", "Continuous/diffusion hybrid FPLIA, Bridging Restoration & Generation (GDPO-SR)", [r"\bmediatek\b"]),
+    ("Kuaishou", "kuaishou", "Pixel-space orthogonal flow PixelSR, adversarial Sobolev alignment ASASR", [r"\bkuaishou\b"]),
+    (
+        "Microsoft, Intel, OPPO, Honor, Adobe & Other Industry Labs",
+        "other-industry-labs",
+        "Microsoft SPGSR, Intel CIDER, OPPO VOSR, Honor WorldSR, Adobe RefGC-SR^2, Ant ReDiC, EA, StepFun, Rockchip, Toyota, KUNBYTE",
+        [r"\bmicrosoft\b", r"\bintel\b", r"\boppo\b", r"\bhonor\b", r"\badobe\b", r"\bant group\b", r"^ea$", r"\bstepfun\b", r"\brockchip\b", r"\btoyota\b", r"\bkunbyte\b", r"\bancestry\b", r"\bjasper research\b"],
+    ),
+]
+
+ACADEMIC_GROUPS = [
+    ("Shanghai Jiao Tong University (SJTU)", "sjtu", "PixelIR, TEASR, VeriRef, TOLA, UniTele, IQ-LUT, Q-DiT4SR, PRISM & NTIRE 2026 organization", [r"shanghai jiao tong", r"\bsjtu\b"]),
+    ("Nanjing University (NJU) & NJUST", "nju-njust", "MeanFlow MFSR, OFTSR, DriftSR, SMFSR, GTASR, FoundDSR & disentangled priors", [r"nanjing university", r"\bnju\b", r"\bnjust\b"]),
+    ("Tsinghua University", "tsinghua", "VARestorer, PixelSR (Screen), Dynamic Expert-D4, DPAMixerSR, GTASR & CASR-DSAT", [r"\btsinghua\b"]),
+    ("Hong Kong Universities (PolyU, HKUST, CUHK)", "hong-kong-universities", "VOSR, DeLang-SR, LucidNFT, FlowSR & ContinuousSR", [r"\bpolyu\b", r"\bhkust\b", r"\bcuhk\b"]),
+    ("KAIST", "kaist", "FreqOrtho-SR, SAT Transformer, DualTSR, Tiled Prompts & STISR", [r"\bkaist\b"]),
+    ("Shanghai AI Lab & CAS (UCAS, CASIA, CIOMP)", "shanghai-ai-lab-cas", "VeriRef, TOLA, GraftSR, FreeTransformSR & RefReward-SR", [r"shanghai ai lab", r"\bcasia\b", r"\bciomp\b", r"\bucas\b", r"chinese academy"]),
+    ("Italian Vision Groups (U. Pisa / ISTI-CNR, Modena, Bologna)", "italian-vision-groups", "GigaBench, Resonant Brane Splatting, QuADA-GS, SPARK & GramSR", [r"isti-cnr", r"\bmodena\b", r"\bbologna\b"]),
+    ("UESTC", "uestc", "AlignVAR, TVQ&RAP, GTASR & Rarity-Aware Discrete Diffusion", [r"\buestc\b"]),
+    ("Zhejiang University", "zhejiang-university", "Fill2SR, RCOD-SR, TUDSR & Low-Light DTP", [r"zhejiang university"]),
+    ("Huazhong University of Science and Technology (HUST)", "hust", "RFMSR, LPNSR, TEXTS-Diff & edge-cloud adaptive T2I SR", [r"\bhust\b", r"huazhong university"]),
+    ("Xidian University", "xidian-university", "Mixture of Ranks (MoR), Semantic-Prompt SR, Expert-D4 & HDW-SR", [r"\bxidian\b"]),
+    ("ETH Zurich", "eth-zurich", "Graphene Ising Transformer, MAI 2026 Mobile NPU, QuantSR+ & Q-DiT4SR", [r"\beth zurich\b"]),
+    ("Yonsei University", "yonsei-university", "ReasonText / RTC, ENAF, Face CFA & Laplacian detail-loss audit", [r"\byonsei\b"]),
+    ("Seoul National University (SNU)", "snu", "VHA / VHA-bench hallucination audit, LA-SR & ENAF", [r"seoul national", r"\bsnu\b"]),
+    ("University of Science and Technology of China (USTC)", "ustc", "PhoenixSR heterogeneous distillation, Bird-SR & Low-Light DTP", [r"\bustc\b"]),
+    ("Northwestern Polytechnical University (NWPU)", "nwpu", "MeanSR trajectory learning, DualTSR & STISR", [r"northwestern polytechnical"]),
+    ("South China University of Technology (SCUT)", "scut", "SP-MoMamba, S^3-Diff & Morph-ISR", [r"south china university of technology"]),
+    ("Nankai University", "nankai-university", "FoundDSR, DNF-SR & Ada-RefSR", [r"\bnankai\b"]),
+    ("The University of Western Australia (UWA)", "uwa", "PODiff, INR-ASSR Empirical Analysis & SwinIFS", [r"western australia"]),
+    ("Other Active Multi-Paper Groups (Peking Univ., NTU, Chung-Ang, Kyungpook, Southeast Univ.)", "other-multi-paper-groups", "CASR, FRAMER, RefGC-SR^2, FiDeSR, GLYPH-SR, ReDiC, LaST-SR & Uncertainty-Guided LDM", [r"\bpeking\b", r"national taiwan", r"chung-ang", r"\bkyungpook\b", r"southeast university"]),
+]
 
 CATEGORY_META = [
     (
@@ -54,6 +95,22 @@ APP_CATEGORIES = [
     ("Reference-Based SR", "External entity retrieval, dual-mask texture grafting, and gated twin attention"),
     ("Mobile & Edge SR", "Smartphone telephoto zoom, smart glasses, and Snapdragon/Dimensity NPU deployment"),
 ]
+
+
+def match_group_papers(papers: list, patterns: list) -> list:
+    compiled = [re.compile(pat, re.I) for pat in patterns]
+    return [p for p in papers if any(rx.search(p.get("organization", "")) for rx in compiled)]
+
+
+def build_group_summary_rows(papers: list, groups: list) -> list:
+    rows = []
+    for name, anchor, focus, patterns in groups:
+        sub = match_group_papers(papers, patterns)
+        reps = ", ".join(esc(r["method"]) for r in sub[:4])
+        if len(sub) > 4:
+            reps += ", ..."
+        rows.append(f"| [{name}](GROUPS.md#{anchor}) | **{len(sub)}** | {focus} | {reps} |")
+    return rows
 
 
 def esc(text: str) -> str:
@@ -144,6 +201,9 @@ def build_readme(papers: list) -> str:
         cnt = cat_counts.get(name, 0)
         theme_rows.append(f"| [{name}](PAPERS.md#{anchor}) | **{cnt}** | {focus} |")
 
+    ind_summary_rows = build_group_summary_rows(papers, INDUSTRY_GROUPS)
+    acad_summary_rows = build_group_summary_rows(papers, ACADEMIC_GROUPS[:12])
+
     return f"""# Awesome Image Super-Resolution 2026
 
 A Living Survey and Research Hub for Image Super-Resolution
@@ -163,7 +223,7 @@ This repository is a living research hub built around the survey **[Image Super-
 
 The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
-**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
+**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [By Company & University](GROUPS.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
 
 ---
 
@@ -243,6 +303,26 @@ Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism
 
 ---
 
+## Research by Industry Vendor & University Group
+
+Full institution-indexed method tables (clicking any row jumps to that vendor or university's complete table): **[`GROUPS.md`](GROUPS.md)**. *(Multi-affiliation papers appear under each participating institution.)*
+
+### Tech Companies & Industry Research Labs
+
+| Company / Vendor | Papers | Primary Focus | Representative Methods |
+| :--- | :---: | :--- | :--- |
+{chr(10).join(ind_summary_rows)}
+
+### Major Universities & Research Institutes (Top 12 by 2026 Output)
+
+| University / Research Group | Papers | Primary Focus | Representative Methods |
+| :--- | :---: | :--- | :--- |
+{chr(10).join(acad_summary_rows)}
+
+*See all 20 university/consortium tables in **[`GROUPS.md`](GROUPS.md)**.*
+
+---
+
 ## Efficiency, Datasets & Protocol-Controlled Benchmarks
 
 - **[`EFFICIENCY.md`](EFFICIENCY.md):** Hardware-separated runtime/memory tables (Desktop `512^2`, Classical `64x64`, 2DGS Arbitrary-Scale, and Mobile INT8/FP16 NPU) plus filtered lists for `<10M`, `<100M`, `NFE=1`, `>=30 FPS`, Quantized, and VAE-Free SR.
@@ -260,6 +340,7 @@ Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism
 ├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
 ├── PAPERS.md                       # All 169 papers indexed by mechanism & tags (auto-generated)
 ├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
+├── GROUPS.md                       # Methods grouped by tech vendors & major university labs (auto-generated)
 ├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
 ├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)
 ├── EFFICIENCY.md                   # Hardware-conditioned latency, VRAM, NPU & topical filters
@@ -451,6 +532,56 @@ Tracking papers without a verified public repository yet so the community can mo
 """
 
 
+def build_groups(papers: list) -> str:
+    def render_section(heading_prefix: str, groups: list) -> tuple:
+        jump = []
+        blocks = []
+        for name, anchor, focus, patterns in groups:
+            sub = match_group_papers(papers, patterns)
+            jump.append(f"[{name.split('(')[0].strip()}](#{anchor})")
+            rows = []
+            for r in sub:
+                paper, artifact = fmt_paper_and_artifact(r)
+                rows.append(
+                    f"| `{r['id']}` | {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | "
+                    f"{esc(r['organization'])} | {esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
+                )
+            blocks.append(
+                f"### <a id=\"{anchor}\"></a>{name} ({len(sub)} Papers)\n\n"
+                f"*{focus}.*\n\n"
+                f"| ID | Method | Venue | Category | Full Affiliation | Params | NFE | Status | Paper | Code / Weights |\n"
+                f"| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |\n"
+                + "\n".join(rows)
+            )
+        return jump, blocks
+
+    ind_jump, ind_blocks = render_section("Industry", INDUSTRY_GROUPS)
+    acad_jump, acad_blocks = render_section("Academic", ACADEMIC_GROUPS)
+
+    return f"""# Research Output by Industry Vendor & University Group (`GROUPS.md`)
+
+Index of 2026 image super-resolution research organized by **tech companies / industrial labs** and **major universities / research institutes** from [`data/papers.json`](data/papers.json). Co-authored papers appear under each participating group.
+
+[← Back to README](README.md) · [All 169 Papers](PAPERS.md) · [Open-Source Directory](OPEN_SOURCE.md)
+
+**Industry Jump Links:** {' · '.join(ind_jump)}
+
+**University Jump Links:** {' · '.join(acad_jump)}
+
+---
+
+## Tech Companies & Industry Research Labs
+
+{chr(10).join(ind_blocks)}
+
+---
+
+## Major Universities & Research Institutes
+
+{chr(10).join(acad_blocks)}
+"""
+
+
 def main():
     with open(PAPERS_JSON, "r", encoding="utf-8") as f:
         papers = json.load(f)
@@ -460,6 +591,7 @@ def main():
         "NEWS.md": build_news(papers),
         "PAPERS.md": build_papers(papers),
         "OPEN_SOURCE.md": build_open_source(papers),
+        "GROUPS.md": build_groups(papers),
         "PAPER_ONLY.md": build_paper_only(papers),
     }
     for fname, content in outputs.items():

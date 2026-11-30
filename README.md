@@ -17,7 +17,7 @@ This repository is a living research hub built around the survey **[Image Super-
 
 The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
-**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
+**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [By Company & University](GROUPS.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
 
 ---
 
@@ -143,6 +143,45 @@ Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism
 
 ---
 
+## Research by Industry Vendor & University Group
+
+Full institution-indexed method tables (clicking any row jumps to that vendor or university's complete table): **[`GROUPS.md`](GROUPS.md)**. *(Multi-affiliation papers appear under each participating institution.)*
+
+### Tech Companies & Industry Research Labs
+
+| Company / Vendor | Papers | Primary Focus | Representative Methods |
+| :--- | :---: | :--- | :--- |
+| [Huawei (incl. Noah's Ark Lab)](GROUPS.md#huawei) | **8** | One-step DriftSR/SMFSR, FLUX Rectification (AlloSR^2), Quantization (Q-DiT4SR), 2DGS & DuSRFlow | DuSRFlow, DriftSR, FlowSR, SMFSR, ... |
+| [Samsung (AIC-Toronto, SAIC-Cambridge, Research)](GROUPS.md#samsung) | **6** | Multi-frame RAW/Burst (LatentBurst, GenMFSR, RAW-Domain, BurstGP), Text-Grounded SR, HIT-SR | TGSR, HIT-SR, BurstGP, LatentBurst, ... |
+| [vivo (incl. BlueImage Lab)](GROUPS.md#vivo) | **4** | Pixel-space HiFiPix, TinySR diffusion pruning, RCOD-SR realism control, Ada-RefSR | HiFiPix, Ada-RefSR, RCOD-SR, TinySR |
+| [Alibaba Group (incl. ModelScope)](GROUPS.md#alibaba) | **4** | Frozen DINOv3 RAESR, DetailScale-SR sliders, GraftSR/TexRefSR-141K, TEXTS-Diff | DetailScale-SR, RAESR, GraftSR / TexRefSR-141K, TEXTS-Diff |
+| [ByteDance](GROUPS.md#bytedance) | **3** | Ultra-high-res DreamSR, OARS process-aware alignment, SkipSR token skipping | DreamSR, OARS, SkipSR |
+| [Xiaomi / XiaomiEV](GROUPS.md#xiaomi) | **2** | FSP-Diff dual-pathway one-step SR, Efficient-PBAN frequency/channel adaptation | FSP-Diff, Efficient-PBAN |
+| [MediaTek](GROUPS.md#mediatek) | **2** | Continuous/diffusion hybrid FPLIA, Bridging Restoration & Generation (GDPO-SR) | FPLIA, Bridging Restoration and |
+| [Kuaishou](GROUPS.md#kuaishou) | **2** | Pixel-space orthogonal flow PixelSR, adversarial Sobolev alignment ASASR | PixelSR, ASASR |
+| [Microsoft, Intel, OPPO, Honor, Adobe & Other Industry Labs](GROUPS.md#other-industry-labs) | **13** | Microsoft SPGSR, Intel CIDER, OPPO VOSR, Honor WorldSR, Adobe RefGC-SR^2, Ant ReDiC, EA, StepFun, Rockchip, Toyota, KUNBYTE | SPGSR, CIDER, ReDiC, 4K Facial Assets, ... |
+
+### Major Universities & Research Institutes (Top 12 by 2026 Output)
+
+| University / Research Group | Papers | Primary Focus | Representative Methods |
+| :--- | :---: | :--- | :--- |
+| [Shanghai Jiao Tong University (SJTU)](GROUPS.md#sjtu) | **15** | PixelIR, TEASR, VeriRef, TOLA, UniTele, IQ-LUT, Q-DiT4SR, PRISM & NTIRE 2026 organization | PreciseRef / VeriRef, DetailScale-SR, UniTele, TOLA, ... |
+| [Nanjing University (NJU) & NJUST](GROUPS.md#nju-njust) | **8** | MeanFlow MFSR, OFTSR, DriftSR, SMFSR, GTASR, FoundDSR & disentangled priors | DriftSR, FoundDSR, Rarity-Aware Discrete Diffusion, SMFSR, ... |
+| [Tsinghua University](GROUPS.md#tsinghua) | **6** | VARestorer, PixelSR (Screen), Dynamic Expert-D4, DPAMixerSR, GTASR & CASR-DSAT | DPAMixerSR, PixelSR, Efficient Difficulty-Aware Dynamic, VARestorer, ... |
+| [Hong Kong Universities (PolyU, HKUST, CUHK)](GROUPS.md#hong-kong-universities) | **5** | VOSR, DeLang-SR, LucidNFT, FlowSR & ContinuousSR | DeLang-SR, FlowSR, VOSR, LucidNFT, ... |
+| [KAIST](GROUPS.md#kaist) | **5** | FreqOrtho-SR, SAT Transformer, DualTSR, Tiled Prompts & STISR | Coupled Continuous-Discrete Generation, FreqOrtho-SR, SAT, DualTSR, ... |
+| [Shanghai AI Lab & CAS (UCAS, CASIA, CIOMP)](GROUPS.md#shanghai-ai-lab-cas) | **5** | VeriRef, TOLA, GraftSR, FreeTransformSR & RefReward-SR | PreciseRef / VeriRef, TOLA, FreeTransformSR, GraftSR / TexRefSR-141K, ... |
+| [Italian Vision Groups (U. Pisa / ISTI-CNR, Modena, Bologna)](GROUPS.md#italian-vision-groups) | **5** | GigaBench, Resonant Brane Splatting, QuADA-GS, SPARK & GramSR | GigaBench, SPARK, Resonant Brane Splatting, QuADA-GS, ... |
+| [UESTC](GROUPS.md#uestc) | **4** | AlignVAR, TVQ&RAP, GTASR & Rarity-Aware Discrete Diffusion | Rarity-Aware Discrete Diffusion, AlignVAR, GTASR, TVQ&RAP |
+| [Zhejiang University](GROUPS.md#zhejiang-university) | **4** | Fill2SR, RCOD-SR, TUDSR & Low-Light DTP | Fill2SR, TUDSR, DTP (Low-Light), RCOD-SR |
+| [Huazhong University of Science and Technology (HUST)](GROUPS.md#hust) | **4** | RFMSR, LPNSR, TEXTS-Diff & edge-cloud adaptive T2I SR | RFMSR, LPNSR, TEXTS-Diff, Enhancing Text-to-Image Generation |
+| [Xidian University](GROUPS.md#xidian-university) | **4** | Mixture of Ranks (MoR), Semantic-Prompt SR, Expert-D4 & HDW-SR | Semantic-Prompt SR, Efficient Difficulty-Aware Dynamic, Mixture of Ranks, HDW-SR |
+| [ETH Zurich](GROUPS.md#eth-zurich) | **4** | Graphene Ising Transformer, MAI 2026 Mobile NPU, QuantSR+ & Q-DiT4SR | Graphene, MAI 2026 4K NPU (LiteRF), QuantSR+, Q-DiT4SR |
+
+*See all 20 university/consortium tables in **[`GROUPS.md`](GROUPS.md)**.*
+
+---
+
 ## Efficiency, Datasets & Protocol-Controlled Benchmarks
 
 - **[`EFFICIENCY.md`](EFFICIENCY.md):** Hardware-separated runtime/memory tables (Desktop `512^2`, Classical `64x64`, 2DGS Arbitrary-Scale, and Mobile INT8/FP16 NPU) plus filtered lists for `<10M`, `<100M`, `NFE=1`, `>=30 FPS`, Quantized, and VAE-Free SR.
@@ -160,6 +199,7 @@ Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism
 ├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
 ├── PAPERS.md                       # All 169 papers indexed by mechanism & tags (auto-generated)
 ├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
+├── GROUPS.md                       # Methods grouped by tech vendors & major university labs (auto-generated)
 ├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
 ├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)
 ├── EFFICIENCY.md                   # Hardware-conditioned latency, VRAM, NPU & topical filters
