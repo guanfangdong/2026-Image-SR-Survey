@@ -1,20 +1,192 @@
-# Image Super-Resolution in 2026: A Critical In-Depth Survey
+# Awesome Image Super-Resolution 2026
 
-[![IEEE PDF](https://img.shields.io/badge/PDF-IEEE%20Transactions%20Format-184e84)](2026_Image_SR_Survey_IEEE.pdf)
-[![GitHub Pages](https://img.shields.io/badge/Web-Interactive%20Survey-0f766e)](https://guanfangdong.github.io/2026-Image-SR-Survey/)
-[![Issues](https://img.shields.io/badge/Feedback-Open%20an%20Issue-b43a34)](https://github.com/guanfangdong/2026-Image-SR-Survey/issues)
+A Living Survey and Research Hub for Image Super-Resolution
 
-**Author:** Guanfang Dong (`guanfang@ualberta.ca`)  
-**Coverage Window:** January 1, 2026 – November 28, 2026 (395 PRISMA candidates → 169 core natural-image SR studies; 53 peer-reviewed venue papers + 116 arXiv preprints)
+[![Papers](https://img.shields.io/badge/Papers-169%20Core-184e84)](PAPERS.md)
+[![Living Survey](https://img.shields.io/badge/Status-Living%20Hub-0f766e)](NEWS.md)
+[![Edition](https://img.shields.io/badge/Edition-2026-4f46e5)](2026_Image_SR_Survey_IEEE.pdf)
+[![Survey PDF](https://img.shields.io/badge/PDF-IEEE%20Survey%20(25%20Pages)-b43a34)](2026_Image_SR_Survey_IEEE.pdf)
+[![Code Listed](https://img.shields.io/badge/Code%2FWeights%20Listed-42-2f8f57)](OPEN_SOURCE.md)
+[![Issues](https://img.shields.io/badge/Feedback-Open%20an%20Issue-orange)](https://github.com/guanfangdong/2026-Image-SR-Survey/issues)
 
-## Contents
-- **IEEE Transactions PDF (`2026_Image_SR_Survey_IEEE.pdf`):** Two-column IEEEtran manuscript featuring 9 original analytical charts/diagrams, 6 representative paper figures, 11 comparative tables (including a separated Pre-2026 vs. 2026 Dataset & Benchmark catalog), and 201 verified references.
-- **Interactive Web Companion (中文 / English):**
-  - [`index.html`](index.html) — Chinese interactive web edition with 169-paper searchable catalog and zoomable figures.
-  - [`index.en.html`](index.en.html) — English interactive web edition.
-- **LaTeX Source (`latex/`):** Modular IEEEtran source (`survey_ieee.tex`, `sections/`, `refs.bib`, `figs/`, `figs_own/`).
+---
 
-## AI Assistance, Verification, and Public Release Disclosure
-This literature survey was researched and organized with the assistance of **Gemini 4 Hydrogen**. Following initial evidence synthesis, **Guanfang Dong** verified experimental figures, benchmark counts, mathematical formulations, and citations against the primary papers, revised the analytical framing, and refined the exposition. Because this systematic synthesis proved helpful for navigating the rapid 2026 shift in image super-resolution, it is released publicly for the community.
+## Overview
 
-If you notice any factual error, metric discrepancy, missing 2026 work, or updated publication venue, please **[open a GitHub Issue](https://github.com/guanfangdong/2026-Image-SR-Survey/issues/new/choose)** or email `guanfang@ualberta.ca`, and the author will verify and update the manuscript promptly.
+This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](2026_Image_SR_Survey_IEEE.pdf)** (25 pages, IEEE Transactions format; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies** and 207 total references).
+
+The **PDF survey** resolves the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** solves what engineers and researchers check daily: finding verified code/weights, tracking release transitions from `Paper Only` to `Full Release`, comparing hardware-conditioned efficiency baselines, and indexing 2026 vs. pre-2026 datasets and benchmarks from one unified JSON database ([`data/papers.json`](data/papers.json)).
+
+**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers (P1–P6)](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
+
+---
+
+## Latest Updates
+
+Showing the 18 most recent entries from [`data/papers.json`](data/papers.json). Full chronological archive: **[`NEWS.md`](NEWS.md)**.
+
+| Date | Type | Method | Venue / Update |
+| :--- | :--- | :--- | :--- |
+| 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv 2026 Preprint |
+| 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv 2026 Preprint |
+| 2026.11.24 | Paper | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia |
+| 2026.11.20 | Paper | [CIDER](https://arxiv.org/abs/2611.26963) | arXiv 2026 Preprint |
+| 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv 2026 Preprint |
+| 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv 2026 Preprint |
+| 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 |
+| 2026.11.11 | Paper | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 |
+| 2026.11.09 | Paper | [Semantic-Prompt SR](https://arxiv.org/abs/2611.12025) | arXiv 2026 Preprint |
+| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv 2026 Preprint |
+| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 |
+| 2026.11.03 | Paper | [Weight-Space Prog.](https://arxiv.org/abs/2611.18690) | arXiv 2026 Preprint |
+| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv 2026 Preprint |
+| 2026.10.31 | Challenge | [MAI 2026 4K NPU (LiteRF)](https://arxiv.org/abs/2611.00963) | arXiv 2026 Preprint |
+| 2026.10.30 | Paper | [PBSR](https://arxiv.org/abs/2610.41258) | arXiv 2026 Preprint |
+| 2026.10.29 | Paper | [UniTele](https://arxiv.org/abs/2610.39617) | arXiv 2026 Preprint |
+| 2026.10.26 | Paper | [HiFiPix](https://arxiv.org/abs/2610.35515) | arXiv 2026 Preprint |
+| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | arXiv 2026 Preprint |
+
+---
+
+## Research Trends (2026 Key Findings)
+
+Six structural shifts characterize 2026 natural-image super-resolution (details in [the IEEE Survey PDF](2026_Image_SR_Survey_IEEE.pdf)):
+
+| # | Trend | Core Diagnosis & Shift | Representative Methods |
+| :-: | :--- | :--- | :--- |
+| **01** | **From Latent Space to Pixel Space** | Standard 4×–8× VAEs erase subpixel strokes before denoising; pixel residuals and pre-VAE bypasses eliminate that loss. | `SPGSR`, `HiFiPix`, `PGSR`, `PixelIR`, `PixelSR` |
+| **02** | **Vision Foundation Models** | Frozen self-supervised encoders (DINOv2/v3) replace lossy T2I VAEs and drop unnecessary text prompts on ordinary photos. | `RAESR`, `VOSR`, `SPGSR` |
+| **03** | **Single-Step Generation** | Teacher-free spatial drift, MeanFlow, and LQ-centered flows match or beat multi-step diffusion without 3-model VSD stacks. | `DriftSR`, `MFSR`, `SMFSR`, `RFMSR`, `AlloSR^2` |
+| **04** | **Controllable Fidelity and Perception** | Faithful and aesthetic rewards disagree 78%–91% of the time; practical pipelines separate LoRA profiles or expose continuous sliders. | `FoA-SR`, `DetailScale-SR`, `OARS`, `ASASR` |
+| **05** | **Knowledge-Grounded Restoration** | When local blur erases tiny text (<5 px) or exact logos/codes, contextual MLLM reasoning and gated reference transfer outperform OCR priors. | `ReasonText`, `WorldSR`, `PreciseRef`, `TGSR` |
+| **06** | **Hallucination-Aware Evaluation** | PSNR/SSIM correlate negatively on noisy DSLR GTs (DRealSR SRCC -0.355), and 51 metrics drop to 0.27 SRCC on diffusion outputs. | `Bridging Gap`, `DISRQAD`, `VHA / VHA+`, `MSIQ` |
+
+---
+
+## Open Source Methods & Engineering Index
+
+Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_SOURCE.md) indexes methods by deployment need and tracks verified `Code` / `Weights` URLs directly extracted from papers (`TBD` marks unverified fields).
+
+### Quick Entry by Application Scenario
+
+| Category | Corpus Count | Engineering Focus |
+| :--- | :---: | :--- |
+| [Classical SR](OPEN_SOURCE.md#classical-sr) | 6 papers | Bicubic regression baselines (Set5 / BSD100 / Urban100 / Manga109) |
+| [Real-World SR](OPEN_SOURCE.md#real-world-sr) | 91 papers | Unknown real degradations, DSLR/phone captures, and Real-ISR pipelines |
+| [Pixel-Space SR](OPEN_SOURCE.md#pixel-space-sr) | 7 papers | RGB residual generators and pre-VAE pixel grounding (no lossy VAE bottleneck) |
+| [Latent-Space SR](OPEN_SOURCE.md#latent-space-sr) | 73 papers | Latent DiT, diffusion, and vision-foundation latent space restoration |
+| [Single-Step SR](OPEN_SOURCE.md#single-step-sr) | 42 papers | NFE=1 flow matching, distribution drifting, MeanFlow, and one-step distillation |
+| [Lightweight SR](OPEN_SOURCE.md#lightweight-sr) | 31 papers | Compact operators, pruning, W4/W2 quantization, and lookup tables (LUTs) |
+| [Arbitrary-Scale SR](OPEN_SOURCE.md#arbitrary-scale-sr) | 15 papers | Non-integer zoom via 2D Gaussian splatting and implicit neural fields |
+| [Text & Face SR](OPEN_SOURCE.md#text-face-sr) | 23 papers | Scene-text restoration, contextual MLLM reading, and facial identity recovery |
+| [Reference-Based SR](OPEN_SOURCE.md#reference-based-sr) | 12 papers | External entity retrieval, dual-mask texture grafting, and gated twin attention |
+| [Mobile & Edge SR](OPEN_SOURCE.md#mobile-edge-sr) | 8 papers | Smartphone telephoto zoom, smart glasses, and Snapdragon/Dimensity NPU deployment |
+
+### Selected 2026 Methods Snapshot
+
+| Method | Organization | Domain | Params | NFE | Status | Paper | Code / Project | Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| SPGSR | Microsoft | Pixel | 31.8M (53.9M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2611.34418) | TBD | TBD |
+| PixelIR | SJTU | Pixel | 32.9M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2608.30782) | TBD | TBD |
+| RAESR | Alibaba / ModelScope, NJU | Feature | 415M dec (719M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04781) | TBD | TBD |
+| VOSR | OPPO, PolyU | Latent | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) | TBD |
+| DetailScale-SR | Alibaba / ModelScope, SJTU | Latent | TBD | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | TBD | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
+| Graphene | ETH Zurich | Physical | 13.0M | 1 | Code Only | [Paper](https://arxiv.org/abs/2611.11139) | [Code](https://github.com/skethz/Graphene) | TBD |
+| TGQ-MambaSR | TBD | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code](https://github.com/imaboybut/TGQ-MambaSR) | TBD |
+| VHA / VHA-bench | SNU / Yonsei | Evaluation | VLM + DINOv3 | - | Code Only | [Paper](https://arxiv.org/abs/2610.25770) | [Code](https://github.com/dhryougit/Hallucination-Assessment) | TBD |
+| K2N | TBD | Discrete | TBD | K-k | Code Only | [Paper](https://arxiv.org/abs/2608.01823) | [Code](https://github.com/BRL-SYSU/K2NSR) | TBD |
+| RFMSR | TBD | Latent | TBD | 1-many | Code Only | [Paper](https://arxiv.org/abs/2607.12753) | [Code](https://github.com/Faze-Hsw/RFMSR) | TBD |
+| FreqOrtho-SR | TBD | Physical+Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2606.28745) | [Code](https://github.com/sonhm3029/FreqOrtho-SR) | TBD |
+| FPLIA | MediaTek | Continuous | TBD | 1 / Diff. | Code Only | [Paper](https://arxiv.org/abs/2606.21910) | [Code](https://github.com/XUSean0118/FPLIA) | TBD |
+| DreamSR | ByteDance | Latent | TBD | Multi | Code Only | [Paper](https://arxiv.org/abs/2605.15682) | [Code](https://github.com/jerrydong0219/DreamSR) | TBD |
+| VARestorer | TBD | Discrete | 27.3M tuned | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.21450) | [Code](https://github.com/EternalEvan/VARestorer) | TBD |
+| Q-DiT4SR | Huawei, ETH Zurich, SJTU | Quantized | W4A6 / W4A4 | Multi / 1 | Code Only | [Paper](https://arxiv.org/abs/2602.01273) | [Code](https://github.com/xunzhang1128/Q-DiT4SR) | TBD |
+| OFTSR | NJU | Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2412.09465) | [Code](https://github.com/yuanzhi-zhu/OFTSR) | TBD |
+
+---
+
+## Paper-Only & Release Status Tracker
+
+We avoid labeling unreleased works indiscriminately as closed-source. [`PAPER_ONLY.md`](PAPER_ONLY.md) tracks transitions across an explicit **8-state release taxonomy**:
+
+| Status | Definition | Current Corpus Count |
+| :--- | :--- | :---: |
+| `Full Release` | Training code, inference code, and weights confirmed open | 0 |
+| `Inference Only` | Inference code and weights open; training pipeline withheld | 0 |
+| `Code Only` | Public code repository listed; weights unverified or missing | 40 |
+| `Weights Only` | Model weights/checkpoints posted (e.g., ModelScope/HF/Drive) without full code | 2 |
+| `Coming Soon` | Authors explicitly state code/weights will be released in the paper | 6 |
+| `Paper Only` | Paper available; no public repository or release timeline stated yet | 121 |
+| `Proprietary` | Commercial closed-source product or vendor API ([`INDUSTRY.md`](INDUSTRY.md)) | Tracked separately |
+| `Unknown` | Metadata / license / artifact availability awaiting verification | Ongoing |
+
+---
+
+## Commercial & Industrial Solutions
+
+Academic repositories often ignore deployed software and camera pipelines. **[`INDUSTRY.md`](INDUSTRY.md)** tracks five commercial/industrial categories (**Mobile Imaging**, **Commercial Software**, **Cloud Services**, **Edge Deployment**, and **Foundation Models**), strictly labeling marketing or unreviewed claims as **`Vendor Reported`** rather than mixing them into peer-reviewed benchmarks.
+
+---
+
+## Paper Collection (Original P1–P6 Mechanism Taxonomy)
+
+Every paper in [`PAPERS.md`](PAPERS.md) carries one primary academic pillar (**P1–P6**) and multiple engineering application tags:
+
+| Mechanism Pillar | Papers | Core Scope |
+| :--- | :---: | :--- |
+| [P1 · Observation Constraints & Efficiency](PAPERS.md#p1) | **31** | Physical operators, real-camera optics/RAW calibration, and 5-axis compression/quantization |
+| [P2 · Continuous Geometry & INR](PAPERS.md#p2) | **14** | Coordinate neural fields, explicit 2D Gaussian splatting, and scale-invariant diffusion |
+| [P3 · Discrete Representation & VAR](PAPERS.md#p3) | **8** | Multiscale H-RQVAE, truncated k-to-N autoregression, and decoupled discrete codebooks |
+| [P4 · Pixel Regression, Flow & Alignment](PAPERS.md#p4) | **75** | Pixel-space flows, vision foundations replacing VAEs, one-step drift, and preference alignment |
+| [P5 · Knowledge & Reference Grounding](PAPERS.md#p5) | **27** | MLLM contextual reasoning on unreadable text, world-knowledge search, and gated RefSR |
+| [P6 · Evaluation & Benchmarks](PAPERS.md#p6) | **14** | Metric collapse audits, hallucination VQA, protocol discrepancies, and NTIRE/MAI challenges |
+
+---
+
+## Efficiency, Datasets & Protocol-Controlled Benchmarks
+
+- **[`EFFICIENCY.md`](EFFICIENCY.md):** Hardware-separated runtime/memory tables (Desktop `512^2`, Classical `64x64`, 2DGS Arbitrary-Scale, and Mobile INT8/FP16 NPU) plus filtered lists for `<10M`, `<100M`, `NFE=1`, `>=30 FPS`, Quantized, and VAE-Free SR.
+- **[`DATASETS.md`](DATASETS.md):** Pre-2026 foundations (`2012–2025`: Set5–Manga109, DF2K, LSDIR, RealSR, DRealSR, RealLQ250) separated cleanly from 2026 benchmarks (`ScreenSR`, `UniTele`, `Real-Texts`, `ReasonText`, `TexRefSR-141K`, `VeriRef`, `GigaBench`, `DISRQAD`, `VHA-bench`, `NTIRE 2026`, `MAI 2026`).
+- **[`BENCHMARKS.md`](BENCHMARKS.md):** Shared-harness comparisons only (explicitly warning against copying unaligned cross-paper PSNR/MANIQA numbers).
+
+---
+
+## Repository Structure
+
+```text
+2026-Image-SR-Survey/
+├── 2026_Image_SR_Survey_IEEE.pdf   # Fixed-snapshot 25-page IEEE Transactions survey
+├── README.md                       # Research Hub overview & quick navigation (auto-generated)
+├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
+├── PAPERS.md                       # All 169 papers indexed by P1-P6 & tags (auto-generated)
+├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
+├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
+├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)
+├── EFFICIENCY.md                   # Hardware-conditioned latency, VRAM, NPU & topical filters
+├── DATASETS.md                     # Pre-2026 vs. 2026 datasets, metrics & competitions
+├── BENCHMARKS.md                   # Protocol-controlled benchmark comparisons & protocol traps
+├── CONTRIBUTING.md                 # Schema & PR guide for adding papers, code links, or corrections
+├── CITATION.cff                    # Standard citation metadata
+├── data/papers.json                # Unified single-source JSON database (169 core records)
+├── scripts/                        # Reproducible hub generators from data/papers.json
+└── latex/                          # Modular IEEEtran LaTeX source & figures
+```
+
+---
+
+## AI Assistance, Contributing & Citation
+
+This living survey and hub was researched and organized with the assistance of **Gemini 4 Hydrogen**, with all experimental metrics, URLs, and taxonomic assignments verified and revised by **Guanfang Dong** (`guanfang@ualberta.ca`). Because the systematic synthesis proved helpful for navigating the rapid 2026 shift in image super-resolution, it is maintained publicly for the community.
+
+- **Found an error, missing paper, or newly released GitHub repo?** See [`CONTRIBUTING.md`](CONTRIBUTING.md) or **[open a GitHub Issue](https://github.com/guanfangdong/2026-Image-SR-Survey/issues/new/choose)**.
+- **Archival Notice:** The PDF survey reflects the fixed PRISMA screening window (**Jan 1 – Nov 28, 2026**), while [`data/papers.json`](data/papers.json) is maintained continuously.
+
+```bibtex
+@misc{dong2026imagesrsurvey,
+  author       = {Guanfang Dong},
+  title        = {Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations},
+  year         = {2026},
+  howpublished = {\url{https://github.com/guanfangdong/2026-Image-SR-Survey}},
+  note         = {PRISMA cutoff: November 28, 2026}
+}
+```

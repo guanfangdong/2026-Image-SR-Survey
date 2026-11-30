@@ -13,3 +13,9 @@ scratch/
 *.tmp
 .DS_Store
 Thumbs.db
+
+# Deprecated legacy HTML web edition (replaced by Markdown + data/papers.json hub)
+index.html
+index.en.html
+styles.css
+app.js

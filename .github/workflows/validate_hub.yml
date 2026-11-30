@@ -1,0 +1,27 @@
+name: Validate Research Hub Database
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/papers.json"
+      - "scripts/**"
+  pull_request:
+    paths:
+      - "data/papers.json"
+      - "scripts/**"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate JSON schema and regenerate Markdown hub
+        run: |
+          python -c "import json; d=json.load(open('data/papers.json', encoding='utf-8')); assert len(d) >= 169; print('Verified papers.json entries:', len(d))"
+          python scripts/build_hub.py
+          git diff --exit-code README.md NEWS.md PAPERS.md OPEN_SOURCE.md PAPER_ONLY.md || (echo "Please run python scripts/build_hub.py before committing." && exit 1)

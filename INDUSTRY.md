@@ -1,0 +1,63 @@
+# Commercial & Industrial Solutions (`INDUSTRY.md`)
+
+Tracking deployed super-resolution systems, smartphone computational photography pipelines, desktop tools, cloud APIs, and industrial foundation efforts across five categories.
+
+> **Verification Policy:** Product capabilities without a peer-reviewed benchmark table are explicitly marked **`Vendor Reported`** and are **never** ranked inside academic comparison tables ([`BENCHMARKS.md`](BENCHMARKS.md)).
+
+[← Back to README](README.md) · [Efficiency & Edge NPU](EFFICIENCY.md)
+
+---
+
+## 1. Mobile Imaging & Smartphone Telephoto Pipelines
+
+| Organization / Product | Category | Release / Year | Public Paper / Code | Status | Technical Focus & Evidence Tag |
+| :--- | :--- | :---: | :--- | :---: | :--- |
+| **Google Pixel** (`Zoom Enhance` / `Photo Unblur`) | Mobile Imaging | 2024–2026 | Background papers (`InDI`, `Power of Context`) | `Proprietary` | On-device region diffusion upscaling and deblurring in Google Photos (**Vendor Reported** product; research published separately in TMLR / CVPR 2025). |
+| **StepFun & SJTU** (`UniTele`) | Smartphone Telephoto | 2026-10 | [arXiv:2610.39617](https://arxiv.org/abs/2610.39617) | `Paper Only` | Device-conditioned telephoto modeling across Huawei, Apple, and vivo; gains +2.43 dB paired PSNR on FLUX.2/Qwen-Image yet exposes wild-shot MUSIQ drop (65.60 → 58.27). |
+| **Samsung AI Toronto** (`RAW-Domain`) | Camera Sensor Optics | 2026-03 | [arXiv:2603.12493](https://arxiv.org/abs/2603.12493) | `Paper Only` | Calibrates per-device optical PSF kernels and Bayer RAW noise, reaching 32.41 dB / 1.19 MTF50 on unseen Pixel 6 Main captures. |
+| **Honor** (`WorldSR`) | Mobile / Cloud Retrieval SR | 2026-10 | [Project Page](https://gwanjyun.github.io/worldsr.github.io/) · [arXiv:2610.28423](https://arxiv.org/abs/2610.28423) | `Paper Only` | Entity-level web/gallery retrieval for logos, book covers, and faces (NeurIPS 2026; ~26 min offline runtime, ~72 GB RAM). |
+| **vivo BlueImage & BUPT** (`HiFiPix`) | Smartphone Real-ISR | 2026-10 | [arXiv:2610.35515](https://arxiv.org/abs/2610.35515) | `Coming Soon` | One-step pixel-space HiDream-O1 restoration with wavelet discriminator (0.27 s at 512²; 29.62 dB DRealSR). |
+
+---
+
+## 2. Commercial Desktop Software
+
+| Vendor & Product | Category | Deployment | Primary Use Case | Status | Evidence Tag |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **Topaz Labs** (`Topaz Photo AI` / `Gigapixel`) | Commercial Software | Desktop App & Plugins | Natural photographic restoration, noise reduction, and Recovery/Redefine upscaling | `Proprietary` | **Vendor Reported** (closed desktop models; no shared DF2K/RealSR open weights). |
+| **Adobe** (`Camera Raw / Photoshop Super Resolution`) | Commercial Software | Creative Cloud / Desktop | Fast 2× linear (4× pixel) raw mosaic upscaling integrated in ACR/Lightroom | `Proprietary` | **Vendor Reported** (closed raw-domain model). |
+
+---
+
+## 3. Cloud Services & Generative Upscaling APIs
+
+| Platform / Service | Category | Workflow | Positioning | Status | Evidence Tag |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **Magnific AI** | Cloud Services | Web App & API | Prompt-steered generative texture re-synthesis and creative detail injection | `Proprietary` | **Vendor Reported** (closed commercial cloud pipeline prioritizing aesthetic re-synthesis over pixel fidelity). |
+| **SUPIR Cloud Ecosystem** | Cloud / Open Ecosystem | Hosted API / Local GPU | Context-aware wild restoration backed by large T2I priors | Open / Hosted | Open research codebase (`yu2024supir`) wrapped by third-party cloud APIs; benchmarked across 2026 audits ([`BENCHMARKS.md`](BENCHMARKS.md)). |
+
+---
+
+## 4. Edge Deployment & Mobile NPU Champions
+
+| Organization / Method | Hardware Target | Precision | Reported Latency & Size | Paper / Code | Status |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **AntYSP** (`LiteRF`, MAI 2026 Winner) | Snapdragon 8 Elite Gen 5 NPU | INT8 (QNN) | 4.33 ms for 720p→4K (×3), 54.9 KB, 29.96 dB | [arXiv:2611.00963](https://arxiv.org/abs/2611.00963) | `Paper Only` |
+| **ZTE_cv** (MAI 2026 FP16 Winner) | MediaTek Dimensity 9500 NPU | FP16 (Neuron) | 110 ms for 720p→4K (×3), 30.91 dB | [arXiv:2611.00963](https://arxiv.org/abs/2611.00963) | `Paper Only` |
+| **XiaomiMM** (`SPANV2`, NTIRE 2026 Efficient) | GPU (CUDA fused kernel) | FP16/FP32 | 4.810 ms (0.139M params, 9.11G FLOPs) | [arXiv:2604.03198](https://arxiv.org/abs/2604.03198) | `Paper Only` |
+| **VIPSL** (NTIRE 2026 Mobile Real-SR) | Mobile GPU/NPU track | Distilled | 113.85× speedup vs. 1-step diffusion baseline | [Code](https://github.com/jiatongli2024/NTIRE2026_Mobile_RealWorld_ImageSR) | `Code Only` |
+
+---
+
+## 5. Industrial Lab Foundation & Generative SR Models (2026)
+
+| Lab / Organization | Method | Date | Substrate / Paradigm | Paper / Code | Status |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **Microsoft** | `SPGSR` | 2026-11 | 31.8M RGB residual + frozen DINOv2 (1 step, 18.05 ms) | [arXiv:2611.34418](https://arxiv.org/abs/2611.34418) | `Paper Only` |
+| **Alibaba / ModelScope** | `DetailScale-SR` | 2026-11 | Qwen-Image-2.1 continuous detail slider `s ∈ [0,1]` | [ModelScope Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) | `Weights Only` |
+| **Alibaba & UC Berkeley** | `RAESR` | 2026-10 | Frozen 23-layer DINOv3-L replacing VAE (37.2 ms) | [arXiv:2610.04781](https://arxiv.org/abs/2610.04781) | `Paper Only` |
+| **Huawei Noah's Ark & NJU** | `DriftSR` | 2026-10 | Discriminator-free spatial feature drift (0.195 s) | [arXiv:2610.04819](https://arxiv.org/abs/2610.04819) | `Paper Only` |
+| **ByteDance Seed** | `DreamSR` | 2026-05 | Dual-branch tiling for ≥4K without hallucinations (86 s) | [Code](https://github.com/jerrydong0219/DreamSR) | `Code Only` |
+| **Kuaishou & CASIA** | `ASASR` | 2026-05 | Sobolev Riemannian flow alignment (ICML 2026) | [arXiv:2605.23264](https://arxiv.org/abs/2605.23264) | `Paper Only` |
+| **OPPO & PolyU** | `VOSR` | 2026-04 | Vision-only DiT without T2I text priors (CVPR 2026) | [Code](https://github.com/cswry/VOSR) | `Code Only` |
+| **Samsung AI Cambridge** | `HIT-SR` | 2026-05 | 300M hierarchical H-RQVAE + DPO (ICML 2026) | [arXiv:2605.14891](https://arxiv.org/abs/2605.14891) | `Paper Only` |

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this survey PDF or the unified paper database, please cite it as below."
+title: "Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations"
+authors:
+  - family-names: Dong
+    given-names: Guanfang
+    email: guanfang@ualberta.ca
+type: software
+repository-code: "https://github.com/guanfangdong/2026-Image-SR-Survey"
+url: "https://github.com/guanfangdong/2026-Image-SR-Survey"
+date-released: 2026-11-29
+keywords:
+  - image super-resolution
+  - diffusion models
+  - flow matching
+  - pixel-space restoration
+  - visual representation learning
+  - preference alignment
+  - multimodal reasoning
+  - perceptual quality assessment

@@ -1,35 +1,34 @@
-name: "Survey Correction, Omission, or Update"
-description: "Report a factual error, metric/table discrepancy, missing 2026 paper, or updated venue status."
-title: "[Correction] "
-labels: ["correction", "triage"]
+name: "Hub Update, Code Release, or Survey Correction"
+description: "Report a newly released GitHub repo/weights, submit a 2026/2027 SR paper, or flag a correction."
+title: "[Update] "
+labels: ["triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve **Image Super-Resolution in 2026**! Please provide details below and the author (Guanfang Dong, guanfang@ualberta.ca) will verify and update the survey promptly.
+        Thank you for contributing to **Awesome Image Super-Resolution 2026**! Please share verified links below so the author (Guanfang Dong, guanfang@ualberta.ca) can update `data/papers.json` and the survey promptly.
   - type: dropdown
-    id: target
+    id: kind
     attributes:
-      label: Affected Version / Location
+      label: Update Type
       options:
-        - IEEE Transactions PDF (`2026_Image_SR_Survey_IEEE.pdf`)
-        - English Web Survey (`index.en.html`)
-        - Chinese Web Survey (`index.html`)
-        - Paper Catalog (`data/papers_catalog.js`)
-        - Multiple / All
+        - Code / Weights Released (Paper Only -> Open Source)
+        - New Paper / Dataset / Benchmark
+        - Commercial / Industrial SR Solution
+        - Correction in IEEE Survey PDF or Hub Tables
     validations:
       required: true
   - type: input
-    id: section
+    id: method
     attributes:
-      label: Section, Table, Figure, or Paper ID
-      placeholder: "e.g., Table IX, Fig. 12, or arXiv:2610.04781"
+      label: Method Name, Paper ID, or Section
+      placeholder: "e.g., SPGSR (arXiv:2611.34418) or Table IX"
     validations:
       required: true
   - type: textarea
-    id: description
+    id: details
     attributes:
-      label: Issue Details & Suggested Fix
-      description: Please quote the current text/number and link to the primary paper, official code, or venue page.
+      label: Details & Primary Source URLs
+      description: Include arXiv/conference link, official GitHub/HuggingFace URL, license, or hardware test conditions (GPU, resolution, precision).
     validations:
       required: true
