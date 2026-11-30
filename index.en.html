@@ -1433,6 +1433,12 @@
       </tbody>
     </table>
   </div>
+  <h3>10.1 Alignment with Broader AI Talks, Technical Essays, and Position Papers</h3>
+  <ul>
+    <li><strong>Pixel-space denoising vs. latent compression and JEPA embeddings (Q1):</strong> In CVPR 2026, Tianhong Li and Kaiming He (<em>Back to Basics / JiT</em>, arXiv:2511.13720) argue that natural data occupies a low-dimensional manifold in high-dimensional pixel space while noise does not, enabling plain patch ViTs to denoise raw pixels without VAEs. In parallel, Google DeepMind's Sander Dieleman analyzes compressed latent trade-offs (<em>Generative modelling in latent space</em>, 2025) and spectral hierarchy (<em>Diffusion is spectral autoregression</em>, 2024), while Yann LeCun's JEPA framework warns against wasting capacity on unpredictable raw pixels. Bridging clean pixel prediction and frozen visual embeddings on INT8 mobile NPUs defines Q1.</li>
+    <li><strong>The Bitter Lesson, test-time compute, and verification asymmetry (Q2, Q4, Q5):</strong> Rich Sutton's <em>The Bitter Lesson</em> (2019) and recent conference talks and essays by Noam Brown, Ilya Sutskever, and Andrej Karpathy highlight that general inference-time search and learned verifiers outscale hand-crafted heuristics when verification is easier than generation. Routing heavy MLLM reasoning only to ambiguous ROIs (Q4) and turning verification asymmetry into hallucination-safe RL rewards and clean benchmarks (Q2, Q5) turns that principle into practical SR pipelines.</li>
+    <li><strong>Inverse-problem foundations for mobile photography (Q3, Q6):</strong> Across CVPR 2025 (<em>The Power of Context</em>, arXiv:2503.14503), TMLR (<em>InDI</em>), and public notes on on-device Zoom Enhance, Google Research's Peyman Milanfar and Mauricio Delbracio emphasize uniting principled inverse-problem denoising, multimodal context, and hardware-ready iteration for mobile imaging (motivating Q3 and Q6).</li>
+  </ul>
 </section>
 
 <section id="sec-audit" class="survey-section">

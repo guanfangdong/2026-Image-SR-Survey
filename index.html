@@ -1430,6 +1430,12 @@
       </tbody>
     </table>
   </div>
+  <h3>10.1 与顶会前沿演讲、技术博客及经典 AI 论断的呼应</h3>
+  <ul>
+    <li><strong>像素空间去噪 vs. 潜空间压缩与 JEPA 表征预测（对应 Q1）：</strong>Tianhong Li 与 Kaiming He 在 CVPR 2026 论文 <em>Back to Basics / JiT</em>（arXiv:2511.13720）指出，自然图像位于高维像素空间中的低维流形而噪声并非如此，从而使纯像素 ViT 能够绕开 VAE 直接去噪；Google DeepMind 的 Sander Dieleman 在其技术博客（<em>Generative modelling in latent space</em>, 2025；<em>Diffusion is spectral autoregression</em>, 2024）中剖析了压缩潜空间的保真度代价与频谱层级性；而 Yann LeCun 在顶会演讲及 JEPA 立场文章中强调应避免在不可预测像素上浪费容量。在手机端侧 INT8 NPU 上统一像素残差预测与冻结视觉表征基底，正是 Q1 的核心挑战。</li>
+    <li><strong>苦涩的教训（The Bitter Lesson）、测试时计算与验证不对称性（对应 Q2、Q4、Q5）：</strong>Rich Sutton 的经典文章《The Bitter Lesson》（2019）以及 Noam Brown、Ilya Sutskever、Andrej Karpathy 在 2024–2026 年的公开演讲与讨论反复强调：通用搜索与推理期计算（test-time compute）结合学习型验证器（verification），其扩展性终将胜过人工启发式。在 2026 年 SR 中，将 31B MLLM 推理与实体搜索严格路由至极小不确定 ROI（Q4），并将双向 VQA 核验优势转化为防刷分 RL 奖励与清洁评测协议（Q2、Q5），正是该思想在底层视觉中的直接落地。</li>
+    <li><strong>移动摄影中的逆问题理论与多模态上下文（对应 Q3、Q6）：</strong>Google Research 的 Peyman Milanfar 与 Mauricio Delbracio 在 CVPR 2025（<em>The Power of Context</em>, arXiv:2503.14503）、TMLR（<em>InDI</em>）以及面向 Pixel Zoom Enhance 等端侧扩散功能的公开技术解读中，持续主张以严谨的逆问题去噪与多模态上下文替代脆性手工管线——这直接对应 Q3（真实退化下的 2D 高斯泼溅鲁棒化）与 Q6（跨设备光学与 RAW 物理退化的无偏协同训练）。</li>
+  </ul>
 </section>
 
 <section id="sec-audit" class="survey-section">
