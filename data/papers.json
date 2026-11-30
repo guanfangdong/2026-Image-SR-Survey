@@ -81,12 +81,12 @@
       "Lightweight SR"
     ],
     "paper_url": "https://arxiv.org/abs/2611.31984",
-    "code_url": "",
+    "code_url": "https://github.com/nathan66666/WaveSR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
+    "params": "414K",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Recently, physics-inspired neural networks have gained widespread attention due to their interpretability.",
@@ -118,7 +118,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "291M deploy (378M student)",
     "nfe": "Distilled",
     "latency": "~13 FPS (120p->960p)",
     "summary": "Existing game super-resolution methods typically operate at moderate upscaling factors, struggling to recover fine visual details from extremely low-resolution inputs (e.g., 120p).",
@@ -150,7 +150,7 @@
     "project_url": "",
     "release_status": "Weights Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "Qwen-Image 2.1 + LoRA",
     "nfe": "Multi / 1",
     "latency": "TBD",
     "summary": "Real-world image super-resolution often seeks the most detailed plausible reconstruction, although more detail is not always desirable.",
@@ -170,7 +170,7 @@
       "Han Yue",
       "Chen Xia"
     ],
-    "organization": "TBD",
+    "organization": "Southeast University, Fuzhou University, Ant Group, University of Michigan",
     "category": "Reasoning & Reference Grounding",
     "domain": "Smart-Glasses",
     "tags": [
@@ -233,7 +233,7 @@
       "Jinho Jeong",
       "Seon Joo Kim"
     ],
-    "organization": "SNU / Yonsei",
+    "organization": "Yonsei University",
     "category": "Reasoning & Reference Grounding",
     "domain": "MLLM+Bench",
     "tags": [
@@ -241,10 +241,10 @@
       "Text & Face SR"
     ],
     "paper_url": "https://arxiv.org/abs/2611.15449",
-    "code_url": "",
-    "weights_url": "",
-    "project_url": "",
-    "release_status": "Paper Only",
+    "code_url": "https://github.com/jasonleex1995/TAISR_needs_Reasoning",
+    "weights_url": "https://huggingface.co/datasets/Jasonleex1995/ReasonText",
+    "project_url": "https://jasonleex1995.github.io/TAISR_needs_Reasoning",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "Gemma 4 31B",
     "nfe": "MLLM+SR",
@@ -261,7 +261,7 @@
     "authors": [
       "Xiao Tan"
     ],
-    "organization": "TBD",
+    "organization": "Xidian University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Latent",
     "tags": [
@@ -300,9 +300,9 @@
     ],
     "paper_url": "https://arxiv.org/abs/2611.11139",
     "code_url": "https://github.com/skethz/Graphene",
-    "weights_url": "",
+    "weights_url": "https://github.com/skethz/Graphene/releases/tag/reference-checkpoints",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "13.0M",
     "nfe": "1",
@@ -333,13 +333,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2611.10485",
     "code_url": "https://github.com/moriyaya/DeLang-SR",
-    "weights_url": "",
+    "weights_url": "https://github.com/moriyaya/DeLang-SR/releases/tag/v1.0.0",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "SD3",
+    "params": "SD3 + 4.48M LoRA",
     "nfe": "Multi",
-    "latency": "TBD",
+    "latency": "0.448 s",
     "summary": "Image super-resolution in the dark is fundamentally challenged by extreme spatial heterogeneity: severely underexposed and noisy regions demand aggressive generative enhancement...",
     "last_verified": "2026-11-29"
   },
@@ -353,7 +353,7 @@
       "Chenzhi Zheng",
       "Zhuoran Zheng"
     ],
-    "organization": "TBD",
+    "organization": "Jinan University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -385,7 +385,7 @@
       "Yen-Chieh Ouyang",
       "Tsung-Jung Liu"
     ],
-    "organization": "TBD",
+    "organization": "National Chung Hsing University",
     "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
@@ -419,7 +419,7 @@
       "Shihao Wang",
       "Liwen Zhang"
     ],
-    "organization": "TBD",
+    "organization": "MAI 2026 Challenge Consortium (ETH Zurich et al.)",
     "category": "Evaluation & Benchmarks",
     "domain": "Mobile NPU",
     "tags": [
@@ -448,7 +448,7 @@
       "Yuki Kondo",
       "Norimichi Ukita"
     ],
-    "organization": "TBD",
+    "organization": "Toyota Technological Institute & Toyota Motor Corp.",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -529,7 +529,7 @@
     "project_url": "",
     "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
+    "params": "207.1M tuned (7.77B HiDream-O1)",
     "nfe": "1",
     "latency": "0.27 s (512x512; 17.63 GB VRAM)",
     "summary": "Diffusion-based real-world image super-resolution suffers from limited reconstruction fidelity due to information loss in VAE-based latent representations.",
@@ -547,7 +547,7 @@
       "Pierluigi Zama Ramirez",
       "Luigi Di Stefano"
     ],
-    "organization": "TBD",
+    "organization": "University of Bologna & Ca' Foscari University of Venice",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -555,12 +555,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2610.31644",
     "code_url": "",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/datasets/Fusco6/GigaBench",
     "project_url": "https://matteofusconi.github.io/GigaBench",
-    "release_status": "Paper Only",
+    "release_status": "Weights Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "Learnable Representations (LRs) can fit parametric families of functions to diverse kinds of signals.",
     "last_verified": "2026-11-29"
@@ -589,9 +589,9 @@
     ],
     "paper_url": "https://arxiv.org/abs/2610.28423",
     "code_url": "",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/datasets/gwanjyun/worldsr_results",
     "project_url": "https://gwanjyun.github.io/worldsr.github.io/",
-    "release_status": "Paper Only",
+    "release_status": "Weights Only",
     "license": "TBD",
     "params": "TBD",
     "nfe": "Multi",
@@ -613,7 +613,7 @@
       "Chao Zhou",
       "Mingwen Shao"
     ],
-    "organization": "TBD",
+    "organization": "China University of Petroleum (East China) & Kuaishou",
     "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
@@ -645,7 +645,7 @@
       "Jaeyoo Park",
       "Bohyung Han"
     ],
-    "organization": "SNU / Yonsei",
+    "organization": "Seoul National University",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
@@ -653,13 +653,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2610.25770",
     "code_url": "https://github.com/dhryougit/Hallucination-Assessment",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/datasets/dhryou/VHA-bench",
     "project_url": "https://dhryougit.github.io/Hallucination-Assessment-pages/",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "VLM + DINOv3",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
+    "params": "8,767M (VHA) / 85M (VHA+)",
     "nfe": "-",
-    "latency": "-",
+    "latency": "101 s (VHA) / 17 ms (VHA+)",
     "summary": "Generative image super-resolution produces visually realistic high-resolution images, but may also introduce hallucinations by adding unsupported content or altering existing de...",
     "last_verified": "2026-11-29"
   },
@@ -673,7 +673,7 @@
       "Jinwoo Chung",
       "Jangho Kim"
     ],
-    "organization": "TBD",
+    "organization": "Kookmin University",
     "category": "Physical Operators & Compression",
     "domain": "Quantized",
     "tags": [
@@ -685,7 +685,7 @@
     "weights_url": "",
     "project_url": "",
     "release_status": "Code Only",
-    "license": "TBD",
+    "license": "Apache-2.0",
     "params": "W4A4 / W2A2",
     "nfe": "1",
     "latency": "2.23x faster on Jetson Orin Nano",
@@ -706,7 +706,7 @@
       "Qirui Yang",
       "Jingyu Yang"
     ],
-    "organization": "TBD",
+    "organization": "Tianjin University & Huawei",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -721,9 +721,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "5.02M (0.65M flow)",
+    "nfe": "1",
+    "latency": "0.47 s (5 ms flow)",
     "summary": "Dual-lens super-resolution (DuSR) aims to enhance a wide-angle low-resolution (LR) image by exploiting a telephoto reference (Ref) image.",
     "last_verified": "2026-11-29"
   },
@@ -741,7 +741,7 @@
       "Faraz Ali",
       "Tristan Ty Aumentado-Armstrong"
     ],
-    "organization": "TBD",
+    "organization": "Samsung AI Center Toronto, AMD, University of Toronto, Vector Institute, York University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -773,7 +773,7 @@
       "Egor Chistov",
       "Dmitriy Vatolin"
     ],
-    "organization": "TBD",
+    "organization": "Lomonosov Moscow State University",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
@@ -782,9 +782,9 @@
     ],
     "paper_url": "https://arxiv.org/abs/2610.09077",
     "code_url": "",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/datasets/visualprior/DISRQAD",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Weights Only",
     "license": "TBD",
     "params": "14,000 MOS",
     "nfe": "-",
@@ -806,7 +806,7 @@
       "Lei Luo",
       "Yong Guo"
     ],
-    "organization": "Huawei, NJU",
+    "organization": "Nanjing University, NJUST, Huawei",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -841,7 +841,7 @@
       "Hua Yuan",
       "Per-Olof Persson"
     ],
-    "organization": "Alibaba / ModelScope, NJU",
+    "organization": "UC Berkeley, Alibaba Group, University of Michigan",
     "category": "Pixel Flows & Alignment",
     "domain": "Feature",
     "tags": [
@@ -870,7 +870,7 @@
       "Xingfu Yi",
       "Xiaoxue Yu"
     ],
-    "organization": "TBD",
+    "organization": "Zhejiang University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -879,12 +879,12 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2609.33582",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/Xingfu-Yi/Fill2SR",
+    "weights_url": "https://huggingface.co/yixingfu/Fill2SR",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
+    "params": "0.65B tuned (FLUX.1-Fill)",
     "nfe": "Multi",
     "latency": "TBD",
     "summary": "Recent real-world image super-resolution (SR) methods often adapt text-to-image (T2I) backbones with ControlNet-style branches or spatial conditioning tokens, which increases me...",
@@ -904,7 +904,7 @@
       "Chubin Zhang",
       "Yansong Tang"
     ],
-    "organization": "TBD",
+    "organization": "Tsinghua University (SIGS)",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -917,8 +917,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "383K (24.7G MAdds)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "While content-adaptive schemes have delivered notable advances in image super-resolution (SR), existing approaches typically focus on texture complexity and ignore intrinsic deg...",
     "last_verified": "2026-11-29"
@@ -937,7 +937,7 @@
       "Xiang Li",
       "Jian Yang"
     ],
-    "organization": "NJU, Nankai VCIP",
+    "organization": "NJUST, NUS, Nankai University, Nanjing University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -945,14 +945,14 @@
       "Arbitrary-Scale SR"
     ],
     "paper_url": "https://arxiv.org/abs/2609.32323",
-    "code_url": "",
+    "code_url": "https://github.com/yanzq95/FoundDSR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "51.85M (-S) / 657.44M",
+    "nfe": "1",
+    "latency": "16 ms (-S) / 27 ms",
     "summary": "We introduce FoundDSR, a generalizable foundation model for robust depth reconstruction across unseen data distributions using RGB-D pairs.",
     "last_verified": "2026-11-29"
   },
@@ -970,7 +970,7 @@
       "Yue Zhao",
       "Jiaming Guo"
     ],
-    "organization": "TBD",
+    "organization": "University of Science and Technology of China (USTC)",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -1018,7 +1018,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "2.46M tuned",
     "nfe": "1",
     "latency": "0.132 s",
     "summary": "Text image super-resolution (TSR) aims to recover visually faithful and readable text under unknown degradations.",
@@ -1033,7 +1033,7 @@
     "authors": [
       "Mahmoud Saeedi Kelishami"
     ],
-    "organization": "TBD",
+    "organization": "Islamic Azad University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -1065,7 +1065,7 @@
       "Rui Zhang",
       "Chun-Le Guo"
     ],
-    "organization": "Nankai VCIP",
+    "organization": "Nankai University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1076,13 +1076,13 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2609.15120",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/SHH-Han/DNF-SR",
+    "weights_url": "https://huggingface.co/hanshuhao/DNFSR",
     "project_url": "",
-    "release_status": "Coming Soon",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "FLUX.1-Kontext + LoRA",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Benefiting from the powerful generative priors of diffusion models, diffusion-based real-world image super-resolution (Real-ISR) methods have demonstrated impressive performance...",
     "last_verified": "2026-11-29"
@@ -1099,7 +1099,7 @@
       "Kishor Upla",
       "Kiran Raja"
     ],
-    "organization": "TBD",
+    "organization": "SVNIT Surat",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1107,14 +1107,14 @@
       "Latent-Space SR"
     ],
     "paper_url": "https://arxiv.org/abs/2609.11201",
-    "code_url": "",
+    "code_url": "https://github.com/Jay042003/CEM-TUDASR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "2.67M (164.9G FLOPs)",
+    "nfe": "1",
+    "latency": "167.59 ms",
     "summary": "Wireless Capsule Endoscopy (WCE) enables non-invasive visualization of the gastrointestinal tract, but its miniaturized optics, sensor limitations, and wireless transmission con...",
     "last_verified": "2026-11-29"
   },
@@ -1129,7 +1129,7 @@
       "Nobin Sarwar",
       "Md Rizwan Parvez"
     ],
-    "organization": "TBD",
+    "organization": "UMBC & QCRI (HBKU)",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1138,13 +1138,13 @@
       "Reference-Based SR"
     ],
     "paper_url": "https://arxiv.org/abs/2609.06490",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/dipta007/OracleZoom",
+    "weights_url": "https://huggingface.co/dipta007/OracleZoom",
     "project_url": "https://dipta007.github.io/OracleZoom/",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "7.1M LoRA (SD3)",
+    "nfe": "Multi",
     "latency": "TBD",
     "summary": "Recursive image Super-Resolution (SR) reaches extreme magnification by feeding each prediction back into the same model, like zooming into an image again and again.",
     "last_verified": "2026-11-29"
@@ -1161,7 +1161,7 @@
       "Jianing Wang",
       "Xiaodong Wan"
     ],
-    "organization": "TBD",
+    "organization": "CIOMP, Chinese Academy of Sciences",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -1192,7 +1192,7 @@
       "Marcella Cornia",
       "Lorenzo Baraldi"
     ],
-    "organization": "TBD",
+    "organization": "University of Modena and Reggio Emilia",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1206,7 +1206,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "274K tuned (frozen DiT)",
     "nfe": "TBD",
     "latency": "TBD",
     "summary": "Real-world image super-resolution (SR) increasingly relies on Diffusion Transformer (DiT) backbones, whose internal activations can be dominated by a small number of massive cha...",
@@ -1223,7 +1223,7 @@
       "Zhaojie Pan",
       "Langkun Chen"
     ],
-    "organization": "TBD",
+    "organization": "Southeast University",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -1235,7 +1235,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "1,516K (1.52M)",
     "nfe": "1",
     "latency": "0.856 ms (local window, 66.79 MB)",
     "summary": "Single-image super-resolution (SISR) requires global context modeling for structurally consistent reconstruction.",
@@ -1255,7 +1255,7 @@
       "Jing Qin",
       "Yifei Lou"
     ],
-    "organization": "TBD",
+    "organization": "UNC Chapel Hill & Texas Tech University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1286,7 +1286,7 @@
       "Wenjun Zhang",
       "Jiezhang Cao"
     ],
-    "organization": "SJTU",
+    "organization": "Shanghai Jiao Tong University",
     "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
@@ -1317,7 +1317,7 @@
       "Ren Wang",
       "Yung-Yu Chuang"
     ],
-    "organization": "TBD",
+    "organization": "National Taiwan University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1349,7 +1349,7 @@
       "Sibin Deng",
       "Honggang Qi"
     ],
-    "organization": "TBD",
+    "organization": "Alibaba Group & UCAS",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
@@ -1359,13 +1359,13 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2608.25334",
-    "code_url": "",
+    "code_url": "https://github.com/Yuqifan1117/GraftSR",
     "weights_url": "",
-    "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "project_url": "https://yuqifan1117.github.io/GraftSR/",
+    "release_status": "Code Only",
+    "license": "Apache-2.0",
     "params": "TBD",
-    "nfe": "Multi",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Diffusion-based real-world image super-resolution (SR) achieves impressive perceptual quality but inherently suffers from severe texture hallucination.",
     "last_verified": "2026-11-29"
@@ -1383,7 +1383,7 @@
       "Yung-Che Wang",
       "Jen-Shiun Chiang"
     ],
-    "organization": "TBD",
+    "organization": "Tamkang University",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -1395,7 +1395,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "987K (x4)",
     "nfe": "1",
     "latency": "Runs on Raspberry Pi 5",
     "summary": "Sparse attention mechanisms, which score all token pairs but propagate only the strongest, now underpin the most efficient Transformers for lightweight image super-resolution.",
@@ -1420,12 +1420,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2608.15349",
     "code_url": "https://github.com/nmduonggg/ENAF",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/18b3QKaDJdrd9y0KwtrWU2Vp9nHxvfTZH?usp=drive_link",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "Dynamic (43%-77% FSRCNN FLOPs)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "To accelerate single image super-resolution (SISR) networks on large images (2K-8K), many recent approaches decompose an image into small patches and dynamically determine an ex...",
     "last_verified": "2026-11-29"
@@ -1444,7 +1444,7 @@
       "Jinqiu Sun",
       "Yanning Zhang"
     ],
-    "organization": "TBD",
+    "organization": "Northwestern Polytechnical University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1458,9 +1458,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "131.3M (46.2G FLOPs)",
+    "nfe": "1",
+    "latency": "26.39 ms",
     "summary": "Diffusion-based super-resolution (SR) achieves strong perceptual quality but requires costly iterative denoising.",
     "last_verified": "2026-11-29"
   },
@@ -1476,7 +1476,7 @@
       "Anbin Xiong",
       "Erli Meng"
     ],
-    "organization": "Xiaomi",
+    "organization": "Xiaomi Corporation",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -1491,9 +1491,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "2.06B (2.44T FLOPs)",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.15 s",
     "summary": "Real-world image super-resolution (Real-ISR) aims to reconstruct high-quality (HQ) images from low-quality (LQ) inputs subject to diverse real-world degradations.",
     "last_verified": "2026-11-29"
   },
@@ -1508,17 +1508,17 @@
       "Yuyao Zhang",
       "Yu-Wing Tai"
     ],
-    "organization": "Dartmouth",
+    "organization": "Dartmouth College",
     "category": "Pixel Flows & Alignment",
     "domain": "Pixel+Latent",
     "tags": [
       "Pixel-Space SR"
     ],
     "paper_url": "https://arxiv.org/abs/2608.09133",
-    "code_url": "",
+    "code_url": "https://github.com/Rain-sy/PGSR",
     "weights_url": "",
-    "project_url": "",
-    "release_status": "Paper Only",
+    "project_url": "https://rain-sy.github.io/projects/PGSR/",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
     "nfe": "20",
@@ -1535,7 +1535,7 @@
     "authors": [
       "Ajeet Kumar Verma"
     ],
-    "organization": "TBD",
+    "organization": "IIT Jammu",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -1549,7 +1549,7 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "This paper presents doctoral research on adaptive video super-resolution and perceptual quality modeling under real-world conditions.",
     "last_verified": "2026-11-29"
@@ -1568,7 +1568,7 @@
       "Jinqiu Sun",
       "Yanning Zhang"
     ],
-    "organization": "TBD",
+    "organization": "Northwestern Polytechnical University & KAIST",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -1581,9 +1581,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "203M",
+    "nfe": "4",
+    "latency": "132 ms",
     "summary": "Scene text image super-resolution (STISR) aims to recover visually plausible appearance while preserving character semantics from degraded inputs.",
     "last_verified": "2026-11-29"
   },
@@ -1601,7 +1601,7 @@
       "Jiawen Liu",
       "Jiazhou Chen"
     ],
-    "organization": "TBD",
+    "organization": "South China University of Technology",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1613,8 +1613,8 @@
     "project_url": "",
     "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "0.83M",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Accurate diagnosis in Digital Pathology (DP) relies on high-resolution whole-slide images, yet clinical deployment is often limited by hardware costs.",
     "last_verified": "2026-11-29"
@@ -1633,7 +1633,7 @@
       "Haolin Chen",
       "Xi Zhong"
     ],
-    "organization": "TBD",
+    "organization": "South China University of Technology",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1664,7 +1664,7 @@
       "Benjia Zhou",
       "Dan Zeng"
     ],
-    "organization": "TBD",
+    "organization": "Sun Yat-Sen University & Beijing Institute of Technology",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
@@ -1672,13 +1672,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2608.01823",
     "code_url": "https://github.com/BRL-SYSU/K2NSR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/qyp2000/VARSR",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "1.21B",
     "nfe": "K-k",
-    "latency": "TBD",
+    "latency": "0.51 s",
     "summary": "Hallucination remains a persistent challenge in generative super-resolution (GSR), where reconstructed results may contain visually plausible yet weakly supported content, struc...",
     "last_verified": "2026-11-29"
   },
@@ -1694,7 +1694,7 @@
       "Jie Zhou",
       "Jiwen Lu"
     ],
-    "organization": "TBD",
+    "organization": "Tsinghua University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1706,8 +1706,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "1.7M",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Screen content images are generally composed of texts and graphics.",
     "last_verified": "2026-11-29"
@@ -1723,7 +1723,7 @@
       "Taewan Kim",
       "Jiwoo Kang"
     ],
-    "organization": "TBD",
+    "organization": "Yonsei University & Dongduk Women's University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1757,7 +1757,7 @@
       "Le Zhang",
       "Guangtao Zhai"
     ],
-    "organization": "TBD",
+    "organization": "UESTC, Nanjing University, SJTU",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete / VAR",
     "tags": [
@@ -1769,9 +1769,9 @@
     "project_url": "",
     "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
+    "params": "8,081M (8.08B)",
     "nfe": "TBD",
-    "latency": "TBD",
+    "latency": "1.63 s",
     "summary": "Continuous diffusion models have become the dominant paradigm for photo-realistic image Super-Resolution (SR), but they typically formulate reconstruction as continuous signal-l...",
     "last_verified": "2026-11-29"
   },
@@ -1780,7 +1780,7 @@
     "method": "Efficient Difficulty-Aware Dynamic",
     "title": "Efficient Difficulty-Aware Dynamic Routing for Diffusion-Based Real-World Image Super-Resolution",
     "date": "2026-07-17",
-    "venue": "ICML 2026",
+    "venue": "arXiv Preprint",
     "authors": [
       "Xue Wu",
       "Kang Zhao",
@@ -1789,7 +1789,7 @@
       "Jingwei Xin",
       "Nannan Wang"
     ],
-    "organization": "TBD",
+    "organization": "Xidian University & Tsinghua University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1804,8 +1804,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "1.63B (1.81T FLOPs)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Diffusion-based methods have achieved impressive performance in real-world image super-resolution (Real-ISR) by leveraging large pre-trained stable diffusion (SD) models as powe...",
     "last_verified": "2026-11-29"
@@ -1821,7 +1821,7 @@
       "Tianyao Luo",
       "Jicheng Liu"
     ],
-    "organization": "TBD",
+    "organization": "Huazhong University of Science and Technology (HUST)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -1830,13 +1830,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2607.12753",
     "code_url": "https://github.com/Faze-Hsw/RFMSR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/frozen2001/RFMSR",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "655.9M / 1.74B",
     "nfe": "1-many",
-    "latency": "TBD",
+    "latency": "58-59 ms (1-step)",
     "summary": "Generative image super-resolution (ISR) methods typically sample from a standard Gaussian prior and transport the sample to the data distribution, where the low-quality (LQ) inp...",
     "last_verified": "2026-11-29"
   },
@@ -1849,7 +1849,7 @@
     "authors": [
       "Jeongsoo Kim"
     ],
-    "organization": "TBD",
+    "organization": "Independent Researcher",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1857,12 +1857,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2607.11088",
     "code_url": "https://github.com/jwgdmkj/CUST",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/jsookim/CUST",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "309K (-S) / 740K (-B)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Recently, Vision Transformer (ViT)-based models have exhibited remarkable performance in image super-resolution.",
     "last_verified": "2026-11-29"
@@ -1878,7 +1878,7 @@
       "Antonella DiLillo",
       "James Storer"
     ],
-    "organization": "TBD",
+    "organization": "Brandeis University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
@@ -1892,7 +1892,7 @@
     "project_url": "",
     "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "0.87M (-S) / 2.55M",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Face super-resolution is the task of increasing the resolution of an image containing a face thereby adding finer detail.",
@@ -1909,7 +1909,7 @@
       "Yuxuan Li",
       "Zijie Cui"
     ],
-    "organization": "TBD",
+    "organization": "Jilin University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1938,7 +1938,7 @@
       "Karthik Sivarama Krishnan",
       "Koushik Sivarama Krishnan"
     ],
-    "organization": "TBD",
+    "organization": "Ancestry & Independent Researcher",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -1961,14 +1961,14 @@
     "method": "Robust Face Super-Resolution",
     "title": "Robust Face Super-Resolution and Recognition Through Multi-Feature Aggregation in Diffusion Models",
     "date": "2026-07-06",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "J. Braz. Comput. Soc. 2026",
     "authors": [
       "Marcelo dos Santos",
       "Rayson Laroca",
       "João Carlos Raposo Neves",
       "David Menotti"
     ],
-    "organization": "TBD",
+    "organization": "Federal University of Paraná",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -1976,10 +1976,10 @@
       "Text & Face SR"
     ],
     "paper_url": "https://arxiv.org/abs/2607.05702",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/marcelowds/fasrpp",
+    "weights_url": "https://drive.google.com/file/d/1fPV0w2XR-svCjqkgKnOU9qpRq6GYgnpL/view?usp=drive_link",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -1997,7 +1997,7 @@
       "Joonkyu Park",
       "Kyoung Mu Lee"
     ],
-    "organization": "TBD",
+    "organization": "Seoul National University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -2010,9 +2010,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "16.7M",
     "nfe": "TBD",
-    "latency": "TBD",
+    "latency": "0.6 s",
     "summary": "Single image super-resolution aims to reconstruct high-resolution (HR) images from low-resolution (LR) inputs.",
     "last_verified": "2026-11-29"
   },
@@ -2029,17 +2029,17 @@
       "Fabio Carrara",
       "Marco Di Benedetto"
     ],
-    "organization": "TBD",
+    "organization": "University of Pisa & ISTI-CNR",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR"
     ],
     "paper_url": "https://arxiv.org/abs/2606.29453",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/GiulioFede/ResonantBraneSplatting",
+    "weights_url": "https://huggingface.co/spaces/FedericoGiulio/ResonantBraneSplatting",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -2060,7 +2060,7 @@
       "Fabio Carrara",
       "Marco Di Benedetto"
     ],
-    "organization": "TBD",
+    "organization": "University of Pisa & ISTI-CNR",
     "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
@@ -2072,7 +2072,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "EDSR/RDN + 2DGS",
     "nfe": "1 (2DGS)",
     "latency": "65 ms (x12, 720x720)",
     "summary": "Arbitrary-Scale Super-Resolution (ASR) aims to reconstruct high-resolution images at any continuous magnification.",
@@ -2091,7 +2091,7 @@
       "Dam Hoang Phuong",
       "Daeyoung Kim"
     ],
-    "organization": "TBD",
+    "organization": "KAIST",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical+Latent",
     "tags": [
@@ -2102,13 +2102,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2606.28745",
     "code_url": "https://github.com/sonhm3029/FreqOrtho-SR",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/19UrZGeJZBJ5h4omqRmEOLqoTx-Mk36HF?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
+    "params": "1.30B",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.30 s",
     "summary": "Diffusion prior-based methods have shown impressive results in real-world image super-resolution (ISR), yet two key challenges persist: balancing pixel-level fidelity with seman...",
     "last_verified": "2026-11-29"
   },
@@ -2124,7 +2124,7 @@
       "Wojciech Kozłowski",
       "Maciej Zięba"
     ],
-    "organization": "TBD",
+    "organization": "Wrocław University of Science and Technology",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -2156,7 +2156,7 @@
       "Zeng Tao",
       "Xuan Tong"
     ],
-    "organization": "TBD",
+    "organization": "Fudan University",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -2170,7 +2170,7 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "Fidelity and perceptual quality are two inherently competing and conflicting objectives in the image super-resolution (SR) task.",
     "last_verified": "2026-11-29"
@@ -2196,11 +2196,11 @@
     ],
     "paper_url": "https://arxiv.org/abs/2606.21910",
     "code_url": "https://github.com/XUSean0118/FPLIA",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/1H_4WW_DFd-OSKvRPuCrZKXqE9Ytvw12C?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
+    "params": "98.4M total (2.2M SwinIR + 92.1M LDM)",
     "nfe": "1 / Diff.",
     "latency": "TBD",
     "summary": "Arbitrary-scale image super-resolution (ASISR) aims to reconstruct high-resolution images from low-resolution inputs over a continuous range of upscaling factors.",
@@ -2218,7 +2218,7 @@
       "Sunghoon Im",
       "Kyong Hwan Jin"
     ],
-    "organization": "TBD",
+    "organization": "Korea University & DGIST",
     "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
@@ -2226,11 +2226,11 @@
     ],
     "paper_url": "https://arxiv.org/abs/2606.19901",
     "code_url": "https://github.com/MingyuChoi-run/LSM",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/mingyurun/LSM-pretrained/",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
+    "params": "783K (light) / 9.9M (-S) / 12.9M",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Linear recurrent unit (LRU), designed with a principled formulation for stable linear recurrence, has demonstrated promising accuracy and robustness on long-range dependency tasks.",
@@ -2259,14 +2259,14 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2606.16188",
-    "code_url": "",
+    "code_url": "https://github.com/MediaX-SJTU/TEASR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "20B-class DiT",
+    "release_status": "Code Only",
+    "license": "Apache-2.0",
+    "params": "20B (Qwen-Image)",
     "nfe": "1-30",
-    "latency": "TBD",
+    "latency": "0.72 / 2.48 / 10.31 s",
     "summary": "Diffusion models excel in Real-World Image Super-Resolution (Real-ISR) due to their powerful generative priors but suffer from slow iterative sampling.",
     "last_verified": "2026-11-29"
   },
@@ -2282,7 +2282,7 @@
       "Soo Ye Kim",
       "Jihyong Oh"
     ],
-    "organization": "TBD",
+    "organization": "Chung-Ang University & Adobe Research",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -2290,10 +2290,10 @@
       "Reference-Based SR"
     ],
     "paper_url": "https://arxiv.org/abs/2606.15158",
-    "code_url": "",
+    "code_url": "https://github.com/CMLab-Korea/arXiv26-RefGC-SR2",
     "weights_url": "",
     "project_url": "https://cmlab-korea.github.io/RefGC-SR2/",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -2311,7 +2311,7 @@
       "Amjad Mahdi Alqarni",
       "Peizhong Ju"
     ],
-    "organization": "TBD",
+    "organization": "University of Kentucky",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -2326,8 +2326,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "Multi",
+    "params": "FLUX.2-dev + LoRA (r=64)",
+    "nfe": "16",
     "latency": "TBD",
     "summary": "Real-world image super-resolution (SR) is often designed with a single restoration objective, despite the current capacity of generative models to produce multiple high-quality ...",
     "last_verified": "2026-11-29"
@@ -2343,7 +2343,7 @@
       "Yitong Dong",
       "Xian Wei"
     ],
-    "organization": "TBD",
+    "organization": "East China Normal University & Zhejiang University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -2355,7 +2355,7 @@
     "code_url": "https://github.com/wuer5/TUDSR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Coming Soon",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -2376,7 +2376,7 @@
       "Ziyang Gu",
       "Shizhuang Weng"
     ],
-    "organization": "TBD",
+    "organization": "Anhui University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -2388,8 +2388,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "26.60M",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Methods based on implicit neural representations have demonstrated superior performance in Screen Content Image Super-Resolution (SCISR) .",
     "last_verified": "2026-11-29"
@@ -2405,7 +2405,7 @@
       "Seongmin Hwang",
       "Moongu Jeon"
     ],
-    "organization": "TBD",
+    "organization": "GIST (Korea)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -2465,7 +2465,7 @@
       "Rong Fu",
       "Erkang Cheng"
     ],
-    "organization": "TBD",
+    "organization": "University of Macau, Nullmax, HFUT",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -2479,7 +2479,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "127M tuned",
     "nfe": "TBD",
     "latency": "TBD",
     "summary": "Real-world image super-resolution (Real-ISR) requires balancing structural fidelity to degraded observations with realistic detail synthesis.",
@@ -2499,21 +2499,21 @@
       "William T. Freeman",
       "Congyue Deng"
     ],
-    "organization": "TBD",
+    "organization": "MIT",
     "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
       "Arbitrary-Scale SR"
     ],
     "paper_url": "https://arxiv.org/abs/2605.26032",
-    "code_url": "",
+    "code_url": "https://github.com/JazzyCH/SKILD",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "Multi",
-    "latency": "TBD",
+    "release_status": "Code Only",
+    "license": "MIT",
+    "params": "121.12M",
+    "nfe": "1000",
+    "latency": "102.8 ms/step",
     "summary": "Creating images from noise is image generation; reconstructing fine details from coarse inputs is super-resolution.",
     "last_verified": "2026-11-29"
   },
@@ -2531,7 +2531,7 @@
       "Liang Chen",
       "Jinshan Pan"
     ],
-    "organization": "NJU, PolyU",
+    "organization": "South China University of Technology",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -2543,8 +2543,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "271K (-T) / 559K (-B)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "State space models (SSMs) have emerged as an efficient paradigm for single-image super-resolution (SR) due to their linear complexity and long-range modeling capabilities.",
     "last_verified": "2026-11-29"
@@ -2571,12 +2571,12 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2605.23264",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/wafer-bob/ASASR",
+    "weights_url": "https://huggingface.co/wafer-bob/ASASR",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
+    "params": "SD2.1 + 14.8M-29.5M adv.",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Generative priors in Image Super-Resolution (SR) often compromise faithful restoration, we attribute this limitation to a fundamental spectral misalignment between isotropic obj...",
@@ -2596,7 +2596,7 @@
       "Jinyang Guo",
       "Michele Magno"
     ],
-    "organization": "TBD",
+    "organization": "ETH Zurich & Shanghai Jiao Tong University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -2611,9 +2611,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "108K-161K (ZCU104)",
+    "nfe": "1",
+    "latency": "24 ms (FPGA 41.7 FPS)",
     "summary": "Low-bit quantization is widely used to compress super-resolution (SR) models and reduce storage and computation costs for deployment on resource-limited devices.",
     "last_verified": "2026-11-29"
   },
@@ -2626,7 +2626,7 @@
     "authors": [
       "Leonid Bedratyuk"
     ],
-    "organization": "TBD",
+    "organization": "Khmelnytsky National University",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -2635,13 +2635,13 @@
       "Datasets & Evaluation"
     ],
     "paper_url": "https://arxiv.org/abs/2605.17588",
-    "code_url": "",
+    "code_url": "https://github.com/LeonidBed/msiq-metrics",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "release_status": "Code Only",
+    "license": "MIT",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "Assessing the quality of single image super-resolution (SISR) results remains an open methodological problem.",
     "last_verified": "2026-11-29"
@@ -2660,7 +2660,7 @@
       "Kaihao Zhang",
       "Wanglong Lu"
     ],
-    "organization": "TBD",
+    "organization": "Wenzhou University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -2672,9 +2672,9 @@
     "weights_url": "",
     "project_url": "",
     "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "license": "Apache-2.0",
+    "params": "948K",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Image super-resolution (SR) aims to reconstruct high-quality, high-resolution (HR) images from low-resolution (LR) inputs and plays a critical role in various downstream applica...",
     "last_verified": "2026-11-29"
@@ -2704,10 +2704,10 @@
     "code_url": "https://github.com/jerrydong0219/DreamSR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "Multi",
+    "params": "SDXL + ControlNet (DiT)",
+    "nfe": "1+16",
     "latency": "86 s (H20, 2560x1440)",
     "summary": "Large-scale pre-trained diffusion models have been extensively adopted for real-world image Super-Resolution because of their powerful generative priors through textual guidance.",
     "last_verified": "2026-11-29"
@@ -2737,9 +2737,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "300M",
+    "params": "310M",
     "nfe": "1 pass",
-    "latency": "TBD",
+    "latency": "0.25 s",
     "summary": "We introduce a multi-scale Image Super Resolution (ISR) method building on recent advances in Visual Auto-Regressive (VAR) modeling.",
     "last_verified": "2026-11-29"
   },
@@ -2756,7 +2756,7 @@
       "Marco Fiorucci",
       "Lamberto Ballan"
     ],
-    "organization": "TBD",
+    "organization": "University of Padua",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -2770,9 +2770,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "7.1M / 7.3M",
+    "nfe": "1",
+    "latency": "2.61-4.20 ms (GPU)",
     "summary": "Face image super-resolution aims to recover high-resolution facial images from severely degraded inputs.",
     "last_verified": "2026-11-29"
   },
@@ -2789,7 +2789,7 @@
       "Yulun Zhang",
       "Xiaokang Yang"
     ],
-    "organization": "TBD",
+    "organization": "Shanghai Jiao Tong University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -2799,12 +2799,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2605.13027",
     "code_url": "https://github.com/faithxuz/PRISM",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/13JYNihOVVU-GD6N4zEiqrSTIBX34xXGe?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "SD3",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Text image super-resolution (Text-SR) requires more than visually plausible detail synthesis: slight errors in stroke topology may alter character identity and break readability.",
     "last_verified": "2026-11-29"
@@ -2823,7 +2823,7 @@
       "Zhixin Wang",
       "Long Peng"
     ],
-    "organization": "TBD",
+    "organization": "CUHK & Huawei Noah's Ark Lab",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -2833,11 +2833,11 @@
     ],
     "paper_url": "https://arxiv.org/abs/2605.12377",
     "code_url": "https://github.com/jiaqixuac/FlowSR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/chunjie-spring/FlowSR",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
+    "params": "SD2.1 + LoRA (r=32)",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Diffusion models (DMs) have demonstrated remarkable success in real-world image super-resolution (SR), yet their reliance on time-consuming multi-step sampling largely hinders t...",
@@ -2856,7 +2856,7 @@
       "Zejia Fan",
       "Jiaying Liu"
     ],
-    "organization": "TBD",
+    "organization": "Peking University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -2900,14 +2900,14 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2605.09328",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/wzhu121/SMFSR",
+    "weights_url": "https://huggingface.co/zw121/SMFSR/tree/main",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
+    "params": "366.2M tuned (SD3.5-M)",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.22 s",
     "summary": "Pre-trained text-to-image (T2I) diffusion models have shown strong potential for real-world image super-resolution (Real-ISR), owing to their noise-started generation process th...",
     "last_verified": "2026-11-29"
   },
@@ -2925,7 +2925,7 @@
       "Nahid Md Lokman Hossain",
       "Xinfeng Xu"
     ],
-    "organization": "TBD",
+    "organization": "Yangzhou University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -2956,7 +2956,7 @@
       "Matthew Rayson",
       "Nicole L. Jones"
     ],
-    "organization": "TBD",
+    "organization": "University of Western Australia",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -2968,9 +2968,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "0.20M (POD K=40)",
+    "nfe": "Multi",
+    "latency": "0.08 s",
     "summary": "Probabilistic super-resolution of high-dimensional spatial fields using diffusion models is often computationally prohibitive due to the cost of operating directly in pixel space.",
     "last_verified": "2026-11-29"
   },
@@ -2986,17 +2986,17 @@
       "Andres Mendez-Vazquez",
       "Eduardo Rodriguez-Tello"
     ],
-    "organization": "TBD",
+    "organization": "Cinvestav Guadalajara",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
     ],
     "paper_url": "https://arxiv.org/abs/2605.01459",
-    "code_url": "",
+    "code_url": "https://github.com/RINavarro/SRGAN-CKAN",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -3016,7 +3016,7 @@
       "Haohong Wang",
       "Aggelos K. Katsaggelos"
     ],
-    "organization": "TBD",
+    "organization": "Northwestern University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -3049,7 +3049,7 @@
       "Marcella Cornia",
       "Lorenzo Baraldi"
     ],
-    "organization": "TBD",
+    "organization": "University of Modena and Reggio Emilia",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3059,12 +3059,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2604.25457",
     "code_url": "https://github.com/aimagelab/GramSR",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/file/d/16oWlbvj6Qt8Cps2kTcpWEvj020AemREh/view?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Despite recent advances, single-image super-resolution (SR) remains challenging, especially in real-world scenarios with complex degradations.",
     "last_verified": "2026-11-29"
@@ -3083,7 +3083,7 @@
       "Wei-Chen Chiu",
       "Ching-Chun Huang"
     ],
-    "organization": "TBD",
+    "organization": "National Yang Ming Chiao Tung University & MediaTek",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3118,7 +3118,7 @@
       "Angela Ning Ye",
       "Zhiming Hu"
     ],
-    "organization": "Samsung AI",
+    "organization": "Samsung AI Center Toronto & University of Toronto",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -3131,7 +3131,7 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Burst image super resolution (BISR) aims to construct a single high-resolution (HR) image by aggregating information from multiple low-resolution (LR) frames, relying on tempora...",
     "last_verified": "2026-11-29"
@@ -3148,7 +3148,7 @@
       "Karam Park",
       "Pilkyu Park"
     ],
-    "organization": "TBD",
+    "organization": "Samsung Research",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -3181,7 +3181,7 @@
       "Pedro Felzenszwalb",
       "Rashid Zia"
     ],
-    "organization": "TBD",
+    "organization": "Brown University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -3213,7 +3213,7 @@
       "Yanzhe Jing",
       "Yansong Tang"
     ],
-    "organization": "TBD",
+    "organization": "Tsinghua University",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
@@ -3223,10 +3223,10 @@
     ],
     "paper_url": "https://arxiv.org/abs/2604.21450",
     "code_url": "https://github.com/EternalEvan/VARestorer",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/EvanEternal/VARestorer",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
     "params": "27.3M tuned",
     "nfe": "1",
     "latency": "0.23 s",
@@ -3245,7 +3245,7 @@
       "Thi Kim Trang Vo",
       "Nhu Tinh Anh Nguyen"
     ],
-    "organization": "TBD",
+    "organization": "VNU Ho Chi Minh City",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -3258,9 +3258,9 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "params": "82K (INT8)",
+    "nfe": "1",
+    "latency": "4.33 ms (NPU)",
     "summary": "Efficient single-image super-resolution (SISR) requires balancing reconstruction fidelity, model compactness, and robustness under low-bit deployment, which is especially challe...",
     "last_verified": "2026-11-29"
   },
@@ -3278,7 +3278,7 @@
       "Jie Hu",
       "Xinghao Chen"
     ],
-    "organization": "Huawei",
+    "organization": "East China Normal University & Huawei Noah's Ark Lab",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -3292,7 +3292,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "FLUX.1-dev + LoRA",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Real-world image super-resolution (Real-SR) has been revolutionized by leveraging the powerful generative priors from Diffusion Models (DMs) and Flow Matching (FM).",
@@ -3312,7 +3312,7 @@
       "Zihan Zhou",
       "Xiaoyang Liu"
     ],
-    "organization": "TBD",
+    "organization": "NTIRE 2026 Challenge Consortium (SJTU et al.)",
     "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
@@ -3347,7 +3347,7 @@
       "Jianze Li",
       "Ziqing Zhang"
     ],
-    "organization": "TBD",
+    "organization": "NTIRE 2026 Challenge Consortium (SJTU et al.)",
     "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
@@ -3379,7 +3379,7 @@
       "Qiurong Song",
       "Luen Zhu"
     ],
-    "organization": "TBD",
+    "organization": "Hefei University of Technology, HDU, Jinan University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3409,7 +3409,7 @@
       "Zhihao Xue",
       "Junqin Hu"
     ],
-    "organization": "TBD",
+    "organization": "KUNBYTE",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -3423,9 +3423,9 @@
     "project_url": "",
     "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "2,250.13M (2.25B)",
     "nfe": "Multi",
-    "latency": "TBD",
+    "latency": "16.67 s",
     "summary": "Real-world image super-resolution is particularly challenging for diffusion models because real degradations are complex, heterogeneous, and rarely modeled explicitly.",
     "last_verified": "2026-11-29"
   },
@@ -3443,19 +3443,19 @@
       "Seon Kwon Kim",
       "Daeyoung Kim"
     ],
-    "organization": "TBD",
+    "organization": "KAIST",
     "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR"
     ],
     "paper_url": "https://arxiv.org/abs/2604.07994",
-    "code_url": "",
+    "code_url": "https://github.com/PhuTran1005/SAT",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "763K (light) / 19.5M",
     "nfe": "1",
     "latency": "TBD",
     "summary": "Transformer-based approaches have revolutionized image super-resolution by modeling long-range dependencies.",
@@ -3475,7 +3475,7 @@
       "Yi Xu",
       "Zhengxue Cheng"
     ],
-    "organization": "TBD",
+    "organization": "Shanghai Jiao Tong University & Rockchip Electronics",
     "category": "Physical Operators & Compression",
     "domain": "LUT",
     "tags": [
@@ -3507,7 +3507,7 @@
       "Jing Wu",
       "Ying Shen"
     ],
-    "organization": "TBD",
+    "organization": "Tsinghua University & Fuzhou University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -3515,13 +3515,13 @@
       "Real-World SR"
     ],
     "paper_url": "https://arxiv.org/abs/2604.06816",
-    "code_url": "",
+    "code_url": "https://github.com/luffy5511/CASR-DSAT",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "14.45M",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Conventional multi-image super-resolution (MISR) methods, such as burst and video SR, rely on sequential frames from a single camera.",
     "last_verified": "2026-11-29"
@@ -3574,17 +3574,17 @@
       "Ziteng Cui",
       "Shuhong Liu"
     ],
-    "organization": "TBD",
+    "organization": "NTIRE 2026 Challenge Consortium",
     "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
       "Datasets & Evaluation"
     ],
     "paper_url": "https://arxiv.org/abs/2604.03198",
-    "code_url": "",
+    "code_url": "https://github.com/Amazingren/NTIRE2026_ESR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "0.139M (9.11G FLOPs)",
     "nfe": "1",
@@ -3606,7 +3606,7 @@
       "Yang Liu",
       "Sirui Zhao"
     ],
-    "organization": "TBD",
+    "organization": "Hefei University of Technology, USTC, Zhejiang University",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -3637,7 +3637,7 @@
       "Kai Zhao",
       "Luyan Zhang"
     ],
-    "organization": "TBD",
+    "organization": "Tongji University & Western Sydney University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3671,7 +3671,7 @@
       "Jing Liu",
       "Meng Li"
     ],
-    "organization": "TBD",
+    "organization": "CASIA (Chinese Academy of Sciences)",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -3701,7 +3701,7 @@
       "Shizhuo Liu",
       "Zijun Wei"
     ],
-    "organization": "TBD",
+    "organization": "Huazhong University of Science and Technology (HUST)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3733,7 +3733,7 @@
       "Shilin Lu",
       "Jian Yang"
     ],
-    "organization": "NJU",
+    "organization": "Nanjing University & NTU",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -3748,7 +3748,7 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "DiT4SR (SD3.5)",
     "nfe": "1-many",
     "latency": "TBD",
     "summary": "Diffusion- and flow-based models have advanced Real-world Image Super-Resolution (Real-ISR), but their multi-step sampling makes inference slow and hard to deploy.",
@@ -3768,7 +3768,7 @@
       "Sreenithy Chandran",
       "Seok-Jun Lee"
     ],
-    "organization": "TBD",
+    "organization": "Samsung Research America & Purdue University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -3780,8 +3780,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "1.31B (1,310M)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Camera pipelines receive raw Bayer-format frames that need to be denoised, demosaiced, and often super-resolved.",
     "last_verified": "2026-11-29"
@@ -3799,7 +3799,7 @@
       "Rong Xie",
       "Li Song"
     ],
-    "organization": "TBD",
+    "organization": "Shanghai Jiao Tong University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -3813,8 +3813,8 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "nfe": "20 / 50",
+    "latency": "3.41 s / 6.96 s",
     "summary": "Recent diffusion-based extreme image compression methods have demonstrated remarkable performance at ultra-low bitrates.",
     "last_verified": "2026-11-29"
   },
@@ -3832,7 +3832,7 @@
       "Jinqiu Sun",
       "Yanning Zhang"
     ],
-    "organization": "TBD",
+    "organization": "Northwestern Polytechnical University & KAIST",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Text SR",
     "tags": [
@@ -3865,7 +3865,7 @@
       "Zhaochong An",
       "Serge Belongie"
     ],
-    "organization": "TBD",
+    "organization": "University of British Columbia & University of Copenhagen",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -3874,7 +3874,7 @@
     "paper_url": "https://arxiv.org/abs/2603.14112",
     "code_url": "",
     "weights_url": "",
-    "project_url": "",
+    "project_url": "https://hssmac.github.io/SpaSemSR_web/",
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
@@ -3931,7 +3931,7 @@
       "Junyong Lee",
       "Alex Levinshtein"
     ],
-    "organization": "Samsung AI",
+    "organization": "Samsung AI Center Toronto",
     "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
@@ -3974,11 +3974,11 @@
       "Single-Step SR"
     ],
     "paper_url": "https://arxiv.org/abs/2603.11680",
-    "code_url": "",
+    "code_url": "https://github.com/hokiyoshi/UCAN",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
     "params": "48.4G MACs",
     "nfe": "1",
     "latency": "Linear scaling",
@@ -3996,7 +3996,7 @@
       "Jiaju Li",
       "Hanfa Xing"
     ],
-    "organization": "TBD",
+    "organization": "South China Normal University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4010,7 +4010,7 @@
     "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Diffusion-based image super-resolution (ISR) has shown strong potential, but it still struggles in real-world scenarios where degradations are unknown and spatially non-uniform,...",
     "last_verified": "2026-11-29"
@@ -4029,7 +4029,7 @@
       "Jie Liu",
       "Jie Tang"
     ],
-    "organization": "NJU",
+    "organization": "Nanjing University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -4037,14 +4037,14 @@
       "Text & Face SR"
     ],
     "paper_url": "https://arxiv.org/abs/2603.07430",
-    "code_url": "",
+    "code_url": "https://github.com/JL6666JL/DTPSR",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "release_status": "Code Only",
+    "license": "Apache-2.0",
+    "params": "10.5B",
+    "nfe": "50",
+    "latency": "14.94 s",
     "summary": "Image Super-Resolution (SR) aims to reconstruct high-resolution images from degraded low-resolution inputs.",
     "last_verified": "2026-11-29"
   },
@@ -4059,7 +4059,7 @@
       "Nantheera Anantrasirichai",
       "Alin Achim"
     ],
-    "organization": "TBD",
+    "organization": "University of Bristol",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4091,7 +4091,7 @@
       "Jianyu Lai",
       "Lei Zhu"
     ],
-    "organization": "HKUST-GZ",
+    "organization": "HKUST(GZ)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -4101,10 +4101,10 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2603.05947",
-    "code_url": "",
-    "weights_url": "",
-    "project_url": "",
-    "release_status": "Paper Only",
+    "code_url": "https://github.com/W2GenAI-Lab/LucidNFT",
+    "weights_url": "https://huggingface.co/W2GenAI/LucidNFT",
+    "project_url": "https://w2genai-lab.github.io/LucidNFT",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "Multi",
@@ -4126,7 +4126,7 @@
       "Jinwoo Jeong",
       "Sang-hyo Park"
     ],
-    "organization": "TBD",
+    "organization": "Kyungpook National University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent+Pixel",
     "tags": [
@@ -4140,9 +4140,9 @@
     "project_url": "",
     "release_status": "Code Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "1.29B",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.078 s",
     "summary": "Diffusion-based approaches have recently driven remarkable progress in real-world image super-resolution (SR).",
     "last_verified": "2026-11-29"
   },
@@ -4160,7 +4160,7 @@
       "Tianyu Li",
       "Ji Guo"
     ],
-    "organization": "TBD",
+    "organization": "UESTC",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
@@ -4192,7 +4192,7 @@
       "Xue Zhou",
       "Wang Zhang"
     ],
-    "organization": "TBD",
+    "organization": "UESTC, Tsinghua University, Nanjing University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -4203,13 +4203,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2602.24240",
     "code_url": "https://github.com/Blazedengcy/GTASR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/Blaze-UESTC/GTASR/tree/main",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "172M",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.08 s",
     "summary": "Diffusion-based Real-World Image Super-Resolution (Real-ISR) achieves impressive perceptual quality but suffers from high computational costs due to iterative sampling.",
     "last_verified": "2026-11-29"
   },
@@ -4227,7 +4227,7 @@
       "Weifeng Cao",
       "Qiuting Lin"
     ],
-    "organization": "TBD",
+    "organization": "Zhengzhou University of Light Industry",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4240,7 +4240,7 @@
     "weights_url": "",
     "project_url": "",
     "release_status": "Code Only",
-    "license": "TBD",
+    "license": "Apache-2.0",
     "params": "TBD",
     "nfe": "TBD",
     "latency": "TBD",
@@ -4261,7 +4261,7 @@
       "Qian Qiao",
       "DeRui Li"
     ],
-    "organization": "TBD",
+    "organization": "BUPT & Peking University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -4269,11 +4269,11 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2602.22159",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/cvwhguo/CASR",
+    "weights_url": "https://huggingface.co/datasets/FuLing1997/casr-test-data/resolve/main/datasets.tar.gz",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
     "params": "TBD",
     "nfe": "TBD",
     "latency": "TBD",
@@ -4285,14 +4285,14 @@
     "method": "COSUP",
     "title": "Deep Unfolding Real-Time Super-Resolution Using Subpixel-Shift Twin Image and Convex Self-Similarity Prior",
     "date": "2026-02-25",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "IEEE TGRS 2026",
     "authors": [
       "Chia-Hsiang Lin",
       "Wei-Chih Liu",
       "Yu-En Chiu",
       "Jhao-Ting Lin"
     ],
-    "organization": "TBD",
+    "organization": "National Cheng Kung University",
     "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
@@ -4301,9 +4301,9 @@
     ],
     "paper_url": "https://arxiv.org/abs/2602.21513",
     "code_url": "https://github.com/IHCLab/COSUP",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/1n5ZBfIhz52LFM-MGjCDIgeWPwCehMKoP?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "1",
@@ -4325,7 +4325,7 @@
       "Jiang Liu",
       "Peng Wang"
     ],
-    "organization": "TBD",
+    "organization": "Cardiff University, Alpen-Adria-Universität, XiaomiEV, University of Surrey",
     "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
@@ -4357,7 +4357,7 @@
       "Jiyin Zhang",
       "Xiaogang Ma"
     ],
-    "organization": "TBD",
+    "organization": "University of Idaho, UCSB, FAFU",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4385,7 +4385,7 @@
       "Sushi Rao",
       "Jingwei Li"
     ],
-    "organization": "TBD",
+    "organization": "Zhejiang Gongshang University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4416,7 +4416,7 @@
       "Ziteng Cui",
       "Naoto Yokoya"
     ],
-    "organization": "TBD",
+    "organization": "University of Tokyo & RIKEN AIP",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -4448,7 +4448,7 @@
       "Aurelien Gourrier",
       "Peyman Adibi"
     ],
-    "organization": "TBD",
+    "organization": "University of Isfahan",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -4456,13 +4456,13 @@
       "Datasets & Evaluation"
     ],
     "paper_url": "https://arxiv.org/abs/2602.10744",
-    "code_url": "",
+    "code_url": "https://github.com/kianmajl/Self-Supervised-Image-Super-Resolution-Quality-Assessment",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "release_status": "Code Only",
+    "license": "Apache-2.0",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "Super-resolution (SR) applied to real-world low-resolution (LR) images often results in complex, irregular degradations that stem from the inherent complexity of natural scene a...",
     "last_verified": "2026-11-29"
@@ -4478,7 +4478,7 @@
       "Steven R. Young",
       "Emma J. Reid"
     ],
-    "organization": "TBD",
+    "organization": "Oak Ridge National Laboratory",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4511,7 +4511,7 @@
       "Dong Li",
       "Xueyang Fu"
     ],
-    "organization": "TBD",
+    "organization": "University of Science and Technology of China (USTC)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4521,12 +4521,12 @@
     ],
     "paper_url": "https://arxiv.org/abs/2602.07069",
     "code_url": "https://github.com/fanzh03/Bird-SR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/acceptee/DiT4SR",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "16.7M (light) / 2,716.8M (SD3.5)",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Powered by multimodal text-to-image priors, diffusion-based super-resolution excels at synthesizing intricate details; however, models trained on synthetic low-resolution (LR) a...",
     "last_verified": "2026-11-29"
@@ -4543,7 +4543,7 @@
       "Eugene Jin",
       "Tae Hyun Kim"
     ],
-    "organization": "TBD",
+    "organization": "Hanyang University",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -4553,13 +4553,13 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2602.04193",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/present091/DegFlow",
+    "weights_url": "https://drive.google.com/file/d/1qOAa5FwGX9fAurpB3hJtcIfrARBkTjBJ/view?usp=drive_link",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "90M (60.5M LFM)",
+    "nfe": "Multi",
     "latency": "TBD",
     "summary": "While deep learning-based super-resolution (SR) methods have shown impressive outcomes with synthetic degradation scenarios such as bicubic downsampling, they frequently struggl...",
     "last_verified": "2026-11-29"
@@ -4575,7 +4575,7 @@
       "Jonghyun Park",
       "Jong Chul Ye"
     ],
-    "organization": "TBD",
+    "organization": "KAIST AI",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -4607,7 +4607,7 @@
       "Qibin Hou",
       "Peng-Tao Jiang"
     ],
-    "organization": "TBD",
+    "organization": "Nankai University (VCIP) & vivo",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
@@ -4624,7 +4624,7 @@
     "license": "TBD",
     "params": "TBD",
     "nfe": "Multi",
-    "latency": "TBD",
+    "latency": "0.41 s (512^2) / 1.35 s (1024^2)",
     "summary": "Recent works have explored reference-based super-resolution (RefSR) to mitigate hallucinations in diffusion-based image restoration.",
     "last_verified": "2026-11-29"
   },
@@ -4652,13 +4652,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2602.01273",
     "code_url": "https://github.com/xunzhang1128/Q-DiT4SR",
-    "weights_url": "",
+    "weights_url": "https://github.com/xunzhang1128/Q-DiT4SR/releases/tag/models-v1",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "W4A6 / W4A4",
+    "params": "465M (W4A4)",
     "nfe": "Multi / 1",
-    "latency": "6.14x less compute at W4A4",
+    "latency": "686.50 ms (4.51x speedup)",
     "summary": "Recently, Diffusion Transformers (DiTs) have emerged in Real-World Image Super-Resolution (Real-ISR) to generate high-quality textures, yet their heavy inference burden hinders ...",
     "last_verified": "2026-11-29"
   },
@@ -4674,7 +4674,7 @@
       "Yitian Zhang",
       "Yun Fu"
     ],
-    "organization": "TBD",
+    "organization": "Northeastern University",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4706,7 +4706,7 @@
       "Chun-Ting Chou",
       "Ai-Chun Pang"
     ],
-    "organization": "TBD",
+    "organization": "Tohoku University, Yale University, National Taiwan University, Academia Sinica",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4720,8 +4720,8 @@
     "project_url": "",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "8.78M",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Low-light image super-resolution (LLSR) is a challenging task due to the coupled degradation of low resolution and poor illumination.",
     "last_verified": "2026-11-29"
@@ -4737,7 +4737,7 @@
       "Daochang Liu",
       "Ajmal Mian"
     ],
-    "organization": "TBD",
+    "organization": "The University of Western Australia",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -4745,13 +4745,13 @@
       "Datasets & Evaluation"
     ],
     "paper_url": "https://arxiv.org/abs/2601.17723",
-    "code_url": "",
+    "code_url": "https://github.com/tayyabnasir22/INR-ASSR-Emperical-Analysis",
     "weights_url": "",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "Implicit neural representation (INR) has become the standard approach for arbitrary-scale image super-resolution (ASSR).",
     "last_verified": "2026-11-29"
@@ -4770,7 +4770,7 @@
       "Lei Sun",
       "Xiangxiang Chu"
     ],
-    "organization": "TBD",
+    "organization": "Alibaba Group, Wuhan University, HUST",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -4784,8 +4784,8 @@
     "project_url": "",
     "release_status": "Coming Soon",
     "license": "TBD",
-    "params": "TBD",
-    "nfe": "TBD",
+    "params": "SD2.1",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "Real-world text image super-resolution aims to restore overall visual quality and text legibility in images suffering from diverse degradations and text distortions.",
     "last_verified": "2026-11-29"
@@ -4802,7 +4802,7 @@
       "Benjamin Aubin",
       "Clément Chadebec"
     ],
-    "organization": "TBD",
+    "organization": "Jasper Research & École Polytechnique (CNRS)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4817,8 +4817,8 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
-    "latency": "TBD",
+    "nfe": "1-4",
+    "latency": "0.14 s (1-step) / 0.40 s (4-step)",
     "summary": "Diffusion-based image super-resolution (SR) has recently attracted significant attention by leveraging the expressive power of large pre-trained text-to-image diffusion models (...",
     "last_verified": "2026-11-29"
   },
@@ -4836,7 +4836,7 @@
       "C. L. Philip Chen",
       "David Zhang"
     ],
-    "organization": "TBD",
+    "organization": "Harbin Institute of Technology, Hunan University, University of Macau",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4866,7 +4866,7 @@
       "Ziqi Zhou",
       "Peng Yang"
     ],
-    "organization": "TBD",
+    "organization": "Huazhong University of Science and Technology (HUST)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -4895,7 +4895,7 @@
       "Sangjun Han",
       "Youngmi Hur"
     ],
-    "organization": "TBD",
+    "organization": "Yonsei University",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
@@ -4903,13 +4903,13 @@
       "Datasets & Evaluation"
     ],
     "paper_url": "https://arxiv.org/abs/2601.09410",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/sangjun7/LaUD",
+    "weights_url": "https://drive.google.com/drive/folders/1hsk3bBx7DKp3-gXCqLCmeVFAtsGNS2Gb?usp=sharing",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "-",
     "latency": "TBD",
     "summary": "With advances in artificial intelligence, image processing has gained significant interest.",
     "last_verified": "2026-11-29"
@@ -4927,7 +4927,7 @@
       "Ibrahim Radwan",
       "Abdul Bais"
     ],
-    "organization": "TBD",
+    "organization": "KFUPM & University of Western Australia",
     "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
@@ -4937,9 +4937,9 @@
     ],
     "paper_url": "https://arxiv.org/abs/2601.01406",
     "code_url": "https://github.com/Habiba123-stack/SwinIFS",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/drive/folders/1A4gJzkjmkvlK3R_gf-r7ApUw6C1K6H_q?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -4957,7 +4957,7 @@
       "Jiazhu Dai",
       "Huihui Jiang"
     ],
-    "organization": "TBD",
+    "organization": "Shanghai University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -4990,7 +4990,7 @@
       "Serge Belongie",
       "Nico Lang"
     ],
-    "organization": "TBD",
+    "organization": "University of Agder & University of Copenhagen",
     "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
@@ -4998,10 +4998,10 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2512.09115",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/sjyhne/superf",
+    "weights_url": "https://huggingface.co/spaces/sjyhne/superf_demo",
     "project_url": "https://sjyhne.github.io/superf/",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "TBD",
@@ -5020,7 +5020,7 @@
       "Jeahun Sung",
       "Jihyong Oh"
     ],
-    "organization": "TBD",
+    "organization": "Chung-Ang University (CMLab)",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -5030,10 +5030,10 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2512.01390",
-    "code_url": "",
+    "code_url": "https://github.com/cmlab-korea/FRAMER-arxiv",
     "weights_url": "",
     "project_url": "https://cmlab-korea.github.io/FRAMER/",
-    "release_status": "Paper Only",
+    "release_status": "Code Only",
     "license": "TBD",
     "params": "TBD",
     "nfe": "1",
@@ -5055,7 +5055,7 @@
       "Jie Hu",
       "Nannan Wang"
     ],
-    "organization": "TBD",
+    "organization": "Xidian University & Huawei Noah's Ark Lab",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -5071,7 +5071,7 @@
     "release_status": "Paper Only",
     "license": "TBD",
     "params": "TBD",
-    "nfe": "TBD",
+    "nfe": "1",
     "latency": "TBD",
     "summary": "The demonstrated success of sparsely-gated Mixture-of-Experts (MoE) architectures, exemplified by models such as DeepSeek and Grok, has motivated researchers to investigate thei...",
     "last_verified": "2026-11-29"
@@ -5088,7 +5088,7 @@
       "Jinghao Xu",
       "Guang Jiang"
     ],
-    "organization": "TBD",
+    "organization": "Xidian University",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
@@ -5112,7 +5112,7 @@
     "method": "GLYPH-SR",
     "title": "GLYPH-SR: Can We Achieve Both High-Quality Image Super-Resolution and High-Fidelity Text Recovery via VLM-guided Latent Diffusion Model?",
     "date": "2025-10-30",
-    "venue": "ICLR 2026",
+    "venue": "arXiv Preprint",
     "authors": [
       "Mingyu Sung",
       "Seungjae Ham",
@@ -5121,7 +5121,7 @@
       "Sangseok Yun",
       "Il-Min Kim"
     ],
-    "organization": "TBD",
+    "organization": "Kyungpook National University",
     "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
@@ -5167,9 +5167,9 @@
     "project_url": "https://rccchoudhury.github.io/skipsr/",
     "release_status": "Paper Only",
     "license": "TBD",
-    "params": "TBD",
+    "params": "3B",
     "nfe": "Multi",
-    "latency": "1.4-1.6x faster (720p)",
+    "latency": "3.85-4.47 s/step (1.4-1.6x)",
     "summary": "Diffusion-based super-resolution (SR) is a key component in video generation and video restoration, but is slow and expensive, limiting scalability to higher resolutions and lon...",
     "last_verified": "2026-11-29"
   },
@@ -5187,17 +5187,17 @@
       "Xingyu Zhou",
       "Shuhang Gu"
     ],
-    "organization": "TBD",
+    "organization": "UESTC",
     "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "Text & Face SR"
     ],
     "paper_url": "https://arxiv.org/abs/2509.23774",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/CVL-UESTC/TVQ-RAP",
+    "weights_url": "https://huggingface.co/CVLUESTC/TVQRAP",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "57M",
     "nfe": "1",
@@ -5217,7 +5217,7 @@
       "Peng-Tao Jiang",
       "Xin Yuan"
     ],
-    "organization": "TBD",
+    "organization": "Zhejiang University, Westlake University, vivo",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -5227,14 +5227,14 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2509.10122",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/Zongliang-Wu/RCOD",
+    "weights_url": "https://huggingface.co/MMQDD/RCOD",
     "project_url": "https://zongliang-wu.github.io/RCOD-SR/",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "MIT",
+    "params": "9.5M / 35.5M tuned",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.09 s / 0.28 s",
     "summary": "Pre-trained diffusion models have shown great potential in real-world image super-resolution (Real-ISR) tasks by enabling high-resolution reconstructions.",
     "last_verified": "2026-11-29"
   },
@@ -5262,11 +5262,11 @@
       "Preference Alignment"
     ],
     "paper_url": "https://arxiv.org/abs/2508.17434",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/Microtreei/TinySR",
+    "weights_url": "https://1drv.ms/f/c/d75249b59f444489/IgCkAL3_nqAnSp-wmE7gQRiJASNLFjKt9RYiZ4MmZPrBHgw?e=Yiy9T3",
     "project_url": "",
-    "release_status": "Paper Only",
-    "license": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
     "params": "83% pruned",
     "nfe": "1",
     "latency": "26 ms (V100)",
@@ -5287,7 +5287,7 @@
       "Sergei Kushneriuk",
       "Alexander Filippov"
     ],
-    "organization": "TBD",
+    "organization": "Kandinsky Lab & MBZUAI",
     "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
@@ -5297,13 +5297,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2503.13358",
     "code_url": "https://github.com/Daniil-Selikhanovych/RSD",
-    "weights_url": "",
+    "weights_url": "https://drive.google.com/file/d/1EQbO1Bw2HtGmGad4uk3g2wTFjdH22B2X/view?usp=sharing",
     "project_url": "",
-    "release_status": "Code Only",
+    "release_status": "Full Release",
     "license": "TBD",
-    "params": "TBD",
+    "params": "174M",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.059 s",
     "summary": "Diffusion models for super-resolution (SR) produce high-quality visual results but require expensive computational costs.",
     "last_verified": "2026-11-29"
   },
@@ -5321,7 +5321,7 @@
       "Lei Sun",
       "Javier Vazquez-Corral"
     ],
-    "organization": "TBD",
+    "organization": "Computer Vision Center (UAB)",
     "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
@@ -5344,7 +5344,7 @@
     "method": "ContinuousSR",
     "title": "Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling",
     "date": "2025-03-09",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICLR 2026",
     "authors": [
       "Long Peng",
       "Anran Wu",
@@ -5360,10 +5360,10 @@
       "Arbitrary-Scale SR"
     ],
     "paper_url": "https://arxiv.org/abs/2503.06617",
-    "code_url": "",
-    "weights_url": "",
+    "code_url": "https://github.com/peylnog/ContinuousSR",
+    "weights_url": "https://huggingface.co/pey12/ContinuousSR/tree/main",
     "project_url": "",
-    "release_status": "Paper Only",
+    "release_status": "Full Release",
     "license": "TBD",
     "params": "TBD",
     "nfe": "1 (2DGS)",
@@ -5395,13 +5395,13 @@
     ],
     "paper_url": "https://arxiv.org/abs/2412.09465",
     "code_url": "https://github.com/yuanzhi-zhu/OFTSR",
-    "weights_url": "",
+    "weights_url": "https://huggingface.co/Yuanzhi/OFTSR",
     "project_url": "",
-    "release_status": "Code Only",
-    "license": "TBD",
-    "params": "TBD",
+    "release_status": "Full Release",
+    "license": "Apache-2.0",
+    "params": "173.9M / 552.8M",
     "nfe": "1",
-    "latency": "TBD",
+    "latency": "0.09 s / 0.21 s",
     "summary": "Recent advances in diffusion and flow-based generative models have demonstrated remarkable success in image restoration tasks, achieving superior perceptual quality compared to ...",
     "last_verified": "2026-11-29"
   }

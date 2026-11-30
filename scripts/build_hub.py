@@ -73,7 +73,12 @@ def fmt_venue(v: str) -> str:
 def fmt_paper_and_artifact(rec: dict) -> tuple:
     paper = f"[Paper]({rec['paper_url']})" if rec.get("paper_url") else "TBD"
     if rec.get("code_url"):
-        artifact = f"[Code / Repo]({rec['code_url']})"
+        if rec.get("release_status") == "Coming Soon":
+            artifact = f"[Repo (Coming Soon)]({rec['code_url']})"
+        elif rec.get("release_status") == "Full Release" or rec.get("weights_url"):
+            artifact = f"[Code & Weights]({rec['code_url']})"
+        else:
+            artifact = f"[Code]({rec['code_url']})"
     elif rec.get("weights_url"):
         artifact = f"[Weights]({rec['weights_url']})"
     elif rec.get("project_url"):
@@ -350,7 +355,7 @@ def build_open_source(papers: list) -> str:
         paper, artifact = fmt_paper_and_artifact(r)
         all_rows.append(
             f"| {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | {esc(r['organization'])} | "
-            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
+            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {esc(r.get('license', 'TBD'))} | {paper} | {artifact} |"
         )
 
     cat_blocks = []
@@ -377,14 +382,14 @@ def build_open_source(papers: list) -> str:
 
     return f"""# Open-Source & Code-Listed Methods (`OPEN_SOURCE.md`)
 
-All **{len(released)}** methods from the 169-paper corpus whose paper abstracts or comments explicitly link public code repositories, model weights, or project pages, alongside publication venue and merged `Code / Weights` links. Unverified fields remain `TBD`.
+All **{len(released)}** methods from the 169-paper corpus with verified public code repositories, model weights, or benchmark datasets, alongside publication venue, repository license, and merged `Code / Weights` links. Unverified fields remain `TBD`.
 
 [← Back to README](README.md) · [Paper-Only Tracker](PAPER_ONLY.md)
 
 ## Verified Code & Weights Directory ({len(released)} Entries)
 
-| Method | Venue | Category | Organization | Params | NFE | Status | Paper | Code / Weights |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| Method | Venue | Category | Organization | Params | NFE | Status | License | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {chr(10).join(all_rows)}
 
 ---
@@ -402,9 +407,10 @@ def build_paper_only(papers: list) -> str:
     def make_rows(items):
         out = []
         for r in items:
+            paper, artifact = fmt_paper_and_artifact(r)
             out.append(
                 f"| `{r['id']}` | {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | "
-                f"{esc(r['organization'])} | {esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | [Paper]({r['paper_url']}) |"
+                f"{esc(r['organization'])} | {esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
             )
         return "\n".join(out)
 
@@ -431,16 +437,16 @@ Tracking papers without a verified public repository yet so the community can mo
 
 ## Coming Soon ({len(coming)} Papers Explicitly Promising Release)
 
-| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {make_rows(coming)}
 
 ---
 
 ## Paper Only / Awaiting Code Verification ({len(paper_only)} Papers)
 
-| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {make_rows(paper_only)}
 """
 

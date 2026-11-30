@@ -11,6 +11,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG_JS = os.path.join(ROOT, "data", "papers_catalog.js")
+VERIFIED_META_JSON = os.path.join(ROOT, "data", "verified_metadata.json")
 OUT_JSON = os.path.join(ROOT, "data", "papers.json")
 
 # Verified method metadata strictly matching the audited IEEE survey manuscript
@@ -235,17 +236,27 @@ def main():
     assert m, "Could not parse papers_catalog.js"
     catalog = json.loads(m.group(0))
 
+    verified_meta = {}
+    if os.path.exists(VERIFIED_META_JSON):
+        with open(VERIFIED_META_JSON, "r", encoding="utf-8") as f:
+            verified_meta = json.load(f)
+
     records = []
     for item in catalog:
         pid = item["id"]
         category = CATEGORY_BY_PILLAR[item["pillar"]]
         ov = VERIFIED_OVERRIDES.get(pid, {})
+        vm = verified_meta.get(pid, {})
         method = ov.get("method") or infer_method_name(item["title"])
         code_url, weights_url, project_url, status = classify_urls_and_status(item)
+        code_url = vm.get("code_url") or code_url
+        weights_url = vm.get("weights_url") or weights_url
+        project_url = vm.get("project_url") or project_url
+        status = vm.get("release_status") or status
         labs = item.get("labs", [])
-        org = ", ".join(labs) if labs else "TBD"
+        org = vm.get("organization") or (", ".join(labs) if labs else "TBD")
         tags = infer_app_tags(item, category, method)
-        venue = VENUE_FROM_COMMENT.get(pid, item.get("venue", "arXiv 2026 Preprint"))
+        venue = vm.get("venue") or VENUE_FROM_COMMENT.get(pid, item.get("venue", "arXiv 2026 Preprint"))
         if venue == "TIP":
             venue = "IEEE Transactions on Image Processing"
 
@@ -265,10 +276,10 @@ def main():
             "weights_url": weights_url,
             "project_url": project_url,
             "release_status": status,
-            "license": "TBD",
-            "params": ov.get("params", "TBD"),
-            "nfe": ov.get("nfe", "TBD"),
-            "latency": ov.get("latency", "TBD"),
+            "license": vm.get("license", "TBD"),
+            "params": vm.get("params") or ov.get("params", "TBD"),
+            "nfe": vm.get("nfe") or ov.get("nfe", "TBD"),
+            "latency": vm.get("latency") or ov.get("latency", "TBD"),
             "summary": first_sentence(item.get("abstract", "")),
             "last_verified": "2026-11-29",
         }

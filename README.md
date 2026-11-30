@@ -6,7 +6,7 @@ A Living Survey and Research Hub for Image Super-Resolution
 [![Living Survey](https://img.shields.io/badge/Status-Living%20Hub-0f766e)](NEWS.md)
 [![Edition](https://img.shields.io/badge/Edition-2026-4f46e5)](2026_Image_SR_Survey_IEEE.pdf)
 [![Survey PDF](https://img.shields.io/badge/PDF-IEEE%20Survey%20(25%20Pages)-b43a34)](2026_Image_SR_Survey_IEEE.pdf)
-[![Code Listed](https://img.shields.io/badge/Code%2FWeights%20Listed-42-2f8f57)](OPEN_SOURCE.md)
+[![Code Listed](https://img.shields.io/badge/Code%2FWeights%20Listed-75-2f8f57)](OPEN_SOURCE.md)
 [![Issues](https://img.shields.io/badge/Feedback-Open%20an%20Issue-orange)](https://github.com/guanfangdong/2026-Image-SR-Survey/issues)
 
 ---
@@ -29,22 +29,22 @@ Showing the 18 most recent entries from [`data/papers.json`](data/papers.json). 
 | :--- | :--- | :--- | :--- | :-: |
 | 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
 | 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
-| 2026.11.24 | Paper | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | - |
+| 2026.11.24 | Paper + Code | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | [Repo (Coming Soon)](https://github.com/nathan66666/WaveSR) |
 | 2026.11.20 | Paper | [CIDER](https://arxiv.org/abs/2611.26963) | arXiv Preprint | - |
 | 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv Preprint | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
 | 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv Preprint | - |
 | 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 | - |
-| 2026.11.11 | Paper | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | - |
+| 2026.11.11 | Paper + Code | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | [Code & Weights](https://github.com/jasonleex1995/TAISR_needs_Reasoning) |
 | 2026.11.09 | Paper | [Semantic-Prompt SR](https://arxiv.org/abs/2611.12025) | arXiv Preprint | - |
-| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv Preprint | [Code / Repo](https://github.com/skethz/Graphene) |
-| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 | [Code / Repo](https://github.com/moriyaya/DeLang-SR) |
+| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv Preprint | [Code & Weights](https://github.com/skethz/Graphene) |
+| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 | [Code & Weights](https://github.com/moriyaya/DeLang-SR) |
 | 2026.11.03 | Paper | [Weight-Space Prog.](https://arxiv.org/abs/2611.18690) | arXiv Preprint | - |
-| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv Preprint | [Code / Repo](https://github.com/julian135707/PMS-SR) |
+| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv Preprint | [Code](https://github.com/julian135707/PMS-SR) |
 | 2026.10.31 | Challenge | [MAI 2026 4K NPU (LiteRF)](https://arxiv.org/abs/2611.00963) | arXiv Preprint | - |
 | 2026.10.30 | Paper | [PBSR](https://arxiv.org/abs/2610.41258) | New Generation Computing | - |
 | 2026.10.29 | Paper | [UniTele](https://arxiv.org/abs/2610.39617) | arXiv Preprint | - |
 | 2026.10.26 | Paper | [HiFiPix](https://arxiv.org/abs/2610.35515) | arXiv Preprint | - |
-| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | WACV 2027 | [Project](https://matteofusconi.github.io/GigaBench) |
+| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | WACV 2027 | [Weights](https://huggingface.co/datasets/Fusco6/GigaBench) |
 
 ---
 
@@ -87,21 +87,21 @@ Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_S
 | Method | Venue | Organization | Domain | Params | NFE | Status | Paper | Code / Weights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | SPGSR | arXiv Preprint | Microsoft | Pixel | 31.8M (53.9M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2611.34418) | TBD |
-| PixelIR | arXiv Preprint | SJTU | Pixel | 32.9M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2608.30782) | TBD |
-| RAESR | arXiv Preprint | Alibaba / ModelScope, NJU | Feature | 415M dec (719M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04781) | TBD |
-| VOSR | CVPR 2026 | OPPO, PolyU | Latent | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code / Repo](https://github.com/cswry/VOSR) |
-| DetailScale-SR | arXiv Preprint | Alibaba / ModelScope, SJTU | Latent | TBD | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
-| Graphene | arXiv Preprint | ETH Zurich | Physical | 13.0M | 1 | Code Only | [Paper](https://arxiv.org/abs/2611.11139) | [Code / Repo](https://github.com/skethz/Graphene) |
-| TGQ-MambaSR | NeurIPS 2026 | TBD | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code / Repo](https://github.com/imaboybut/TGQ-MambaSR) |
-| VHA / VHA-bench | arXiv Preprint | SNU / Yonsei | Evaluation | VLM + DINOv3 | - | Code Only | [Paper](https://arxiv.org/abs/2610.25770) | [Code / Repo](https://github.com/dhryougit/Hallucination-Assessment) |
-| K2N | ACM MM 2026 | TBD | Discrete | TBD | K-k | Code Only | [Paper](https://arxiv.org/abs/2608.01823) | [Code / Repo](https://github.com/BRL-SYSU/K2NSR) |
-| RFMSR | arXiv Preprint | TBD | Latent | TBD | 1-many | Code Only | [Paper](https://arxiv.org/abs/2607.12753) | [Code / Repo](https://github.com/Faze-Hsw/RFMSR) |
-| FreqOrtho-SR | ECCV 2026 | TBD | Physical+Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2606.28745) | [Code / Repo](https://github.com/sonhm3029/FreqOrtho-SR) |
-| FPLIA | ECCV 2026 | MediaTek | Continuous | TBD | 1 / Diff. | Code Only | [Paper](https://arxiv.org/abs/2606.21910) | [Code / Repo](https://github.com/XUSean0118/FPLIA) |
-| DreamSR | arXiv Preprint | ByteDance | Latent | TBD | Multi | Code Only | [Paper](https://arxiv.org/abs/2605.15682) | [Code / Repo](https://github.com/jerrydong0219/DreamSR) |
-| VARestorer | ICLR 2026 | TBD | Discrete | 27.3M tuned | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.21450) | [Code / Repo](https://github.com/EternalEvan/VARestorer) |
-| Q-DiT4SR | ICML 2026 | Huawei, ETH Zurich, SJTU | Quantized | W4A6 / W4A4 | Multi / 1 | Code Only | [Paper](https://arxiv.org/abs/2602.01273) | [Code / Repo](https://github.com/xunzhang1128/Q-DiT4SR) |
-| OFTSR | ICLR 2026 | NJU | Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2412.09465) | [Code / Repo](https://github.com/yuanzhi-zhu/OFTSR) |
+| PixelIR | arXiv Preprint | Shanghai Jiao Tong University | Pixel | 32.9M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2608.30782) | TBD |
+| RAESR | arXiv Preprint | UC Berkeley, Alibaba Group, University of Michigan | Feature | 415M dec (719M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04781) | TBD |
+| VOSR | CVPR 2026 | OPPO, PolyU | Latent | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) |
+| DetailScale-SR | arXiv Preprint | Alibaba / ModelScope, SJTU | Latent | Qwen-Image 2.1 + LoRA | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
+| Graphene | arXiv Preprint | ETH Zurich | Physical | 13.0M | 1 | Full Release | [Paper](https://arxiv.org/abs/2611.11139) | [Code & Weights](https://github.com/skethz/Graphene) |
+| TGQ-MambaSR | NeurIPS 2026 | Kookmin University | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code](https://github.com/imaboybut/TGQ-MambaSR) |
+| VHA / VHA-bench | arXiv Preprint | Seoul National University | Evaluation | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
+| K2N | ACM MM 2026 | Sun Yat-Sen University & Beijing Institute of Technology | Discrete | 1.21B | K-k | Full Release | [Paper](https://arxiv.org/abs/2608.01823) | [Code & Weights](https://github.com/BRL-SYSU/K2NSR) |
+| RFMSR | arXiv Preprint | Huazhong University of Science and Technology (HUST) | Latent | 655.9M / 1.74B | 1-many | Full Release | [Paper](https://arxiv.org/abs/2607.12753) | [Code & Weights](https://github.com/Faze-Hsw/RFMSR) |
+| FreqOrtho-SR | ECCV 2026 | KAIST | Physical+Latent | 1.30B | 1 | Full Release | [Paper](https://arxiv.org/abs/2606.28745) | [Code & Weights](https://github.com/sonhm3029/FreqOrtho-SR) |
+| FPLIA | ECCV 2026 | MediaTek | Continuous | 98.4M total (2.2M SwinIR + 92.1M LDM) | 1 / Diff. | Full Release | [Paper](https://arxiv.org/abs/2606.21910) | [Code & Weights](https://github.com/XUSean0118/FPLIA) |
+| DreamSR | arXiv Preprint | ByteDance | Latent | SDXL + ControlNet (DiT) | 1+16 | Coming Soon | [Paper](https://arxiv.org/abs/2605.15682) | [Repo (Coming Soon)](https://github.com/jerrydong0219/DreamSR) |
+| VARestorer | ICLR 2026 | Tsinghua University | Discrete | 27.3M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.21450) | [Code & Weights](https://github.com/EternalEvan/VARestorer) |
+| Q-DiT4SR | ICML 2026 | Huawei, ETH Zurich, SJTU | Quantized | 465M (W4A4) | Multi / 1 | Full Release | [Paper](https://arxiv.org/abs/2602.01273) | [Code & Weights](https://github.com/xunzhang1128/Q-DiT4SR) |
+| OFTSR | ICLR 2026 | NJU | Latent | 173.9M / 552.8M | 1 | Full Release | [Paper](https://arxiv.org/abs/2412.09465) | [Code & Weights](https://github.com/yuanzhi-zhu/OFTSR) |
 
 ---
 
@@ -111,12 +111,12 @@ We avoid labeling unreleased works indiscriminately as closed-source. [`PAPER_ON
 
 | Status | Definition | Current Corpus Count |
 | :--- | :--- | :---: |
-| `Full Release` | Training code, inference code, and weights confirmed open | 0 |
+| `Full Release` | Training code, inference code, and weights confirmed open | 38 |
 | `Inference Only` | Inference code and weights open; training pipeline withheld | 0 |
-| `Code Only` | Public code repository listed; weights unverified or missing | 40 |
-| `Weights Only` | Model weights/checkpoints posted (e.g., ModelScope/HF/Drive) without full code | 2 |
-| `Coming Soon` | Authors explicitly state code/weights will be released in the paper | 6 |
-| `Paper Only` | Paper available; no public repository or release timeline stated yet | 121 |
+| `Code Only` | Public code repository listed; weights unverified or missing | 32 |
+| `Weights Only` | Model weights/checkpoints posted (e.g., ModelScope/HF/Drive) without full code | 5 |
+| `Coming Soon` | Authors explicitly state code/weights will be released in the paper | 9 |
+| `Paper Only` | Paper available; no public repository or release timeline stated yet | 85 |
 | `Proprietary` | Commercial closed-source product or vendor API ([`INDUSTRY.md`](INDUSTRY.md)) | Tracked separately |
 | `Unknown` | Metadata / license / artifact availability awaiting verification | Ongoing |
 

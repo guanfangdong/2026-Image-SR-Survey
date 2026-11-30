@@ -1,0 +1,795 @@
+{
+  "2611.31984": {
+    "code_url": "https://github.com/nathan66666/WaveSR",
+    "release_status": "Coming Soon",
+    "params": "414K",
+    "latency": "TBD"
+  },
+  "2611.26963": {
+    "params": "291M deploy (378M student)"
+  },
+  "2611.24212": {
+    "params": "Qwen-Image 2.1 + LoRA"
+  },
+  "2611.23674": {
+    "organization": "Southeast University, Fuzhou University, Ant Group, University of Michigan"
+  },
+  "2611.15449": {
+    "organization": "Yonsei University",
+    "code_url": "https://github.com/jasonleex1995/TAISR_needs_Reasoning",
+    "weights_url": "https://huggingface.co/datasets/Jasonleex1995/ReasonText",
+    "project_url": "https://jasonleex1995.github.io/TAISR_needs_Reasoning",
+    "release_status": "Code Only"
+  },
+  "2611.12025": {
+    "organization": "Xidian University"
+  },
+  "2611.11139": {
+    "weights_url": "https://github.com/skethz/Graphene/releases/tag/reference-checkpoints",
+    "release_status": "Full Release"
+  },
+  "2611.10485": {
+    "weights_url": "https://github.com/moriyaya/DeLang-SR/releases/tag/v1.0.0",
+    "release_status": "Full Release",
+    "params": "SD3 + 4.48M LoRA",
+    "latency": "0.448 s"
+  },
+  "2611.18690": {
+    "organization": "Jinan University"
+  },
+  "2611.03390": {
+    "organization": "National Chung Hsing University",
+    "license": "TBD"
+  },
+  "2611.00963": {
+    "organization": "MAI 2026 Challenge Consortium (ETH Zurich et al.)"
+  },
+  "2610.41258": {
+    "organization": "Toyota Technological Institute & Toyota Motor Corp."
+  },
+  "2610.35515": {
+    "params": "207.1M tuned (7.77B HiDream-O1)"
+  },
+  "2610.31644": {
+    "organization": "University of Bologna & Ca' Foscari University of Venice",
+    "weights_url": "https://huggingface.co/datasets/Fusco6/GigaBench",
+    "release_status": "Weights Only",
+    "nfe": "-"
+  },
+  "2610.28423": {
+    "weights_url": "https://huggingface.co/datasets/gwanjyun/worldsr_results",
+    "release_status": "Weights Only"
+  },
+  "2610.27759": {
+    "organization": "China University of Petroleum (East China) & Kuaishou"
+  },
+  "2610.25770": {
+    "organization": "Seoul National University",
+    "code_url": "https://github.com/dhryougit/Hallucination-Assessment",
+    "weights_url": "https://huggingface.co/datasets/dhryou/VHA-bench",
+    "license": "Apache-2.0",
+    "release_status": "Full Release",
+    "params": "8,767M (VHA) / 85M (VHA+)",
+    "latency": "101 s (VHA) / 17 ms (VHA+)",
+    "nfe": "-"
+  },
+  "2610.16261": {
+    "organization": "Kookmin University",
+    "license": "Apache-2.0"
+  },
+  "2610.14630": {
+    "organization": "Tianjin University & Huawei",
+    "params": "5.02M (0.65M flow)",
+    "nfe": "1",
+    "latency": "0.47 s (5 ms flow)"
+  },
+  "2610.14281": {
+    "organization": "Samsung AI Center Toronto, AMD, University of Toronto, Vector Institute, York University"
+  },
+  "2610.09077": {
+    "organization": "Lomonosov Moscow State University",
+    "weights_url": "https://huggingface.co/datasets/visualprior/DISRQAD",
+    "release_status": "Weights Only",
+    "nfe": "-"
+  },
+  "2610.04819": {
+    "organization": "Nanjing University, NJUST, Huawei"
+  },
+  "2610.04781": {
+    "organization": "UC Berkeley, Alibaba Group, University of Michigan"
+  },
+  "2609.33582": {
+    "organization": "Zhejiang University",
+    "code_url": "https://github.com/Xingfu-Yi/Fill2SR",
+    "weights_url": "https://huggingface.co/yixingfu/Fill2SR",
+    "license": "Apache-2.0",
+    "release_status": "Full Release",
+    "params": "0.65B tuned (FLUX.1-Fill)"
+  },
+  "2609.32705": {
+    "organization": "Tsinghua University (SIGS)",
+    "params": "383K (24.7G MAdds)",
+    "nfe": "1"
+  },
+  "2609.32323": {
+    "organization": "NJUST, NUS, Nankai University, Nanjing University",
+    "code_url": "https://github.com/yanzq95/FoundDSR",
+    "release_status": "Coming Soon",
+    "params": "51.85M (-S) / 657.44M",
+    "nfe": "1",
+    "latency": "16 ms (-S) / 27 ms"
+  },
+  "2609.30988": {
+    "organization": "University of Science and Technology of China (USTC)"
+  },
+  "2609.29240": {
+    "params": "2.46M tuned"
+  },
+  "2609.25429": {
+    "organization": "Islamic Azad University"
+  },
+  "2609.15120": {
+    "organization": "Nankai University",
+    "code_url": "https://github.com/SHH-Han/DNF-SR",
+    "weights_url": "https://huggingface.co/hanshuhao/DNFSR",
+    "release_status": "Full Release",
+    "params": "FLUX.1-Kontext + LoRA",
+    "nfe": "1"
+  },
+  "2609.11201": {
+    "organization": "SVNIT Surat",
+    "code_url": "https://github.com/Jay042003/CEM-TUDASR",
+    "release_status": "Code Only",
+    "params": "2.67M (164.9G FLOPs)",
+    "nfe": "1",
+    "latency": "167.59 ms"
+  },
+  "2609.06490": {
+    "organization": "UMBC & QCRI (HBKU)",
+    "code_url": "https://github.com/dipta007/OracleZoom",
+    "weights_url": "https://huggingface.co/dipta007/OracleZoom",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "7.1M LoRA (SD3)",
+    "nfe": "Multi"
+  },
+  "2609.05912": {
+    "organization": "CIOMP, Chinese Academy of Sciences"
+  },
+  "2609.03813": {
+    "organization": "University of Modena and Reggio Emilia",
+    "params": "274K tuned (frozen DiT)"
+  },
+  "2609.02063": {
+    "organization": "Southeast University",
+    "params": "1,516K (1.52M)"
+  },
+  "2609.02016": {
+    "organization": "UNC Chapel Hill & Texas Tech University"
+  },
+  "2608.30782": {
+    "organization": "Shanghai Jiao Tong University"
+  },
+  "2608.25998": {
+    "organization": "National Taiwan University"
+  },
+  "2608.25334": {
+    "organization": "Alibaba Group & UCAS",
+    "code_url": "https://github.com/Yuqifan1117/GraftSR",
+    "project_url": "https://yuqifan1117.github.io/GraftSR/",
+    "license": "Apache-2.0",
+    "release_status": "Code Only",
+    "nfe": "1"
+  },
+  "2608.17966": {
+    "organization": "Tamkang University",
+    "params": "987K (x4)"
+  },
+  "2608.15349": {
+    "weights_url": "https://drive.google.com/drive/folders/18b3QKaDJdrd9y0KwtrWU2Vp9nHxvfTZH?usp=drive_link",
+    "release_status": "Full Release",
+    "params": "Dynamic (43%-77% FSRCNN FLOPs)",
+    "nfe": "1"
+  },
+  "2608.09405": {
+    "organization": "Northwestern Polytechnical University",
+    "params": "131.3M (46.2G FLOPs)",
+    "nfe": "1",
+    "latency": "26.39 ms"
+  },
+  "2608.09373": {
+    "organization": "Xiaomi Corporation",
+    "params": "2.06B (2.44T FLOPs)",
+    "latency": "0.15 s"
+  },
+  "2608.09133": {
+    "organization": "Dartmouth College",
+    "code_url": "https://github.com/Rain-sy/PGSR",
+    "project_url": "https://rain-sy.github.io/projects/PGSR/",
+    "release_status": "Code Only"
+  },
+  "2608.08508": {
+    "organization": "IIT Jammu",
+    "nfe": "-"
+  },
+  "2608.04525": {
+    "organization": "Northwestern Polytechnical University & KAIST",
+    "params": "203M",
+    "nfe": "4",
+    "latency": "132 ms"
+  },
+  "2608.03664": {
+    "organization": "South China University of Technology",
+    "params": "0.83M",
+    "nfe": "1"
+  },
+  "2608.03540": {
+    "organization": "South China University of Technology"
+  },
+  "2608.01823": {
+    "organization": "Sun Yat-Sen University & Beijing Institute of Technology",
+    "weights_url": "https://huggingface.co/qyp2000/VARSR",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "1.21B",
+    "latency": "0.51 s"
+  },
+  "2608.00646": {
+    "organization": "Tsinghua University",
+    "params": "1.7M",
+    "nfe": "1"
+  },
+  "2607.28130": {
+    "organization": "Yonsei University & Dongduk Women's University"
+  },
+  "2607.17612": {
+    "organization": "UESTC, Nanjing University, SJTU",
+    "params": "8,081M (8.08B)",
+    "latency": "1.63 s"
+  },
+  "2607.15711": {
+    "organization": "Xidian University & Tsinghua University",
+    "venue": "arXiv Preprint",
+    "params": "1.63B (1.81T FLOPs)",
+    "nfe": "1"
+  },
+  "2607.12753": {
+    "organization": "Huazhong University of Science and Technology (HUST)",
+    "weights_url": "https://huggingface.co/frozen2001/RFMSR",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "655.9M / 1.74B",
+    "latency": "58-59 ms (1-step)"
+  },
+  "2607.11088": {
+    "organization": "Independent Researcher",
+    "weights_url": "https://huggingface.co/jsookim/CUST",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "309K (-S) / 740K (-B)",
+    "nfe": "1"
+  },
+  "2607.11025": {
+    "organization": "Brandeis University",
+    "params": "0.87M (-S) / 2.55M"
+  },
+  "2607.09351": {
+    "organization": "Jilin University"
+  },
+  "2607.08896": {
+    "organization": "Ancestry & Independent Researcher"
+  },
+  "2607.05702": {
+    "organization": "Federal University of Paraná",
+    "code_url": "https://github.com/marcelowds/fasrpp",
+    "weights_url": "https://drive.google.com/file/d/1fPV0w2XR-svCjqkgKnOU9qpRq6GYgnpL/view?usp=drive_link",
+    "release_status": "Full Release",
+    "venue": "J. Braz. Comput. Soc. 2026"
+  },
+  "2606.31363": {
+    "organization": "Seoul National University",
+    "params": "16.7M",
+    "latency": "0.6 s"
+  },
+  "2606.29453": {
+    "organization": "University of Pisa & ISTI-CNR",
+    "code_url": "https://github.com/GiulioFede/ResonantBraneSplatting",
+    "weights_url": "https://huggingface.co/spaces/FedericoGiulio/ResonantBraneSplatting",
+    "release_status": "Full Release"
+  },
+  "2606.29400": {
+    "organization": "University of Pisa & ISTI-CNR",
+    "params": "EDSR/RDN + 2DGS"
+  },
+  "2606.28745": {
+    "organization": "KAIST",
+    "weights_url": "https://drive.google.com/drive/folders/19UrZGeJZBJ5h4omqRmEOLqoTx-Mk36HF?usp=sharing",
+    "license": "Apache-2.0",
+    "release_status": "Full Release",
+    "params": "1.30B",
+    "latency": "0.30 s"
+  },
+  "2606.28039": {
+    "organization": "Wrocław University of Science and Technology"
+  },
+  "2606.22353": {
+    "organization": "Fudan University",
+    "nfe": "-"
+  },
+  "2606.21910": {
+    "weights_url": "https://drive.google.com/drive/folders/1H_4WW_DFd-OSKvRPuCrZKXqE9Ytvw12C?usp=sharing",
+    "release_status": "Full Release",
+    "params": "98.4M total (2.2M SwinIR + 92.1M LDM)"
+  },
+  "2606.19901": {
+    "organization": "Korea University & DGIST",
+    "weights_url": "https://huggingface.co/mingyurun/LSM-pretrained/",
+    "license": "Apache-2.0",
+    "release_status": "Full Release",
+    "params": "783K (light) / 9.9M (-S) / 12.9M"
+  },
+  "2606.16188": {
+    "code_url": "https://github.com/MediaX-SJTU/TEASR",
+    "license": "Apache-2.0",
+    "release_status": "Code Only",
+    "params": "20B (Qwen-Image)",
+    "latency": "0.72 / 2.48 / 10.31 s"
+  },
+  "2606.15158": {
+    "organization": "Chung-Ang University & Adobe Research",
+    "code_url": "https://github.com/CMLab-Korea/arXiv26-RefGC-SR2",
+    "release_status": "Code Only"
+  },
+  "2606.10275": {
+    "organization": "University of Kentucky",
+    "params": "FLUX.2-dev + LoRA (r=64)",
+    "nfe": "16"
+  },
+  "2606.09608": {
+    "organization": "East China Normal University & Zhejiang University",
+    "release_status": "Coming Soon"
+  },
+  "2606.09029": {
+    "organization": "Anhui University",
+    "params": "26.60M",
+    "nfe": "1"
+  },
+  "2606.05068": {
+    "organization": "GIST (Korea)"
+  },
+  "2606.00704": {
+    "organization": "University of Macau, Nullmax, HFUT",
+    "params": "127M tuned"
+  },
+  "2605.26032": {
+    "organization": "MIT",
+    "code_url": "https://github.com/JazzyCH/SKILD",
+    "license": "MIT",
+    "release_status": "Code Only",
+    "params": "121.12M",
+    "nfe": "1000",
+    "latency": "102.8 ms/step"
+  },
+  "2605.25892": {
+    "organization": "South China University of Technology",
+    "params": "271K (-T) / 559K (-B)",
+    "nfe": "1"
+  },
+  "2605.23264": {
+    "code_url": "https://github.com/wafer-bob/ASASR",
+    "weights_url": "https://huggingface.co/wafer-bob/ASASR",
+    "release_status": "Full Release",
+    "params": "SD2.1 + 14.8M-29.5M adv."
+  },
+  "2605.22351": {
+    "organization": "ETH Zurich & Shanghai Jiao Tong University",
+    "params": "108K-161K (ZCU104)",
+    "nfe": "1",
+    "latency": "24 ms (FPGA 41.7 FPS)"
+  },
+  "2605.17588": {
+    "organization": "Khmelnytsky National University",
+    "code_url": "https://github.com/LeonidBed/msiq-metrics",
+    "license": "MIT",
+    "release_status": "Code Only",
+    "nfe": "-"
+  },
+  "2605.17470": {
+    "organization": "Wenzhou University",
+    "license": "Apache-2.0",
+    "params": "948K",
+    "nfe": "1"
+  },
+  "2605.15682": {
+    "release_status": "Coming Soon",
+    "params": "SDXL + ControlNet (DiT)",
+    "nfe": "1+16"
+  },
+  "2605.14891": {
+    "params": "310M",
+    "latency": "0.25 s"
+  },
+  "2605.14166": {
+    "organization": "University of Padua",
+    "params": "7.1M / 7.3M",
+    "nfe": "1",
+    "latency": "2.61-4.20 ms (GPU)"
+  },
+  "2605.13027": {
+    "organization": "Shanghai Jiao Tong University",
+    "weights_url": "https://drive.google.com/drive/folders/13JYNihOVVU-GD6N4zEiqrSTIBX34xXGe?usp=sharing",
+    "release_status": "Full Release",
+    "params": "SD3",
+    "nfe": "1"
+  },
+  "2605.12377": {
+    "organization": "CUHK & Huawei Noah's Ark Lab",
+    "weights_url": "https://huggingface.co/chunjie-spring/FlowSR",
+    "release_status": "Full Release",
+    "params": "SD2.1 + LoRA (r=32)"
+  },
+  "2605.10470": {
+    "organization": "Peking University"
+  },
+  "2605.09328": {
+    "code_url": "https://github.com/wzhu121/SMFSR",
+    "weights_url": "https://huggingface.co/zw121/SMFSR/tree/main",
+    "release_status": "Full Release",
+    "params": "366.2M tuned (SD3.5-M)",
+    "latency": "0.22 s"
+  },
+  "2605.08173": {
+    "organization": "Yangzhou University"
+  },
+  "2605.03399": {
+    "organization": "University of Western Australia",
+    "params": "0.20M (POD K=40)",
+    "nfe": "Multi",
+    "latency": "0.08 s"
+  },
+  "2605.01459": {
+    "organization": "Cinvestav Guadalajara",
+    "code_url": "https://github.com/RINavarro/SRGAN-CKAN",
+    "release_status": "Code Only"
+  },
+  "2604.26244": {
+    "organization": "Northwestern University"
+  },
+  "2604.25457": {
+    "organization": "University of Modena and Reggio Emilia",
+    "weights_url": "https://drive.google.com/file/d/16oWlbvj6Qt8Cps2kTcpWEvj020AemREh/view?usp=sharing",
+    "release_status": "Full Release",
+    "nfe": "1"
+  },
+  "2604.24136": {
+    "organization": "National Yang Ming Chiao Tung University & MediaTek"
+  },
+  "2604.23508": {
+    "organization": "Samsung AI Center Toronto & University of Toronto",
+    "nfe": "1"
+  },
+  "2604.23268": {
+    "organization": "Samsung Research"
+  },
+  "2604.21810": {
+    "organization": "Brown University"
+  },
+  "2604.21450": {
+    "organization": "Tsinghua University",
+    "weights_url": "https://huggingface.co/EvanEternal/VARestorer",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "latency": "0.23 s"
+  },
+  "2604.20291": {
+    "organization": "VNU Ho Chi Minh City",
+    "params": "82K (INT8)",
+    "nfe": "1",
+    "latency": "4.33 ms (NPU)"
+  },
+  "2604.19238": {
+    "organization": "East China Normal University & Huawei Noah's Ark Lab",
+    "params": "FLUX.1-dev + LoRA"
+  },
+  "2604.17306": {
+    "organization": "NTIRE 2026 Challenge Consortium (SJTU et al.)"
+  },
+  "2604.14558": {
+    "organization": "NTIRE 2026 Challenge Consortium (SJTU et al.)"
+  },
+  "2604.11564": {
+    "organization": "Hefei University of Technology, HDU, Jinan University"
+  },
+  "2604.11470": {
+    "organization": "KUNBYTE",
+    "params": "2,250.13M (2.25B)",
+    "latency": "16.67 s"
+  },
+  "2604.07994": {
+    "organization": "KAIST",
+    "code_url": "https://github.com/PhuTran1005/SAT",
+    "release_status": "Code Only",
+    "params": "763K (light) / 19.5M"
+  },
+  "2604.07000": {
+    "organization": "Shanghai Jiao Tong University & Rockchip Electronics"
+  },
+  "2604.06816": {
+    "organization": "Tsinghua University & Fuzhou University",
+    "code_url": "https://github.com/luffy5511/CASR-DSAT",
+    "release_status": "Code Only",
+    "params": "14.45M",
+    "nfe": "1"
+  },
+  "2604.03198": {
+    "organization": "NTIRE 2026 Challenge Consortium",
+    "code_url": "https://github.com/Amazingren/NTIRE2026_ESR",
+    "release_status": "Code Only"
+  },
+  "2603.27301": {
+    "organization": "Hefei University of Technology, USTC, Zhejiang University"
+  },
+  "2603.24240": {
+    "organization": "Tongji University & Western Sydney University"
+  },
+  "2603.24198": {
+    "organization": "CASIA (Chinese Academy of Sciences)"
+  },
+  "2603.21045": {
+    "organization": "Huazhong University of Science and Technology (HUST)"
+  },
+  "2603.20690": {
+    "organization": "Nanjing University & NTU",
+    "params": "DiT4SR (SD3.5)"
+  },
+  "2603.19187": {
+    "organization": "Samsung Research America & Purdue University",
+    "params": "1.31B (1,310M)",
+    "nfe": "1"
+  },
+  "2603.17408": {
+    "organization": "Shanghai Jiao Tong University",
+    "nfe": "20 / 50",
+    "latency": "3.41 s / 6.96 s"
+  },
+  "2603.14207": {
+    "organization": "Northwestern Polytechnical University & KAIST"
+  },
+  "2603.14112": {
+    "organization": "University of British Columbia & University of Copenhagen",
+    "project_url": "https://hssmac.github.io/SpaSemSR_web/",
+    "release_status": "Paper Only"
+  },
+  "2603.12493": {
+    "organization": "Samsung AI Center Toronto"
+  },
+  "2603.11680": {
+    "code_url": "https://github.com/hokiyoshi/UCAN",
+    "license": "Apache-2.0",
+    "release_status": "Full Release"
+  },
+  "2603.09125": {
+    "organization": "South China Normal University",
+    "nfe": "1"
+  },
+  "2603.07430": {
+    "organization": "Nanjing University",
+    "code_url": "https://github.com/JL6666JL/DTPSR",
+    "license": "Apache-2.0",
+    "release_status": "Code Only",
+    "params": "10.5B",
+    "nfe": "50",
+    "latency": "14.94 s"
+  },
+  "2603.07234": {
+    "organization": "University of Bristol"
+  },
+  "2603.05947": {
+    "organization": "HKUST(GZ)",
+    "code_url": "https://github.com/W2GenAI-Lab/LucidNFT",
+    "weights_url": "https://huggingface.co/W2GenAI/LucidNFT",
+    "project_url": "https://w2genai-lab.github.io/LucidNFT",
+    "release_status": "Full Release"
+  },
+  "2603.02692": {
+    "organization": "Kyungpook National University",
+    "params": "1.29B",
+    "latency": "0.078 s"
+  },
+  "2603.00589": {
+    "organization": "UESTC"
+  },
+  "2602.24240": {
+    "organization": "UESTC, Tsinghua University, Nanjing University",
+    "weights_url": "https://huggingface.co/Blaze-UESTC/GTASR/tree/main",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "172M",
+    "latency": "0.08 s"
+  },
+  "2602.23890": {
+    "organization": "Zhengzhou University of Light Industry",
+    "license": "Apache-2.0"
+  },
+  "2602.22159": {
+    "organization": "BUPT & Peking University",
+    "code_url": "https://github.com/cvwhguo/CASR",
+    "weights_url": "https://huggingface.co/datasets/FuLing1997/casr-test-data/resolve/main/datasets.tar.gz",
+    "license": "Apache-2.0",
+    "release_status": "Full Release"
+  },
+  "2602.21513": {
+    "organization": "National Cheng Kung University",
+    "weights_url": "https://drive.google.com/drive/folders/1n5ZBfIhz52LFM-MGjCDIgeWPwCehMKoP?usp=sharing",
+    "release_status": "Full Release",
+    "venue": "IEEE TGRS 2026"
+  },
+  "2602.21482": {
+    "organization": "Cardiff University, Alpen-Adria-Universität, XiaomiEV, University of Surrey"
+  },
+  "2602.19736": {
+    "organization": "University of Idaho, UCSB, FAFU"
+  },
+  "2603.00118": {
+    "organization": "Zhejiang Gongshang University"
+  },
+  "2602.18822": {
+    "organization": "University of Tokyo & RIKEN AIP"
+  },
+  "2602.10744": {
+    "organization": "University of Isfahan",
+    "code_url": "https://github.com/kianmajl/Self-Supervised-Image-Super-Resolution-Quality-Assessment",
+    "license": "Apache-2.0",
+    "release_status": "Code Only",
+    "nfe": "-"
+  },
+  "2602.07251": {
+    "organization": "Oak Ridge National Laboratory"
+  },
+  "2602.07069": {
+    "organization": "University of Science and Technology of China (USTC)",
+    "weights_url": "https://huggingface.co/acceptee/DiT4SR",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "16.7M (light) / 2,716.8M (SD3.5)",
+    "nfe": "1"
+  },
+  "2602.04193": {
+    "organization": "Hanyang University",
+    "code_url": "https://github.com/present091/DegFlow",
+    "weights_url": "https://drive.google.com/file/d/1qOAa5FwGX9fAurpB3hJtcIfrARBkTjBJ/view?usp=drive_link",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "90M (60.5M LFM)",
+    "nfe": "Multi"
+  },
+  "2602.03342": {
+    "organization": "KAIST AI"
+  },
+  "2602.01864": {
+    "organization": "Nankai University (VCIP) & vivo",
+    "latency": "0.41 s (512^2) / 1.35 s (1024^2)"
+  },
+  "2602.01273": {
+    "weights_url": "https://github.com/xunzhang1128/Q-DiT4SR/releases/tag/models-v1",
+    "release_status": "Full Release",
+    "params": "465M (W4A4)",
+    "latency": "686.50 ms (4.51x speedup)"
+  },
+  "2601.21069": {
+    "organization": "Northeastern University"
+  },
+  "2601.19157": {
+    "organization": "Tohoku University, Yale University, National Taiwan University, Academia Sinica",
+    "params": "8.78M",
+    "nfe": "1"
+  },
+  "2601.17723": {
+    "organization": "The University of Western Australia",
+    "code_url": "https://github.com/tayyabnasir22/INR-ASSR-Emperical-Analysis",
+    "release_status": "Code Only",
+    "nfe": "-"
+  },
+  "2601.17340": {
+    "organization": "Alibaba Group, Wuhan University, HUST",
+    "params": "SD2.1",
+    "nfe": "1"
+  },
+  "2601.16660": {
+    "organization": "Jasper Research & École Polytechnique (CNRS)",
+    "nfe": "1-4",
+    "latency": "0.14 s (1-step) / 0.40 s (4-step)"
+  },
+  "2601.16413": {
+    "organization": "Harbin Institute of Technology, Hunan University, University of Macau"
+  },
+  "2601.14741": {
+    "organization": "Huazhong University of Science and Technology (HUST)"
+  },
+  "2601.09410": {
+    "organization": "Yonsei University",
+    "code_url": "https://github.com/sangjun7/LaUD",
+    "weights_url": "https://drive.google.com/drive/folders/1hsk3bBx7DKp3-gXCqLCmeVFAtsGNS2Gb?usp=sharing",
+    "release_status": "Full Release",
+    "nfe": "-"
+  },
+  "2601.01406": {
+    "organization": "KFUPM & University of Western Australia",
+    "weights_url": "https://drive.google.com/drive/folders/1A4gJzkjmkvlK3R_gf-r7ApUw6C1K6H_q?usp=sharing",
+    "release_status": "Full Release"
+  },
+  "2601.01202": {
+    "organization": "Shanghai University"
+  },
+  "2512.09115": {
+    "organization": "University of Agder & University of Copenhagen",
+    "code_url": "https://github.com/sjyhne/superf",
+    "weights_url": "https://huggingface.co/spaces/sjyhne/superf_demo",
+    "release_status": "Full Release"
+  },
+  "2512.01390": {
+    "organization": "Chung-Ang University (CMLab)",
+    "code_url": "https://github.com/cmlab-korea/FRAMER-arxiv",
+    "release_status": "Code Only"
+  },
+  "2511.16024": {
+    "organization": "Xidian University & Huawei Noah's Ark Lab",
+    "nfe": "1"
+  },
+  "2511.13175": {
+    "organization": "Xidian University"
+  },
+  "2510.26339": {
+    "organization": "Kyungpook National University",
+    "venue": "arXiv Preprint"
+  },
+  "2510.08799": {
+    "params": "3B",
+    "latency": "3.85-4.47 s/step (1.4-1.6x)"
+  },
+  "2509.23774": {
+    "organization": "UESTC",
+    "code_url": "https://github.com/CVL-UESTC/TVQ-RAP",
+    "weights_url": "https://huggingface.co/CVLUESTC/TVQRAP",
+    "release_status": "Full Release"
+  },
+  "2509.10122": {
+    "organization": "Zhejiang University, Westlake University, vivo",
+    "code_url": "https://github.com/Zongliang-Wu/RCOD",
+    "weights_url": "https://huggingface.co/MMQDD/RCOD",
+    "license": "MIT",
+    "release_status": "Full Release",
+    "params": "9.5M / 35.5M tuned",
+    "latency": "0.09 s / 0.28 s"
+  },
+  "2508.17434": {
+    "code_url": "https://github.com/Microtreei/TinySR",
+    "weights_url": "https://1drv.ms/f/c/d75249b59f444489/IgCkAL3_nqAnSp-wmE7gQRiJASNLFjKt9RYiZ4MmZPrBHgw?e=Yiy9T3",
+    "license": "Apache-2.0",
+    "release_status": "Full Release"
+  },
+  "2503.13358": {
+    "organization": "Kandinsky Lab & MBZUAI",
+    "weights_url": "https://drive.google.com/file/d/1EQbO1Bw2HtGmGad4uk3g2wTFjdH22B2X/view?usp=sharing",
+    "release_status": "Full Release",
+    "params": "174M",
+    "latency": "0.059 s"
+  },
+  "2503.13074": {
+    "organization": "Computer Vision Center (UAB)",
+    "nfe": "-"
+  },
+  "2503.06617": {
+    "code_url": "https://github.com/peylnog/ContinuousSR",
+    "weights_url": "https://huggingface.co/pey12/ContinuousSR/tree/main",
+    "release_status": "Full Release",
+    "venue": "ICLR 2026"
+  },
+  "2412.09465": {
+    "weights_url": "https://huggingface.co/Yuanzhi/OFTSR",
+    "license": "Apache-2.0",
+    "release_status": "Full Release",
+    "params": "173.9M / 552.8M",
+    "latency": "0.09 s / 0.21 s"
+  }
+}
