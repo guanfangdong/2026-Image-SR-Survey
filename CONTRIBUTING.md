@@ -1,6 +1,6 @@
 # Contributing to Awesome Image Super-Resolution 2026
 
-Thank you for helping keep this Living Research Hub accurate and up to date! Because all overview tables (`README.md`, `NEWS.md`, `PAPERS.md`, `OPEN_SOURCE.md`, `PAPER_ONLY.md`) are generated automatically from [`data/papers.json`](data/papers.json), contributions are clean and conflict-free.
+Thank you for helping keep this Living Research Hub accurate and up to date! All core records live in [`data/papers.json`](data/papers.json) alongside the curated Markdown tables (`README.md`, `NEWS.md`, `PAPERS.md`, `OPEN_SOURCE.md`, `GROUPS.md`, `PAPER_ONLY.md`).
 
 ## Ways to Contribute
 
@@ -15,12 +15,8 @@ Open an issue using our structured forms:
 
 ## Pull Request Workflow (`data/papers.json`)
 
-1. Edit [`data/papers.json`](data/papers.json) (update `code_url`, `weights_url`, `release_status`, `license`, `params`, `nfe`, `latency`, `venue`, or add a new entry following the schema below).
-2. Re-generate all Markdown tables deterministically:
-   ```bash
-   python scripts/build_hub.py
-   ```
-3. Verify `git diff` looks clean and submit a Pull Request!
+1. Edit [`data/papers.json`](data/papers.json) (update `code_url`, `weights_url`, `release_status`, `params`, `nfe`, `latency`, `venue`, or add a new entry following the schema below) and update the corresponding Markdown table(s).
+2. Verify `git diff` looks clean and submit a Pull Request!
 
 ### `data/papers.json` Schema Reference
 

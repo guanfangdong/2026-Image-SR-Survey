@@ -195,12 +195,12 @@ Full institution-indexed method tables (clicking any row jumps to that vendor or
 ```text
 2026-Image-SR-Survey/
 ├── 2026_Image_SR_Survey_IEEE.pdf   # Fixed-snapshot 25-page IEEE Transactions survey
-├── README.md                       # Research Hub overview & quick navigation (auto-generated)
-├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
-├── PAPERS.md                       # All 169 papers indexed by mechanism & tags (auto-generated)
-├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
-├── GROUPS.md                       # Methods grouped by tech vendors & major university labs (auto-generated)
-├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
+├── README.md                       # Research Hub overview & quick navigation
+├── NEWS.md                         # Full chronological paper/challenge feed
+├── PAPERS.md                       # All 169 papers indexed by mechanism & tags
+├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories
+├── GROUPS.md                       # Methods grouped by tech vendors & major university labs
+├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist
 ├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)
 ├── EFFICIENCY.md                   # Hardware-conditioned latency, VRAM, NPU & topical filters
 ├── DATASETS.md                     # Pre-2026 vs. 2026 datasets, metrics & competitions
@@ -208,7 +208,6 @@ Full institution-indexed method tables (clicking any row jumps to that vendor or
 ├── CONTRIBUTING.md                 # Schema & PR guide for adding papers, code links, or corrections
 ├── CITATION.cff                    # Standard citation metadata
 ├── data/papers.json                # Unified single-source JSON database (169 core records)
-├── scripts/                        # Reproducible hub generators from data/papers.json
 └── latex/                          # Modular IEEEtran LaTeX source & figures
 ```
 
