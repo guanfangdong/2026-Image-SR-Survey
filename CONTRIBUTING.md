@@ -33,7 +33,7 @@ Open an issue using our structured forms:
   "venue": "arXiv 2026 Preprint | CVPR 2026 | ...",
   "authors": ["Author A", "Author B"],
   "organization": "Lab / University",
-  "pillar": "P1 | P2 | P3 | P4 | P5 | P6",
+  "category": "Physical Operators & Compression | Continuous Representations | Discrete Vocabularies & VAR | Pixel Flows & Alignment | Reasoning & Reference Grounding | Evaluation & Benchmarks",
   "domain": "Pixel | Feature | Latent | Physical | Continuous | Discrete | Evaluation",
   "tags": ["Pixel-Space SR", "Single-Step SR"],
   "paper_url": "https://arxiv.org/abs/...",

@@ -98,22 +98,38 @@ VERIFIED_OVERRIDES = {
     "2509.10122": {"method": "RCOD-SR", "domain": "Latent", "params": "TBD", "nfe": "1", "latency": "TBD"},
 }
 
-PILLAR_SHORT = {
-    "P1_Physical_Efficient": "P1",
-    "P2_Continuous_Primitives": "P2",
-    "P3_Discrete_VAR": "P3",
-    "P4_Generative_Flow": "P4",
-    "P5_Semantic_Reference": "P5",
-    "P6_Audit_Eval": "P6",
+CATEGORY_BY_PILLAR = {
+    "P1_Physical_Efficient": "Physical Operators & Compression",
+    "P2_Continuous_Primitives": "Continuous Representations",
+    "P3_Discrete_VAR": "Discrete Vocabularies & VAR",
+    "P4_Generative_Flow": "Pixel Flows & Alignment",
+    "P5_Semantic_Reference": "Reasoning & Reference Grounding",
+    "P6_Audit_Eval": "Evaluation & Benchmarks",
 }
 
-DOMAIN_BY_PILLAR = {
-    "P1": "Physical / Compact",
-    "P2": "Continuous (2DGS/INR)",
-    "P3": "Discrete / VAR",
-    "P4": "Latent / Flow",
-    "P5": "Reasoning / Ref",
-    "P6": "Evaluation / Audit",
+DOMAIN_BY_CATEGORY = {
+    "Physical Operators & Compression": "Physical / Compact",
+    "Continuous Representations": "Continuous (2DGS/INR)",
+    "Discrete Vocabularies & VAR": "Discrete / VAR",
+    "Pixel Flows & Alignment": "Latent / Flow",
+    "Reasoning & Reference Grounding": "Reasoning / Ref",
+    "Evaluation & Benchmarks": "Evaluation / Audit",
+}
+
+VENUE_FROM_COMMENT = {
+    "2610.41258": "New Generation Computing",
+    "2610.31644": "WACV 2027",
+    "2609.11201": "Biomed. Signal Process. Control 2027",
+    "2608.15349": "WACV 2025",
+    "2608.08508": "ACM MM 2026 (Doctoral)",
+    "2605.14166": "IEEE AVSS 2026",
+    "2605.12377": "ICCV 2025",
+    "2604.25457": "ICPR 2026",
+    "2603.17408": "IEEE Trans. Broadcasting",
+    "2603.12493": "CVPR 2026",
+    "2602.21482": "ICASSP 2026",
+    "2601.09410": "IET Image Processing",
+    "2503.13358": "ICML 2026",
 }
 
 
@@ -126,13 +142,13 @@ def infer_method_name(title: str) -> str:
     return " ".join(words[:3]) if len(words) >= 3 else title
 
 
-def infer_app_tags(item: dict, pillar_short: str, method: str) -> list:
+def infer_app_tags(item: dict, category: str, method: str) -> list:
     title = item.get("title", "").lower()
     blob = title + " " + item.get("abstract", "").lower()
     raw_tags = item.get("tags", [])
     tags = []
 
-    if pillar_short == "P1" and any(k in blob for k in ["lightweight", "efficient", "quantiz", "lut", "prun", "tiny", "mamba", "transformer"]):
+    if category == "Physical Operators & Compression" and any(k in blob for k in ["lightweight", "efficient", "quantiz", "lut", "prun", "tiny", "mamba", "transformer"]):
         tags.append("Lightweight SR")
     if any(k in title for k in ["bicubic", "classical"]) or any(k in blob for k in ["urban100", "manga109", "set5", "set14", "bsd100"]):
         tags.append("Classical SR")
@@ -140,11 +156,11 @@ def infer_app_tags(item: dict, pillar_short: str, method: str) -> list:
         tags.append("Real-World SR")
     if "Pixel-Space/Pre-VAE" in raw_tags or any(k in blob for k in ["pixel-space", "pixel space", "pre-vae", "rgb residual"]):
         tags.append("Pixel-Space SR")
-    elif pillar_short == "P4" or "latent" in title or "latent diffusion" in blob or "vae" in blob:
+    elif category == "Pixel Flows & Alignment" or "latent" in title or "latent diffusion" in blob or "vae" in blob:
         tags.append("Latent-Space SR")
     if "One-Step/Distill" in raw_tags or "one-step" in blob or "1-step" in blob or "single-step" in blob:
         tags.append("Single-Step SR")
-    if pillar_short == "P2" or "arbitrary-scale" in title or "2d gaussian" in blob or "implicit neural" in blob:
+    if category == "Continuous Representations" or "arbitrary-scale" in title or "2d gaussian" in blob or "implicit neural" in blob:
         tags.append("Arbitrary-Scale SR")
     if any(k in title for k in ["text", "face", "facial", "landmark", "glyph"]) or any(k in blob for k in ["scene text", "text image super-resolution", "face super-resolution", "facial"]):
         tags.append("Text & Face SR")
@@ -154,7 +170,7 @@ def infer_app_tags(item: dict, pillar_short: str, method: str) -> list:
         tags.append("Mobile & Edge SR")
     if "Preference/RL-Align" in raw_tags or any(k in title for k in ["preference", "reward", "alignment", "dpo", "rl"]):
         tags.append("Preference Alignment")
-    if pillar_short == "P6" or any(k in title for k in ["benchmark", "dataset", "quality assessment", "hallucination", "challenge", "audit"]):
+    if category == "Evaluation & Benchmarks" or any(k in title for k in ["benchmark", "dataset", "quality assessment", "hallucination", "challenge", "audit"]):
         tags.append("Datasets & Evaluation")
 
     if not tags:
@@ -222,24 +238,27 @@ def main():
     records = []
     for item in catalog:
         pid = item["id"]
-        p_short = PILLAR_SHORT[item["pillar"]]
+        category = CATEGORY_BY_PILLAR[item["pillar"]]
         ov = VERIFIED_OVERRIDES.get(pid, {})
         method = ov.get("method") or infer_method_name(item["title"])
         code_url, weights_url, project_url, status = classify_urls_and_status(item)
         labs = item.get("labs", [])
         org = ", ".join(labs) if labs else "TBD"
-        tags = infer_app_tags(item, p_short, method)
+        tags = infer_app_tags(item, category, method)
+        venue = VENUE_FROM_COMMENT.get(pid, item.get("venue", "arXiv 2026 Preprint"))
+        if venue == "TIP":
+            venue = "IEEE Transactions on Image Processing"
 
         rec = {
             "id": pid,
             "method": method,
             "title": item["title"],
             "date": item.get("published", ""),
-            "venue": item.get("venue", "arXiv 2026 Preprint"),
+            "venue": venue,
             "authors": item.get("authors", []),
             "organization": org,
-            "pillar": p_short,
-            "domain": ov.get("domain", DOMAIN_BY_PILLAR[p_short]),
+            "category": category,
+            "domain": ov.get("domain", DOMAIN_BY_CATEGORY[category]),
             "tags": tags,
             "paper_url": item.get("url", f"https://arxiv.org/abs/{pid}"),
             "code_url": code_url,

@@ -15,9 +15,9 @@ A Living Survey and Research Hub for Image Super-Resolution
 
 This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](2026_Image_SR_Survey_IEEE.pdf)** (25 pages, IEEE Transactions format; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies** and 207 total references).
 
-The **PDF survey** resolves the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** solves what engineers and researchers check daily: finding verified code/weights, tracking release transitions from `Paper Only` to `Full Release`, comparing hardware-conditioned efficiency baselines, and indexing 2026 vs. pre-2026 datasets and benchmarks from one unified JSON database ([`data/papers.json`](data/papers.json)).
+The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
-**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers (P1–P6)](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
+**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
 
 ---
 
@@ -25,26 +25,26 @@ The **PDF survey** resolves the academic taxonomy, mechanism synthesis, metric a
 
 Showing the 18 most recent entries from [`data/papers.json`](data/papers.json). Full chronological archive: **[`NEWS.md`](NEWS.md)**.
 
-| Date | Type | Method | Venue / Update |
-| :--- | :--- | :--- | :--- |
-| 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv 2026 Preprint |
-| 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv 2026 Preprint |
-| 2026.11.24 | Paper | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia |
-| 2026.11.20 | Paper | [CIDER](https://arxiv.org/abs/2611.26963) | arXiv 2026 Preprint |
-| 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv 2026 Preprint |
-| 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv 2026 Preprint |
-| 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 |
-| 2026.11.11 | Paper | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 |
-| 2026.11.09 | Paper | [Semantic-Prompt SR](https://arxiv.org/abs/2611.12025) | arXiv 2026 Preprint |
-| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv 2026 Preprint |
-| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 |
-| 2026.11.03 | Paper | [Weight-Space Prog.](https://arxiv.org/abs/2611.18690) | arXiv 2026 Preprint |
-| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv 2026 Preprint |
-| 2026.10.31 | Challenge | [MAI 2026 4K NPU (LiteRF)](https://arxiv.org/abs/2611.00963) | arXiv 2026 Preprint |
-| 2026.10.30 | Paper | [PBSR](https://arxiv.org/abs/2610.41258) | arXiv 2026 Preprint |
-| 2026.10.29 | Paper | [UniTele](https://arxiv.org/abs/2610.39617) | arXiv 2026 Preprint |
-| 2026.10.26 | Paper | [HiFiPix](https://arxiv.org/abs/2610.35515) | arXiv 2026 Preprint |
-| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | arXiv 2026 Preprint |
+| Date | Type | Method | Venue | Code / Weights |
+| :--- | :--- | :--- | :--- | :-: |
+| 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
+| 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
+| 2026.11.24 | Paper | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | - |
+| 2026.11.20 | Paper | [CIDER](https://arxiv.org/abs/2611.26963) | arXiv Preprint | - |
+| 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv Preprint | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
+| 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv Preprint | - |
+| 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 | - |
+| 2026.11.11 | Paper | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | - |
+| 2026.11.09 | Paper | [Semantic-Prompt SR](https://arxiv.org/abs/2611.12025) | arXiv Preprint | - |
+| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv Preprint | [Code / Repo](https://github.com/skethz/Graphene) |
+| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 | [Code / Repo](https://github.com/moriyaya/DeLang-SR) |
+| 2026.11.03 | Paper | [Weight-Space Prog.](https://arxiv.org/abs/2611.18690) | arXiv Preprint | - |
+| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv Preprint | [Code / Repo](https://github.com/julian135707/PMS-SR) |
+| 2026.10.31 | Challenge | [MAI 2026 4K NPU (LiteRF)](https://arxiv.org/abs/2611.00963) | arXiv Preprint | - |
+| 2026.10.30 | Paper | [PBSR](https://arxiv.org/abs/2610.41258) | New Generation Computing | - |
+| 2026.10.29 | Paper | [UniTele](https://arxiv.org/abs/2610.39617) | arXiv Preprint | - |
+| 2026.10.26 | Paper | [HiFiPix](https://arxiv.org/abs/2610.35515) | arXiv Preprint | - |
+| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | WACV 2027 | [Project](https://matteofusconi.github.io/GigaBench) |
 
 ---
 
@@ -65,7 +65,7 @@ Six structural shifts characterize 2026 natural-image super-resolution (details 
 
 ## Open Source Methods & Engineering Index
 
-Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_SOURCE.md) indexes methods by deployment need and tracks verified `Code` / `Weights` URLs directly extracted from papers (`TBD` marks unverified fields).
+Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_SOURCE.md) indexes methods by deployment scenario and merges `Code / Weights` into one direct link column (`TBD` marks unverified fields).
 
 ### Quick Entry by Application Scenario
 
@@ -84,24 +84,24 @@ Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_S
 
 ### Selected 2026 Methods Snapshot
 
-| Method | Organization | Domain | Params | NFE | Status | Paper | Code / Project | Weights |
-| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| SPGSR | Microsoft | Pixel | 31.8M (53.9M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2611.34418) | TBD | TBD |
-| PixelIR | SJTU | Pixel | 32.9M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2608.30782) | TBD | TBD |
-| RAESR | Alibaba / ModelScope, NJU | Feature | 415M dec (719M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04781) | TBD | TBD |
-| VOSR | OPPO, PolyU | Latent | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) | TBD |
-| DetailScale-SR | Alibaba / ModelScope, SJTU | Latent | TBD | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | TBD | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
-| Graphene | ETH Zurich | Physical | 13.0M | 1 | Code Only | [Paper](https://arxiv.org/abs/2611.11139) | [Code](https://github.com/skethz/Graphene) | TBD |
-| TGQ-MambaSR | TBD | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code](https://github.com/imaboybut/TGQ-MambaSR) | TBD |
-| VHA / VHA-bench | SNU / Yonsei | Evaluation | VLM + DINOv3 | - | Code Only | [Paper](https://arxiv.org/abs/2610.25770) | [Code](https://github.com/dhryougit/Hallucination-Assessment) | TBD |
-| K2N | TBD | Discrete | TBD | K-k | Code Only | [Paper](https://arxiv.org/abs/2608.01823) | [Code](https://github.com/BRL-SYSU/K2NSR) | TBD |
-| RFMSR | TBD | Latent | TBD | 1-many | Code Only | [Paper](https://arxiv.org/abs/2607.12753) | [Code](https://github.com/Faze-Hsw/RFMSR) | TBD |
-| FreqOrtho-SR | TBD | Physical+Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2606.28745) | [Code](https://github.com/sonhm3029/FreqOrtho-SR) | TBD |
-| FPLIA | MediaTek | Continuous | TBD | 1 / Diff. | Code Only | [Paper](https://arxiv.org/abs/2606.21910) | [Code](https://github.com/XUSean0118/FPLIA) | TBD |
-| DreamSR | ByteDance | Latent | TBD | Multi | Code Only | [Paper](https://arxiv.org/abs/2605.15682) | [Code](https://github.com/jerrydong0219/DreamSR) | TBD |
-| VARestorer | TBD | Discrete | 27.3M tuned | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.21450) | [Code](https://github.com/EternalEvan/VARestorer) | TBD |
-| Q-DiT4SR | Huawei, ETH Zurich, SJTU | Quantized | W4A6 / W4A4 | Multi / 1 | Code Only | [Paper](https://arxiv.org/abs/2602.01273) | [Code](https://github.com/xunzhang1128/Q-DiT4SR) | TBD |
-| OFTSR | NJU | Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2412.09465) | [Code](https://github.com/yuanzhi-zhu/OFTSR) | TBD |
+| Method | Venue | Organization | Domain | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| SPGSR | arXiv Preprint | Microsoft | Pixel | 31.8M (53.9M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2611.34418) | TBD |
+| PixelIR | arXiv Preprint | SJTU | Pixel | 32.9M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2608.30782) | TBD |
+| RAESR | arXiv Preprint | Alibaba / ModelScope, NJU | Feature | 415M dec (719M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04781) | TBD |
+| VOSR | CVPR 2026 | OPPO, PolyU | Latent | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code / Repo](https://github.com/cswry/VOSR) |
+| DetailScale-SR | arXiv Preprint | Alibaba / ModelScope, SJTU | Latent | TBD | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
+| Graphene | arXiv Preprint | ETH Zurich | Physical | 13.0M | 1 | Code Only | [Paper](https://arxiv.org/abs/2611.11139) | [Code / Repo](https://github.com/skethz/Graphene) |
+| TGQ-MambaSR | NeurIPS 2026 | TBD | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code / Repo](https://github.com/imaboybut/TGQ-MambaSR) |
+| VHA / VHA-bench | arXiv Preprint | SNU / Yonsei | Evaluation | VLM + DINOv3 | - | Code Only | [Paper](https://arxiv.org/abs/2610.25770) | [Code / Repo](https://github.com/dhryougit/Hallucination-Assessment) |
+| K2N | ACM MM 2026 | TBD | Discrete | TBD | K-k | Code Only | [Paper](https://arxiv.org/abs/2608.01823) | [Code / Repo](https://github.com/BRL-SYSU/K2NSR) |
+| RFMSR | arXiv Preprint | TBD | Latent | TBD | 1-many | Code Only | [Paper](https://arxiv.org/abs/2607.12753) | [Code / Repo](https://github.com/Faze-Hsw/RFMSR) |
+| FreqOrtho-SR | ECCV 2026 | TBD | Physical+Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2606.28745) | [Code / Repo](https://github.com/sonhm3029/FreqOrtho-SR) |
+| FPLIA | ECCV 2026 | MediaTek | Continuous | TBD | 1 / Diff. | Code Only | [Paper](https://arxiv.org/abs/2606.21910) | [Code / Repo](https://github.com/XUSean0118/FPLIA) |
+| DreamSR | arXiv Preprint | ByteDance | Latent | TBD | Multi | Code Only | [Paper](https://arxiv.org/abs/2605.15682) | [Code / Repo](https://github.com/jerrydong0219/DreamSR) |
+| VARestorer | ICLR 2026 | TBD | Discrete | 27.3M tuned | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.21450) | [Code / Repo](https://github.com/EternalEvan/VARestorer) |
+| Q-DiT4SR | ICML 2026 | Huawei, ETH Zurich, SJTU | Quantized | W4A6 / W4A4 | Multi / 1 | Code Only | [Paper](https://arxiv.org/abs/2602.01273) | [Code / Repo](https://github.com/xunzhang1128/Q-DiT4SR) |
+| OFTSR | ICLR 2026 | NJU | Latent | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2412.09465) | [Code / Repo](https://github.com/yuanzhi-zhu/OFTSR) |
 
 ---
 
@@ -128,18 +128,18 @@ Academic repositories often ignore deployed software and camera pipelines. **[`I
 
 ---
 
-## Paper Collection (Original P1–P6 Mechanism Taxonomy)
+## Paper Collection (Thematic Index)
 
-Every paper in [`PAPERS.md`](PAPERS.md) carries one primary academic pillar (**P1–P6**) and multiple engineering application tags:
+Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism category and annotated with engineering application tags:
 
-| Mechanism Pillar | Papers | Core Scope |
+| Research Category | Papers | Core Scope |
 | :--- | :---: | :--- |
-| [P1 · Observation Constraints & Efficiency](PAPERS.md#p1) | **31** | Physical operators, real-camera optics/RAW calibration, and 5-axis compression/quantization |
-| [P2 · Continuous Geometry & INR](PAPERS.md#p2) | **14** | Coordinate neural fields, explicit 2D Gaussian splatting, and scale-invariant diffusion |
-| [P3 · Discrete Representation & VAR](PAPERS.md#p3) | **8** | Multiscale H-RQVAE, truncated k-to-N autoregression, and decoupled discrete codebooks |
-| [P4 · Pixel Regression, Flow & Alignment](PAPERS.md#p4) | **75** | Pixel-space flows, vision foundations replacing VAEs, one-step drift, and preference alignment |
-| [P5 · Knowledge & Reference Grounding](PAPERS.md#p5) | **27** | MLLM contextual reasoning on unreadable text, world-knowledge search, and gated RefSR |
-| [P6 · Evaluation & Benchmarks](PAPERS.md#p6) | **14** | Metric collapse audits, hallucination VQA, protocol discrepancies, and NTIRE/MAI challenges |
+| [Physical Operators & Compression](PAPERS.md#physical-operators-compression) | **31** | Physical operators, real-camera optics/RAW calibration, and 5-axis compression/quantization |
+| [Continuous Representations](PAPERS.md#continuous-representations) | **14** | Coordinate neural fields, explicit 2D Gaussian splatting, and scale-invariant diffusion |
+| [Discrete Vocabularies & VAR](PAPERS.md#discrete-vocabularies-var) | **8** | Multiscale H-RQVAE, truncated k-to-N autoregression, and decoupled discrete codebooks |
+| [Pixel Flows & Alignment](PAPERS.md#pixel-flows-alignment) | **75** | Pixel-space flows, vision foundations replacing VAEs, one-step drift, and preference alignment |
+| [Reasoning & Reference Grounding](PAPERS.md#reasoning-reference-grounding) | **27** | MLLM contextual reasoning on unreadable text, world-knowledge search, and gated RefSR |
+| [Evaluation & Benchmarks](PAPERS.md#evaluation-benchmarks) | **14** | Metric collapse audits, hallucination VQA, protocol discrepancies, and NTIRE/MAI challenges |
 
 ---
 
@@ -158,7 +158,7 @@ Every paper in [`PAPERS.md`](PAPERS.md) carries one primary academic pillar (**P
 ├── 2026_Image_SR_Survey_IEEE.pdf   # Fixed-snapshot 25-page IEEE Transactions survey
 ├── README.md                       # Research Hub overview & quick navigation (auto-generated)
 ├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
-├── PAPERS.md                       # All 169 papers indexed by P1-P6 & tags (auto-generated)
+├── PAPERS.md                       # All 169 papers indexed by mechanism & tags (auto-generated)
 ├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
 ├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
 ├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)

@@ -11,7 +11,7 @@
       "Yiqi Zhong"
     ],
     "organization": "Microsoft",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
       "Pixel-Space SR",
@@ -42,7 +42,7 @@
       "Jiezhang Cao"
     ],
     "organization": "Shanghai AI Lab, SJTU",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
       "Reference-Based SR",
@@ -75,7 +75,7 @@
       "Weihua Gui"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR"
@@ -107,7 +107,7 @@
       "Qi Sun"
     ],
     "organization": "Intel",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Latent-Space SR"
@@ -137,7 +137,7 @@
       "Jingjing Chen"
     ],
     "organization": "Alibaba / ModelScope, SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -171,7 +171,7 @@
       "Chen Xia"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Smart-Glasses",
     "tags": [
       "Real-World SR",
@@ -203,7 +203,7 @@
       "Étienne Danvoye"
     ],
     "organization": "EA",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Domain Diffusion",
     "tags": [
       "Latent-Space SR",
@@ -234,7 +234,7 @@
       "Seon Joo Kim"
     ],
     "organization": "SNU / Yonsei",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "MLLM+Bench",
     "tags": [
       "Real-World SR",
@@ -262,7 +262,7 @@
       "Xiao Tan"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Latent",
     "tags": [
       "General SR"
@@ -290,7 +290,7 @@
       "Taekwang Jang"
     ],
     "organization": "ETH Zurich",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR",
@@ -325,7 +325,7 @@
       "Zhixun Su"
     ],
     "organization": "PolyU",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning+Flow",
     "tags": [
       "Real-World SR",
@@ -354,7 +354,7 @@
       "Zhuoran Zheng"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -386,7 +386,7 @@
       "Tsung-Jung Liu"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR",
@@ -420,7 +420,7 @@
       "Liwen Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Mobile NPU",
     "tags": [
       "Mobile & Edge SR",
@@ -443,13 +443,13 @@
     "method": "PBSR",
     "title": "PBSR: Pseudo-Burst Super-Resolution via Zero-Shot Novel View Synthesis",
     "date": "2026-10-30",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "New Generation Computing",
     "authors": [
       "Yuki Kondo",
       "Norimichi Ukita"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Preference Alignment"
@@ -481,7 +481,7 @@
       "haixin hao"
     ],
     "organization": "StepFun, SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical+Latent",
     "tags": [
       "Real-World SR",
@@ -515,7 +515,7 @@
       "Zeyi Chen"
     ],
     "organization": "vivo",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
       "Real-World SR",
@@ -540,7 +540,7 @@
     "method": "GigaBench",
     "title": "GigaBench: Benchmarking Learnable Representations for Gigapixel Image Compression and Super-Resolution",
     "date": "2026-10-22",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "WACV 2027",
     "authors": [
       "Matteo Fusconi",
       "Alex Costanzino",
@@ -548,7 +548,7 @@
       "Luigi Di Stefano"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Datasets & Evaluation"
@@ -580,7 +580,7 @@
       "Congchao Zhu"
     ],
     "organization": "Honor",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reference+Agent",
     "tags": [
       "Real-World SR",
@@ -614,7 +614,7 @@
       "Mingwen Shao"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
       "Real-World SR",
@@ -646,7 +646,7 @@
       "Bohyung Han"
     ],
     "organization": "SNU / Yonsei",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
       "Datasets & Evaluation"
@@ -674,7 +674,7 @@
       "Jangho Kim"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Quantized",
     "tags": [
       "Lightweight SR",
@@ -707,7 +707,7 @@
       "Jingyu Yang"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -742,7 +742,7 @@
       "Tristan Ty Aumentado-Armstrong"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Text & Face SR"
@@ -774,7 +774,7 @@
       "Dmitriy Vatolin"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
       "Real-World SR",
@@ -807,7 +807,7 @@
       "Yong Guo"
     ],
     "organization": "Huawei, NJU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -842,7 +842,7 @@
       "Per-Olof Persson"
     ],
     "organization": "Alibaba / ModelScope, NJU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Feature",
     "tags": [
       "Real-World SR",
@@ -871,7 +871,7 @@
       "Xiaoxue Yu"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -905,7 +905,7 @@
       "Yansong Tang"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -938,7 +938,7 @@
       "Jian Yang"
     ],
     "organization": "NJU, Nankai VCIP",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Real-World SR",
@@ -971,7 +971,7 @@
       "Jiaming Guo"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Real-World SR",
@@ -1004,7 +1004,7 @@
       "Jiezhang Cao"
     ],
     "organization": "Shanghai AI Lab, SJTU",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Text SR",
     "tags": [
       "Real-World SR",
@@ -1034,7 +1034,7 @@
       "Mahmoud Saeedi Kelishami"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR"
@@ -1066,7 +1066,7 @@
       "Chun-Le Guo"
     ],
     "organization": "Nankai VCIP",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1092,7 +1092,7 @@
     "method": "CEM-TUDASR",
     "title": "CEM-TUDASR: Computationally efficient multi-modality transformer based unsupervised domain adaptive super-resolution approach",
     "date": "2026-09-10",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "Biomed. Signal Process. Control 2027",
     "authors": [
       "Anjali Sarvaiya",
       "Jay Kadel",
@@ -1100,7 +1100,7 @@
       "Kiran Raja"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1130,7 +1130,7 @@
       "Md Rizwan Parvez"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -1162,7 +1162,7 @@
       "Xiaodong Wan"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Classical SR",
@@ -1193,7 +1193,7 @@
       "Lorenzo Baraldi"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1224,7 +1224,7 @@
       "Langkun Chen"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Latent-Space SR"
@@ -1256,7 +1256,7 @@
       "Yifei Lou"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -1287,7 +1287,7 @@
       "Jiezhang Cao"
     ],
     "organization": "SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Pixel",
     "tags": [
       "Real-World SR",
@@ -1318,7 +1318,7 @@
       "Yung-Yu Chuang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -1350,7 +1350,7 @@
       "Honggang Qi"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
       "Real-World SR",
@@ -1384,7 +1384,7 @@
       "Jen-Shiun Chiang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Latent-Space SR"
@@ -1406,14 +1406,14 @@
     "method": "ENAF",
     "title": "ENAF: A Multi-Exit Network with an Adaptive Patch Fusion for Large Image Super Resolution",
     "date": "2026-08-15",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "WACV 2025",
     "authors": [
       "Duong M. Nguyen",
       "Tuan Nghia Nguyen",
       "Xuan Truong Nguyen"
     ],
     "organization": "SNU / Yonsei",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -1445,7 +1445,7 @@
       "Yanning Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1477,7 +1477,7 @@
       "Erli Meng"
     ],
     "organization": "Xiaomi",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -1509,7 +1509,7 @@
       "Yu-Wing Tai"
     ],
     "organization": "Dartmouth",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Pixel+Latent",
     "tags": [
       "Pixel-Space SR"
@@ -1531,12 +1531,12 @@
     "method": "Towards Adaptive Super-Resolution",
     "title": "Towards Adaptive Super-Resolution and Quality Assessment via Test-Time Adaptation",
     "date": "2026-08-09",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ACM MM 2026 (Doctoral)",
     "authors": [
       "Ajeet Kumar Verma"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Real-World SR",
@@ -1569,7 +1569,7 @@
       "Yanning Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR",
@@ -1602,7 +1602,7 @@
       "Jiazhou Chen"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -1634,7 +1634,7 @@
       "Xi Zhong"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -1665,7 +1665,7 @@
       "Dan Zeng"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "General SR"
@@ -1695,7 +1695,7 @@
       "Jiwen Lu"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -1724,7 +1724,7 @@
       "Jiwoo Kang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1758,7 +1758,7 @@
       "Guangtao Zhai"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete / VAR",
     "tags": [
       "Real-World SR"
@@ -1790,7 +1790,7 @@
       "Nannan Wang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -1822,7 +1822,7 @@
       "Jicheng Liu"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Latent-Space SR",
@@ -1850,7 +1850,7 @@
       "Jeongsoo Kim"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -1879,7 +1879,7 @@
       "James Storer"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
       "Text & Face SR",
@@ -1910,7 +1910,7 @@
       "Zijie Cui"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -1939,7 +1939,7 @@
       "Koushik Sivarama Krishnan"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -1969,7 +1969,7 @@
       "David Menotti"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR",
@@ -1998,7 +1998,7 @@
       "Kyoung Mu Lee"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -2030,7 +2030,7 @@
       "Marco Di Benedetto"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR"
@@ -2061,7 +2061,7 @@
       "Marco Di Benedetto"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
       "Arbitrary-Scale SR"
@@ -2092,7 +2092,7 @@
       "Daeyoung Kim"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical+Latent",
     "tags": [
       "Real-World SR",
@@ -2125,7 +2125,7 @@
       "Maciej Zięba"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -2157,7 +2157,7 @@
       "Xuan Tong"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Real-World SR",
@@ -2189,7 +2189,7 @@
       "Chun-Yi Lee"
     ],
     "organization": "MediaTek",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
       "Arbitrary-Scale SR"
@@ -2219,7 +2219,7 @@
       "Kyong Hwan Jin"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR"
@@ -2250,7 +2250,7 @@
       "Xiaoyun Zhang"
     ],
     "organization": "SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -2283,7 +2283,7 @@
       "Jihyong Oh"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -2312,7 +2312,7 @@
       "Peizhong Ju"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -2344,7 +2344,7 @@
       "Xian Wei"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -2377,7 +2377,7 @@
       "Shizhuang Weng"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR"
@@ -2406,7 +2406,7 @@
       "Moongu Jeon"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -2433,7 +2433,7 @@
       "Mingxi Li"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "Real-World SR",
@@ -2466,7 +2466,7 @@
       "Erkang Cheng"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -2500,7 +2500,7 @@
       "Congyue Deng"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
       "Arbitrary-Scale SR"
@@ -2532,7 +2532,7 @@
       "Jinshan Pan"
     ],
     "organization": "NJU, PolyU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -2564,7 +2564,7 @@
       "Ran He"
     ],
     "organization": "Kuaishou",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Latent-Space SR",
@@ -2597,7 +2597,7 @@
       "Michele Magno"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -2627,7 +2627,7 @@
       "Leonid Bedratyuk"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Real-World SR",
@@ -2661,7 +2661,7 @@
       "Wanglong Lu"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -2693,7 +2693,7 @@
       "Yitong Wang"
     ],
     "organization": "ByteDance",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -2726,7 +2726,7 @@
       "Georgios Tzimiropoulos"
     ],
     "organization": "Samsung AI",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "Preference Alignment"
@@ -2748,7 +2748,7 @@
     "method": "You Only Landmark Once",
     "title": "You Only Landmark Once: Lightweight U-Net Face Super Resolution with YOLO-World Landmark Heatmaps",
     "date": "2026-05-13",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "IEEE AVSS 2026",
     "authors": [
       "Riccardo Carraro",
       "Anna Briotto",
@@ -2757,7 +2757,7 @@
       "Lamberto Ballan"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -2790,7 +2790,7 @@
       "Xiaokang Yang"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -2814,7 +2814,7 @@
     "method": "FlowSR",
     "title": "Fast Image Super-Resolution via Consistency Rectified Flow",
     "date": "2026-05-12",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICCV 2025",
     "authors": [
       "Jiaqi Xu",
       "Wenbo Li",
@@ -2824,7 +2824,7 @@
       "Long Peng"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -2857,7 +2857,7 @@
       "Jiaying Liu"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -2891,7 +2891,7 @@
       "Jian Yang"
     ],
     "organization": "Huawei, NJU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -2926,7 +2926,7 @@
       "Xinfeng Xu"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Real-World SR",
@@ -2957,7 +2957,7 @@
       "Nicole L. Jones"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Pixel-Space SR"
@@ -2987,7 +2987,7 @@
       "Eduardo Rodriguez-Tello"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -3017,7 +3017,7 @@
       "Aggelos K. Katsaggelos"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -3041,7 +3041,7 @@
     "method": "GramSR",
     "title": "GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution",
     "date": "2026-04-28",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICPR 2026",
     "authors": [
       "Fabio D'Oronzio",
       "Federico Putamorsi",
@@ -3050,7 +3050,7 @@
       "Lorenzo Baraldi"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -3084,7 +3084,7 @@
       "Ching-Chun Huang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -3119,7 +3119,7 @@
       "Zhiming Hu"
     ],
     "organization": "Samsung AI",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR"
@@ -3149,7 +3149,7 @@
       "Pilkyu Park"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -3182,7 +3182,7 @@
       "Rashid Zia"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -3214,7 +3214,7 @@
       "Yansong Tang"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "Real-World SR",
@@ -3246,7 +3246,7 @@
       "Nhu Tinh Anh Nguyen"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -3279,7 +3279,7 @@
       "Xinghao Chen"
     ],
     "organization": "Huawei",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -3313,7 +3313,7 @@
       "Xiaoyang Liu"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
       "Real-World SR",
@@ -3348,7 +3348,7 @@
       "Ziqing Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
       "Datasets & Evaluation"
@@ -3380,7 +3380,7 @@
       "Luen Zhu"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -3410,7 +3410,7 @@
       "Junqin Hu"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -3444,7 +3444,7 @@
       "Daeyoung Kim"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR"
@@ -3476,7 +3476,7 @@
       "Zhengxue Cheng"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "LUT",
     "tags": [
       "Lightweight SR",
@@ -3508,7 +3508,7 @@
       "Ying Shen"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -3541,7 +3541,7 @@
       "Shihao Wang"
     ],
     "organization": "OPPO, PolyU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -3575,7 +3575,7 @@
       "Shuhong Liu"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Challenge",
     "tags": [
       "Datasets & Evaluation"
@@ -3607,7 +3607,7 @@
       "Sirui Zhao"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Real-World SR",
@@ -3638,7 +3638,7 @@
       "Luyan Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -3672,7 +3672,7 @@
       "Meng Li"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Reference-Based SR",
@@ -3702,7 +3702,7 @@
       "Zijun Wei"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -3734,7 +3734,7 @@
       "Jian Yang"
     ],
     "organization": "NJU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -3769,7 +3769,7 @@
       "Seok-Jun Lee"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -3791,7 +3791,7 @@
     "method": "Joint Degradation-Aware Arbitrary-Scale",
     "title": "Joint Degradation-Aware Arbitrary-Scale Super-Resolution for Variable-Rate Extreme Image Compression",
     "date": "2026-03-18",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "IEEE Trans. Broadcasting",
     "authors": [
       "Xinning Chai",
       "Zhengxue Cheng",
@@ -3800,7 +3800,7 @@
       "Li Song"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Real-World SR",
@@ -3833,7 +3833,7 @@
       "Yanning Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Text SR",
     "tags": [
       "Real-World SR",
@@ -3866,7 +3866,7 @@
       "Serge Belongie"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR"
@@ -3898,7 +3898,7 @@
       "Kexin Zhang"
     ],
     "organization": "ByteDance",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -3922,7 +3922,7 @@
     "method": "RAW-Domain",
     "title": "RAW-Domain Degradation Models for Realistic Smartphone Super-Resolution",
     "date": "2026-03-12",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "CVPR 2026",
     "authors": [
       "Ali Mosleh",
       "Faraz Ali",
@@ -3932,7 +3932,7 @@
       "Alex Levinshtein"
     ],
     "organization": "Samsung AI",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Real-World SR",
@@ -3966,7 +3966,7 @@
       "Nguyen Duc Dung"
     ],
     "organization": "SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Classical SR",
@@ -3997,7 +3997,7 @@
       "Hanfa Xing"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -4030,7 +4030,7 @@
       "Jie Tang"
     ],
     "organization": "NJU",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -4060,7 +4060,7 @@
       "Alin Achim"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -4092,7 +4092,7 @@
       "Lei Zhu"
     ],
     "organization": "HKUST-GZ",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -4127,7 +4127,7 @@
       "Sang-hyo Park"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent+Pixel",
     "tags": [
       "Real-World SR",
@@ -4161,7 +4161,7 @@
       "Ji Guo"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "General SR"
@@ -4193,7 +4193,7 @@
       "Wang Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -4218,7 +4218,7 @@
     "method": "DACESR",
     "title": "DACESR: Degradation-Aware Conditional Embedding for Real-World Image Super-Resolution",
     "date": "2026-02-27",
-    "venue": "TIP",
+    "venue": "IEEE Transactions on Image Processing",
     "authors": [
       "Xiaoyan Lei",
       "Wenlong Zhang",
@@ -4228,7 +4228,7 @@
       "Qiuting Lin"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -4262,7 +4262,7 @@
       "DeRui Li"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR",
@@ -4293,7 +4293,7 @@
       "Jhao-Ting Lin"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR",
@@ -4316,7 +4316,7 @@
     "method": "Efficient-PBAN",
     "title": "Perceptual Quality Optimization of Image Super-Resolution",
     "date": "2026-02-25",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICASSP 2026",
     "authors": [
       "Wei Zhou",
       "Yixiao Li",
@@ -4326,7 +4326,7 @@
       "Peng Wang"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical",
     "tags": [
       "Lightweight SR",
@@ -4358,7 +4358,7 @@
       "Xiaogang Ma"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR"
@@ -4386,7 +4386,7 @@
       "Jingwei Li"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -4417,7 +4417,7 @@
       "Naoto Yokoya"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -4449,7 +4449,7 @@
       "Peyman Adibi"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Real-World SR",
@@ -4479,7 +4479,7 @@
       "Emma J. Reid"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -4512,7 +4512,7 @@
       "Xueyang Fu"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -4544,7 +4544,7 @@
       "Tae Hyun Kim"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Real-World SR",
@@ -4576,7 +4576,7 @@
       "Jong Chul Ye"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR"
@@ -4608,7 +4608,7 @@
       "Peng-Tao Jiang"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reference",
     "tags": [
       "Real-World SR",
@@ -4643,7 +4643,7 @@
       "Yulun Zhang"
     ],
     "organization": "Huawei, ETH Zurich, SJTU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Quantized",
     "tags": [
       "Real-World SR",
@@ -4675,7 +4675,7 @@
       "Yun Fu"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -4707,7 +4707,7 @@
       "Ai-Chun Pang"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -4738,7 +4738,7 @@
       "Ajmal Mian"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Arbitrary-Scale SR",
@@ -4771,7 +4771,7 @@
       "Xiangxiang Chu"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -4803,7 +4803,7 @@
       "Clément Chadebec"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -4837,7 +4837,7 @@
       "David Zhang"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR"
@@ -4867,7 +4867,7 @@
       "Peng Yang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Latent-Space SR",
@@ -4890,13 +4890,13 @@
     "method": "Detail Loss in",
     "title": "Detail Loss in Super-Resolution Models Based on the Laplacian Pyramid and Repeated Upscaling and Downscaling Process",
     "date": "2026-01-14",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "IET Image Processing",
     "authors": [
       "Sangjun Han",
       "Youngmi Hur"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation / Audit",
     "tags": [
       "Real-World SR",
@@ -4928,7 +4928,7 @@
       "Abdul Bais"
     ],
     "organization": "TBD",
-    "pillar": "P1",
+    "category": "Physical Operators & Compression",
     "domain": "Physical / Compact",
     "tags": [
       "Lightweight SR",
@@ -4958,7 +4958,7 @@
       "Huihui Jiang"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Real-World SR",
@@ -4991,7 +4991,7 @@
       "Nico Lang"
     ],
     "organization": "TBD",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous (2DGS/INR)",
     "tags": [
       "Arbitrary-Scale SR",
@@ -5021,7 +5021,7 @@
       "Jihyong Oh"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -5056,7 +5056,7 @@
       "Nannan Wang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -5089,7 +5089,7 @@
       "Guang Jiang"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent / Flow",
     "tags": [
       "Real-World SR",
@@ -5122,7 +5122,7 @@
       "Il-Min Kim"
     ],
     "organization": "TBD",
-    "pillar": "P5",
+    "category": "Reasoning & Reference Grounding",
     "domain": "Reasoning / Ref",
     "tags": [
       "Latent-Space SR",
@@ -5155,7 +5155,7 @@
       "Feng Cheng"
     ],
     "organization": "ByteDance",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Physical",
     "tags": [
       "Latent-Space SR",
@@ -5188,7 +5188,7 @@
       "Shuhang Gu"
     ],
     "organization": "TBD",
-    "pillar": "P3",
+    "category": "Discrete Vocabularies & VAR",
     "domain": "Discrete",
     "tags": [
       "Text & Face SR"
@@ -5218,7 +5218,7 @@
       "Xin Yuan"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -5253,7 +5253,7 @@
       "Yawei Luo"
     ],
     "organization": "vivo",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -5278,7 +5278,7 @@
     "method": "RSD",
     "title": "One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation",
     "date": "2025-03-17",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICML 2026",
     "authors": [
       "Daniil Selikhanovych",
       "David Li",
@@ -5288,7 +5288,7 @@
       "Alexander Filippov"
     ],
     "organization": "TBD",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Real-World SR",
@@ -5322,7 +5322,7 @@
       "Javier Vazquez-Corral"
     ],
     "organization": "TBD",
-    "pillar": "P6",
+    "category": "Evaluation & Benchmarks",
     "domain": "Evaluation",
     "tags": [
       "Datasets & Evaluation"
@@ -5354,7 +5354,7 @@
       "Xinjie Zhang"
     ],
     "organization": "Huawei, HKUST-GZ",
-    "pillar": "P2",
+    "category": "Continuous Representations",
     "domain": "Continuous",
     "tags": [
       "Arbitrary-Scale SR"
@@ -5386,7 +5386,7 @@
       "Kai Zhang"
     ],
     "organization": "NJU",
-    "pillar": "P4",
+    "category": "Pixel Flows & Alignment",
     "domain": "Latent",
     "tags": [
       "Latent-Space SR",

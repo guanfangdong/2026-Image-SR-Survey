@@ -9,13 +9,37 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAPERS_JSON = os.path.join(ROOT, "data", "papers.json")
 
-PILLAR_META = [
-    ("P1", "P1 · Observation Constraints & Efficiency", "Physical operators, real-camera optics/RAW calibration, and 5-axis compression/quantization", 31),
-    ("P2", "P2 · Continuous Geometry & INR", "Coordinate neural fields, explicit 2D Gaussian splatting, and scale-invariant diffusion", 14),
-    ("P3", "P3 · Discrete Representation & VAR", "Multiscale H-RQVAE, truncated k-to-N autoregression, and decoupled discrete codebooks", 8),
-    ("P4", "P4 · Pixel Regression, Flow & Alignment", "Pixel-space flows, vision foundations replacing VAEs, one-step drift, and preference alignment", 75),
-    ("P5", "P5 · Knowledge & Reference Grounding", "MLLM contextual reasoning on unreadable text, world-knowledge search, and gated RefSR", 27),
-    ("P6", "P6 · Evaluation & Benchmarks", "Metric collapse audits, hallucination VQA, protocol discrepancies, and NTIRE/MAI challenges", 14),
+CATEGORY_META = [
+    (
+        "Physical Operators & Compression",
+        "physical-operators-compression",
+        "Physical operators, real-camera optics/RAW calibration, and 5-axis compression/quantization",
+    ),
+    (
+        "Continuous Representations",
+        "continuous-representations",
+        "Coordinate neural fields, explicit 2D Gaussian splatting, and scale-invariant diffusion",
+    ),
+    (
+        "Discrete Vocabularies & VAR",
+        "discrete-vocabularies-var",
+        "Multiscale H-RQVAE, truncated k-to-N autoregression, and decoupled discrete codebooks",
+    ),
+    (
+        "Pixel Flows & Alignment",
+        "pixel-flows-alignment",
+        "Pixel-space flows, vision foundations replacing VAEs, one-step drift, and preference alignment",
+    ),
+    (
+        "Reasoning & Reference Grounding",
+        "reasoning-reference-grounding",
+        "MLLM contextual reasoning on unreadable text, world-knowledge search, and gated RefSR",
+    ),
+    (
+        "Evaluation & Benchmarks",
+        "evaluation-benchmarks",
+        "Metric collapse audits, hallucination VQA, protocol discrepancies, and NTIRE/MAI challenges",
+    ),
 ]
 
 APP_CATEGORIES = [
@@ -40,49 +64,52 @@ def fmt_date(d: str) -> str:
     return d.replace("-", ".") if d else "TBD"
 
 
-def fmt_links(rec: dict) -> tuple:
+def fmt_venue(v: str) -> str:
+    if not v or v == "arXiv 2026 Preprint":
+        return "arXiv Preprint"
+    return v
+
+
+def fmt_paper_and_artifact(rec: dict) -> tuple:
     paper = f"[Paper]({rec['paper_url']})" if rec.get("paper_url") else "TBD"
     if rec.get("code_url"):
-        code = f"[Code]({rec['code_url']})"
+        artifact = f"[Code / Repo]({rec['code_url']})"
+    elif rec.get("weights_url"):
+        artifact = f"[Weights]({rec['weights_url']})"
     elif rec.get("project_url"):
-        code = f"[Project]({rec['project_url']})"
+        artifact = f"[Project]({rec['project_url']})"
     else:
-        code = "TBD"
-
-    if rec.get("weights_url"):
-        weights = f"[Weights]({rec['weights_url']})"
-    else:
-        weights = "TBD"
-    return paper, code, weights
+        artifact = "TBD"
+    return paper, artifact
 
 
-def infer_update_type(rec: dict) -> tuple:
+def infer_update_type(rec: dict) -> str:
     t = rec["title"].lower()
     if "challenge" in t or "ntire" in t or "mobile ai" in t:
-        return "Challenge", rec["venue"]
-    if rec["pillar"] == "P6" or any(k in t for k in ["benchmark", "dataset", "disrqad", "gigabench", "vha"]):
-        return "Benchmark", rec["venue"]
+        return "Challenge"
+    if rec["category"] == "Evaluation & Benchmarks" or any(k in t for k in ["benchmark", "dataset", "disrqad", "gigabench", "vha"]):
+        return "Benchmark"
     if rec.get("code_url"):
-        return "Paper + Code", rec["venue"]
+        return "Paper + Code"
     if rec.get("weights_url"):
-        return "Paper + Weights", rec["venue"]
-    return "Paper", rec["venue"]
+        return "Paper + Weights"
+    return "Paper"
 
 
 def build_readme(papers: list) -> str:
     status_counts = Counter(p["release_status"] for p in papers)
-    pillar_counts = Counter(p["pillar"] for p in papers)
+    cat_counts = Counter(p["category"] for p in papers)
 
-    # Latest 18 entries
     latest_rows = []
     for rec in papers[:18]:
-        utype, note = infer_update_type(rec)
+        utype = infer_update_type(rec)
         paper_link = f"[{esc(rec['method'])}]({rec['paper_url']})"
+        _, artifact = fmt_paper_and_artifact(rec)
+        art_disp = artifact if artifact != "TBD" else "-"
         latest_rows.append(
-            f"| {fmt_date(rec['date'])} | {utype} | {paper_link} | {esc(note)} |"
+            f"| {fmt_date(rec['date'])} | {utype} | {paper_link} | {esc(fmt_venue(rec['venue']))} | {art_disp} |"
         )
 
-    # Highlight open-source / code-listed representative methods for README preview
     featured_ids = [
         "2611.34418", "2608.30782", "2610.04781", "2604.03225", "2611.24212",
         "2611.11139", "2610.16261", "2610.25770", "2608.01823", "2607.12753",
@@ -94,10 +121,10 @@ def build_readme(papers: list) -> str:
         if pid not in by_id:
             continue
         r = by_id[pid]
-        paper, code, weights = fmt_links(r)
+        paper, artifact = fmt_paper_and_artifact(r)
         os_preview_rows.append(
-            f"| {esc(r['method'])} | {esc(r['organization'])} | {esc(r['domain'])} | "
-            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {code} | {weights} |"
+            f"| {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['organization'])} | {esc(r['domain'])} | "
+            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
         )
 
     app_rows = []
@@ -107,11 +134,10 @@ def build_readme(papers: list) -> str:
         cnt = tag_counts.get(cat, 0)
         app_rows.append(f"| [{cat}](OPEN_SOURCE.md#{anchor}) | {cnt} papers | {desc} |")
 
-    pillar_rows = []
-    for code_p, name, focus, _ in PILLAR_META:
-        cnt = pillar_counts.get(code_p, 0)
-        anchor = code_p.lower()
-        pillar_rows.append(f"| [{name}](PAPERS.md#{anchor}) | **{cnt}** | {focus} |")
+    theme_rows = []
+    for name, anchor, focus in CATEGORY_META:
+        cnt = cat_counts.get(name, 0)
+        theme_rows.append(f"| [{name}](PAPERS.md#{anchor}) | **{cnt}** | {focus} |")
 
     return f"""# Awesome Image Super-Resolution 2026
 
@@ -130,9 +156,9 @@ A Living Survey and Research Hub for Image Super-Resolution
 
 This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](2026_Image_SR_Survey_IEEE.pdf)** (25 pages, IEEE Transactions format; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies** and 207 total references).
 
-The **PDF survey** resolves the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** solves what engineers and researchers check daily: finding verified code/weights, tracking release transitions from `Paper Only` to `Full Release`, comparing hardware-conditioned efficiency baselines, and indexing 2026 vs. pre-2026 datasets and benchmarks from one unified JSON database ([`data/papers.json`](data/papers.json)).
+The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
-**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers (P1–P6)](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
+**Navigation:** [Latest Updates](NEWS.md) · [Open Source Methods](OPEN_SOURCE.md) · [Paper-Only Tracker](PAPER_ONLY.md) · [Commercial & Industrial](INDUSTRY.md) · [All 169 Papers](PAPERS.md) · [Efficiency & Edge NPU](EFFICIENCY.md) · [Datasets & Metrics](DATASETS.md) · [Protocol-Controlled Benchmarks](BENCHMARKS.md)
 
 ---
 
@@ -140,8 +166,8 @@ The **PDF survey** resolves the academic taxonomy, mechanism synthesis, metric a
 
 Showing the 18 most recent entries from [`data/papers.json`](data/papers.json). Full chronological archive: **[`NEWS.md`](NEWS.md)**.
 
-| Date | Type | Method | Venue / Update |
-| :--- | :--- | :--- | :--- |
+| Date | Type | Method | Venue | Code / Weights |
+| :--- | :--- | :--- | :--- | :-: |
 {chr(10).join(latest_rows)}
 
 ---
@@ -163,7 +189,7 @@ Six structural shifts characterize 2026 natural-image super-resolution (details 
 
 ## Open Source Methods & Engineering Index
 
-Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_SOURCE.md) indexes methods by deployment need and tracks verified `Code` / `Weights` URLs directly extracted from papers (`TBD` marks unverified fields).
+Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_SOURCE.md) indexes methods by deployment scenario and merges `Code / Weights` into one direct link column (`TBD` marks unverified fields).
 
 ### Quick Entry by Application Scenario
 
@@ -173,8 +199,8 @@ Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_S
 
 ### Selected 2026 Methods Snapshot
 
-| Method | Organization | Domain | Params | NFE | Status | Paper | Code / Project | Weights |
-| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| Method | Venue | Organization | Domain | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {chr(10).join(os_preview_rows)}
 
 ---
@@ -202,13 +228,13 @@ Academic repositories often ignore deployed software and camera pipelines. **[`I
 
 ---
 
-## Paper Collection (Original P1–P6 Mechanism Taxonomy)
+## Paper Collection (Thematic Index)
 
-Every paper in [`PAPERS.md`](PAPERS.md) carries one primary academic pillar (**P1–P6**) and multiple engineering application tags:
+Every paper in [`PAPERS.md`](PAPERS.md) is organized under its primary mechanism category and annotated with engineering application tags:
 
-| Mechanism Pillar | Papers | Core Scope |
+| Research Category | Papers | Core Scope |
 | :--- | :---: | :--- |
-{chr(10).join(pillar_rows)}
+{chr(10).join(theme_rows)}
 
 ---
 
@@ -227,7 +253,7 @@ Every paper in [`PAPERS.md`](PAPERS.md) carries one primary academic pillar (**P
 ├── 2026_Image_SR_Survey_IEEE.pdf   # Fixed-snapshot 25-page IEEE Transactions survey
 ├── README.md                       # Research Hub overview & quick navigation (auto-generated)
 ├── NEWS.md                         # Full chronological paper/challenge feed (auto-generated)
-├── PAPERS.md                       # All 169 papers indexed by P1-P6 & tags (auto-generated)
+├── PAPERS.md                       # All 169 papers indexed by mechanism & tags (auto-generated)
 ├── OPEN_SOURCE.md                  # Code/weights directory & 10 engineering categories (auto-generated)
 ├── PAPER_ONLY.md                   # Release-status tracker & Coming Soon watchlist (auto-generated)
 ├── INDUSTRY.md                     # Commercial software, APIs, mobile & cloud SR (Vendor Reported tagged)
@@ -265,49 +291,53 @@ This living survey and hub was researched and organized with the assistance of *
 def build_news(papers: list) -> str:
     rows = []
     for r in papers:
-        utype, note = infer_update_type(r)
+        utype = infer_update_type(r)
         paper_link = f"[{esc(r['method'])}]({r['paper_url']})"
-        code_link = f"[Code]({r['code_url']})" if r.get("code_url") else (f"[Weights]({r['weights_url']})" if r.get("weights_url") else "-")
-        rows.append(f"| {fmt_date(r['date'])} | {utype} | {r['pillar']} | {paper_link} | {esc(r['title'])} | {esc(note)} | {code_link} |")
+        _, artifact = fmt_paper_and_artifact(r)
+        art_disp = artifact if artifact != "TBD" else "-"
+        rows.append(
+            f"| {fmt_date(r['date'])} | {utype} | {esc(r['category'])} | {paper_link} | "
+            f"{esc(r['title'])} | {esc(fmt_venue(r['venue']))} | {art_disp} |"
+        )
     return f"""# Chronological Updates (`NEWS.md`)
 
 Full reverse-chronological record of all **{len(papers)}** core 2026 image super-resolution entries in [`data/papers.json`](data/papers.json) (PRISMA baseline cutoff: **2026.11.28**).
 
 [← Back to README](README.md)
 
-| Date | Type | Pillar | Method | Title | Venue / Notes | Artifact |
-| :--- | :--- | :-: | :--- | :--- | :--- | :-: |
+| Date | Type | Category | Method | Title | Venue | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :-: |
 {chr(10).join(rows)}
 """
 
 
 def build_papers(papers: list) -> str:
     sections = []
-    for code_p, name, focus, _ in PILLAR_META:
-        sub = [p for p in papers if p["pillar"] == code_p]
-        anchor = code_p.lower()
+    jump_links = []
+    for name, anchor, focus in CATEGORY_META:
+        jump_links.append(f"[{name}](#{anchor})")
+        sub = [p for p in papers if p["category"] == name]
         rows = []
         for r in sub:
-            paper, code, weights = fmt_links(r)
-            links = " · ".join(x for x in [paper, code if code != "TBD" else "", weights if weights != "TBD" else ""] if x)
+            paper, artifact = fmt_paper_and_artifact(r)
             tags_str = ", ".join(r["tags"][:3])
             rows.append(
-                f"| `{r['id']}` | {esc(r['method'])} | {esc(r['title'])} | {esc(r['venue'])} | "
-                f"{esc(r['organization'])} | {esc(tags_str)} | {r['release_status']} | {links} |"
+                f"| `{r['id']}` | {esc(r['method'])} | {esc(r['title'])} | {esc(fmt_venue(r['venue']))} | "
+                f"{esc(r['organization'])} | {esc(tags_str)} | {r['release_status']} | {paper} | {artifact} |"
             )
         sections.append(
             f"## <a id=\"{anchor}\"></a>{name} ({len(sub)} Papers)\n\n"
             f"*{focus}.*\n\n"
-            f"| ID | Method | Title | Venue | Org | Application Tags | Status | Links |\n"
-            f"| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n"
+            f"| ID | Method | Title | Venue | Org | Application Tags | Status | Paper | Code / Weights |\n"
+            f"| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |\n"
             + "\n".join(rows)
         )
 
     return f"""# Complete 169-Paper Collection (`PAPERS.md`)
 
-Dual-indexed catalog generated directly from [`data/papers.json`](data/papers.json): grouped by primary academic pillar (**P1–P6**) and annotated with engineering application tags.
+Dual-indexed catalog generated directly from [`data/papers.json`](data/papers.json): grouped by primary research category and annotated with publication venue, code/weights links, and engineering application tags.
 
-[← Back to README](README.md) · Jump to: [P1](#p1) · [P2](#p2) · [P3](#p3) · [P4](#p4) · [P5](#p5) · [P6](#p6)
+[← Back to README](README.md) · Jump to: {' · '.join(jump_links)}
 
 {chr(10).join(sections)}
 """
@@ -317,45 +347,44 @@ def build_open_source(papers: list) -> str:
     released = [p for p in papers if p["release_status"] in ("Full Release", "Inference Only", "Code Only", "Weights Only")]
     all_rows = []
     for r in released:
-        paper, code, weights = fmt_links(r)
+        paper, artifact = fmt_paper_and_artifact(r)
         all_rows.append(
-            f"| {esc(r['method'])} | {r['pillar']} | {esc(r['organization'])} | {esc(r['domain'])} | "
-            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {code} | {weights} |"
+            f"| {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | {esc(r['organization'])} | "
+            f"{esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
         )
 
     cat_blocks = []
     for cat, desc in APP_CATEGORIES:
         anchor = cat.lower().replace(" & ", "-").replace(" ", "-")
         sub = [p for p in papers if cat in p["tags"]]
-        # Prioritize code/weights-listed items first, then recent papers
-        sub.sort(key=lambda x: (0 if x["release_status"] in ("Full Release", "Code Only", "Weights Only") else 1, x["date"]), reverse=False)
         sub_sorted = sorted(sub, key=lambda x: (x["release_status"] == "Paper Only", -int(x["date"].replace("-", "") or 0)))
         rows = []
         for r in sub_sorted[:25]:
-            paper, code, weights = fmt_links(r)
+            paper, artifact = fmt_paper_and_artifact(r)
             rows.append(
-                f"| {esc(r['method'])} | {r['pillar']} | {esc(r['venue'])} | {esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | {paper} | {code} |"
+                f"| {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | {esc(r['params'])} | "
+                f"{esc(r['nfe'])} | {r['release_status']} | {paper} | {artifact} |"
             )
         extra_note = f"\n\n*Showing top 25 of {len(sub)} tagged papers. Full list in [`PAPERS.md`](PAPERS.md).*" if len(sub) > 25 else ""
         cat_blocks.append(
             f"### <a id=\"{anchor}\"></a>{cat} ({len(sub)} Papers)\n\n"
             f"*{desc}.*\n\n"
-            f"| Method | Pillar | Venue | Params | NFE | Status | Paper | Code / Project |\n"
-            f"| :--- | :-: | :--- | :--- | :--- | :--- | :---: | :---: |\n"
+            f"| Method | Venue | Category | Params | NFE | Status | Paper | Code / Weights |\n"
+            f"| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |\n"
             + "\n".join(rows)
             + extra_note
         )
 
     return f"""# Open-Source & Code-Listed Methods (`OPEN_SOURCE.md`)
 
-All **{len(released)}** methods from the 169-paper corpus whose paper abstracts or comments explicitly link public code repositories, model weights, or project pages. Fields not explicitly reported in the verified survey corpus remain `TBD` (`待核实`).
+All **{len(released)}** methods from the 169-paper corpus whose paper abstracts or comments explicitly link public code repositories, model weights, or project pages, alongside publication venue and merged `Code / Weights` links. Unverified fields remain `TBD`.
 
 [← Back to README](README.md) · [Paper-Only Tracker](PAPER_ONLY.md)
 
 ## Verified Code & Weights Directory ({len(released)} Entries)
 
-| Method | Pillar | Organization | Domain | Params | NFE | Status | Paper | Code / Project | Weights |
-| :--- | :-: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| Method | Venue | Category | Organization | Params | NFE | Status | Paper | Code / Weights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 {chr(10).join(all_rows)}
 
 ---
@@ -374,7 +403,7 @@ def build_paper_only(papers: list) -> str:
         out = []
         for r in items:
             out.append(
-                f"| `{r['id']}` | {esc(r['method'])} | {r['pillar']} | {esc(r['venue'])} | "
+                f"| `{r['id']}` | {esc(r['method'])} | {esc(fmt_venue(r['venue']))} | {esc(r['category'])} | "
                 f"{esc(r['organization'])} | {esc(r['params'])} | {esc(r['nfe'])} | {r['release_status']} | [Paper]({r['paper_url']}) |"
             )
         return "\n".join(out)
@@ -402,16 +431,16 @@ Tracking papers without a verified public repository yet so the community can mo
 
 ## Coming Soon ({len(coming)} Papers Explicitly Promising Release)
 
-| ID | Method | Pillar | Venue | Organization | Params | NFE | Status | Paper |
-| :--- | :--- | :-: | :--- | :--- | :--- | :--- | :--- | :---: |
+| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
 {make_rows(coming)}
 
 ---
 
 ## Paper Only / Awaiting Code Verification ({len(paper_only)} Papers)
 
-| ID | Method | Pillar | Venue | Organization | Params | NFE | Status | Paper |
-| :--- | :--- | :-: | :--- | :--- | :--- | :--- | :--- | :---: |
+| ID | Method | Venue | Category | Organization | Params | NFE | Status | Paper |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
 {make_rows(paper_only)}
 """
 
