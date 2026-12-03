@@ -2,12 +2,10 @@
 
 A Living Survey and Research Hub for Image Super-Resolution
 
-[![Preprints.org](https://img.shields.io/badge/Preprints.org-10.20944%2Fpreprints202612.0288.v1-0b5fff)](https://www.preprints.org/manuscript/202612.0288)
+[![Preprint](https://img.shields.io/badge/Preprints.org-202612.0288-0b5fff)](https://www.preprints.org/manuscript/202612.0288)
 [![Papers](https://img.shields.io/badge/Papers-169%20Core-184e84)](PAPERS.md)
-[![Living Survey](https://img.shields.io/badge/Status-Living%20Hub-0f766e)](NEWS.md)
-[![Survey PDF](https://img.shields.io/badge/PDF-IEEE%20Survey%20(25%20Pages)-b43a34)](2026_Image_SR_Survey_IEEE.pdf)
-[![Code Listed](https://img.shields.io/badge/Code%2FWeights%20Listed-75-2f8f57)](OPEN_SOURCE.md)
-[![Issues](https://img.shields.io/badge/Feedback-Open%20an%20Issue-orange)](https://github.com/guanfangdong/2026-Image-SR-Survey/issues)
+[![PDF](https://img.shields.io/badge/PDF-IEEE%2025%20Pages-b43a34)](2026_Image_SR_Survey_IEEE.pdf)
+[![Code Listed](https://img.shields.io/badge/Code%2FWeights-75-2f8f57)](OPEN_SOURCE.md)
 
 ---
 
@@ -228,7 +226,7 @@ This living survey and hub was researched and organized with the assistance of *
 - **Archival Notice:** The PDF survey reflects the fixed PRISMA screening window (**Jan 1 – Nov 28, 2026**), while [`data/papers.json`](data/papers.json) is maintained continuously.
 
 ```bibtex
-@article{202612.0288,
+@article{dong2026imagesr,
   doi       = {10.20944/preprints202612.0288.v1},
   url       = {https://doi.org/10.20944/preprints202612.0288.v1},
   year      = {2026},
