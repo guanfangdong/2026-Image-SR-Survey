@@ -2,9 +2,9 @@
 
 A Living Survey and Research Hub for Image Super-Resolution
 
+[![Preprints.org](https://img.shields.io/badge/Preprints.org-10.20944%2Fpreprints202612.0288.v1-0b5fff)](https://www.preprints.org/manuscript/202612.0288)
 [![Papers](https://img.shields.io/badge/Papers-169%20Core-184e84)](PAPERS.md)
 [![Living Survey](https://img.shields.io/badge/Status-Living%20Hub-0f766e)](NEWS.md)
-[![Edition](https://img.shields.io/badge/Edition-2026-4f46e5)](2026_Image_SR_Survey_IEEE.pdf)
 [![Survey PDF](https://img.shields.io/badge/PDF-IEEE%20Survey%20(25%20Pages)-b43a34)](2026_Image_SR_Survey_IEEE.pdf)
 [![Code Listed](https://img.shields.io/badge/Code%2FWeights%20Listed-75-2f8f57)](OPEN_SOURCE.md)
 [![Issues](https://img.shields.io/badge/Feedback-Open%20an%20Issue-orange)](https://github.com/guanfangdong/2026-Image-SR-Survey/issues)
@@ -13,7 +13,7 @@ A Living Survey and Research Hub for Image Super-Resolution
 
 ## Overview
 
-This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](2026_Image_SR_Survey_IEEE.pdf)** (25 pages, IEEE Transactions format; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies** and 207 total references).
+This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](https://www.preprints.org/manuscript/202612.0288)** (**Preprints.org**, DOI: [`10.20944/preprints202612.0288.v1`](https://doi.org/10.20944/preprints202612.0288.v1); also available as [local IEEE PDF](2026_Image_SR_Survey_IEEE.pdf), 25 pages; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies**—67 peer-reviewed conference/journal papers plus 102 preprints—and 207 total references).
 
 The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
@@ -23,10 +23,17 @@ The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric aud
 
 ## Latest Updates
 
-Showing the 18 most recent entries from [`data/papers.json`](data/papers.json). Full chronological archive: **[`NEWS.md`](NEWS.md)**.
+Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/conference talks**, and the latest entries from the 169-paper PRISMA baseline ([`data/papers.json`](data/papers.json)). Full archive: **[`NEWS.md`](NEWS.md)**.
 
-| Date | Type | Method | Venue | Code / Weights |
+| Date | Type | Method / News | Venue / Source | Code / Weights |
 | :--- | :--- | :--- | :--- | :-: |
+| 2026.12.02 | Preprint Release | [2026 Image SR Survey (Preprints.org)](https://www.preprints.org/manuscript/202612.0288) | Preprints (DOI: `10.20944/preprints202612.0288.v1`) | [PDF](2026_Image_SR_Survey_IEEE.pdf) |
+| 2026.12.02 | Paper + Code `[Post-Cutoff]` | [ScaleSR](https://arxiv.org/abs/2612.01466) (Tiling-free 4K 1-step pixel diffusion, SYSU/TUM/NTU) | arXiv Preprint | [Code](https://github.com/W-JG/ScaleSR) |
+| 2026.12.02 | Paper `[Post-Cutoff]` | [1-Step x-Prediction Real-ISR](https://arxiv.org/abs/2612.00983) (`JiT` + `DINOv2`, ZJU / Alibaba DAMO) | arXiv Preprint | - |
+| 2026.12.02 | Paper `[Post-Cutoff]` | [Utility-Aware 1-Step RefSR](https://arxiv.org/abs/2612.01952) (42.2M, Microsoft & OSU) | arXiv Preprint | - |
+| 2026.12.01 | Paper `[Post-Cutoff]` | [Dual-Camera Multi-Ref Smartphone SR](https://arxiv.org/abs/2611.41664) (177M, Huawei Noah's Ark) | SIGGRAPH Asia 2026 | [Project](https://dual-camera-multi-ref-sr.github.io/) |
+| 2026 | Industry / GTC Talk | [NVIDIA DLSS 5 — 3D-Guided Neural Rendering](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026-gtc--max) (1-step pixel diffusion + G-buffers) | NVIDIA GTC / GDC / SIGGRAPH (`Vendor Reported`) | - |
+| 2026.11 | Industry / MAX | [Adobe MAX 2026 & Topaz Precision / AMD FSR 4.1](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026-gtc--max) | Adobe MAX / Vendor Releases (`Vendor Reported`) | - |
 | 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
 | 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
 | 2026.11.24 | Paper + Code | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | [Repo (Coming Soon)](https://github.com/nathan66666/WaveSR) |
@@ -221,11 +228,14 @@ This living survey and hub was researched and organized with the assistance of *
 - **Archival Notice:** The PDF survey reflects the fixed PRISMA screening window (**Jan 1 – Nov 28, 2026**), while [`data/papers.json`](data/papers.json) is maintained continuously.
 
 ```bibtex
-@misc{dong2026imagesrsurvey,
-  author       = {Guanfang Dong},
-  title        = {Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations},
-  year         = {2026},
-  howpublished = {\url{https://github.com/guanfangdong/2026-Image-SR-Survey}},
-  note         = {PRISMA cutoff: November 28, 2026}
+@article{202612.0288,
+  doi       = {10.20944/preprints202612.0288.v1},
+  url       = {https://doi.org/10.20944/preprints202612.0288.v1},
+  year      = {2026},
+  month     = {December},
+  publisher = {Preprints},
+  author    = {Guanfang Dong},
+  title     = {Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations},
+  journal   = {Preprints}
 }
 ```

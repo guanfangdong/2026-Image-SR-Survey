@@ -1,8 +1,24 @@
 # Chronological Updates (`NEWS.md`)
 
-Full reverse-chronological record of all **169** core 2026 image super-resolution entries in [`data/papers.json`](data/papers.json) (PRISMA baseline cutoff: **2026.11.28**).
+Living update feed combining **post-PRISMA additions (Dec 2026 onward)**, **2026 industry/conference talks**, and the full reverse-chronological archive of the **169** core 2026 image super-resolution studies in [`data/papers.json`](data/papers.json) (PRISMA baseline cutoff: **2026.11.28**).
 
-[← Back to README](README.md)
+[← Back to README](README.md) · [Commercial & Industrial (`INDUSTRY.md`)](INDUSTRY.md)
+
+## Post-PRISMA Living Updates & 2026 Industry News (Dec 2026)
+
+| Date | Type | Category | Item | Summary | Source / Venue | Code / Link |
+| :--- | :--- | :--- | :--- | :--- | :--- | :-: |
+| 2026.12.02 | Preprint | Survey Release | 2026 Image SR Survey | Survey manuscript posted on Preprints.org (DOI: `10.20944/preprints202612.0288.v1`) | Preprints.org | [Manuscript](https://www.preprints.org/manuscript/202612.0288) |
+| 2026.12.02 | Paper + Code | Pixel Flows & Alignment | [ScaleSR](https://arxiv.org/abs/2612.01466) | Tiling-free 4K super-resolution via scale-aligned one-step pixel diffusion (`JiT` + `DINOv3`; SYSU, TUM, NTU) | arXiv Preprint | [Code](https://github.com/W-JG/ScaleSR) |
+| 2026.12.02 | Paper | Pixel Flows & Alignment | [Let Diffusion Turn to Fidelity](https://arxiv.org/abs/2612.00983) | One-step `x`-prediction (`JiT` + `DINOv2`) diffusion model for faithful Real-ISR (Zhejiang Univ. & Alibaba DAMO Academy) | arXiv Preprint | - |
+| 2026.12.02 | Paper | Reasoning & Reference Grounding | [Use What Helps, Ignore What Doesn't](https://arxiv.org/abs/2612.01952) | Utility-aware one-step diffusion for RefSR (`42.2M` params; Microsoft & Ohio State Univ.) | arXiv Preprint | - |
+| 2026.12.01 | Paper | Reasoning & Reference Grounding | [Dual-Camera Multi-Ref SR](https://arxiv.org/abs/2611.41664) | Dual-camera multi-reference smartphone telephoto SR (`177M` params; Huawei Noah's Ark Lab) | SIGGRAPH Asia 2026 | [Project](https://dual-camera-multi-ref-sr.github.io/) |
+| 2026 | Industry | Graphics / GTC Keynote | NVIDIA DLSS 5 | Unveiled at GTC 2026 (+ GDC/SIGGRAPH technical talks): 3D-guided one-step pixel-space neural rendering conditioned on engine G-buffers (`GeForce RTX 50 Series`) | NVIDIA (`Vendor Reported`) | [DLSS Portal](https://www.nvidia.com/en-us/geforce/technologies/dlss/) |
+| 2026.11 | Industry | Creator / GPU Ecosystem | Adobe MAX 2026 / Topaz / AMD FSR 4.1 | Adobe MAX 2026 local 4K/8K upscaling workflows; Topaz Precision engine updates; AMD ML-backed FSR 4 / 4.1 rollout & Intel XeSS | Vendor Releases (`Vendor Reported`) | [Details](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026-gtc--max) |
+
+---
+
+## Baseline 169-Paper PRISMA Archive (Jan 1 – Nov 28, 2026)
 
 | Date | Type | Category | Method | Title | Venue | Code / Weights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :-: |

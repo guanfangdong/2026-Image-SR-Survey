@@ -1,14 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this survey PDF or the unified paper database, please cite it as below."
+message: "If you use this survey preprint, PDF, or unified paper database, please cite it as below."
 title: "Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations"
 authors:
   - family-names: Dong
     given-names: Guanfang
     email: guanfang@ualberta.ca
 type: software
+doi: "10.20944/preprints202612.0288.v1"
 repository-code: "https://github.com/guanfangdong/2026-Image-SR-Survey"
-url: "https://github.com/guanfangdong/2026-Image-SR-Survey"
-date-released: 2026-11-29
+url: "https://www.preprints.org/manuscript/202612.0288"
+date-released: 2026-12-02
+preferred-citation:
+  type: article
+  title: "Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations"
+  authors:
+    - family-names: Dong
+      given-names: Guanfang
+      email: guanfang@ualberta.ca
+  journal: "Preprints"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.0288.v1"
+  url: "https://doi.org/10.20944/preprints202612.0288.v1"
 keywords:
   - image super-resolution
   - diffusion models

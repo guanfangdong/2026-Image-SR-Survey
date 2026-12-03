@@ -57,7 +57,20 @@ Tracking deployed super-resolution systems, smartphone computational photography
 | **Alibaba / ModelScope** | `DetailScale-SR` | 2026-11 | Qwen-Image-2.1 continuous detail slider `s ∈ [0,1]` | [ModelScope Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) | `Weights Only` |
 | **Alibaba & UC Berkeley** | `RAESR` | 2026-10 | Frozen 23-layer DINOv3-L replacing VAE (37.2 ms) | [arXiv:2610.04781](https://arxiv.org/abs/2610.04781) | `Paper Only` |
 | **Huawei Noah's Ark & NJU** | `DriftSR` | 2026-10 | Discriminator-free spatial feature drift (0.195 s) | [arXiv:2610.04819](https://arxiv.org/abs/2610.04819) | `Paper Only` |
-| **ByteDance Seed** | `DreamSR` | 2026-05 | Dual-branch tiling for ≥4K without hallucinations (86 s) | [Code](https://github.com/jerrydong0219/DreamSR) | `Code Only` |
-| **Kuaishou & CASIA** | `ASASR` | 2026-05 | Sobolev Riemannian flow alignment (ICML 2026) | [arXiv:2605.23264](https://arxiv.org/abs/2605.23264) | `Paper Only` |
+| **ByteDance Seed** | `DreamSR` | 2026-05 | Dual-branch tiling for ≥4K without hallucinations (86 s) | [Repo (Coming Soon)](https://github.com/jerrydong0219/DreamSR) | `Coming Soon` |
+| **Kuaishou & CASIA** | `ASASR` | 2026-05 | Sobolev Riemannian flow alignment (ICML 2026) | [arXiv:2605.23264](https://arxiv.org/abs/2605.23264) | `Full Release` |
 | **OPPO & PolyU** | `VOSR` | 2026-04 | Vision-only DiT without T2I text priors (CVPR 2026) | [Code](https://github.com/cswry/VOSR) | `Code Only` |
 | **Samsung AI Cambridge** | `HIT-SR` | 2026-05 | 300M hierarchical H-RQVAE + DPO (ICML 2026) | [arXiv:2605.14891](https://arxiv.org/abs/2605.14891) | `Paper Only` |
+
+---
+
+## 6. Real-Time Neural Rendering, Graphics Upscaling & Conference Keynotes (2026 GTC / MAX)
+
+While academic image SR focuses on standalone photographs, 2026 real-time graphics keynotes show a striking structural convergence toward **one-step pixel-space diffusion grounded in auxiliary geometry/G-buffers**:
+
+| Organization / Platform | Event / Release | Date | Technical Architecture & Claims | Public Reference | Evidence Tag |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **NVIDIA (`DLSS 5`)** | GTC 2026 Keynote + GDC / SIGGRAPH Talks | 2026 | Moves from DLSS 1–4 upscaling/frame-gen to **3D-Guided Neural Rendering**: a one-step pixel-space diffusion stage conditioned on game engine frame color, depth, surface normals, albedo, lighting, and motion vectors on RTX 50 Series GPUs (`NBA 2K27`, `Hogwarts Legacy`, etc.). Shares structural DNA with academic game G-buffer conditioning (`CIDER`) and pixel-space one-step SR (`SPGSR`, `HiFiPix`). | [NVIDIA DLSS](https://www.nvidia.com/en-us/geforce/technologies/dlss/) · [GTC](https://www.nvidia.com/en-us/gtc/) | `Vendor Reported` |
+| **AMD (`FSR 4 / 4.1`)** | Radeon RX 7000+ Ecosystem Rollout | 2026 | Standalone `FSR` rebranding with ML-backed temporal super-resolution models rolling out across RX 7000+ hardware. | Vendor Announcements | `Vendor Reported` |
+| **Intel (`XeSS`)** | Arc XMX + Cross-Vendor Shader Path | 2026 | Uses dedicated XMX matrix engines on Intel Arc GPUs with cross-vendor shader fallback (`DP4a`). | Vendor Announcements | `Vendor Reported` |
+| **Adobe (`MAX 2026`) & Topaz Labs** | Adobe MAX 2026 (Nov, Miami) / Precision Updates | 2026-11 | Local workstation 4K/8K neural upscaling and smart proxy workflows (Premiere/Photoshop + ASUS ProArt); expanded local AMD/NVIDIA acceleration in Topaz Photo/Video Precision engines. | Adobe MAX 2026 / Topaz Releases | `Vendor Reported` |
