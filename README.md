@@ -25,13 +25,23 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 
 | Date | Type | Method / News | Venue / Source | Code / Weights |
 | :--- | :--- | :--- | :--- | :-: |
+| 2026.12.10 | Paper `[Post-Cutoff]` | [LOB-SR / LOB-Gen](https://arxiv.org/abs/2612.15991) (Capture-time ROI context ISP + multi-stream DiT, UT Austin / Samsung) | arXiv Preprint | - |
+| 2026.12.09 | Paper `[Post-Cutoff]` | [StreamST](https://arxiv.org/abs/2612.14373) `[Video/STVSR]` (1-step streaming diffusion + KV cache, NJU / Alibaba) | arXiv Preprint | - |
+| 2026.12.08 | Paper `[Post-Cutoff]` | [NAGDiff](https://arxiv.org/abs/2612.12848) (2-step pixel diffusion + null-space guidance, NJUST / OPPO) | arXiv Preprint | - |
+| 2026.12.08 | Paper `[Post-Cutoff]` | [ReViseSR](https://arxiv.org/abs/2612.12336) (Selective residual revision of localized hallucinations, NJUST / HNU) | arXiv Preprint | [Repo (Coming Soon)](https://github.com/cywang22/ReViseSR) |
+| 2026.12.08 | Paper `[Post-Cutoff]` | [AGPOSR](https://arxiv.org/abs/2612.12319) (Token-wise expert orchestration & strength modulation, NJUST / OPPO) | arXiv Preprint | [Repo (Coming Soon)](https://github.com/JyChen9811/AGPOSR) |
+| 2026.12.08 | Industry | [Google DeepMind Nano Banana 3 — Native 8K Upscaling](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) (`8192×8192` pipeline) | Google DeepMind (`Vendor Reported`) | - |
+| 2026.12.06–12 | Conference / Industry | [NeurIPS 2026 (Sydney), Nintendo Switch 2 `NDSR` & AMD Neural Rendering](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) | NeurIPS / Vendor News (`Vendor Reported`) | - |
+| 2026.12.04 | Paper + Code `[Post-Cutoff]` | [DeltaSR](https://arxiv.org/abs/2612.07397) `[Video]` (1.8M spiking ×4 live upscaler w/ alertness tuning) | arXiv Preprint | [Code & Weights](https://github.com/TarunTomar122/deltasr) |
+| 2026.12.03 | Paper + Code `[Post-Cutoff]` | [Stably Wrong / TexFlux](https://arxiv.org/abs/2612.08166) (Temporal filtering vs. hallucination + Lean proofs, HKUST-GZ) | arXiv Preprint | [Code & Proofs](https://github.com/PLANCK234/TexFlux) |
+| 2026.12.03 | Paper + Code `[Post-Cutoff]` | [CAMSR](https://arxiv.org/abs/2612.04965) (Lightweight content-aware Mamba SR, CSU / Shanghai AI Lab) | IEEE Trans. AI (TAI) | [Code](https://github.com/nathan66666/CAMSR) |
 | 2026.12.02 | Preprint Release | [2026 Image SR Survey (Preprints.org)](https://www.preprints.org/manuscript/202612.0288) | Preprints (DOI: `10.20944/preprints202612.0288.v1`) | [PDF](2026_Image_SR_Survey_IEEE.pdf) |
 | 2026.12.02 | Paper + Code `[Post-Cutoff]` | [ScaleSR](https://arxiv.org/abs/2612.01466) (Tiling-free 4K 1-step pixel diffusion, SYSU/TUM/NTU) | arXiv Preprint | [Code](https://github.com/W-JG/ScaleSR) |
 | 2026.12.02 | Paper `[Post-Cutoff]` | [1-Step x-Prediction Real-ISR](https://arxiv.org/abs/2612.00983) (`JiT` + `DINOv2`, ZJU / Alibaba DAMO) | arXiv Preprint | - |
 | 2026.12.02 | Paper `[Post-Cutoff]` | [Utility-Aware 1-Step RefSR](https://arxiv.org/abs/2612.01952) (42.2M, Microsoft & OSU) | arXiv Preprint | - |
 | 2026.12.01 | Paper `[Post-Cutoff]` | [Dual-Camera Multi-Ref Smartphone SR](https://arxiv.org/abs/2611.41664) (177M, Huawei Noah's Ark) | SIGGRAPH Asia 2026 | [Project](https://dual-camera-multi-ref-sr.github.io/) |
-| 2026 | Industry / GTC Talk | [NVIDIA DLSS 5 — 3D-Guided Neural Rendering](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026-gtc--max) (1-step pixel diffusion + G-buffers) | NVIDIA GTC / GDC / SIGGRAPH (`Vendor Reported`) | - |
-| 2026.11 | Industry / MAX | [Adobe MAX 2026 & Topaz Precision / AMD FSR 4.1](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026-gtc--max) | Adobe MAX / Vendor Releases (`Vendor Reported`) | - |
+| 2026 | Industry / GTC Talk | [NVIDIA DLSS 5 — 3D-Guided Neural Rendering](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) (1-step pixel diffusion + G-buffers) | NVIDIA GTC / GDC / SIGGRAPH (`Vendor Reported`) | - |
+| 2026.11 | Industry / MAX | [Adobe MAX 2026 & Topaz Precision / AMD FSR 4.1](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) | Adobe MAX / Vendor Releases (`Vendor Reported`) | - |
 | 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
 | 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
 | 2026.11.24 | Paper + Code | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | [Repo (Coming Soon)](https://github.com/nathan66666/WaveSR) |
@@ -40,16 +50,6 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 | 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv Preprint | - |
 | 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 | - |
 | 2026.11.11 | Paper + Code | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | [Code & Weights](https://github.com/jasonleex1995/TAISR_needs_Reasoning) |
-| 2026.11.09 | Paper | [Semantic-Prompt SR](https://arxiv.org/abs/2611.12025) | arXiv Preprint | - |
-| 2026.11.08 | Paper + Code | [Graphene](https://arxiv.org/abs/2611.11139) | arXiv Preprint | [Code & Weights](https://github.com/skethz/Graphene) |
-| 2026.11.07 | Paper + Code | [DeLang-SR](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 | [Code & Weights](https://github.com/moriyaya/DeLang-SR) |
-| 2026.11.03 | Paper | [Weight-Space Prog.](https://arxiv.org/abs/2611.18690) | arXiv Preprint | - |
-| 2026.11.02 | Paper + Code | [PMS-SR](https://arxiv.org/abs/2611.03390) | arXiv Preprint | [Code](https://github.com/julian135707/PMS-SR) |
-| 2026.10.31 | Challenge | [MAI 2026 4K NPU (LiteRF)](https://arxiv.org/abs/2611.00963) | arXiv Preprint | - |
-| 2026.10.30 | Paper | [PBSR](https://arxiv.org/abs/2610.41258) | New Generation Computing | - |
-| 2026.10.29 | Paper | [UniTele](https://arxiv.org/abs/2610.39617) | arXiv Preprint | - |
-| 2026.10.26 | Paper | [HiFiPix](https://arxiv.org/abs/2610.35515) | arXiv Preprint | - |
-| 2026.10.22 | Benchmark | [GigaBench](https://arxiv.org/abs/2610.31644) | WACV 2027 | [Weights](https://huggingface.co/datasets/Fusco6/GigaBench) |
 
 ---
 
