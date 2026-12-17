@@ -25,9 +25,15 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 
 | Date | Type | Method / News | Venue / Source | Code / Weights |
 | :--- | :--- | :--- | :--- | :-: |
-| 2026.12.10 | Paper `[Post-Cutoff]` | [LOB-SR / LOB-Gen](https://arxiv.org/abs/2612.15991) (Capture-time ROI context ISP + multi-stream DiT, UT Austin / Samsung) | arXiv Preprint | - |
+| 2026.12.16 | Paper `[Post-Cutoff]` | [AKQ + UWE](https://arxiv.org/abs/2612.26217) (`ShiftLUT` adaptive knot LUT compression, `69%` smaller) | AAAI 2027 | - |
+| 2026.12.16 | Industry / Venue | [Windows 11 Streaming SR (NPU/GPU/CPU) + Auto SR `120 FPS`, ICLR 2027 & NTIRE 2027](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) | Microsoft / Venues (`Vendor Reported`) | - |
+| 2026.12.15 | Benchmark `[Post-Cutoff]` | [AVT-VSR-1 / AVT-VSR-2](https://arxiv.org/abs/2612.25423) `[Video]` (VQA metric reliability audit on VSR, RWTH / TU Ilmenau) | arXiv Preprint | - |
+| 2026.12.15 | Paper `[Post-Cutoff]` | [GaMEnhancer](https://arxiv.org/abs/2612.24557) `[Video/STVSR]` (Content-adaptive Gaussian continuous STVSR, BJTU / NUS) | arXiv Preprint | [Project](https://w-shuoyan.github.io/GaMEnhancer/) |
+| 2026.12.14 | Paper + Code `[Post-Cutoff]` | [MetaVSR](https://arxiv.org/abs/2612.23313) `[Video]` (Edge-metadata 1-step `2B` DiT beating `DOVE-5B`, Northwestern / TCL) | NeurIPS 2026 | [Code](https://github.com/GuoJiaqi-1020/MetaVSR) |
+| 2026.12.11 | Paper `[Post-Cutoff]` | [IST (Info-Shared Transformer)](https://arxiv.org/abs/2612.18129) (Channel/spatial-shared efficient SR Transformer, BIT / SJTU) | IEEE TPAMI | - |
+| 2026.12.10 | Paper `[Post-Cutoff]` | [LOB-SR / LOB-Gen](https://arxiv.org/abs/2612.15991) (Capture-time ROI context ISP + multi-stream DiT, UT Austin / Samsung; `v2`) | arXiv Preprint | - |
 | 2026.12.09 | Paper `[Post-Cutoff]` | [StreamST](https://arxiv.org/abs/2612.14373) `[Video/STVSR]` (1-step streaming diffusion + KV cache, NJU / Alibaba) | arXiv Preprint | - |
-| 2026.12.08 | Paper `[Post-Cutoff]` | [NAGDiff](https://arxiv.org/abs/2612.12848) (2-step pixel diffusion + null-space guidance, NJUST / OPPO) | arXiv Preprint | - |
+| 2026.12.08 | Paper `[Post-Cutoff]` | [NAGDiff](https://arxiv.org/abs/2612.12848) (2-step pixel diffusion + null-space guidance, NJUST / OPPO) | arXiv Preprint | [Repo (Coming Soon)](https://github.com/Chanson94/NAGDiff) |
 | 2026.12.08 | Paper `[Post-Cutoff]` | [ReViseSR](https://arxiv.org/abs/2612.12336) (Selective residual revision of localized hallucinations, NJUST / HNU) | arXiv Preprint | [Repo (Coming Soon)](https://github.com/cywang22/ReViseSR) |
 | 2026.12.08 | Paper `[Post-Cutoff]` | [AGPOSR](https://arxiv.org/abs/2612.12319) (Token-wise expert orchestration & strength modulation, NJUST / OPPO) | arXiv Preprint | [Repo (Coming Soon)](https://github.com/JyChen9811/AGPOSR) |
 | 2026.12.08 | Industry | [Google DeepMind Nano Banana 3 — Native 8K Upscaling](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) (`8192×8192` pipeline) | Google DeepMind (`Vendor Reported`) | - |
@@ -45,10 +51,7 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 | 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
 | 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
 | 2026.11.24 | Paper + Code | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | [Repo (Coming Soon)](https://github.com/nathan66666/WaveSR) |
-| 2026.11.20 | Paper | [CIDER](https://arxiv.org/abs/2611.26963) | arXiv Preprint | - |
 | 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv Preprint | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
-| 2026.11.18 | Paper | [ReDiC](https://arxiv.org/abs/2611.23674) | arXiv Preprint | - |
-| 2026.11.16 | Paper | [4K Facial Assets](https://arxiv.org/abs/2611.21890) | SIGGRAPH Asia 2026 | - |
 | 2026.11.11 | Paper + Code | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | [Code & Weights](https://github.com/jasonleex1995/TAISR_needs_Reasoning) |
 
 ---
