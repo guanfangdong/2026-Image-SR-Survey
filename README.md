@@ -11,7 +11,7 @@ A Living Survey and Research Hub for Image Super-Resolution
 
 ## Overview
 
-This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](https://www.preprints.org/manuscript/202612.0288)** (**Preprints.org**, DOI: [`10.20944/preprints202612.0288.v1`](https://doi.org/10.20944/preprints202612.0288.v1); also available as [local IEEE PDF](2026_Image_SR_Survey_IEEE.pdf), 25 pages; PRISMA cutoff: **November 28, 2026**, screening 395 candidates down to **169 core natural-image SR studies**—67 peer-reviewed conference/journal papers plus 102 preprints—and 207 total references).
+This repository is a living research hub built around the survey **[Image Super-Resolution in 2026: Bypassing Lossy Latents, Aligning Flows, and Auditing Hallucinations](https://www.preprints.org/manuscript/202612.0288)** (**Preprints.org**, DOI: [`10.20944/preprints202612.0288.v1`](https://doi.org/10.20944/preprints202612.0288.v1); also available as [local IEEE PDF](2026_Image_SR_Survey_IEEE.pdf), 25 pages; fixed PDF snapshot PRISMA cutoff: **November 28, 2026**, 169 core studies—updated in this Living Hub to **75 peer-reviewed + 94 preprints** as late-2026/2027 conference decisions roll in).
 
 The **PDF survey** covers the academic taxonomy, mechanism synthesis, metric audits, and open problems. This **GitHub Research Hub** provides what engineers and researchers check daily: verified paper venues, merged code/weights links, release-status tracking from `Paper Only` to `Full Release`, hardware-conditioned efficiency tables, and 2026 vs. pre-2026 dataset benchmarks generated from one unified JSON database ([`data/papers.json`](data/papers.json)).
 
@@ -25,7 +25,15 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 
 | Date | Type | Method / News | Venue / Source | Code / Weights |
 | :--- | :--- | :--- | :--- | :-: |
-| 2026.12.16 | Paper `[Post-Cutoff]` | [AKQ + UWE](https://arxiv.org/abs/2612.26217) (`ShiftLUT` adaptive knot LUT compression, `69%` smaller) | AAAI 2027 | - |
+| 2026.12.22 | Paper + Code `[Post-Cutoff]` | [RestoreSteer](https://arxiv.org/abs/2612.30822) (Training-free adaptive flow control for 4× SR/restoration, Nanjing Univ.) | ICLR 2027 | [Code](https://github.com/JinwenRRRR/RestoreSteer) |
+| 2026.12.22 | Industry / Benchmark | [Topaz `Starlight 2.7`, `Hyperion 3` & `UpscaleBench`](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) (4K/5K video diffusion + blind human benchmark) | Topaz Labs (`Vendor Reported`) | [UpscaleBench](https://upscalebench.com/) |
+| 2026.12.21 | Paper `[Post-Cutoff]` | [SegESR](https://arxiv.org/abs/2612.34731) (Segmentation-guided diffusion SR vs. hallucinations, Sapienza / KTH) | arXiv Preprint | - |
+| 2026.12.21 | Benchmark + Code `[Post-Cutoff]` | [Blind SR Evaluation Audit](https://arxiv.org/abs/2612.34233) (Benchmark & protocol dissection, HCMUT) | ECML-PKDD 2026 | [Code](https://github.com/hpcc-hcmut/BlindSR-Benchmark) |
+| 2026.12.20 | Paper `[Post-Cutoff]` | [Extreme Face SR](https://arxiv.org/abs/2612.32769) (Restoration-oriented prior representation learning) | arXiv Preprint | - |
+| 2026.12.18 | Paper `[Post-Cutoff]` | [FAHA-SR](https://arxiv.org/abs/2612.31011) (Lightweight frequency-aware hybrid attention SR) | arXiv Preprint | - |
+| 2026.12.18 | Paper + Code `[Post-Cutoff]` | [SwiftVR](https://arxiv.org/abs/2606.09516) `[Video]` (Real-time 1080p 1-step generative video restoration) | ICLR 2027 | [Code](https://github.com/H-oliday/SwiftVR) |
+| 2026.12.16 | Corpus Venue Upgrade | [VHA / VHA-bench](https://arxiv.org/abs/2610.25770) (+ 7 PRISMA corpus papers confirmed peer-reviewed: `CUST`, `SMFSR`, `GTASR`, `CASR`, `TinySR`, `DTP`, `RBS`) | ICLR 2027 / CVPR / ECCV / NeurIPS | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
+| 2026.12.16 | Paper `[Post-Cutoff]` | [AKQ + UWE](https://arxiv.org/abs/2612.26217) (`ShiftLUT` adaptive knot LUT compression, `69%` smaller; `v2`) | AAAI 2027 | - |
 | 2026.12.16 | Industry / Venue | [Windows 11 Streaming SR (NPU/GPU/CPU) + Auto SR `120 FPS`, ICLR 2027 & NTIRE 2027](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) | Microsoft / Venues (`Vendor Reported`) | - |
 | 2026.12.15 | Benchmark `[Post-Cutoff]` | [AVT-VSR-1 / AVT-VSR-2](https://arxiv.org/abs/2612.25423) `[Video]` (VQA metric reliability audit on VSR, RWTH / TU Ilmenau) | arXiv Preprint | - |
 | 2026.12.15 | Paper `[Post-Cutoff]` | [GaMEnhancer](https://arxiv.org/abs/2612.24557) `[Video/STVSR]` (Content-adaptive Gaussian continuous STVSR, BJTU / NUS) | arXiv Preprint | [Project](https://w-shuoyan.github.io/GaMEnhancer/) |
@@ -43,16 +51,8 @@ Showing recent **post-cutoff living updates (Dec 2026)**, major **2026 industry/
 | 2026.12.03 | Paper + Code `[Post-Cutoff]` | [CAMSR](https://arxiv.org/abs/2612.04965) (Lightweight content-aware Mamba SR, CSU / Shanghai AI Lab) | IEEE Trans. AI (TAI) | [Code](https://github.com/nathan66666/CAMSR) |
 | 2026.12.02 | Preprint Release | [2026 Image SR Survey (Preprints.org)](https://www.preprints.org/manuscript/202612.0288) | Preprints (DOI: `10.20944/preprints202612.0288.v1`) | [PDF](2026_Image_SR_Survey_IEEE.pdf) |
 | 2026.12.02 | Paper + Code `[Post-Cutoff]` | [ScaleSR](https://arxiv.org/abs/2612.01466) (Tiling-free 4K 1-step pixel diffusion, SYSU/TUM/NTU) | arXiv Preprint | [Code](https://github.com/W-JG/ScaleSR) |
-| 2026.12.02 | Paper `[Post-Cutoff]` | [1-Step x-Prediction Real-ISR](https://arxiv.org/abs/2612.00983) (`JiT` + `DINOv2`, ZJU / Alibaba DAMO) | arXiv Preprint | - |
-| 2026.12.02 | Paper `[Post-Cutoff]` | [Utility-Aware 1-Step RefSR](https://arxiv.org/abs/2612.01952) (42.2M, Microsoft & OSU) | arXiv Preprint | - |
 | 2026.12.01 | Paper `[Post-Cutoff]` | [Dual-Camera Multi-Ref Smartphone SR](https://arxiv.org/abs/2611.41664) (177M, Huawei Noah's Ark) | SIGGRAPH Asia 2026 | [Project](https://dual-camera-multi-ref-sr.github.io/) |
 | 2026 | Industry / GTC Talk | [NVIDIA DLSS 5 — 3D-Guided Neural Rendering](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) (1-step pixel diffusion + G-buffers) | NVIDIA GTC / GDC / SIGGRAPH (`Vendor Reported`) | - |
-| 2026.11 | Industry / MAX | [Adobe MAX 2026 & Topaz Precision / AMD FSR 4.1](INDUSTRY.md#6-real-time-neural-rendering-graphics-upscaling--conference-keynotes-2026) | Adobe MAX / Vendor Releases (`Vendor Reported`) | - |
-| 2026.11.25 | Paper | [SPGSR](https://arxiv.org/abs/2611.34418) | arXiv Preprint | - |
-| 2026.11.24 | Paper | [PreciseRef / VeriRef](https://arxiv.org/abs/2611.33455) | arXiv Preprint | - |
-| 2026.11.24 | Paper + Code | [WaveSR](https://arxiv.org/abs/2611.31984) | IEEE Transactions on Multimedia | [Repo (Coming Soon)](https://github.com/nathan66666/WaveSR) |
-| 2026.11.18 | Paper + Weights | [DetailScale-SR](https://arxiv.org/abs/2611.24212) | arXiv Preprint | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
-| 2026.11.11 | Paper + Code | [ReasonText / RTC](https://arxiv.org/abs/2611.15449) | NeurIPS 2026 | [Code & Weights](https://github.com/jasonleex1995/TAISR_needs_Reasoning) |
 
 ---
 
@@ -101,7 +101,7 @@ Rather than sorting only by CNN/Transformer/Diffusion, [`OPEN_SOURCE.md`](OPEN_S
 | DetailScale-SR | arXiv Preprint | Alibaba / ModelScope, SJTU | Latent | Qwen-Image 2.1 + LoRA | Multi / 1 | Weights Only | [Paper](https://arxiv.org/abs/2611.24212) | [Weights](https://modelscope.cn/models/DiffSynth-Studio/Qwen-Image-2.1-SR) |
 | Graphene | arXiv Preprint | ETH Zurich | Physical | 13.0M | 1 | Full Release | [Paper](https://arxiv.org/abs/2611.11139) | [Code & Weights](https://github.com/skethz/Graphene) |
 | TGQ-MambaSR | NeurIPS 2026 | Kookmin University | Quantized | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code](https://github.com/imaboybut/TGQ-MambaSR) |
-| VHA / VHA-bench | arXiv Preprint | Seoul National University | Evaluation | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
+| VHA / VHA-bench | ICLR 2027 | Seoul National University | Evaluation | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
 | K2N | ACM MM 2026 | Sun Yat-Sen University & Beijing Institute of Technology | Discrete | 1.21B | K-k | Full Release | [Paper](https://arxiv.org/abs/2608.01823) | [Code & Weights](https://github.com/BRL-SYSU/K2NSR) |
 | RFMSR | arXiv Preprint | Huazhong University of Science and Technology (HUST) | Latent | 655.9M / 1.74B | 1-many | Full Release | [Paper](https://arxiv.org/abs/2607.12753) | [Code & Weights](https://github.com/Faze-Hsw/RFMSR) |
 | FreqOrtho-SR | ECCV 2026 | KAIST | Physical+Latent | 1.30B | 1 | Full Release | [Paper](https://arxiv.org/abs/2606.28745) | [Code & Weights](https://github.com/sonhm3029/FreqOrtho-SR) |

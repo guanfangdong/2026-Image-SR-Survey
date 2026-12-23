@@ -15,7 +15,7 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | PMS-SR | arXiv Preprint | Physical Operators & Compression | National Chung Hsing University | 22% of 3x SwinIR-M | 1 | Code Only | [Paper](https://arxiv.org/abs/2611.03390) | [Code](https://github.com/julian135707/PMS-SR) |
 | GigaBench | WACV 2027 | Evaluation & Benchmarks | University of Bologna & Ca' Foscari University of Venice | TBD | - | Weights Only | [Paper](https://arxiv.org/abs/2610.31644) | [Weights](https://huggingface.co/datasets/Fusco6/GigaBench) |
 | WorldSR | NeurIPS 2026 | Reasoning & Reference Grounding | Honor | TBD | Multi | Weights Only | [Paper](https://arxiv.org/abs/2610.28423) | [Weights](https://huggingface.co/datasets/gwanjyun/worldsr_results) |
-| VHA / VHA-bench | arXiv Preprint | Evaluation & Benchmarks | Seoul National University | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
+| VHA / VHA-bench | ICLR 2027 | Evaluation & Benchmarks | Seoul National University | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
 | TGQ-MambaSR | NeurIPS 2026 | Physical Operators & Compression | Kookmin University | W4A4 / W2A2 | 1 | Code Only | [Paper](https://arxiv.org/abs/2610.16261) | [Code](https://github.com/imaboybut/TGQ-MambaSR) |
 | DISRQAD | arXiv Preprint | Evaluation & Benchmarks | Lomonosov Moscow State University | 14,000 MOS | - | Weights Only | [Paper](https://arxiv.org/abs/2610.09077) | [Weights](https://huggingface.co/datasets/visualprior/DISRQAD) |
 | Fill2SR | ECCV 2026 | Pixel Flows & Alignment | Zhejiang University | 0.65B tuned (FLUX.1-Fill) | Multi | Full Release | [Paper](https://arxiv.org/abs/2609.33582) | [Code & Weights](https://github.com/Xingfu-Yi/Fill2SR) |
@@ -27,11 +27,11 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | PGSR | NeurIPS 2026 | Pixel Flows & Alignment | Dartmouth College | TBD | 20 | Code Only | [Paper](https://arxiv.org/abs/2608.09133) | [Code](https://github.com/Rain-sy/PGSR) |
 | K2N | ACM MM 2026 | Discrete Vocabularies & VAR | Sun Yat-Sen University & Beijing Institute of Technology | 1.21B | K-k | Full Release | [Paper](https://arxiv.org/abs/2608.01823) | [Code & Weights](https://github.com/BRL-SYSU/K2NSR) |
 | RFMSR | arXiv Preprint | Pixel Flows & Alignment | Huazhong University of Science and Technology (HUST) | 655.9M / 1.74B | 1-many | Full Release | [Paper](https://arxiv.org/abs/2607.12753) | [Code & Weights](https://github.com/Faze-Hsw/RFMSR) |
-| CUST | arXiv Preprint | Physical Operators & Compression | Independent Researcher | 309K (-S) / 740K (-B) | 1 | Full Release | [Paper](https://arxiv.org/abs/2607.11088) | [Code & Weights](https://github.com/jwgdmkj/CUST) |
+| CUST | ECCV 2026 | Physical Operators & Compression | Independent Researcher | 309K (-S) / 740K (-B) | 1 | Full Release | [Paper](https://arxiv.org/abs/2607.11088) | [Code & Weights](https://github.com/jwgdmkj/CUST) |
 | FSRST | arXiv Preprint | Reasoning & Reference Grounding | Brandeis University | 0.87M (-S) / 2.55M | 1 | Code Only | [Paper](https://arxiv.org/abs/2607.11025) | [Code](https://github.com/varun-jois/FSRST) |
 | Simon-SR | arXiv Preprint | Physical Operators & Compression | Jilin University | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2607.09351) | [Code](https://github.com/CHT05017/ICAIS26-SimonSR) |
 | Robust Face Super-Resolution | J. Braz. Comput. Soc. 2026 | Pixel Flows & Alignment | Federal University of Paraná | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2607.05702) | [Code & Weights](https://github.com/marcelowds/fasrpp) |
-| Resonant Brane Splatting | arXiv Preprint | Continuous Representations | University of Pisa & ISTI-CNR | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
+| Resonant Brane Splatting | WACV 2027 | Continuous Representations | University of Pisa & ISTI-CNR | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
 | FreqOrtho-SR | ECCV 2026 | Pixel Flows & Alignment | KAIST | 1.30B | 1 | Full Release | [Paper](https://arxiv.org/abs/2606.28745) | [Code & Weights](https://github.com/sonhm3029/FreqOrtho-SR) |
 | FPLIA | ECCV 2026 | Continuous Representations | MediaTek | 98.4M total (2.2M SwinIR + 92.1M LDM) | 1 / Diff. | Full Release | [Paper](https://arxiv.org/abs/2606.21910) | [Code & Weights](https://github.com/XUSean0118/FPLIA) |
 | LSM | CVPR 2026 | Physical Operators & Compression | Korea University & DGIST | 783K (light) / 9.9M (-S) / 12.9M | 1 | Full Release | [Paper](https://arxiv.org/abs/2606.19901) | [Code & Weights](https://github.com/MingyuChoi-run/LSM) |
@@ -43,7 +43,7 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | EchoSR | Information Fusion | Physical Operators & Compression | Wenzhou University | 948K | 1 | Code Only | [Paper](https://arxiv.org/abs/2605.17470) | [Code](https://github.com/funnyWang-Echoes/EchoSR) |
 | PRISM | arXiv Preprint | Reasoning & Reference Grounding | Shanghai Jiao Tong University | SD3 | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.13027) | [Code & Weights](https://github.com/faithxuz/PRISM) |
 | FlowSR | ICCV 2025 | Pixel Flows & Alignment | CUHK & Huawei Noah's Ark Lab | SD2.1 + LoRA (r=32) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.12377) | [Code & Weights](https://github.com/jiaqixuac/FlowSR) |
-| SMFSR | arXiv Preprint | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | SRGAN-CKAN | arXiv Preprint | Pixel Flows & Alignment | Cinvestav Guadalajara | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2605.01459) | [Code](https://github.com/RINavarro/SRGAN-CKAN) |
 | GramSR | ICPR 2026 | Pixel Flows & Alignment | University of Modena and Reggio Emilia | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.25457) | [Code & Weights](https://github.com/aimagelab/GramSR) |
 | VARestorer | ICLR 2026 | Discrete Vocabularies & VAR | Tsinghua University | 27.3M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.21450) | [Code & Weights](https://github.com/EternalEvan/VARestorer) |
@@ -54,16 +54,16 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | Enhanced Self-Supervised Multi-Image | arXiv Preprint | Physical Operators & Compression | Tsinghua University & Fuzhou University | 14.45M | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.06816) | [Code](https://github.com/luffy5511/CASR-DSAT) |
 | VOSR | CVPR 2026 | Pixel Flows & Alignment | OPPO, PolyU | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) |
 | NTIRE 2026 Efficient (SPANV2) | CVPR 2026 | Evaluation & Benchmarks | NTIRE 2026 Challenge Consortium | 0.139M (9.11G FLOPs) | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03198) | [Code](https://github.com/Amazingren/NTIRE2026_ESR) |
-| DTP (Low-Light) | arXiv Preprint | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
+| DTP (Low-Light) | IEEE ICME 2026 | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
 | LPNSR | arXiv Preprint | Pixel Flows & Alignment | Huazhong University of Science and Technology (HUST) | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2603.21045) | [Code](https://github.com/Faze-Hsw/LPNSR) |
 | UCAN-L | CVPR 2026 | Pixel Flows & Alignment | SJTU | 48.4G MACs | 1 | Full Release | [Paper](https://arxiv.org/abs/2603.11680) | [Code & Weights](https://github.com/hokiyoshi/UCAN) |
 | QUSR | ICASSP 2026 | Pixel Flows & Alignment | South China Normal University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.09125) | [Code](https://github.com/oTvTog/QUSR) |
 | Disentangled Textual Priors | CVPR 2026 | Reasoning & Reference Grounding | Nanjing University | 10.5B | 50 | Code Only | [Paper](https://arxiv.org/abs/2603.07430) | [Code](https://github.com/JL6666JL/DTPSR) |
 | LucidNFT | arXiv Preprint | Pixel Flows & Alignment | HKUST(GZ) | TBD | Multi | Full Release | [Paper](https://arxiv.org/abs/2603.05947) | [Code & Weights](https://github.com/W2GenAI-Lab/LucidNFT) |
 | FiDeSR | CVPR 2026 | Pixel Flows & Alignment | Kyungpook National University | 1.29B | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.02692) | [Code](https://github.com/Ar0Kim/FiDeSR) |
-| GTASR | arXiv Preprint | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| GTASR | ICML 2026 | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 | DACESR | IEEE Transactions on Image Processing | Pixel Flows & Alignment | Zhengzhou University of Light Industry | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2602.23890) | [Code](https://github.com/nathan66666/DACESR.git) |
-| CASR | arXiv Preprint | Continuous Representations | BUPT & Peking University | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
+| CASR | CVPR 2026 | Continuous Representations | BUPT & Peking University | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
 | COSUP | IEEE TGRS 2026 | Physical Operators & Compression | National Cheng Kung University | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.21513) | [Code & Weights](https://github.com/IHCLab/COSUP) |
 | Efficient-PBAN | ICASSP 2026 | Physical Operators & Compression | Cardiff University, Alpen-Adria-Universität, XiaomiEV, University of Surrey | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2602.21482) | [Code](https://github.com/Lighting-YXLI/Efficient-PBAN) |
 | InfScene-SR | arXiv Preprint | Pixel Flows & Alignment | University of Idaho, UCSB, FAFU | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2602.19736) | [Code](https://github.com/TitorX/infscene-sr) |
@@ -79,7 +79,7 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | FRAMER | CVPR 2026 | Pixel Flows & Alignment | Chung-Ang University (CMLab) | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2512.01390) | [Code](https://github.com/cmlab-korea/FRAMER-arxiv) |
 | TVQ&RAP | ICLR 2026 | Discrete Vocabularies & VAR | UESTC | 57M | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.23774) | [Code & Weights](https://github.com/CVL-UESTC/TVQ-RAP) |
 | RCOD-SR | AAAI 2026 | Pixel Flows & Alignment | Zhejiang University, Westlake University, vivo | 9.5M / 35.5M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.10122) | [Code & Weights](https://github.com/Zongliang-Wu/RCOD) |
-| TinySR | arXiv Preprint | Pixel Flows & Alignment | vivo | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
+| TinySR | CVPR 2026 Findings | Pixel Flows & Alignment | vivo | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
 | RSD | ICML 2026 | Pixel Flows & Alignment | Kandinsky Lab & MBZUAI | 174M | 1 | Full Release | [Paper](https://arxiv.org/abs/2503.13358) | [Code & Weights](https://github.com/Daniil-Selikhanovych/RSD) |
 | ContinuousSR | ICLR 2026 | Continuous Representations | Huawei, HKUST-GZ | TBD | 1 (2DGS) | Full Release | [Paper](https://arxiv.org/abs/2503.06617) | [Code & Weights](https://github.com/peylnog/ContinuousSR) |
 | OFTSR | ICLR 2026 | Pixel Flows & Alignment | NJU | 173.9M / 552.8M | 1 | Full Release | [Paper](https://arxiv.org/abs/2412.09465) | [Code & Weights](https://github.com/yuanzhi-zhu/OFTSR) |
@@ -128,7 +128,7 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | DreamSR | arXiv Preprint | Pixel Flows & Alignment | SDXL + ControlNet (DiT) | 1+16 | Coming Soon | [Paper](https://arxiv.org/abs/2605.15682) | [Repo (Coming Soon)](https://github.com/jerrydong0219/DreamSR) |
 | PRISM | arXiv Preprint | Reasoning & Reference Grounding | SD3 | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.13027) | [Code & Weights](https://github.com/faithxuz/PRISM) |
 | FlowSR | ICCV 2025 | Pixel Flows & Alignment | SD2.1 + LoRA (r=32) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.12377) | [Code & Weights](https://github.com/jiaqixuac/FlowSR) |
-| SMFSR | arXiv Preprint | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | GramSR | ICPR 2026 | Pixel Flows & Alignment | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.25457) | [Code & Weights](https://github.com/aimagelab/GramSR) |
 | VARestorer | ICLR 2026 | Discrete Vocabularies & VAR | 27.3M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.21450) | [Code & Weights](https://github.com/EternalEvan/VARestorer) |
 
@@ -164,18 +164,18 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | ASASR | ICML 2026 | Pixel Flows & Alignment | SD2.1 + 14.8M-29.5M adv. | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.23264) | [Code & Weights](https://github.com/wafer-bob/ASASR) |
 | DreamSR | arXiv Preprint | Pixel Flows & Alignment | SDXL + ControlNet (DiT) | 1+16 | Coming Soon | [Paper](https://arxiv.org/abs/2605.15682) | [Repo (Coming Soon)](https://github.com/jerrydong0219/DreamSR) |
 | FlowSR | ICCV 2025 | Pixel Flows & Alignment | SD2.1 + LoRA (r=32) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.12377) | [Code & Weights](https://github.com/jiaqixuac/FlowSR) |
-| SMFSR | arXiv Preprint | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | SRGAN-CKAN | arXiv Preprint | Pixel Flows & Alignment | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2605.01459) | [Code](https://github.com/RINavarro/SRGAN-CKAN) |
 | GramSR | ICPR 2026 | Pixel Flows & Alignment | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.25457) | [Code & Weights](https://github.com/aimagelab/GramSR) |
 | DASP-SR | arXiv Preprint | Pixel Flows & Alignment | 2,250.13M (2.25B) | Multi | Code Only | [Paper](https://arxiv.org/abs/2604.11470) | [Code](https://github.com/jiyang0315/DASP-SR.git) |
 | VOSR | CVPR 2026 | Pixel Flows & Alignment | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) |
-| DTP (Low-Light) | arXiv Preprint | Pixel Flows & Alignment | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
+| DTP (Low-Light) | IEEE ICME 2026 | Pixel Flows & Alignment | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
 | LPNSR | arXiv Preprint | Pixel Flows & Alignment | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2603.21045) | [Code](https://github.com/Faze-Hsw/LPNSR) |
 | UCAN-L | CVPR 2026 | Pixel Flows & Alignment | 48.4G MACs | 1 | Full Release | [Paper](https://arxiv.org/abs/2603.11680) | [Code & Weights](https://github.com/hokiyoshi/UCAN) |
 | QUSR | ICASSP 2026 | Pixel Flows & Alignment | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.09125) | [Code](https://github.com/oTvTog/QUSR) |
 | LucidNFT | arXiv Preprint | Pixel Flows & Alignment | TBD | Multi | Full Release | [Paper](https://arxiv.org/abs/2603.05947) | [Code & Weights](https://github.com/W2GenAI-Lab/LucidNFT) |
 | FiDeSR | CVPR 2026 | Pixel Flows & Alignment | 1.29B | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.02692) | [Code](https://github.com/Ar0Kim/FiDeSR) |
-| GTASR | arXiv Preprint | Pixel Flows & Alignment | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| GTASR | ICML 2026 | Pixel Flows & Alignment | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 | DACESR | IEEE Transactions on Image Processing | Pixel Flows & Alignment | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2602.23890) | [Code](https://github.com/nathan66666/DACESR.git) |
 
 *Showing top 25 of 73 tagged papers. Full list in [`PAPERS.md`](PAPERS.md).*
@@ -195,16 +195,16 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | TUDSR | arXiv Preprint | Pixel Flows & Alignment | TBD | TBD | Coming Soon | [Paper](https://arxiv.org/abs/2606.09608) | [Repo (Coming Soon)](https://github.com/wuer5/TUDSR) |
 | PRISM | arXiv Preprint | Reasoning & Reference Grounding | SD3 | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.13027) | [Code & Weights](https://github.com/faithxuz/PRISM) |
 | FlowSR | ICCV 2025 | Pixel Flows & Alignment | SD2.1 + LoRA (r=32) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.12377) | [Code & Weights](https://github.com/jiaqixuac/FlowSR) |
-| SMFSR | arXiv Preprint | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | GramSR | ICPR 2026 | Pixel Flows & Alignment | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.25457) | [Code & Weights](https://github.com/aimagelab/GramSR) |
 | VARestorer | ICLR 2026 | Discrete Vocabularies & VAR | 27.3M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.21450) | [Code & Weights](https://github.com/EternalEvan/VARestorer) |
 | VOSR | CVPR 2026 | Pixel Flows & Alignment | 620.7M / 1.74B | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.03225) | [Code](https://github.com/cswry/VOSR) |
 | UCAN-L | CVPR 2026 | Pixel Flows & Alignment | 48.4G MACs | 1 | Full Release | [Paper](https://arxiv.org/abs/2603.11680) | [Code & Weights](https://github.com/hokiyoshi/UCAN) |
 | FiDeSR | CVPR 2026 | Pixel Flows & Alignment | 1.29B | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.02692) | [Code](https://github.com/Ar0Kim/FiDeSR) |
-| GTASR | arXiv Preprint | Pixel Flows & Alignment | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| GTASR | ICML 2026 | Pixel Flows & Alignment | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 | FRAMER | CVPR 2026 | Pixel Flows & Alignment | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2512.01390) | [Code](https://github.com/cmlab-korea/FRAMER-arxiv) |
 | RCOD-SR | AAAI 2026 | Pixel Flows & Alignment | 9.5M / 35.5M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.10122) | [Code & Weights](https://github.com/Zongliang-Wu/RCOD) |
-| TinySR | arXiv Preprint | Pixel Flows & Alignment | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
+| TinySR | CVPR 2026 Findings | Pixel Flows & Alignment | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
 | RSD | ICML 2026 | Pixel Flows & Alignment | 174M | 1 | Full Release | [Paper](https://arxiv.org/abs/2503.13358) | [Code & Weights](https://github.com/Daniil-Selikhanovych/RSD) |
 | OFTSR | ICLR 2026 | Pixel Flows & Alignment | 173.9M / 552.8M | 1 | Full Release | [Paper](https://arxiv.org/abs/2412.09465) | [Code & Weights](https://github.com/yuanzhi-zhu/OFTSR) |
 | SPGSR | arXiv Preprint | Pixel Flows & Alignment | 31.8M (53.9M total) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2611.34418) | TBD |
@@ -225,7 +225,7 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | OracleZoom | arXiv Preprint | Physical Operators & Compression | 7.1M LoRA (SD3) | Multi | Full Release | [Paper](https://arxiv.org/abs/2609.06490) | [Code & Weights](https://github.com/dipta007/OracleZoom) |
 | ENAF | WACV 2025 | Physical Operators & Compression | Dynamic (43%-77% FSRCNN FLOPs) | 1 | Full Release | [Paper](https://arxiv.org/abs/2608.15349) | [Code & Weights](https://github.com/nmduonggg/ENAF) |
 | Morphology-Aware Implicit Super-Resolution | arXiv Preprint | Physical Operators & Compression | 0.83M | 1 | Coming Soon | [Paper](https://arxiv.org/abs/2608.03664) | TBD |
-| CUST | arXiv Preprint | Physical Operators & Compression | 309K (-S) / 740K (-B) | 1 | Full Release | [Paper](https://arxiv.org/abs/2607.11088) | [Code & Weights](https://github.com/jwgdmkj/CUST) |
+| CUST | ECCV 2026 | Physical Operators & Compression | 309K (-S) / 740K (-B) | 1 | Full Release | [Paper](https://arxiv.org/abs/2607.11088) | [Code & Weights](https://github.com/jwgdmkj/CUST) |
 | Simon-SR | arXiv Preprint | Physical Operators & Compression | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2607.09351) | [Code](https://github.com/CHT05017/ICAIS26-SimonSR) |
 | LSM | CVPR 2026 | Physical Operators & Compression | 783K (light) / 9.9M (-S) / 12.9M | 1 | Full Release | [Paper](https://arxiv.org/abs/2606.19901) | [Code & Weights](https://github.com/MingyuChoi-run/LSM) |
 | EchoSR | Information Fusion | Physical Operators & Compression | 948K | 1 | Code Only | [Paper](https://arxiv.org/abs/2605.17470) | [Code](https://github.com/funnyWang-Echoes/EchoSR) |
@@ -252,10 +252,10 @@ All **75** methods from the 169-paper corpus with verified public code repositor
 | Method | Venue | Category | Params | NFE | Status | Paper | Code / Weights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | FoundDSR | arXiv Preprint | Continuous Representations | 51.85M (-S) / 657.44M | 1 | Coming Soon | [Paper](https://arxiv.org/abs/2609.32323) | [Repo (Coming Soon)](https://github.com/yanzq95/FoundDSR) |
-| Resonant Brane Splatting | arXiv Preprint | Continuous Representations | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
+| Resonant Brane Splatting | WACV 2027 | Continuous Representations | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
 | FPLIA | ECCV 2026 | Continuous Representations | 98.4M total (2.2M SwinIR + 92.1M LDM) | 1 / Diff. | Full Release | [Paper](https://arxiv.org/abs/2606.21910) | [Code & Weights](https://github.com/XUSean0118/FPLIA) |
 | SKILD | NeurIPS 2026 | Continuous Representations | 121.12M | 1000 | Code Only | [Paper](https://arxiv.org/abs/2605.26032) | [Code](https://github.com/JazzyCH/SKILD) |
-| CASR | arXiv Preprint | Continuous Representations | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
+| CASR | CVPR 2026 | Continuous Representations | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
 | Continuous Degradation Modeling | AAAI 2026 | Continuous Representations | 90M (60.5M LFM) | Multi | Full Release | [Paper](https://arxiv.org/abs/2602.04193) | [Code & Weights](https://github.com/present091/DegFlow) |
 | Implicit Neural Representation-Based | arXiv Preprint | Evaluation & Benchmarks | TBD | - | Code Only | [Paper](https://arxiv.org/abs/2601.17723) | [Code](https://github.com/tayyabnasir22/INR-ASSR-Emperical-Analysis) |
 | SuperF | ICLR 2026 | Continuous Representations | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2512.09115) | [Code & Weights](https://github.com/sjyhne/superf) |

@@ -638,7 +638,7 @@
     "method": "VHA / VHA-bench",
     "title": "VHA: VQA-based Hallucination Assessment for Generative Image Super-Resolution",
     "date": "2026-10-19",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICLR 2027",
     "authors": [
       "Donghun Ryou",
       "Inju Ha",
@@ -661,7 +661,7 @@
     "nfe": "-",
     "latency": "101 s (VHA) / 17 ms (VHA+)",
     "summary": "Generative image super-resolution produces visually realistic high-resolution images, but may also introduce hallucinations by adding unsupported content or altering existing de...",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2610.16261",
@@ -1845,7 +1845,7 @@
     "method": "CUST",
     "title": "CUST: Clustered Unit-level Similarity Transformer for Lightweight Image Super-Resolution",
     "date": "2026-07-13",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ECCV 2026",
     "authors": [
       "Jeongsoo Kim"
     ],
@@ -1865,7 +1865,7 @@
     "nfe": "1",
     "latency": "TBD",
     "summary": "Recently, Vision Transformer (ViT)-based models have exhibited remarkable performance in image super-resolution.",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2607.11025",
@@ -2021,7 +2021,7 @@
     "method": "Resonant Brane Splatting",
     "title": "Resonant Brane Splatting for Arbitrary-Scale Super-Resolution",
     "date": "2026-06-28",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "WACV 2027",
     "authors": [
       "Giulio Federico",
       "Giuseppe Amato",
@@ -2045,7 +2045,7 @@
     "nfe": "TBD",
     "latency": "TBD",
     "summary": "Arbitrary-Scale Super-Resolution (ASR) reconstructs images at continuous magnification factors.",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2606.29400",
@@ -2881,7 +2881,7 @@
     "method": "SMFSR",
     "title": "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement",
     "date": "2026-05-10",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "NeurIPS 2026 Spotlight",
     "authors": [
       "Wei Zhu",
       "Kai Zhang",
@@ -2909,7 +2909,7 @@
     "nfe": "1",
     "latency": "0.22 s",
     "summary": "Pre-trained text-to-image (T2I) diffusion models have shown strong potential for real-world image super-resolution (Real-ISR), owing to their noise-started generation process th...",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2605.08173",
@@ -3597,7 +3597,7 @@
     "method": "DTP (Low-Light)",
     "title": "Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution",
     "date": "2026-03-28",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "IEEE ICME 2026",
     "authors": [
       "Ji-Xuan He",
       "Jia-Cheng Zhao",
@@ -3624,7 +3624,7 @@
     "nfe": "1",
     "latency": "TBD",
     "summary": "Low-light image super-resolution (LLISR) is essential for restoring fine visual details and perceptual quality under insufficient illumination conditions with ubiquitous low-res...",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2603.24240",
@@ -4183,7 +4183,7 @@
     "method": "GTASR",
     "title": "Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution",
     "date": "2026-02-27",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "ICML 2026",
     "authors": [
       "Chengyan Deng",
       "Zhangquan Chen",
@@ -4211,7 +4211,7 @@
     "nfe": "1",
     "latency": "0.08 s",
     "summary": "Diffusion-based Real-World Image Super-Resolution (Real-ISR) achieves impressive perceptual quality but suffers from high computational costs due to iterative sampling.",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2602.23890",
@@ -4252,7 +4252,7 @@
     "method": "CASR",
     "title": "CASR: A Robust Cyclic Framework for Arbitrary Large-Scale Super-Resolution with Distribution Alignment and Self-Similarity Awareness",
     "date": "2026-02-25",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "CVPR 2026",
     "authors": [
       "Wenhao Guo",
       "Zhaoran Zhao",
@@ -4278,7 +4278,7 @@
     "nfe": "TBD",
     "latency": "TBD",
     "summary": "Arbitrary-Scale SR (ASISR) remains fundamentally limited by cross-scale distribution shift: once the inference scale leaves the training range, noise, blur, and artifacts accumu...",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2602.21513",
@@ -5243,7 +5243,7 @@
     "method": "TinySR",
     "title": "TinySR: Pruning Diffusion for Real-World Image Super-Resolution",
     "date": "2025-08-24",
-    "venue": "arXiv 2026 Preprint",
+    "venue": "CVPR 2026 Findings",
     "authors": [
       "Linwei Dong",
       "Qingnan Fan",
@@ -5271,7 +5271,7 @@
     "nfe": "1",
     "latency": "26 ms (V100)",
     "summary": "Real-world image super-resolution (Real-ISR) focuses on recovering high-quality images from low-resolution inputs that suffer from complex degradations like noise, blur, and com...",
-    "last_verified": "2026-11-29"
+    "last_verified": "2026-12-22"
   },
   {
     "id": "2503.13358",

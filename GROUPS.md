@@ -21,7 +21,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | `2610.14630` | DuSRFlow | IEEE Transactions on Multimedia | Reasoning & Reference Grounding | Tianjin University & Huawei | 5.02M (0.65M flow) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.14630) | TBD |
 | `2610.04819` | DriftSR | arXiv Preprint | Pixel Flows & Alignment | Nanjing University, NJUST, Huawei | 1,777M loaded | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04819) | TBD |
 | `2605.12377` | FlowSR | ICCV 2025 | Pixel Flows & Alignment | CUHK & Huawei Noah's Ark Lab | SD2.1 + LoRA (r=32) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.12377) | [Code & Weights](https://github.com/jiaqixuac/FlowSR) |
-| `2605.09328` | SMFSR | arXiv Preprint | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| `2605.09328` | SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | `2604.19238` | AlloSR^2 | ECCV 2026 | Pixel Flows & Alignment | East China Normal University & Huawei Noah's Ark Lab | FLUX.1-dev + LoRA | 1 | Paper Only | [Paper](https://arxiv.org/abs/2604.19238) | TBD |
 | `2602.01273` | Q-DiT4SR | ICML 2026 | Pixel Flows & Alignment | Huawei, ETH Zurich, SJTU | 465M (W4A4) | Multi / 1 | Full Release | [Paper](https://arxiv.org/abs/2602.01273) | [Code & Weights](https://github.com/xunzhang1128/Q-DiT4SR) |
 | `2511.16024` | Mixture of Ranks | AAAI 2026 | Pixel Flows & Alignment | Xidian University & Huawei Noah's Ark Lab | TBD | 1 | Paper Only | [Paper](https://arxiv.org/abs/2511.16024) | TBD |
@@ -47,7 +47,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | `2610.35515` | HiFiPix | arXiv Preprint | Pixel Flows & Alignment | vivo | 207.1M tuned (7.77B HiDream-O1) | 1 | Coming Soon | [Paper](https://arxiv.org/abs/2610.35515) | TBD |
 | `2602.01864` | Ada-RefSR | ICLR 2026 | Reasoning & Reference Grounding | Nankai University (VCIP) & vivo | TBD | Multi | Paper Only | [Paper](https://arxiv.org/abs/2602.01864) | TBD |
 | `2509.10122` | RCOD-SR | AAAI 2026 | Pixel Flows & Alignment | Zhejiang University, Westlake University, vivo | 9.5M / 35.5M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.10122) | [Code & Weights](https://github.com/Zongliang-Wu/RCOD) |
-| `2508.17434` | TinySR | arXiv Preprint | Pixel Flows & Alignment | vivo | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
+| `2508.17434` | TinySR | CVPR 2026 Findings | Pixel Flows & Alignment | vivo | 83% pruned | 1 | Full Release | [Paper](https://arxiv.org/abs/2508.17434) | [Code & Weights](https://github.com/Microtreei/TinySR) |
 ### <a id="alibaba"></a>Alibaba Group (incl. ModelScope) (4 Papers)
 
 *Frozen DINOv3 RAESR, DetailScale-SR sliders, GraftSR/TexRefSR-141K, TEXTS-Diff.*
@@ -145,10 +145,10 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | `2610.04819` | DriftSR | arXiv Preprint | Pixel Flows & Alignment | Nanjing University, NJUST, Huawei | 1,777M loaded | 1 | Paper Only | [Paper](https://arxiv.org/abs/2610.04819) | TBD |
 | `2609.32323` | FoundDSR | arXiv Preprint | Continuous Representations | NJUST, NUS, Nankai University, Nanjing University | 51.85M (-S) / 657.44M | 1 | Coming Soon | [Paper](https://arxiv.org/abs/2609.32323) | [Repo (Coming Soon)](https://github.com/yanzq95/FoundDSR) |
 | `2607.17612` | Rarity-Aware Discrete Diffusion | arXiv Preprint | Discrete Vocabularies & VAR | UESTC, Nanjing University, SJTU | 8,081M (8.08B) | TBD | Coming Soon | [Paper](https://arxiv.org/abs/2607.17612) | TBD |
-| `2605.09328` | SMFSR | arXiv Preprint | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
+| `2605.09328` | SMFSR | NeurIPS 2026 Spotlight | Pixel Flows & Alignment | Huawei, NJU | 366.2M tuned (SD3.5-M) | 1 | Full Release | [Paper](https://arxiv.org/abs/2605.09328) | [Code & Weights](https://github.com/wzhu121/SMFSR) |
 | `2603.20690` | MFSR | arXiv Preprint | Pixel Flows & Alignment | Nanjing University & NTU | DiT4SR (SD3.5) | 1-many | Paper Only | [Paper](https://arxiv.org/abs/2603.20690) | TBD |
 | `2603.07430` | Disentangled Textual Priors | CVPR 2026 | Reasoning & Reference Grounding | Nanjing University | 10.5B | 50 | Code Only | [Paper](https://arxiv.org/abs/2603.07430) | [Code](https://github.com/JL6666JL/DTPSR) |
-| `2602.24240` | GTASR | arXiv Preprint | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| `2602.24240` | GTASR | ICML 2026 | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 | `2412.09465` | OFTSR | ICLR 2026 | Pixel Flows & Alignment | NJU | 173.9M / 552.8M | 1 | Full Release | [Paper](https://arxiv.org/abs/2412.09465) | [Code & Weights](https://github.com/yuanzhi-zhu/OFTSR) |
 ### <a id="tsinghua"></a>Tsinghua University (6 Papers)
 
@@ -161,7 +161,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | `2607.15711` | Efficient Difficulty-Aware Dynamic | arXiv Preprint | Pixel Flows & Alignment | Xidian University & Tsinghua University | 1.63B (1.81T FLOPs) | 1 | Paper Only | [Paper](https://arxiv.org/abs/2607.15711) | TBD |
 | `2604.21450` | VARestorer | ICLR 2026 | Discrete Vocabularies & VAR | Tsinghua University | 27.3M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.21450) | [Code & Weights](https://github.com/EternalEvan/VARestorer) |
 | `2604.06816` | Enhanced Self-Supervised Multi-Image | arXiv Preprint | Physical Operators & Compression | Tsinghua University & Fuzhou University | 14.45M | 1 | Code Only | [Paper](https://arxiv.org/abs/2604.06816) | [Code](https://github.com/luffy5511/CASR-DSAT) |
-| `2602.24240` | GTASR | arXiv Preprint | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| `2602.24240` | GTASR | ICML 2026 | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 ### <a id="hong-kong-universities"></a>Hong Kong Universities (PolyU, HKUST, CUHK) (5 Papers)
 
 *VOSR, DeLang-SR, LucidNFT, FlowSR & ContinuousSR.*
@@ -203,7 +203,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | `2610.31644` | GigaBench | WACV 2027 | Evaluation & Benchmarks | University of Bologna & Ca' Foscari University of Venice | TBD | - | Weights Only | [Paper](https://arxiv.org/abs/2610.31644) | [Weights](https://huggingface.co/datasets/Fusco6/GigaBench) |
 | `2609.03813` | SPARK | arXiv Preprint | Pixel Flows & Alignment | University of Modena and Reggio Emilia | 274K tuned (frozen DiT) | TBD | Paper Only | [Paper](https://arxiv.org/abs/2609.03813) | TBD |
-| `2606.29453` | Resonant Brane Splatting | arXiv Preprint | Continuous Representations | University of Pisa & ISTI-CNR | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
+| `2606.29453` | Resonant Brane Splatting | WACV 2027 | Continuous Representations | University of Pisa & ISTI-CNR | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2606.29453) | [Code & Weights](https://github.com/GiulioFede/ResonantBraneSplatting) |
 | `2606.29400` | QuADA-GS | arXiv Preprint | Continuous Representations | University of Pisa & ISTI-CNR | EDSR/RDN + 2DGS | 1 (2DGS) | Paper Only | [Paper](https://arxiv.org/abs/2606.29400) | TBD |
 | `2604.25457` | GramSR | ICPR 2026 | Pixel Flows & Alignment | University of Modena and Reggio Emilia | TBD | 1 | Full Release | [Paper](https://arxiv.org/abs/2604.25457) | [Code & Weights](https://github.com/aimagelab/GramSR) |
 ### <a id="uestc"></a>UESTC (4 Papers)
@@ -214,7 +214,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | `2607.17612` | Rarity-Aware Discrete Diffusion | arXiv Preprint | Discrete Vocabularies & VAR | UESTC, Nanjing University, SJTU | 8,081M (8.08B) | TBD | Coming Soon | [Paper](https://arxiv.org/abs/2607.17612) | TBD |
 | `2603.00589` | AlignVAR | CVPR 2026 | Discrete Vocabularies & VAR | UESTC | 1,056.5M | 10 | Paper Only | [Paper](https://arxiv.org/abs/2603.00589) | TBD |
-| `2602.24240` | GTASR | arXiv Preprint | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
+| `2602.24240` | GTASR | ICML 2026 | Pixel Flows & Alignment | UESTC, Tsinghua University, Nanjing University | 172M | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.24240) | [Code & Weights](https://github.com/Blazedengcy/GTASR) |
 | `2509.23774` | TVQ&RAP | ICLR 2026 | Discrete Vocabularies & VAR | UESTC | 57M | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.23774) | [Code & Weights](https://github.com/CVL-UESTC/TVQ-RAP) |
 ### <a id="zhejiang-university"></a>Zhejiang University (4 Papers)
 
@@ -224,7 +224,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | `2609.33582` | Fill2SR | ECCV 2026 | Pixel Flows & Alignment | Zhejiang University | 0.65B tuned (FLUX.1-Fill) | Multi | Full Release | [Paper](https://arxiv.org/abs/2609.33582) | [Code & Weights](https://github.com/Xingfu-Yi/Fill2SR) |
 | `2606.09608` | TUDSR | arXiv Preprint | Pixel Flows & Alignment | East China Normal University & Zhejiang University | TBD | TBD | Coming Soon | [Paper](https://arxiv.org/abs/2606.09608) | [Repo (Coming Soon)](https://github.com/wuer5/TUDSR) |
-| `2603.27301` | DTP (Low-Light) | arXiv Preprint | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
+| `2603.27301` | DTP (Low-Light) | IEEE ICME 2026 | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
 | `2509.10122` | RCOD-SR | AAAI 2026 | Pixel Flows & Alignment | Zhejiang University, Westlake University, vivo | 9.5M / 35.5M tuned | 1 | Full Release | [Paper](https://arxiv.org/abs/2509.10122) | [Code & Weights](https://github.com/Zongliang-Wu/RCOD) |
 ### <a id="hust"></a>Huazhong University of Science and Technology (HUST) (4 Papers)
 
@@ -272,7 +272,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 
 | ID | Method | Venue | Category | Full Affiliation | Params | NFE | Status | Paper | Code / Weights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
-| `2610.25770` | VHA / VHA-bench | arXiv Preprint | Evaluation & Benchmarks | Seoul National University | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
+| `2610.25770` | VHA / VHA-bench | ICLR 2027 | Evaluation & Benchmarks | Seoul National University | 8,767M (VHA) / 85M (VHA+) | - | Full Release | [Paper](https://arxiv.org/abs/2610.25770) | [Code & Weights](https://github.com/dhryougit/Hallucination-Assessment) |
 | `2608.15349` | ENAF | WACV 2025 | Physical Operators & Compression | SNU / Yonsei | Dynamic (43%-77% FSRCNN FLOPs) | 1 | Full Release | [Paper](https://arxiv.org/abs/2608.15349) | [Code & Weights](https://github.com/nmduonggg/ENAF) |
 | `2606.31363` | Language-Assisted Super-Resolution from | arXiv Preprint | Reasoning & Reference Grounding | Seoul National University | 16.7M | TBD | Paper Only | [Paper](https://arxiv.org/abs/2606.31363) | TBD |
 ### <a id="ustc"></a>University of Science and Technology of China (USTC) (3 Papers)
@@ -282,7 +282,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | ID | Method | Venue | Category | Full Affiliation | Params | NFE | Status | Paper | Code / Weights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | `2609.30988` | PhoenixSR | arXiv Preprint | Pixel Flows & Alignment | University of Science and Technology of China (USTC) | Backbone-matched | 1 | Paper Only | [Paper](https://arxiv.org/abs/2609.30988) | TBD |
-| `2603.27301` | DTP (Low-Light) | arXiv Preprint | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
+| `2603.27301` | DTP (Low-Light) | IEEE ICME 2026 | Pixel Flows & Alignment | Hefei University of Technology, USTC, Zhejiang University | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.27301) | [Code](https://github.com/JXVision/DTP) |
 | `2602.07069` | Bird-SR | arXiv Preprint | Pixel Flows & Alignment | University of Science and Technology of China (USTC) | 16.7M (light) / 2,716.8M (SD3.5) | 1 | Full Release | [Paper](https://arxiv.org/abs/2602.07069) | [Code & Weights](https://github.com/fanzh03/Bird-SR) |
 ### <a id="nwpu"></a>Northwestern Polytechnical University (NWPU) (3 Papers)
 
@@ -332,7 +332,7 @@ Index of 2026 image super-resolution research organized by **tech companies / in
 | `2606.15158` | RefGC-SR$^2$ | arXiv Preprint | Reasoning & Reference Grounding | Chung-Ang University & Adobe Research | TBD | TBD | Code Only | [Paper](https://arxiv.org/abs/2606.15158) | [Code](https://github.com/CMLab-Korea/arXiv26-RefGC-SR2) |
 | `2605.10470` | Adaptive Context Matters | arXiv Preprint | Physical Operators & Compression | Peking University | TBD | TBD | Paper Only | [Paper](https://arxiv.org/abs/2605.10470) | TBD |
 | `2603.02692` | FiDeSR | CVPR 2026 | Pixel Flows & Alignment | Kyungpook National University | 1.29B | 1 | Code Only | [Paper](https://arxiv.org/abs/2603.02692) | [Code](https://github.com/Ar0Kim/FiDeSR) |
-| `2602.22159` | CASR | arXiv Preprint | Continuous Representations | BUPT & Peking University | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
+| `2602.22159` | CASR | CVPR 2026 | Continuous Representations | BUPT & Peking University | TBD | TBD | Full Release | [Paper](https://arxiv.org/abs/2602.22159) | [Code & Weights](https://github.com/cvwhguo/CASR) |
 | `2601.19157` | GTFMN | arXiv Preprint | Physical Operators & Compression | Tohoku University, Yale University, National Taiwan University, Academia Sinica | 8.78M | 1 | Paper Only | [Paper](https://arxiv.org/abs/2601.19157) | TBD |
 | `2512.01390` | FRAMER | CVPR 2026 | Pixel Flows & Alignment | Chung-Ang University (CMLab) | TBD | 1 | Code Only | [Paper](https://arxiv.org/abs/2512.01390) | [Code](https://github.com/cmlab-korea/FRAMER-arxiv) |
 | `2510.26339` | GLYPH-SR | arXiv Preprint | Reasoning & Reference Grounding | Kyungpook National University | TBD | TBD | Paper Only | [Paper](https://arxiv.org/abs/2510.26339) | TBD |
